@@ -1,0 +1,54 @@
+[
+ {
+  "repo": "Suwayomi/Suwayomi-Server",
+  "asset": "Suwayomi-Server-v2.4.2373-linux-assets.tar.gz",
+  "bytes_descargados": 15385988,
+  "bytes_declarados": 15385988,
+  "bytes_coinciden": true,
+  "sha256_calculado": "6457776f4558a97f8264ee171351119dd1605ba4c6f0872dcb9aa1a99c5dff57",
+  "sha256_api": "6457776f4558a97f8264ee171351119dd1605ba4c6f0872dcb9aa1a99c5dff57",
+  "sha256_proyecto": "6457776f4558a97f8264ee171351119dd1605ba4c6f0872dcb9aa1a99c5dff57",
+  "coincide_api": true,
+  "coincide_proyecto": true,
+  "fuente_mas_fuerte": "archivo del proyecto"
+ },
+ {
+  "repo": "mihonapp/mihon",
+  "asset": "mihon-arm64-v8a-v0.21.3.apk",
+  "bytes_descargados": 27755052,
+  "bytes_declarados": 27755052,
+  "bytes_coinciden": true,
+  "sha256_calculado": "0026bd25ce5b1c6bdc5bd2c9589a08a811ddc4fa7c994cf937729d5b7010619d",
+  "sha256_api": "0026bd25ce5b1c6bdc5bd2c9589a08a811ddc4fa7c994cf937729d5b7010619d",
+  "sha256_proyecto": null,
+  "coincide_api": true,
+  "coincide_proyecto": null,
+  "fuente_mas_fuerte": "digest API"
+ },
+ {
+  "repo": "Predidit/Kazumi",
+  "asset": "Kazumi_android_2.4.7.apk",
+  "bytes_descargados": 32559182,
+  "bytes_declarados": 32559182,
+  "bytes_coinciden": true,
+  "sha256_calculado": "2016c78a63b5a19a43f2e2d46fe8b212fdecae297ea0a6d6153dfb4c723b82c8",
+  "sha256_api": "2016c78a63b5a19a43f2e2d46fe8b212fdecae297ea0a6d6153dfb4c723b82c8",
+  "sha256_proyecto": null,
+  "coincide_api": true,
+  "coincide_proyecto": null,
+  "fuente_mas_fuerte": "digest API"
+ },
+ {
+  "repo": "Kareadita/Kavita",
+  "asset": "kavita-linux-x64.tar.gz",
+  "bytes_descargados": 117675081,
+  "bytes_declarados": 117675081,
+  "bytes_coinciden": true,
+  "sha256_calculado": "609805b394132d5c1ad8ecef312654fd93b6b06af59b4b1d909e75b81a91860b",
+  "sha256_api": "609805b394132d5c1ad8ecef312654fd93b6b06af59b4b1d909e75b81a91860b",
+  "sha256_proyecto": null,
+  "coincide_api": true,
+  "coincide_proyecto": null,
+  "fuente_mas_fuerte": "digest API"
+ }
+]
