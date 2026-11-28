@@ -2,7 +2,7 @@
 
 *Generado por `tools/indice_docs.py`. No se edita a mano: se vuelve a correr.*
 
-**TL;DR —** 175 documentos en `docs/`, agrupados en 19 familias, y 82 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
+**TL;DR —** 179 documentos en `docs/`, agrupados en 19 familias, y 83 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
 
 ## Para qué sirve este índice
 
@@ -111,12 +111,16 @@
 
 | Documento | Título | De qué va | Líneas |
 |---|---|---|---|
+| [`ALE-67-CIERRE-2026-11-28.md`](ALE-67-CIERRE-2026-11-28.md) | ALE-67 · seis de seis con salida de pruebas, y los checksums comprobados byte a byte | El criterio de cierre era: **6 de 6 repositorios con salida de pruebas real**. | 125 |
 | [`CODIGO.md`](CODIGO.md) | EL CÓDIGO, EXPLICADO | Un programa es una receta: entra un ingrediente, se hace un paso, sale un plato. | 212 |
 | [`CORTE-37-CHECKSUM-2026-11-27.md`](CORTE-37-CHECKSUM-2026-11-27.md) | Checksum del corte de 37 · corrección medida el 2026-11-27 | El dato del 2026-11-27 traía un campo llamado `has_sha256_asset`. | 68 |
+| [`CORTE-APPS-CATEGORIAS-2026-11-28.md`](CORTE-APPS-CATEGORIAS-2026-11-28.md) | EverythingMoe · las apps por categorías, y por qué las 353 webs no entran al tablero | Se creía que la sección de apps de EverythingMoe tenía **subcategorías aparte de las webs**. | 137 |
 | [`CORTE-EMO-2026-11-27.md`](CORTE-EMO-2026-11-27.md) | Cruce EverythingMoe · corte 2026-11-27 | EverythingMoe tiene **397 entradas**, pero solo **44 son repositorios de GitHub**; las otras 353 son sitios web. | 78 |
 | [`DEFECTOS-2026-11-09.md`](DEFECTOS-2026-11-09.md) | Defectos encontrados al hacer medir la vara · 9 de noviembre de 2026 | Las que siguen siendo texto a mano —G11, G13— no se tocan en este paso porque dependen de documentos que hay que rehacer con las piezas; quedan… | 43 |
 | [`ERRORES.md`](ERRORES.md) | Registro de errores · lo que se rompió, cómo se cazó y qué habilidad salió de ahí | Cada error de esta casa, con su número, queda aquí **para siempre**. | 89 |
 | [`ESTADO-2026-11-27.md`](ESTADO-2026-11-27.md) | Estado del archivo · 2026-11-27 | El parte anterior, `docs/_remedicion.json`, decía **4.098 de 4.098** con fecha 2026-11-04; ahora dice **6.788 de 6.788 con 269 inexistentes**. | 81 |
+| [`ESTADO-2026-11-28.md`](ESTADO-2026-11-28.md) | Estado del archivo · 2026-11-28 | El 27 y la mañana del 28 el criterio no se podía cumplir porque **faltaba entorno** (.NET, Flutter, plataformas Android). | 109 |
+| [`EVIDENCIA-ALE67-2026-11-28.md`](EVIDENCIA-ALE67-2026-11-28.md) | Evidencia de ALE-67 · qué hay en disco y cómo se rehace | Los artefactos pesan **13 MB** y **no entran al repositorio**: un archivo que crece 13 MB por tanda deja de ser archivo y pasa a ser depósito. | 88 |
 | [`HABILIDADES.md`](HABILIDADES.md) | Habilidades · lo que esta casa sabe hacer porque antes se equivocó | Una habilidad no es una intención: es un procedimiento con un comando que se puede correr y un veredicto que se puede perder. | 432 |
 | [`INDICES-2026-11-09.md`](INDICES-2026-11-09.md) | Los índices de extensiones, medidos | Este documento es el paso P04 de la cola: buscar y medir los índices de extensiones que existen —los que la casa ya conocía y los que aparecieron… | 81 |
 | [`INVESTIGACION-RECURSOS-2026-11-01.md`](INVESTIGACION-RECURSOS-2026-11-01.md) | INVESTIGACIÓN DE RECURSOS NUEVOS · domingo 1 de noviembre de 2026, 07:00 (Santo Domingo) | Cuatro consultas a la API de GitHub, ordenadas por estrellas, filtrando por fecha de creación: | 145 |
@@ -349,6 +353,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 672 |
 | [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 125 |
 | [`vencimiento.py`](../tools/vencimiento.py) | VENCIMIENTO · qué ficha sigue vigente, cuál está por vencer y cuál hay que volver a medir. | 299 |
+| [`verificar_checksums_byte.py`](../tools/verificar_checksums_byte.py) | Verificación byte a byte: hash descargado vs hash publicado. | 84 |
 | [`web.py`](../tools/web.py) | WEB · arma la página pública del archivo, en un solo archivo, sin nada externo. | 273 |
 
 ## Cómo se mantiene
