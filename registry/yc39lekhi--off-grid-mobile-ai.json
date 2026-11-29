@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yc39lekhi--off-grid-mobile-ai.json",
   "sha256": "7752a0af23494eb70ed0c37cac485856e30afcb6f27d00721d91e46931a583f9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

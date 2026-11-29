@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/troikoss--pensum.json",
   "sha256": "75d8638e01880f73c8cf9ad53ae533ce209bb8df31395a072023fe94bf85d3a2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/faiz-is--appbooster.json",
   "sha256": "75251cf2f5964706b06e60d15b44b3892880ebd6b89d2c555cd73f9ddc862811"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

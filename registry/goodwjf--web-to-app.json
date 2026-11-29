@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/goodwjf--web-to-app.json",
   "sha256": "83c53dba358228172f2a6c1283d1c3226744cf81dcd373c4814d9ca7314a48c7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

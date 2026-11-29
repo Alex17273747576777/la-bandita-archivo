@@ -1,55 +1,55 @@
 {
- "id": "k3vinb5--unyo",
- "repo": "k3vinb5/unyo",
- "nombre": "unyo-app",
- "descripcion": "Repositorio del cruce EverythingMoe (k3vinb5/unyo).",
- "web": "https://github.com/K3vinb5/unyo-app",
- "medido_en": "2026-11-27",
- "fuente": {
-  "primaria": "github-api",
-  "secundarias": [],
-  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md"
- },
- "licencia": {
-  "spdx": "BSD-3-Clause",
-  "archivo": "LICENSE",
-  "metodo": "endpoint-license",
-  "verificado_en": "2026-11-27"
- },
  "actividad": {
-  "ultimo_push": "2026-11-10",
   "estado": "vivo",
+  "release_en": null,
   "semantica_http": 200,
   "ultima_release": null,
-  "release_en": null
+  "ultimo_push": "2026-11-10"
  },
- "merito": {
-  "stars": 674,
-  "stars_por_mes": null,
-  "scorecard": null,
-  "scorecard_en": null
- },
+ "descripcion": "Repositorio del cruce EverythingMoe (k3vinb5/unyo).",
  "evidencia": {
-  "sha256": "121906106d3da6a5007ced69bd6aafd30a5b86fa2b87dea8fbb7dd2007b158f3",
+  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado",
   "payload_ref": "registry/_evidencia/k3vinb5--unyo.json",
-  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado"
+  "sha256": "121906106d3da6a5007ced69bd6aafd30a5b86fa2b87dea8fbb7dd2007b158f3"
  },
- "frescura_dias": 0,
  "frescura": {
-  "dias": 0,
+  "dias": 2,
   "estado": "vigente",
   "evidencia_en": "2026-11-27",
   "fecha_declarada_valida": true,
-  "motivo": "medido hoy contra la API",
+  "motivo": "evidencia de hace 2 días",
   "proxima_remedicion": null,
   "ventana_dias": 180
  },
- "procedencia": {
-  "swhid": null,
-  "commit": null,
-  "atestacion": null,
-  "swh_estado": null,
-  "swh_solicitud": null
+ "frescura_dias": 0,
+ "fuente": {
+  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md",
+  "primaria": "github-api",
+  "secundarias": []
  },
- "piezas": []
+ "id": "k3vinb5--unyo",
+ "licencia": {
+  "archivo": "LICENSE",
+  "metodo": "endpoint-license",
+  "spdx": "BSD-3-Clause",
+  "verificado_en": "2026-11-27"
+ },
+ "medido_en": "2026-11-27",
+ "merito": {
+  "scorecard": null,
+  "scorecard_en": null,
+  "stars": 674,
+  "stars_por_mes": null
+ },
+ "nombre": "unyo-app",
+ "piezas": [],
+ "procedencia": {
+  "atestacion": null,
+  "commit": null,
+  "swh_estado": null,
+  "swh_solicitud": null,
+  "swhid": null
+ },
+ "repo": "k3vinb5/unyo",
+ "web": "https://github.com/K3vinb5/unyo-app"
 }

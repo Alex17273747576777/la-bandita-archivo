@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mohitkoley--openomnibot.json",
   "sha256": "466aee8ae26de86e232042a41524bc3eeef63aa0cb7fb24161e0d59330fe0bee"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

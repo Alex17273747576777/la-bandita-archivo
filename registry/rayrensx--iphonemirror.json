@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rayrensx--iphonemirror.json",
   "sha256": "194f5cadd815b8095c8c4718570797b575627696122b19c5b6eafb526b33aadf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

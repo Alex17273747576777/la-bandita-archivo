@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mis0suppe--mihon-ds.json",
   "sha256": "e948795fe9ed195cd1a6ea7889f3eb5f948bad5a8d532671573a38986d4b2ec4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

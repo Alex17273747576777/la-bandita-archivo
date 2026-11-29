@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/go2sun--jhentai.json",
   "sha256": "55a86984d157ee1714d771fda15df6aefafd2939e6ac410f542e62d5dec51dce"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

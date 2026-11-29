@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/trinhminhhieu--installerx-revived.json",
   "sha256": "4e87ac9b8982365ab3f4f2c4c5f5982c1d30a6026e8353321d766fddd24e7633"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wk-resp--fmhy.json",
   "sha256": "19d74ae29c5457ff153b482a8d2b19b473a79f351089c9ec9ea116ca919d16a6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

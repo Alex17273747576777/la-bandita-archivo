@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thecrixux--winnative.json",
   "sha256": "49ce368ea9f461a8b19a23d2416d20117ac7fc1a1de7c13b0be191dff29bb9bd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

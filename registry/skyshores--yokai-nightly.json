@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/skyshores--yokai-nightly.json",
   "sha256": "b920862337d47943987fba1d38d17ac16ec8041d857c1a039f4f2cae3dc0a9c7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

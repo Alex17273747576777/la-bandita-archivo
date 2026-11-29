@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shuangxipop1--fmhy.json",
   "sha256": "9ee7b95025a0d1dd0a694a46653861da95b5e1dc7f0c39f3431a16ad58a5a786"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

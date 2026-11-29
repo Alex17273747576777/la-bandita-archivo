@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/buisyhanh1979-hue--off-grid-ai-mobile-in1.json",
   "sha256": "2afb152100cb14fbd2093aeab2f5ae4b9693e8943318ef82fc2d89a1b1e2bc96"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dajeovv--opencode-android.json",
   "sha256": "e92a29c7c14cc11c43dcd176eedba919cd8830050fc1d8c75809de71a36b81e2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

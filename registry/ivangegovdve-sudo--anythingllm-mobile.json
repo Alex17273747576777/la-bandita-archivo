@@ -13,12 +13,13 @@
   "sha256": "268d54f0c3c1ddd5344ba7e440380ea6cd57de4bf3163463bf1930455adec0d0"
  },
  "frescura": {
-  "dias": 0,
-  "estado": "vencida",
-  "evidencia_en": "2026-11-27",
+  "dias": 26,
+  "estado": "sin_objeto",
+  "evidencia_en": "2026-11-03",
+  "fecha_declarada_valida": null,
   "motivo": "el repositorio no existe: la API devolvió 404",
   "proxima_remedicion": null,
-  "ventana_dias": null
+  "ventana_dias": 180
  },
  "frescura_dias": 0,
  "fuente": {

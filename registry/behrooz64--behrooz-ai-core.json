@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/behrooz64--behrooz-ai-core.json",
   "sha256": "e110ac8ca6aa0ed8eff7bb75e9951a979b418567a4f379a013ee4a1a578fd6bb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

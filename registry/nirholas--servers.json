@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nirholas--servers.json",
   "sha256": "6cf66a541e782193e2e011667b11ce89fddf058dc95c7eb86a3266c6f6d57ede"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

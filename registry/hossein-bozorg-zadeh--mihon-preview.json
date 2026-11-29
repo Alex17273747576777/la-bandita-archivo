@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hossein-bozorg-zadeh--mihon-preview.json",
   "sha256": "897adf87cd5575ac580aa17d46b0440efbcc42674a1c73c8e5b0f78f7dda0b1e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

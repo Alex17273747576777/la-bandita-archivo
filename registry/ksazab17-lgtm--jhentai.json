@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ksazab17-lgtm--jhentai.json",
   "sha256": "70930a213bc982f8b4c15ddb00301d145e8d87c63d25e04f6b4d22f95a62b336"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

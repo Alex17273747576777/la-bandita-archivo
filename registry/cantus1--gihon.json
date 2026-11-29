@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cantus1--gihon.json",
   "sha256": "f16764850d01bcd39a380ff31754a7a6e7d56551b425bc2948813a6a24e11371"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

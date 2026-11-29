@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/monarchsofchaos004-gif--splitaudio.json",
   "sha256": "c1316e03906533301ccbeb539338261b6eae1ea6b35d5ee1dbff37c4dda3f1a2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

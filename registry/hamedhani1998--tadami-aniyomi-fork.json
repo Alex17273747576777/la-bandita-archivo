@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hamedhani1998--tadami-aniyomi-fork.json",
   "sha256": "446358b2b4b87c7bb05a87f749e5f47b919e2e794922ee464d9eace7ca99e022"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

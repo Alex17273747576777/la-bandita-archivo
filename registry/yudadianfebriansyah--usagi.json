@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yudadianfebriansyah--usagi.json",
   "sha256": "f5d363c79b0c323c184baece496b7569be9ed0930612dca1288b175841714b56"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

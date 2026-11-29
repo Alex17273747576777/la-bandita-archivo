@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/materialious--materialious.json",
   "sha256": "6bb3325d8668c79303abee7b9486e5d576c3cc1e3ddd904f512dd88917a1447d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

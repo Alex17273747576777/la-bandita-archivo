@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/saidolem--mihon.json",
   "sha256": "0b9944f4e8e5f5f867c8c8a00764692c9159a6f8a8ae9f0143d6928047544b8b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

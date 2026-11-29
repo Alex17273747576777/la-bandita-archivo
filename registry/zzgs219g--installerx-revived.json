@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/zzgs219g--installerx-revived.json",
   "sha256": "331f2eca47bd80e55097b4801de43331a1e1ee5d05447863f911bd6e5e44a0f1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

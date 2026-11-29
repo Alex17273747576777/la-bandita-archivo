@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jstone1111--codeassist.json",
   "sha256": "5ffd3cd1499190dbc4c04099d59490042482ce9a9ed9ded4f0c87027838e56ff"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

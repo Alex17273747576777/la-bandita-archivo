@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/smith7800--kai.json",
   "sha256": "453b45945c7fb0b78a8b5efd06e20a235795b18791031c482f5f03318426bb3a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

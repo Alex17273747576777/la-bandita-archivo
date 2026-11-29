@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kum4423--mangayomi.json",
   "sha256": "d203895df733d807f546d7e9e3b64286458c9c8b6eb244cd11e5869bfe04ee60"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

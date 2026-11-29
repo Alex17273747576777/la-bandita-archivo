@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aureliob--mihon-boox.json",
   "sha256": "4a4bfe776a449d517b0f29b2e111b544621d2bc587a6609b75b0a4c73f2483d3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

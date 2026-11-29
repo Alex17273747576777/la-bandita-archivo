@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/antonyjeron55-glitch--usagi.json",
   "sha256": "2938e8eaf7b948a8cb97b2a4098cf153a4526b4e88652c33bcc6906ec9867b0f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

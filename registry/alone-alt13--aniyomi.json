@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/alone-alt13--aniyomi.json",
   "sha256": "377a4ef0731cf8bbf01b3e30a01ea38e42f440e521a913c9c73bc022940bd597"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

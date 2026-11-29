@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/disqort--airi.json",
   "sha256": "01bc11ed265f3011b70a13ba1f2a98cd26e64592d9372d5a1ac3614cc8684a42"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

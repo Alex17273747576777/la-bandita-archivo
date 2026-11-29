@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shd-isac--j.json",
   "sha256": "253dff15a3d3b807b3ab4e585287f94b362223739d6c6c63399a46c2fc66b2b2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

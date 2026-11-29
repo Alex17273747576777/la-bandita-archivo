@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/whatyun--openomnibot.json",
   "sha256": "2ee2b812792f3892ac55c0a19a9334bc18c428e6a746565335b4fb439a891fde"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

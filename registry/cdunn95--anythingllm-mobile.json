@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cdunn95--anythingllm-mobile.json",
   "sha256": "08734e8cf757e78d849ab84532d6d1074e4a36cb6c3cacb50b1e7893d47bdf5a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

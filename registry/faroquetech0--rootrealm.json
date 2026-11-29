@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/faroquetech0--rootrealm.json",
   "sha256": "8a067c0cc6b909dd5a0a32819ba77a270537283907fe2ff656fcd6d649a68bf9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

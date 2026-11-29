@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shohruz-dev--airi.json",
   "sha256": "c30f7c1687fd1a53030893c01733fb0e78ca9b351415d9d37f43eddaef1f0305"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nbwzlyd--mpvrx.json",
   "sha256": "3f0c5799f612d07a6b00b7e6d142239b905b7bf02c8c5b044dd9aaf5163a6d24"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

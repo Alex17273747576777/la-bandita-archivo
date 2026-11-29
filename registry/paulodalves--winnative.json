@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/paulodalves--winnative.json",
   "sha256": "73a190f1feb2e51cb3aca5c979dbe39ccea2d4ba71fd0401b201f0c6ec8fe2b8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cyzah--installerx-revived_others.json",
   "sha256": "89676ab1d8c46c26c12d07ddc4ddfb9b5a3d806fb7d236c14723a39043d8d8c9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

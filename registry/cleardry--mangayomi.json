@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cleardry--mangayomi.json",
   "sha256": "899d340f4a326ef3de538ca1d802b8b185f3f10e920c14d3faaaa2f95b18ae6d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

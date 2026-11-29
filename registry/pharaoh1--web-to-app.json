@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pharaoh1--web-to-app.json",
   "sha256": "7b1732c58fbebe4738cdcf77152d5052fd4a4fa50cefd66d959ec3189bc65936"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

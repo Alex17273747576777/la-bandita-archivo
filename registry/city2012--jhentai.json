@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/city2012--jhentai.json",
   "sha256": "822df4306726de84db112b12361f6b2e71f75f21697dd80362331d6885fbac0f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

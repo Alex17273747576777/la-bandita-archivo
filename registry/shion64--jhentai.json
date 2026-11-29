@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shion64--jhentai.json",
   "sha256": "5741cd9f9253f00dca09d8fc38e5f55772f105c3284f17b1f29938f910c75d30"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

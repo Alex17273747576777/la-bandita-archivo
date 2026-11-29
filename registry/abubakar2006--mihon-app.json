@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/abubakar2006--mihon-app.json",
   "sha256": "ae81a58e9a00a2fbc5bfe58a42f13b7a272ed670466e923074d9dcd914d04935"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

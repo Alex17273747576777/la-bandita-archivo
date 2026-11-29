@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ownik--work-profile-switch-android.json",
   "sha256": "af6de1ad5c48ca96ad7a434cc3fd304188ab0ccf8464774a6772a4cc1a6bbeb7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

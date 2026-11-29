@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mjft--mihon.json",
   "sha256": "a557c35976128c3b2c47a65b9bd03a75a424967d97c32d8d9c0b0bd09d83e67b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

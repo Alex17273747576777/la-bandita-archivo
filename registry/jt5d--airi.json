@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jt5d--airi.json",
   "sha256": "b8e6ca92d70236396e6e68b9291b64d43f5feaccdf0801147b8b6751b55fbb47"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

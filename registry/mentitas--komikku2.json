@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mentitas--komikku2.json",
   "sha256": "22eadb28f3fa35201c7d4b246a49d1de9a74e8ba990c6520a78681fbaab5c286"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

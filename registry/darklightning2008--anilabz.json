@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/darklightning2008--anilabz.json",
   "sha256": "29b88edf7aa6d924a6fd849cd4ef81954ac2d0fa42ce65712294026533aa0033"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/urboitom--anikku.json",
   "sha256": "aeb3c90cecf440d55ac2432f1859418be8a5bf6d5a8d3c0e5e7856e81a737681"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

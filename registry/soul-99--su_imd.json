@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/soul-99--su_imd.json",
   "sha256": "554f805199689813a2026175ee66c2c4904ccb346f6b5474c79742e70332cb27"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

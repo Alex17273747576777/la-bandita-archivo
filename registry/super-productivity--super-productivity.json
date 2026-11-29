@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/super-productivity--super-productivity.json",
   "sha256": "db2669601c54c62137d424ae52f3a8e354bdc5e46e0597f47b8f51b6f1e6cdf1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

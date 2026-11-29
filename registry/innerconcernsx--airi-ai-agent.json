@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/innerconcernsx--airi-ai-agent.json",
   "sha256": "c18b6994f3a940ed8d799cd7af122427441585f160cbc5e86fe693d5bebb4df2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

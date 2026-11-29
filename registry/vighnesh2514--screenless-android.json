@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vighnesh2514--screenless-android.json",
   "sha256": "545c367b72bcae048f9a459dbc12dc8aeb29d03e4ff0d184dae2ba408d6d4884"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cotyhughes--off-grid-mobile-ai.json",
   "sha256": "9b4bacbd69c1330050f324ed4df90b1106082a7e5b297f019df21055078da256"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

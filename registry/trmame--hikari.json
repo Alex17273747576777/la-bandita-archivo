@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/trmame--hikari.json",
   "sha256": "82fd0477c8ab2d5493b277d584460b32397ff1da61429ac456a08ec4f6152676"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

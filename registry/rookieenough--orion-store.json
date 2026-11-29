@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rookieenough--orion-store.json",
   "sha256": "af1ffcbf1f1959965eaf2f84b292352e414cc6caf54037a28935758eb49fd2ad"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

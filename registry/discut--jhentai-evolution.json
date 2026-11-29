@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/discut--jhentai-evolution.json",
   "sha256": "3ee2c6764e47c81be455c65abe008db2c1632f1d7e42978e4c4a9f57947a0dc0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

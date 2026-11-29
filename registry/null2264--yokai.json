@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/null2264--yokai.json",
   "sha256": "e195a66a22b82399379fa9a004e039462beefd5d6f50fec093db4a6a3b616446"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

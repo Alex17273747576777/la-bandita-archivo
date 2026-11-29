@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shajahansultan01-create--mpvrxx.json",
   "sha256": "9b3be6111cb6b0eba30af507e5fe42ba7e6e34386b9aad419fd23e8f112eb6b0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

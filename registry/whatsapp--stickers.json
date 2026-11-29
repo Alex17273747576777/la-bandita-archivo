@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/whatsapp--stickers.json",
   "sha256": "c08872344b12cb0b01d291186ea06ed225c5bf0963c4be0a175e9b13699fcbfe"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

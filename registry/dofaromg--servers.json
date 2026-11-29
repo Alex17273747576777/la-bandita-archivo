@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dofaromg--servers.json",
   "sha256": "612e19d28f7b6aae3624b2c4d1595612d5a11599776b59e3348ca1d4e4ac32ee"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

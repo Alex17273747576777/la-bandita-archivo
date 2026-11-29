@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rlmyfs--vectras-vm-android.json",
   "sha256": "f910cb6780290c911b27d0d0f8ca12185e6bbf44003a1c29cc002c4b372299e1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

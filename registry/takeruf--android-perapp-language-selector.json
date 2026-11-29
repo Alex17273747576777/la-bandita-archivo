@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/takeruf--android-perapp-language-selector.json",
   "sha256": "017170c05e62f483af8000b2a3655caad510c1a7d3b52312e3693182fd8bb081"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/marciozomb13--microg-re.json",
   "sha256": "bce2673e29b7bb0e940abb0a1c42c22052ecb1d1b477288e8d016a5185cdd031"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

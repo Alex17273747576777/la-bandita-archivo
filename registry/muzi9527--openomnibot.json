@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/muzi9527--openomnibot.json",
   "sha256": "e773f1de85ed06c3d19ca32d1c281f5c21c1ef8b69b6fac6d06677999fa78af6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

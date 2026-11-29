@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/calvinlsliang--aniyomi.json",
   "sha256": "3be13367982febb7008590b0c73c85d7aba13d38c8e2b633021ead044fb1ecf8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

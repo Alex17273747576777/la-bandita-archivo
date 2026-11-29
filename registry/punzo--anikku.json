@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/punzo--anikku.json",
   "sha256": "e3c07ef8fdc47a18b8981b79a1ee04e7305482dd5cc5cd166d83edc0e500a7fd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

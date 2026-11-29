@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ari-03--komikku.json",
   "sha256": "73e6a7121ebeb24ff8dcda080a274c8f6c1c59084994310b378f2de6000e6c42"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

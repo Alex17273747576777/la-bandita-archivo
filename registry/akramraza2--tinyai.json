@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/akramraza2--tinyai.json",
   "sha256": "a7baa321980e6152dacf8e1ac929ccc5250f0e30212d400aa436243fb1ea3c54"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

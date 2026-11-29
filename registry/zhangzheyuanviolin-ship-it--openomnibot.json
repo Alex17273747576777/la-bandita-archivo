@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/zhangzheyuanviolin-ship-it--openomnibot.json",
   "sha256": "e4e906167e2e2e4fa1c5beac356384d34235f4312a3cae57123472a52d6c438c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

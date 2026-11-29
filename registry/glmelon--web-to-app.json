@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/glmelon--web-to-app.json",
   "sha256": "9e7a6896062f9d884c97d0938a940e59b26ca9705b5fd2574fdcc3927bfe31e3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

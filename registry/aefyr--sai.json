@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aefyr--sai.json",
   "sha256": "8785f6eaae16c63e8c13ae7b9c45f801cdb298f715ac28b0ad32eb5e76e2de03"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cybersys--ultimate-file-manager-pro.json",
   "sha256": "3bf3c8f2c6944d681a4629bc0ac6f082ec9f21c176443b546c7d02c8878cd081"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

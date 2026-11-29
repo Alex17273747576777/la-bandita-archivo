@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/salmanhquadri--vectras-vm-android.json",
   "sha256": "b75b079e845b64ea2e7e855c0d5ec9ab5a1bdc5fb3503616e91ad791baa950c6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

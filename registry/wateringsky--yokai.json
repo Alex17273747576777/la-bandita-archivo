@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wateringsky--yokai.json",
   "sha256": "bde43f140e2cc0accbb81f8831b0bf4ac5b699ea151687dab090da83df76fb71"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

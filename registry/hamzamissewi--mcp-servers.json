@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hamzamissewi--mcp-servers.json",
   "sha256": "47ef0688990b4d029e142d6c36001e63d30a1f9c91b20eca3c8483fcda0adeaf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

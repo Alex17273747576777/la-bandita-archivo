@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/awerkori--anime-extensoes.json",
   "sha256": "03dd1dffe16dd219d35f564b919fd082c22efee2c5795481d64ef70251d5cb47"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

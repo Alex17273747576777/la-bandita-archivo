@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/romank2311--quick-search.json",
   "sha256": "131119f1aa2b2f56712eb244ccfb9019177f7215a7b8b197f6174139309d77dd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

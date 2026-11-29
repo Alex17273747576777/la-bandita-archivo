@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cagecellag--fmhy.json",
   "sha256": "b944c266ff795eb61fc92a5fe11593d20f2b4df8a0d9ef40b03d95f41e3c6e7f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

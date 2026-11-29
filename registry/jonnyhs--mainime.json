@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jonnyhs--mainime.json",
   "sha256": "134d0a37daef60a7363f01b36335f137b3981da45926d9abae0ac7ceb709d812"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

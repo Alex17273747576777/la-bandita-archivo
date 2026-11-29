@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mpdr200011--yokai.json",
   "sha256": "2a5dda5fe0fbe19c8ac9780cfa4c815fd9b92dd2a2f1ff0019a8b2b15382fc71"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

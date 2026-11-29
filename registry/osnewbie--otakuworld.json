@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/osnewbie--otakuworld.json",
   "sha256": "4d140e907006f9a41984cccec50fd1a9d9340e70c47ba17a44d0d18252a91374"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

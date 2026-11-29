@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/taixu-lab--taixu.json",
   "sha256": "1a877a686073aa8516f373bec55b175351a4ba344b2a80a778048f20b7d3c37d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

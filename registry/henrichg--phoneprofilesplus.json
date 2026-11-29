@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/henrichg--phoneprofilesplus.json",
   "sha256": "ece893b98614f9a46377451b806d9a739a1f4bd777566bbbb25be8088c9441f6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

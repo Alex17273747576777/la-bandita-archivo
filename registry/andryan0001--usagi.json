@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/andryan0001--usagi.json",
   "sha256": "c66f5f8d576da2a80a9271effe0ddb39bf0f235d7abddb13726dbcb83f20fb3f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

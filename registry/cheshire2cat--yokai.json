@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cheshire2cat--yokai.json",
   "sha256": "7ec0e3bfd3d717376fe77c3fd29424861fc7c692bf82cff3ac2a2db6f494e216"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

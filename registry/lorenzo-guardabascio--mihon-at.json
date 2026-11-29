@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lorenzo-guardabascio--mihon-at.json",
   "sha256": "83ae057de4c9557c3d0c15d02350388a8dcad1d23dd65be1e601f2898af2bb38"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

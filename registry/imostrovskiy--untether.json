@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/imostrovskiy--untether.json",
   "sha256": "da3fa5979bfa3b4872797447a818840d2f03d99c37f9c2d3559aadb429ad348b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

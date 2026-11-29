@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/qtrn1412--kototoro.json",
   "sha256": "d987c5ac82f79bdb40bca025763f4c9a07461151843f69d30c42f20544181cf1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

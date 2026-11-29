@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/deadbranch-forks--jenny-android-ai-agent.json",
   "sha256": "cbaf7129147ed9a00f97128e095819b2be634fb35393fa2543201460f365ca82"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

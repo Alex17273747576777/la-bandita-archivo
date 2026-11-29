@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/producer234--mangayomi.json",
   "sha256": "3bc4ce96cfc11f1367411c5bd3c2fc108ef0d35558f2e35f3b9fd20624a8099d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

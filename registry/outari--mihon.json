@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/outari--mihon.json",
   "sha256": "a9adc6c3331b156ce34f5e72031a82f8e6f827826cf1ddf642e1951578d16221"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

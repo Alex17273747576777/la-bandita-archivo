@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kidixdev--komikku.json",
   "sha256": "a5bb2d81e544939114712ac11adbbaca42d4061da50f7e778cf11d9f415eb350"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

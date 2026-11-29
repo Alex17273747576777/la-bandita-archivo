@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/br4y4n-coder--yokai.json",
   "sha256": "99b24ec99d63f132d0dbbb35fc471ec701e6f5bf933789a1428eee7f0864c613"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

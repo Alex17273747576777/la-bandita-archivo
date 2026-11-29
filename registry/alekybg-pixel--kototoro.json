@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/alekybg-pixel--kototoro.json",
   "sha256": "89a0bc60efe2970135648ee1de8e30ad4e73fe109503522bfc2b8fa0aef0163a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

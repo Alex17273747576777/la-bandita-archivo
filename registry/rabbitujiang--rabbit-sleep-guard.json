@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rabbitujiang--rabbit-sleep-guard.json",
   "sha256": "642bcd76c843b6e1c716c2e19ac46dfb115296e37e082629e18900d9d8e20fb8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

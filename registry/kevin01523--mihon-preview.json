@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kevin01523--mihon-preview.json",
   "sha256": "84a40a4c6f24144f7f72adf6b6eb94ee13e1f64a655bb23ecad74478644e26e0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/romank2311--harmoni.json",
   "sha256": "374fb80908020c9b04676a533fea1c15e5c964291edf77fd2765fc66abfde98c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

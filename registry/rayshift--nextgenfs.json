@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rayshift--nextgenfs.json",
   "sha256": "d1e34d2fdd1d7b0782546365914634cf39588551aaf414384270274d5b9b9510"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

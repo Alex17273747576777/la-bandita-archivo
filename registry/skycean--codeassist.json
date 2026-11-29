@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/skycean--codeassist.json",
   "sha256": "df37401ba7e26de9233435fa8c2b5ca003d5043a80af632a848810c34f9c077e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

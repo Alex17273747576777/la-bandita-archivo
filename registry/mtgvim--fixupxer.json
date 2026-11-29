@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mtgvim--fixupxer.json",
   "sha256": "2b5e7f6a5c9a06304a60cdca8004592c462a4ab177c1fdb1c603c02333378d6c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

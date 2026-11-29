@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ixi6--web-to-app.json",
   "sha256": "9e32314b9680d23ef9d77f451662d036c5d76f6a2cb3d7cfae1a5c5ed04af10a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

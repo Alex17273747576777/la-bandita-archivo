@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/skyshores--komikku.json",
   "sha256": "56a496b05ce70ced74c6372c4ff4d0d99a61a93f5e64b8f54ede930e4fe7144e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

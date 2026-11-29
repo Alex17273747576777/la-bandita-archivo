@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wuhaoyu1990--magiccamera.json",
   "sha256": "8775ddb962a525476479e68c25961d26ae77e4b2c632529a1b6d1e8ef7cdd288"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

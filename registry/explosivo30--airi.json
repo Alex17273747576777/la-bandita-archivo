@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/explosivo30--airi.json",
   "sha256": "6c9265a19b5708cc624f2dfe3fa695a37e9430fc8d1d9fbb653762ea328c5d31"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

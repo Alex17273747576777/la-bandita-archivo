@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/linstugit--kai.json",
   "sha256": "3c61654a05220532c3d3eb69db42d7e23e35ce49b4b68c39ef0a14dd3cadebe9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

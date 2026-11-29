@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/muhammad-farhan-bakht--aniyomi.json",
   "sha256": "d08de1dd253423f5fa0cdba3a1b0ffab936c7b950a2fed108147358c689a38aa"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

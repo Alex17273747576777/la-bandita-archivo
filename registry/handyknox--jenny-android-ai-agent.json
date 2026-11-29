@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/handyknox--jenny-android-ai-agent.json",
   "sha256": "2b64d0853e7308060bae0c87bce9b6f9d9c024656c42a3c7a4fcf6c25181a395"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

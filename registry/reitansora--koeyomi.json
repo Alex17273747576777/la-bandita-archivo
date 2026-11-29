@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/reitansora--koeyomi.json",
   "sha256": "f6fc7bf499a40f30505e502d87ceef8bc1941491e95badf9fb1b5ab6e2efc007"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

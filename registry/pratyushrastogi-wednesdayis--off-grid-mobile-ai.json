@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pratyushrastogi-wednesdayis--off-grid-mobile-ai.json",
   "sha256": "b6e2df806671ccf463f6e5274140e600e701684f7742c12449ba3c382bf9e9bd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

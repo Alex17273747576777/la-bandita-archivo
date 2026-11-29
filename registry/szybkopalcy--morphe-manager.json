@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/szybkopalcy--morphe-manager.json",
   "sha256": "af67d02863683702c899cc53076b72fc37a50b249b9ac34032daaa41068bb30a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

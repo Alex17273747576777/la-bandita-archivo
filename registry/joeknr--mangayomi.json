@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/joeknr--mangayomi.json",
   "sha256": "b03a5433bcad69647897d6f1231f6a0db6e5683cf68e2f4ee1a0a7704d634680"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

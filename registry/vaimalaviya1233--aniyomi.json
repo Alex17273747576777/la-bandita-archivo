@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vaimalaviya1233--aniyomi.json",
   "sha256": "8cdcef096ae265370b2df09efaceae1492f675d742b351162f659da714cf4558"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vovaxa55--monik.json",
   "sha256": "1c64eac86bf49a212880b0c301231c23e1f52efaada28712617edc714fbdd667"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

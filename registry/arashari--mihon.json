@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/arashari--mihon.json",
   "sha256": "30eb9590bf213a1032301f615f70c14493542e007bc5551a94aa4a49860bd59e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

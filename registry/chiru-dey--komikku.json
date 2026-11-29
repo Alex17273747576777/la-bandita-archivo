@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chiru-dey--komikku.json",
   "sha256": "f9bfe3d70f6884aadc88b45e1a9b8c35fd3f3e77a7e45c70d4e5fc9728c28a64"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

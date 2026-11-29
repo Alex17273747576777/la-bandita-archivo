@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/baranozde0101-stack--anythingllm-mobile.json",
   "sha256": "f4015599884106d1b5d85f1be7e466841b125349c8e0b90542298fb66f99f908"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

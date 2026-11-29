@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/alexjameshq--orion-store.json",
   "sha256": "759d1b4e92114ed008a018f6ba4dc83af968e08692bc0872cf61b115b2ac6a02"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

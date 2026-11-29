@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/newgithubuser111--yokai.json",
   "sha256": "23f019055d8bddeff761c9b18ab11e4a92fe63441c25001d725318e0a5df1470"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

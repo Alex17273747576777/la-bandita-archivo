@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sad25kag--vectras-vm-android.json",
   "sha256": "f0b5bad605c993e95ed875cfc3949821cb41be4c54c160c299ca6066cf845702"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

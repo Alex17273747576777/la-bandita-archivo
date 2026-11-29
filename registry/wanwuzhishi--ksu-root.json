@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wanwuzhishi--ksu-root.json",
   "sha256": "788537b6885a31708c56c53371e55a6e883b4302409d4c7f98d1f0b2c23eb48e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

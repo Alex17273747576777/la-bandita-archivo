@@ -1,55 +1,55 @@
 {
- "id": "johankrs--tankobun",
- "repo": "johankrs/tankobun",
- "nombre": "Tankobun",
- "descripcion": "Repositorio del cruce EverythingMoe (johankrs/tankobun).",
- "web": "https://github.com/Tankobun/Tankobun",
- "medido_en": "2026-11-27",
- "fuente": {
-  "primaria": "github-api",
-  "secundarias": [],
-  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md"
- },
- "licencia": {
-  "spdx": "MIT",
-  "archivo": "LICENCE.md",
-  "metodo": "endpoint-license",
-  "verificado_en": "2026-11-27"
- },
  "actividad": {
-  "ultimo_push": "2026-11-22",
   "estado": "vivo",
+  "release_en": "2026-10-21",
   "semantica_http": 200,
   "ultima_release": "v4.2.2",
-  "release_en": "2026-10-21"
+  "ultimo_push": "2026-11-22"
  },
- "merito": {
-  "stars": 23,
-  "stars_por_mes": null,
-  "scorecard": null,
-  "scorecard_en": null
- },
+ "descripcion": "Repositorio del cruce EverythingMoe (johankrs/tankobun).",
  "evidencia": {
-  "sha256": "a722d69120a4ec128dd30286259a2d546cb196d5e10756168a31192a00aea2cc",
+  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado",
   "payload_ref": "registry/_evidencia/johankrs--tankobun.json",
-  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado"
+  "sha256": "a722d69120a4ec128dd30286259a2d546cb196d5e10756168a31192a00aea2cc"
  },
- "frescura_dias": 0,
  "frescura": {
-  "dias": 0,
+  "dias": 2,
   "estado": "vigente",
   "evidencia_en": "2026-11-27",
   "fecha_declarada_valida": true,
-  "motivo": "medido hoy contra la API",
+  "motivo": "evidencia de hace 2 días",
   "proxima_remedicion": null,
   "ventana_dias": 180
  },
- "procedencia": {
-  "swhid": null,
-  "commit": null,
-  "atestacion": null,
-  "swh_estado": null,
-  "swh_solicitud": null
+ "frescura_dias": 0,
+ "fuente": {
+  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md",
+  "primaria": "github-api",
+  "secundarias": []
  },
- "piezas": []
+ "id": "johankrs--tankobun",
+ "licencia": {
+  "archivo": "LICENCE.md",
+  "metodo": "endpoint-license",
+  "spdx": "MIT",
+  "verificado_en": "2026-11-27"
+ },
+ "medido_en": "2026-11-27",
+ "merito": {
+  "scorecard": null,
+  "scorecard_en": null,
+  "stars": 23,
+  "stars_por_mes": null
+ },
+ "nombre": "Tankobun",
+ "piezas": [],
+ "procedencia": {
+  "atestacion": null,
+  "commit": null,
+  "swh_estado": null,
+  "swh_solicitud": null,
+  "swhid": null
+ },
+ "repo": "johankrs/tankobun",
+ "web": "https://github.com/Tankobun/Tankobun"
 }

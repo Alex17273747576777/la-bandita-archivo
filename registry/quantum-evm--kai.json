@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/quantum-evm--kai.json",
   "sha256": "8e2040d7facdbe9ba5ff890c9415c5a79787d6cf62ad81661b86d56c77f2c2eb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

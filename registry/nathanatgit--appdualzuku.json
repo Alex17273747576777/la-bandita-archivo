@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nathanatgit--appdualzuku.json",
   "sha256": "ec06f67037e3b29d236d0291766b3705a7c20c2ecb118e32020f7e8b6813a991"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

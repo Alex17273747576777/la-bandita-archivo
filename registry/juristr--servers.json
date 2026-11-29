@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/juristr--servers.json",
   "sha256": "76a2140176a3af876aa4694468eee417c4f9bae162d44d326a13b403aa021dfb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/joycecurcirt539-dot--mirrly-tg-proxy.json",
   "sha256": "7439ad816d9cd5cc81e8193e359c7ff2aeb166cded8b30508a792803227b6b5a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mrsketchcoder--airi.json",
   "sha256": "a59cf6484f47cca84eee3a0fe3c69a9b1d97be3b1d32178d85b6736d70f172f2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

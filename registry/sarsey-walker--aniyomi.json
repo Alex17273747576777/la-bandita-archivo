@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sarsey-walker--aniyomi.json",
   "sha256": "8a4ad0b2ed328b658893295dad90927a519eb618057989beb35b4f3297e396a8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

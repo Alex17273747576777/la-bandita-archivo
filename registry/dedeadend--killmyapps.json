@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dedeadend--killmyapps.json",
   "sha256": "8904a5a7e8a55dd3b4eeaf096a11ce879e580f93ba0f61d58903eb6d88445d6e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

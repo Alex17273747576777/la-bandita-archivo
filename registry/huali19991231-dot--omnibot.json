@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/huali19991231-dot--omnibot.json",
   "sha256": "df4dbbda760764df3ee2c1bc563da6b9057b3af9a37b872fc1c52d1aa7bf75c0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

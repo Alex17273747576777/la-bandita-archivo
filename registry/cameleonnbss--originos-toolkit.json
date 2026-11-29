@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cameleonnbss--originos-toolkit.json",
   "sha256": "d6c89576b750f361e7e72381cf998c4786a8b509f0a5f892ba00457fd93d1599"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

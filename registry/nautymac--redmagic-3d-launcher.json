@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nautymac--redmagic-3d-launcher.json",
   "sha256": "ad9fc0782c0230199f69982290000b5bb6be0c62dbb5baa11a317d71675f5547"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

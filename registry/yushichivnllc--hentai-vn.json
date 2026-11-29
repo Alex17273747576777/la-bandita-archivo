@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yushichivnllc--hentai-vn.json",
   "sha256": "e72d86f0fcb9782ef33a901bc5753afeee12b2be37a29c23b74cf5caa520df88"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

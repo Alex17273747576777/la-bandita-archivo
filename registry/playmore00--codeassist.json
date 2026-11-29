@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/playmore00--codeassist.json",
   "sha256": "1bc0570c8f669d04e2067471a20f8151001a1288cf784e33e757dfa36fb8c0f4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/parthu149--off-grid-mobile-ai.json",
   "sha256": "6278a5c323d0138f04e0cae9e956f646394ef1072b417a839d898338562fb1d6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

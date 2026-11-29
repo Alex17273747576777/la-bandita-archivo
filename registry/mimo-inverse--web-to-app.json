@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mimo-inverse--web-to-app.json",
   "sha256": "e0143c3db7ef590c6972126b4aaba0404c9373551d5ffaf21f29d13276f3860d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/blocky-mint--installerx-revived.json",
   "sha256": "d3914aae9b5ae9711395e6d9c422c5064394ced2f55fbc83b6ffc335ea579e04"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/unseensnick--reikai.json",
   "sha256": "cba95642659bb689c5e7a3737d2913480b13cc99ebcbec5b0c18effd67507843"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

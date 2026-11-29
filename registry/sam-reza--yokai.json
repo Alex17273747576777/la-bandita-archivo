@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sam-reza--yokai.json",
   "sha256": "567b8b30680c351913e1492ca6ac5da9e75c900e5ad419acd0d284bc4816c36f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

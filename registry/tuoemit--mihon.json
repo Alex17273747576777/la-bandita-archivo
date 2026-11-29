@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tuoemit--mihon.json",
   "sha256": "f13c0215cae1800506d68b4085f5c2fcc5275796be41a281958c9c89f28c979f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

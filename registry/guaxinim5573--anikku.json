@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/guaxinim5573--anikku.json",
   "sha256": "1eea6fb910d0a32bbb82cb0e41365c14c9d11a5be7e848250df435d2c425e293"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

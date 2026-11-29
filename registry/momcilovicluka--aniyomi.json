@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/momcilovicluka--aniyomi.json",
   "sha256": "a234e91c94ef9e7dacad30c9b405387f5c96003f181bc55fd6ae11511fe2e283"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/eliroberts5--off-grid-ai-mobile.json",
   "sha256": "bbe3a9964aaa078752538e0f0f30eb1a778cdc7316ef97d96363a66ec62848e5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

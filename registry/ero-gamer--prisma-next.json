@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ero-gamer--prisma-next.json",
   "sha256": "8ff07fbe986b649062e6a8dd5ba93ecf80cac59a817d2806c0e0d1eda0a10c9d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aziib--playtranslate.json",
   "sha256": "497f8ec8cc53f0ba6453a11bc502ab6de64c74659a4ec6af70310806b41c6b08"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

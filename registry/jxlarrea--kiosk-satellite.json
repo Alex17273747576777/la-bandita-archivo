@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jxlarrea--kiosk-satellite.json",
   "sha256": "602bbdd59ca6e0768369a68cf6b2fb1cc256816cbece652030bb8b6f3fae9f1d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "nodo REST + GraphQL el 3-nov-2026, con README y LICENSE leídos en crudo",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/egwau-godfrey--mangayomi.json",
   "sha256": "f075d19d899703d2e7f5caa62878623271f1e326f2f6999d45f9e9d6bb5beb0b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

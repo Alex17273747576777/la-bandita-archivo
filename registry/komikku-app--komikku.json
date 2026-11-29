@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/komikku-app--komikku.json",
   "sha256": "2f597f6a0ae2a948b0208d7f101623e9d18fb73bc035f9063b533a5d6d41b393"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

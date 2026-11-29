@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/anilmetin0--andromac.json",
   "sha256": "f0c97cf633a15a32dc4b7dea43fc054354f40b0047b80d26275f2b5e4f6a219e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

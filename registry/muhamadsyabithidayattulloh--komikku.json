@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/muhamadsyabithidayattulloh--komikku.json",
   "sha256": "7b4c1ed036c34e1db66f3a54efc1d30dd0097901d96186786ea0bab87f70407f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

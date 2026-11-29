@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/julian-klode--dns66.json",
   "sha256": "16973fe84b4926bae4afbfb9832104d9dce42f8df9f294e539617ad31ae3aaad"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

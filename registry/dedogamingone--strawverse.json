@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dedogamingone--strawverse.json",
   "sha256": "ecdb94f14b902eb4d74b167016b7aa9125e398fd43d4f4331a7705a9aa62f824"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chenyu550--installerx-revived.json",
   "sha256": "c780321a30a457ac959700e3f8698769985e23900a8bf26aa0403e43c862116f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

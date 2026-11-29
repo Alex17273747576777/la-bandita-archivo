@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/codforlife47721-glitch--usagi.json",
   "sha256": "0545587dbc7a80871241095096ac2959176ab4dc288b22aaa539acd5de2bbf11"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

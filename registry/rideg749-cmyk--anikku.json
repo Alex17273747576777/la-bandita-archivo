@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rideg749-cmyk--anikku.json",
   "sha256": "58aa510639b5ef0b3aebaf8b3f51d0f4334467ea10e1595913c26857ea88cd51"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

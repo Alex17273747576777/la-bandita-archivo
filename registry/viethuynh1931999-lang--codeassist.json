@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/viethuynh1931999-lang--codeassist.json",
   "sha256": "5cc332b2147424b47337af6308f61dd97ee9fd2d8e832416520f885efb9237a6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

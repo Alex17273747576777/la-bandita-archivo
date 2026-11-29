@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/izukux2--mangayomi.json",
   "sha256": "09fb05786e116274744af151a7b417d7f210ac0c5d47a6139dc6475c5cff4d65"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

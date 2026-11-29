@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/supermonster003--autojs6-plugin-imgui.json",
   "sha256": "fec317a238815872cdfa4692b4b52993ed5e43e776caad5332b7ff0dad0103a8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

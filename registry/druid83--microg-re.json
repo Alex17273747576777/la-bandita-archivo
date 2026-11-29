@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/druid83--microg-re.json",
   "sha256": "46c4a49616438b5477c263b55552509d406d2897b9904d235306f42ca2dc2cd9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

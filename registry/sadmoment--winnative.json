@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sadmoment--winnative.json",
   "sha256": "c3f697999573d4a67126351121e9895dd6cb4e5fbba46d3ab2908d7bfd6bc620"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

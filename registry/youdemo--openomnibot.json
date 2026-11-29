@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/youdemo--openomnibot.json",
   "sha256": "98aead27ab727a2b025881debdad9f0c7f16d86f51cb7109d5c513ffa888bdab"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

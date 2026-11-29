@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/airforce06--aniyomi.json",
   "sha256": "5023caa0da5f78414101886e0a6ad35991c98c2fbfd9c5ec20b741f6dadce09e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

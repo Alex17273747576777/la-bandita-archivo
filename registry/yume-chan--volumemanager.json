@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yume-chan--volumemanager.json",
   "sha256": "bb3045eacfc56a1b87a50c215e67531489c0d39a8dd5c871d4f801a54ad5adaf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

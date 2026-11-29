@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lonstarcat--jhentai.json",
   "sha256": "db25021915c0ae085aaa26f14721df1e85e541ed580ae04ae9922f8718b39dce"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

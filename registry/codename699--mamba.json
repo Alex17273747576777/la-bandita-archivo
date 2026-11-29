@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/codename699--mamba.json",
   "sha256": "0d251378c268433b7f8a60c37b428942171862ec55062800a63acf77fa8fa89a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

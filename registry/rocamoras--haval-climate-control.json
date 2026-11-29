@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rocamoras--haval-climate-control.json",
   "sha256": "363092b08312880e9d4e443f908df4990f6bbfb33872feb7a67eb6508108a8da"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

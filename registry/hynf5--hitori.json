@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hynf5--hitori.json",
   "sha256": "94c7cba4c60796231f3003034a51a588e0915274406efdb72b7e1385e76b790f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

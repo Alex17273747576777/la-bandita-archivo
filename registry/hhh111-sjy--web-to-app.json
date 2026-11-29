@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hhh111-sjy--web-to-app.json",
   "sha256": "ae762b4e1c95ccf365dfbfcab7d59c8ef57a2b32268b4f265557092b095b3387"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cachibombo2025--installerx-revived.json",
   "sha256": "bfa91e98f97b1dc139096911cce777d64de1667f94254ecb40931e615d04f2de"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

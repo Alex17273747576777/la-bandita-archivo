@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tamalb657--orion-store2.json",
   "sha256": "661df72ce91fbad1c31839a9d9b04fad2934b8e445efc8e8156accc04c734e39"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

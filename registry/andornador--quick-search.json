@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/andornador--quick-search.json",
   "sha256": "b198eca1e4cb59b38249f65358e3100d2a49bfe510b6f4b528a7b4b37f93f514"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ulrichmad001--fmhy.json",
   "sha256": "4900ade4f72c3155c9adf89de3bd9b07faa693ead3aab70e804ea0681d6d00e3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jirkacapek123--kai.json",
   "sha256": "eedb53185549f38efd4ce9f8f4c683630572942fa5d9d8e2fcf5aef74448bc20"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

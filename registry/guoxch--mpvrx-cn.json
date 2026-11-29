@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/guoxch--mpvrx-cn.json",
   "sha256": "133de536d98d1ec369dcf59cb5c28e80b2146c8fb71d343231dc9ad483a994a9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

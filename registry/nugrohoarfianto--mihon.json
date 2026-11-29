@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nugrohoarfianto--mihon.json",
   "sha256": "6d5eacb06b521c1b80b1e61d256bd1f95c5415283827f494d3281f733d0b8187"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

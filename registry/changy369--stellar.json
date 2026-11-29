@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/changy369--stellar.json",
   "sha256": "c757d9e98070ffce92044eae1df6fa1d33d63e38679f2616870c2caad26561ec"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/grace23iq--kai.json",
   "sha256": "557ce113c20b715397188c0b5e73ed5409927b7a7da77e9692f250abe7ce7d9d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

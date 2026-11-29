@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kohtetpaing1000sso-boop--orion-store.json",
   "sha256": "39fc2b43606859bf63aa851eff08016817b94c6da14ff88f12d5602e44434db5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

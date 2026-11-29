@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/docbobert6--autospace.json",
   "sha256": "def698af02292baf880923c64fdc94b97041558c1c6278259c2e7de385900ccc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/karimera1924--playtranslate.json",
   "sha256": "5215280cac44534aac664d5eaae855604f3441d876a80dde33ec3d9f14f1b6d3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

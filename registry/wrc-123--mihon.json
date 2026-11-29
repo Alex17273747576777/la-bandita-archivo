@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wrc-123--mihon.json",
   "sha256": "9a10db1bf0514fa952ff3e7b3e8251a7ab715f4488159c6f0ef6d941b075071d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

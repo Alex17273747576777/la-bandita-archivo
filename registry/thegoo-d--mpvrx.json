@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thegoo-d--mpvrx.json",
   "sha256": "0e68725d4e1b4131bbd6187fb4c03a4b7a89df26947752f03af3913c8dd4ce04"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

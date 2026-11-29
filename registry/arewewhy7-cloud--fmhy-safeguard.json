@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/arewewhy7-cloud--fmhy-safeguard.json",
   "sha256": "4963638a63e63762d31594b636b04f751a8beea8baa494124cc1fd4e98d03c9e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

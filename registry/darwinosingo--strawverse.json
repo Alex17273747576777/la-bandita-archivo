@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/darwinosingo--strawverse.json",
   "sha256": "dc11c9f73f09ba9e864675cf7312456f9039ba33ae04e5035a0ac485bf1ead6b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/bytexgrid--morphe-manager.json",
   "sha256": "c8a6f52fa55c132cac9a3e0c7f35e634e0ea908fa9b13a5b6b1b8529bd0edc0f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

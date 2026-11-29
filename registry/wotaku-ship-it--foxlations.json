@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wotaku-ship-it--foxlations.json",
   "sha256": "974560e4cbd164c9470356b95db7369b77e4679f7bcd2510ab7fb088f298fb4b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

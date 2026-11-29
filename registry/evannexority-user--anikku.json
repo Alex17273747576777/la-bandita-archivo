@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/evannexority-user--anikku.json",
   "sha256": "3c4115019379b8f8fa23885f3e556ebef4c5dd25271b28e32db155f6741230fb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

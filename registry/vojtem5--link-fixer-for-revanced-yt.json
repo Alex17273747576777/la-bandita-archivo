@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vojtem5--link-fixer-for-revanced-yt.json",
   "sha256": "608a3984ad27e13b95db034cf35c881ee5721e12c8ccd3fd7df314ea8463a4a1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

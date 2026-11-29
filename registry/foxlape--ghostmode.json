@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/foxlape--ghostmode.json",
   "sha256": "ec8a72fd9519ced0849e50270b2cefff9d45e101ae70166e28453051be8bd05b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

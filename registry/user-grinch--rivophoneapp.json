@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/user-grinch--rivophoneapp.json",
   "sha256": "d6ef6ce5f803349e642b840dd50499813efe78b819c4455683eac0f6743f4b05"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

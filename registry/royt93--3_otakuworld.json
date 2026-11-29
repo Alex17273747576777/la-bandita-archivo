@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/royt93--3_otakuworld.json",
   "sha256": "2b6a2c93c3ecb2633728e4fe65af365361875043a513fc65212443ce18505880"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

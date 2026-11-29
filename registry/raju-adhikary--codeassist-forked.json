@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/raju-adhikary--codeassist-forked.json",
   "sha256": "b61cf7e7994bab158bec52a3c90562755e3cd45e37fb3d6a3712bdd3463d0e7f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

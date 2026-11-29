@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mdtaharim705-lgtm--kototoro.json",
   "sha256": "a75509f68cd47f303cc5f00b4af5d05a780419fab6904cff3f46a1b9385049c4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

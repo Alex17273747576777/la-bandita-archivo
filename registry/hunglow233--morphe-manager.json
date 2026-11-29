@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hunglow233--morphe-manager.json",
   "sha256": "a69b73ed134bc345cf6d836b4dd09f274edffb972d5b2099bc849a7bff81fd65"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

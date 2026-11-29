@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kmhmubin--aniyomi.json",
   "sha256": "b2b2d1ebf7579f0e98e806d5fb372da761b96232c8714ccea4531d1b916edde3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

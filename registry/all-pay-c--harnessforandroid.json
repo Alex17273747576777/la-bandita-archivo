@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/all-pay-c--harnessforandroid.json",
   "sha256": "9ddf60009322703cebd831f5cb11b17b48443dbd88b12127f12eb9cb9dcc77f6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

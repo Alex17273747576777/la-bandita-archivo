@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nmurrell07--rayniyomi.json",
   "sha256": "c688737b63ad41c60eb980e4681826c9074fb9e31fa70a80dac2dc6fe391def3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

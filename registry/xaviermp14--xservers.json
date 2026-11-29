@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xaviermp14--xservers.json",
   "sha256": "2d33ceec0b28332d0b1b73f6e8945b76c275b94be722e2542b4de9fe85ee7cc9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

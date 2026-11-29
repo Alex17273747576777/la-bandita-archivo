@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nd4y--netswitcher.json",
   "sha256": "b5a1c85c0bfe4e5506bc3a225d0ab00ba8532616f35100f774be3e8078d0703a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

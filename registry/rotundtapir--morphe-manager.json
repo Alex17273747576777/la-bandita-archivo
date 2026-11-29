@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rotundtapir--morphe-manager.json",
   "sha256": "e91d389b40b74665a7ade562232519d6a9b0367398eb91f266aae0efca4160fa"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wheresryan22--anatomy.json",
   "sha256": "386b6244efa58588c63779dea4be758943d9e777d1c0781b40578572b4fec938"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

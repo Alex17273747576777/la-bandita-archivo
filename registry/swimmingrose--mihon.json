@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/swimmingrose--mihon.json",
   "sha256": "f82e5f0566b755b4fea126d8f3bf24c36c45ef196114b5bf5e8efc690f9d360c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

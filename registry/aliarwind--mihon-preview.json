@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aliarwind--mihon-preview.json",
   "sha256": "f68e5a3897cf61f45656591d330cbcd7a4937818916750547e354ad361be1be9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

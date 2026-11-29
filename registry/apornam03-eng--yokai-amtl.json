@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/apornam03-eng--yokai-amtl.json",
   "sha256": "64e397565b178a9093b6c5b1d772f1e42f898c192bd0a0bdec7fed4030ff2050"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

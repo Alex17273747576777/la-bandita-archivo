@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/alamery19988--morphe-manager.json",
   "sha256": "d1b0321e47894eced818771f3cccfcd8f264747021e83342a649e14eaeaa87b4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

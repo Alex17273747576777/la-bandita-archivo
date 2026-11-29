@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sampey33--codeassist.json",
   "sha256": "601e3f933fe0802eaeab6edd7e2bc08d1eb8154e4e7d6450b3a1478ba9c4ab17"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

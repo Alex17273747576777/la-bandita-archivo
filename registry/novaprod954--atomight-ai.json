@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/novaprod954--atomight-ai.json",
   "sha256": "d85cf9f59ba02f5b39fde80881fc2692d2cc3c8b80c41adb9d6eafc48530a672"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

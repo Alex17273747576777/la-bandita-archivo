@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cmfhegs--servers.json",
   "sha256": "7487bfe9d98ed2198b30edbfc76183f9bbedac49501bdfcacb3d6bd6bcec4945"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/zcctt--anikku.json",
   "sha256": "a8cbfd2d9e4f8c0597fb4b674cadb9982a73921d315920404296937b6f0c2920"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

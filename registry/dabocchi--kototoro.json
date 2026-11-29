@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dabocchi--kototoro.json",
   "sha256": "14a0ca9b26cc60f2a062b17b07991d0b50816a621537c3c4764d08b8097ae4aa"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

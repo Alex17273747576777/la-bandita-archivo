@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/quickflowmc1--vectras.json",
   "sha256": "689e80013c55e7fc2dda7c3d566bcab95c18fcd9e6832e771b7de8bcdf1a2dc8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

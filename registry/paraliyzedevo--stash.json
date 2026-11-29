@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/paraliyzedevo--stash.json",
   "sha256": "9912e41848641c1c425bc9a2a984cad71e08f8d99412e7ee15e608fa8762a554"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

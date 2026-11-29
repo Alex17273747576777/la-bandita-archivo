@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/c1x1x00xxpentium--anythingllm-mobile.json",
   "sha256": "7b3b93e9a61d063c37a5025f97b0fa8499560e892b28db2d4c7d0421f3ea227f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/titaniumclock--kai.json",
   "sha256": "9035e09c152056d82f86111dc8f6b889d5425cb203deaba39ae8b0dce7b8edad"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

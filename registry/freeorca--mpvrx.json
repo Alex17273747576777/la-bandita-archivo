@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/freeorca--mpvrx.json",
   "sha256": "099958984c4bc73610b46e35c6e8a5486bc7e718cf30b437160b322ed8eb9277"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

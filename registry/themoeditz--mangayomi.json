@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/themoeditz--mangayomi.json",
   "sha256": "bc9aeb307b424f55732201749e9157fea439e90fb6896b16d57f53a6d4edcbd5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pixxeldoughh--komikku.json",
   "sha256": "610567183f18f553143f195ecfcf56ad1c38b7247c581ce976b76c8647ee684c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

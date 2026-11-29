@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ddiproy268-ctrl--vectras-vm-android.json",
   "sha256": "d738dfea87e4f21fb13170d1614101a60c1f8df98cde799e3229019c9714eac1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

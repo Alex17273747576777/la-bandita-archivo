@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nonjaey--chimahon.json",
   "sha256": "4486645986a9ff8331472a57982df23e1a50942743322852d5cb1df7b1ac24fa"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

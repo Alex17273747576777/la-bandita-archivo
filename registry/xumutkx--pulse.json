@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xumutkx--pulse.json",
   "sha256": "1f91252e01ecc41ff8a312d9089dc52577f660cacc4796c2e3c1cb266135c4e5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

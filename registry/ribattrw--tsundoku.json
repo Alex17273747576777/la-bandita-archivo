@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ribattrw--tsundoku.json",
   "sha256": "44fe6b3d7162006b24e9b8963d2bfe0acfea9a0f8f62b32e4dabf2e06274d2ea"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

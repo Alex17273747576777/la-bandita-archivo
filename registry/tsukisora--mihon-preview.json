@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tsukisora--mihon-preview.json",
   "sha256": "9c9fc59dbf833e1c362c9d56664ba717e6b74f72649de75cda65a759f5a67483"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

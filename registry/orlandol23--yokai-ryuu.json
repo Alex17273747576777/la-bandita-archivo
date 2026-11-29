@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/orlandol23--yokai-ryuu.json",
   "sha256": "92cae81ad66eaadaceb0ff6b184175a6fb91cde630cdba99fb28a2dc773cb507"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

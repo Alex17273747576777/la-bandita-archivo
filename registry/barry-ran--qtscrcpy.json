@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/barry-ran--qtscrcpy.json",
   "sha256": "5e34982d0145940f961dde5d67608dd1b096ed428f30cc06728e939d17010d63"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

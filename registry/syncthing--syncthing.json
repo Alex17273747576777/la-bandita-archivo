@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/syncthing--syncthing.json",
   "sha256": "1b7a4b7c2a2719608e7dfcb65a6bff26f0f40af71cb18140c5dc7feb5c6e2559"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

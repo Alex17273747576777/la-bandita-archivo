@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/joaoantunesss--tv-debloat.json",
   "sha256": "5f41bce6ccc7da1e6320a66513d764aa89e4d4195e5caa882b04e30e3b6d797a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

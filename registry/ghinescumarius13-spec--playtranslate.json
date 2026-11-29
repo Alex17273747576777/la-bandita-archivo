@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ghinescumarius13-spec--playtranslate.json",
   "sha256": "248d64a4764eb0a44785fe251442726b90fa9969ff71be4e21fdacd9f918c73a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

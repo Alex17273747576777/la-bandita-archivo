@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/positer--newmark-agent.json",
   "sha256": "1452fa3e815eec424c95354a04964d2358d3c07472f7ea1ddab728b22ee1419b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

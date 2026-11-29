@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ajhockey88--padbridge.json",
   "sha256": "c08885f3fb8a9bbe8cb13fd01830f1d1f1017386b25c9c60b61e6d3588dbf8eb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

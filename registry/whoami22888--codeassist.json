@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/whoami22888--codeassist.json",
   "sha256": "ff0441486d28af6b925f6550d4f7b5aac59780816d1e852d0c63cfe483b69be2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

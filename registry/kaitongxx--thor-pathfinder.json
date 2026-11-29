@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kaitongxx--thor-pathfinder.json",
   "sha256": "07f1420358577ca7df13c206bc0b342d8b728cab9680f09f9ab3cd5665a844d7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

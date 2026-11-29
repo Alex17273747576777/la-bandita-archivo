@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/royt93--3_j.json",
   "sha256": "7e88538f8f7985524962f8f9850478b3de34ae8e5029c11b83a2f7332ae36511"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

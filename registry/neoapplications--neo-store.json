@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/neoapplications--neo-store.json",
   "sha256": "f8bbc49499389c9bfa47c06c7f3e31190c6274f69f41d45b1a28f013814a33fb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/bloodstalkpyooon--mugetsu.json",
   "sha256": "65698b468f609de914cd46ccf97d6e6b3b3db3c6c1b7f067b37df28f4ceaf9c4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",
