@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/samuelgursky--servers.json",
   "sha256": "9073702a08e1a07f8ee89091cafb356ef5e2eb85cee4fe41223a5ac706f6bafb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

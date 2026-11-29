@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/voruti--disabledlauncher.json",
   "sha256": "564e7e97833aecda491ac4d5079ed5a264dda902e4ac44f1913710e15350ec87"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

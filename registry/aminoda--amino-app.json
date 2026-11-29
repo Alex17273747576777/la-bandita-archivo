@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aminoda--amino-app.json",
   "sha256": "fe3fd8ab99b47656aa56a04e0873a31e8621f1dbcd8314d91a17488a33ee7e32"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

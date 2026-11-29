@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lovelyvaseline-sketch--aniyomi.json",
   "sha256": "8a24b99bd6c2a372c3742ee0d01230cd292617d0c107e04eca70714ee8fb16bd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/bortus-ai--zangetsu.json",
   "sha256": "d7f3317473fa0957abc8d2ff9176d125429a4b407197b84b215c8bd109e34999"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

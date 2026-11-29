@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kadantte--otakuworld.json",
   "sha256": "36f4797e64ffaad798b395af9c4164380f231194614279512fb2f4de27409865"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

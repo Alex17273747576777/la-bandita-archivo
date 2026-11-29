@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hcrgm--chimahon.json",
   "sha256": "b598353645f3b1afbafbfb3f1840b95465e8981990f10f920d3514b139d7d2dd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

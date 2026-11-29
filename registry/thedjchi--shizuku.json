@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thedjchi--shizuku.json",
   "sha256": "97332cb1f359834d524d0c5c9f3b3a967db4fee20ef6ad67f20e5606119afb59"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "consulta GraphQL del nodo repository; campos exactos, sin inferencias",

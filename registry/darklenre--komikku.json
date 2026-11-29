@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/darklenre--komikku.json",
   "sha256": "3e6b54f041efea0c9cf46af11d305e2d1e514cda31ff42e5d19ea1306acd1ec8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

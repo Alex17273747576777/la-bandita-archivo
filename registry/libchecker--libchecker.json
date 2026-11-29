@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/libchecker--libchecker.json",
   "sha256": "4a41f9a6987f06b1dcdf88cf21d978b6bea976a60ecd73f2363c68ac3034ce50"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

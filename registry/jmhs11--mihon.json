@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jmhs11--mihon.json",
   "sha256": "01d165449502cf904a0017877aa4c572b7487e9ea32e28ac759262ce08f1ca2c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

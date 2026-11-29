@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/organicmaps--organicmaps.json",
   "sha256": "32f5ba008a0950880a1e0bb6c0a4f35806492ba6053cde0f1c11a3afd70cb956"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

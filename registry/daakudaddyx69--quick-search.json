@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/daakudaddyx69--quick-search.json",
   "sha256": "7ad0da4950a62a1e8daa9a4bdeabc8d08f1bb5dde4e5a6c4ad45a898e182abe3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

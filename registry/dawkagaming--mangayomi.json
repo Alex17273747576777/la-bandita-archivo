@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dawkagaming--mangayomi.json",
   "sha256": "07e9bdbb1178de6d9adb2b0579012f52665c043ecd29f93cbe58189426831256"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

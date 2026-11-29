@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/daobataotie--mcp-servers.json",
   "sha256": "a28d38796d846318b9ae0898bf65f43625e9ac0eec79a385412d9f34b6bfea81"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

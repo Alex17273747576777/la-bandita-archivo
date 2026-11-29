@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wzp-2008--installerx-revived.json",
   "sha256": "20a1a36d7813656824948906c22ad676d2433c51656daa7257340e7206e51731"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/misternegative21--fmhy.json",
   "sha256": "66051c65c48d4389c4b45e34915b7e482e4e7029e4477892e591ca73c47b7347"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

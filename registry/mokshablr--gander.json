@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mokshablr--gander.json",
   "sha256": "cb5fb1ac77e92b9296ef88a0146efaf6e8500a48a209863ce020d05246a225f6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "nodo REST + GraphQL el 3-nov-2026, con README y LICENSE leídos en crudo",

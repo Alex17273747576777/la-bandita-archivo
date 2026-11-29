@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rohith-e-s--hypergesture.json",
   "sha256": "4c6b439bbe1b92d053de0a95dbd3cff2003cd3d39d8710618e2e8419990876a6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

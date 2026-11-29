@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/abduljavedkhan--off-grid-mobile.json",
   "sha256": "7f13374c3e9c9c2b2989045c0ddbed7b1e6f8cfa41d9aade0d5737f93dfd49ad"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

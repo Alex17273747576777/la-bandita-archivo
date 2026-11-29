@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/faceprintpay--codeassist.json",
   "sha256": "3f1ed0f469bf0e4ce7aa853cc4097ec4e21b85904f0ff343b5b1ab319815ba58"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

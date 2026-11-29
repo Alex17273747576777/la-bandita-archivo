@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jemcik--jemrec.json",
   "sha256": "4b08e87c0aa447abb159bbd2f82be32d0178d2eb1c0de9995034e0ee03831597"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

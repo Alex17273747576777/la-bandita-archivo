@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/crmmc--jhentai.json",
   "sha256": "4a153572ad2302023898943063f64d42c78dec8e6587fced560df9252534f1c4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

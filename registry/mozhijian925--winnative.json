@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mozhijian925--winnative.json",
   "sha256": "3bb0e0c4c679b63fd186685ceb24f840356f4b413466d2a1257c65c8b5b73b14"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

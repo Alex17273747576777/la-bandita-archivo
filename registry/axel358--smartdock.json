@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/axel358--smartdock.json",
   "sha256": "8ea6e0ac6bf6af0093a74afc6e850a84a5dacbe523165f093b4ce7af709eba41"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

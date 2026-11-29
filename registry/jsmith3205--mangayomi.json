@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jsmith3205--mangayomi.json",
   "sha256": "d508ee39fef7b887612d9c187e2bd00891b2bdb036676a838f103a1e747f1027"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

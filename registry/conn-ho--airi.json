@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/conn-ho--airi.json",
   "sha256": "c47a4b1ac1bc570a0f7c58fdf03155cd74a7506e9aeaa97cd79ac0bf6bd0f580"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

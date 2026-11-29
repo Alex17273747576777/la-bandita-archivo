@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/derfang--komikku.json",
   "sha256": "dfdb9df4f34cd41f57957f51c153b9e080e676e7cf64f0b64ce437293e6085ed"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

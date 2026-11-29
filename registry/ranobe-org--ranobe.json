@@ -1,55 +1,55 @@
 {
- "id": "ranobe-org--ranobe",
- "repo": "ranobe-org/ranobe",
- "nombre": "ranobe",
- "descripcion": "Repositorio del cruce EverythingMoe (ranobe-org/ranobe).",
- "web": "https://github.com/ranobe-org/ranobe",
- "medido_en": "2026-11-27",
- "fuente": {
-  "primaria": "github-api",
-  "secundarias": [],
-  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md"
- },
- "licencia": {
-  "spdx": "Unlicense",
-  "archivo": "LICENSE",
-  "metodo": "endpoint-license",
-  "verificado_en": "2026-11-27"
- },
  "actividad": {
-  "ultimo_push": "2026-11-15",
   "estado": "vivo",
+  "release_en": "2026-10-26",
   "semantica_http": 200,
   "ultima_release": "v0.0.20",
-  "release_en": "2026-10-26"
+  "ultimo_push": "2026-11-15"
  },
- "merito": {
-  "stars": 271,
-  "stars_por_mes": null,
-  "scorecard": null,
-  "scorecard_en": null
- },
+ "descripcion": "Repositorio del cruce EverythingMoe (ranobe-org/ranobe).",
  "evidencia": {
-  "sha256": "2ebd80b78426185a3cb34b7e8768b4e8b4f95d921c5d8f117fc656d8f19a3475",
+  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado",
   "payload_ref": "registry/_evidencia/ranobe-org--ranobe.json",
-  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado"
+  "sha256": "2ebd80b78426185a3cb34b7e8768b4e8b4f95d921c5d8f117fc656d8f19a3475"
  },
- "frescura_dias": 0,
  "frescura": {
-  "dias": 0,
+  "dias": 2,
   "estado": "vigente",
   "evidencia_en": "2026-11-27",
   "fecha_declarada_valida": true,
-  "motivo": "medido hoy contra la API",
+  "motivo": "evidencia de hace 2 días",
   "proxima_remedicion": null,
   "ventana_dias": 180
  },
- "procedencia": {
-  "swhid": null,
-  "commit": null,
-  "atestacion": null,
-  "swh_estado": null,
-  "swh_solicitud": null
+ "frescura_dias": 0,
+ "fuente": {
+  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md",
+  "primaria": "github-api",
+  "secundarias": []
  },
- "piezas": []
+ "id": "ranobe-org--ranobe",
+ "licencia": {
+  "archivo": "LICENSE",
+  "metodo": "endpoint-license",
+  "spdx": "Unlicense",
+  "verificado_en": "2026-11-27"
+ },
+ "medido_en": "2026-11-27",
+ "merito": {
+  "scorecard": null,
+  "scorecard_en": null,
+  "stars": 271,
+  "stars_por_mes": null
+ },
+ "nombre": "ranobe",
+ "piezas": [],
+ "procedencia": {
+  "atestacion": null,
+  "commit": null,
+  "swh_estado": null,
+  "swh_solicitud": null,
+  "swhid": null
+ },
+ "repo": "ranobe-org/ranobe",
+ "web": "https://github.com/ranobe-org/ranobe"
 }

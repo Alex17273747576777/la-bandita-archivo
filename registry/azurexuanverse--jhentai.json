@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/azurexuanverse--jhentai.json",
   "sha256": "b338a0590f00056a0eb91abc23d4a1f226c18e08fd05908ae09d520def595239"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/strongfive0528--pylplus.json",
   "sha256": "ec148f7e8aef3561fb4b43891e6beb265ef9144806643d3b5b08c54acd4607fa"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

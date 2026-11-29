@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/howellbrett98-bot--codeassist.json",
   "sha256": "2383564611764764c2aab8c33f1dffc5b644a9db0974115d578c878d2e002d2e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

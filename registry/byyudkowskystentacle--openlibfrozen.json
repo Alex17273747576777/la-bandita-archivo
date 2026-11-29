@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/byyudkowskystentacle--openlibfrozen.json",
   "sha256": "f8866142bffaa105bf8d64337d2901b107a2b0077017ed91148fea73b03bfa96"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

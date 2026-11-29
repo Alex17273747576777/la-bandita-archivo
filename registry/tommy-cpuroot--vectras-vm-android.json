@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tommy-cpuroot--vectras-vm-android.json",
   "sha256": "5af3c1cf6a87e0084b400e7e4dcde5bd7abc06a3c60b993fbc1d22311d8137c1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/habibtalib--web-to-app.json",
   "sha256": "41f4a2709ee95d40c91b7e01b9c1a29c395bc85c7b5b2aefe57284bd20c58460"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

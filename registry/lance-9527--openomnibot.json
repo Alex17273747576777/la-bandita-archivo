@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lance-9527--openomnibot.json",
   "sha256": "c05aed7207c5bfa6f2c9c6830b1021784be021b676aa0faedfd41f87e9f36d1d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jack54188--installerx-revived.json",
   "sha256": "6e9e1f567e2668b3310252b8fb41e4cf945e4304537762488ba9626a569b7971"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

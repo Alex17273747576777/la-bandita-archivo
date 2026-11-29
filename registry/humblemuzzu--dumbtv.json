@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/humblemuzzu--dumbtv.json",
   "sha256": "e59427f4169a4cc33d459e78f70c9a0fbca2c3a424f8cf8fcce0e2df0dc4a6cf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "nodo REST + GraphQL el 3-nov-2026, con README y LICENSE leídos en crudo",

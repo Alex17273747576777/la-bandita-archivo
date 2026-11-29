@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ssidhul--mpvrx.json",
   "sha256": "3676f48151393486f568f0fd8fb3f775df917c0af882649334d3797d2b4fe284"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

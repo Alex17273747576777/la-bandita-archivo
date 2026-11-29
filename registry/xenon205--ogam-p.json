@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xenon205--ogam-p.json",
   "sha256": "2e607ff8c10c4cc73da40e1d3bcf686683592d4196ea440e4c8a41bd9bcbab2c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chr243--verdroid.json",
   "sha256": "3d0278b014c9819f5c205d8c453b9b67e22f167f13f3357ba464b3814299fca1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/z83208477-boop--secureguard-app.json",
   "sha256": "af118f63e7c49b8ef25c8b8c6de574fe507ca6c5bc5914339f973f092df96700"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

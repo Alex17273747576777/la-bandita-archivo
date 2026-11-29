@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ufoowan--tiktokmodcloud.json",
   "sha256": "851994dc7e23e34dab3b14f32a4f37239f0e2a5c32d501ea6bb5cb6a70669437"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

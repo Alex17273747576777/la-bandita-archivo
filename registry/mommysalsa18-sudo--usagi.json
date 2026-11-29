@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mommysalsa18-sudo--usagi.json",
   "sha256": "88f6e6a9a2bce17c381d565f148432f5f83e631f7737707a3e56e02a87e07043"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

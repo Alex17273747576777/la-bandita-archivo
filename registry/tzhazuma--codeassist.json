@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tzhazuma--codeassist.json",
   "sha256": "a6afff42b067462e5a1467df9e27fc69d8b5f925f84009e54b6b905be21a49cb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

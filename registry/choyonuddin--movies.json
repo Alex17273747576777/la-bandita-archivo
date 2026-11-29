@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/choyonuddin--movies.json",
   "sha256": "0f72df3b3417c39791e49303bc7d7263446670c8238ff38f1109dc5be179d3d8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

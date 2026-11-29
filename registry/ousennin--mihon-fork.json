@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ousennin--mihon-fork.json",
   "sha256": "615d1c9bc50e18be230427ee3ee283f35f944f2962b1edc82e9c09f3252afbf4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

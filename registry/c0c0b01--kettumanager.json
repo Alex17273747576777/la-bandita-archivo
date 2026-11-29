@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/c0c0b01--kettumanager.json",
   "sha256": "0b3469a158bb8c6ee5e2223fb4b639896f9d030865d67f4ad8693f1e8695b3d6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

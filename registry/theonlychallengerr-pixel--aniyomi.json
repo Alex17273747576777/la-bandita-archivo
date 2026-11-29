@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/theonlychallengerr-pixel--aniyomi.json",
   "sha256": "dfaeb054d9f36f916fab01a8d059f3f349247ca352772efe25fd6a199db0e5c8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

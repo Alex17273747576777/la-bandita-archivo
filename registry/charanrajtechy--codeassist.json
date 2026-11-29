@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/charanrajtechy--codeassist.json",
   "sha256": "d38e2b7ba4b9ec4a2056403c5cbfeba009f5ea829515957ddc7d69a4e35565ba"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

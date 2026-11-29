@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ekeproductionz--winnative.json",
   "sha256": "3827d39458875527112c487ac91c23f46a7d39d426d9e56f38e80c3feb7d2ffb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

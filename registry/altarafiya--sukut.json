@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/altarafiya--sukut.json",
   "sha256": "935a2ff3c9a953dfccbab609524ba8e4072e2a1809852be7248a20f5597a6c13"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

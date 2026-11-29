@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shadow11190--galaxy-box.json",
   "sha256": "fe2ea5a31ee5aea858ad97dfc5a2e8abb42ca5fcbefe48ae2f8b377a060a5d5c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

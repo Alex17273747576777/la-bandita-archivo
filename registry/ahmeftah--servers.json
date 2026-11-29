@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ahmeftah--servers.json",
   "sha256": "f2f40013f3e3f1f322f6c804df2803b49b4926f703e485c4bd4e9435242780d1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

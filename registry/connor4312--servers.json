@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/connor4312--servers.json",
   "sha256": "0857cbc3a822c893f0f6e134d87ec257a26fbae04c8ff0ab94c97b9c195ead84"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/m-r-n-o-b-o-d-y--kototoro-nightly.json",
   "sha256": "6cca3cc7c19b5cd8e2386da83279d612f0e33d887821b6b1d0276ac661178db8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

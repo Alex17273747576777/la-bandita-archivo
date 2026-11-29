@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ilker-binzet--web-to-app.json",
   "sha256": "7e44dbfc74c347e5e0e71853fa8c125f2e028451a44ca46a7222b17795e28fb3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

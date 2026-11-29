@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/charleebrown--otakuworld_cb.json",
   "sha256": "45e348ac2ced5faa6fbf9a31af5fbad74824e664a13bba49afcce5a8fe75e21c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

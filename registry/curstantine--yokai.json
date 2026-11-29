@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/curstantine--yokai.json",
   "sha256": "8d9a38993141e086b6292e0d6bf659ac21e4628c9d0b73a38095c5d474380709"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

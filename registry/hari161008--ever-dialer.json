@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hari161008--ever-dialer.json",
   "sha256": "6ec0609c6db7f637b406cd493e5c21a2fbe5a821a8d8e227e77c21c674021206"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

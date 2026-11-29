@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aayush2622--dartotsu.json",
   "sha256": "38cd99ac449a9348cc3688c4c8c951260ba9b70168fbe386a9c41b99f6e280c7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yuukibarns--mangatan.json",
   "sha256": "56990306e57e4f4bb83a25f35306d5d5ca5e2b175f433d711ff3246424c42eef"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

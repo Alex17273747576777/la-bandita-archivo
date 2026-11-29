@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/power690--vectras-vm-android.json",
   "sha256": "38570327c00168fb4eb664d6903a6e337181c7a3a9756b98c6e4f23421ceb83b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

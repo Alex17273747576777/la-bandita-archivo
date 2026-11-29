@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dawncraft--dawn-desktop-addons.json",
   "sha256": "6b7327c9fa05075dea68d3922bf0d75b4a2249640b0c8b1fea04ae4b328702d4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

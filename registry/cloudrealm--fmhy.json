@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cloudrealm--fmhy.json",
   "sha256": "8ea6859a1a25da165b4bfeda5e2506cc5410dd5db223b52d0f9ac6c433ee3f49"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

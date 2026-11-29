@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thisis-romar--servers.json",
   "sha256": "3cdc7032436a6066c25597f62bb1418def21dc57dba679f5415d73e0d28792d6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

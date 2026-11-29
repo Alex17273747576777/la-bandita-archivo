@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/crimera--piko.json",
   "sha256": "c781b869972d0500597545b36260e66bbfa6957461456bd88ffe04aa59d9f6fb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

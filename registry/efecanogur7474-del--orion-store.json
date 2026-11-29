@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/efecanogur7474-del--orion-store.json",
   "sha256": "410b8fdd6d35165a07a6792315a99d46e8f1c5ea96feccac923341a1a7a43335"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

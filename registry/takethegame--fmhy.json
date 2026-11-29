@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/takethegame--fmhy.json",
   "sha256": "2c3f33deb8ea029fc2fc35524bd15db5061539af95155a569e9f2bdc8bf820af"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

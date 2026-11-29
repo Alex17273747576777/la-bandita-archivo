@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tsiun--fmhy.json",
   "sha256": "4a8c37b28834bddadaa5e73ed5801f1f45af904058e9a5ccfb2d4aad8c3661c3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

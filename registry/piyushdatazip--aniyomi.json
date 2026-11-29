@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/piyushdatazip--aniyomi.json",
   "sha256": "54ffd51e7e2f4768123dd0b9c5594fd2254adb66a393909fef6d721f9fa42f84"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

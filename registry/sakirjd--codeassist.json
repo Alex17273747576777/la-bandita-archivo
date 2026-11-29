@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sakirjd--codeassist.json",
   "sha256": "c12b2426c3c68e532dfb4c6bab88a5740cf013c22f85f51b4dd2593aa2c041c3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

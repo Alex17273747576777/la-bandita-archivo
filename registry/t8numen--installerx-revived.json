@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/t8numen--installerx-revived.json",
   "sha256": "21d72651c2a93945ed6fd8dca4dcab413fa6629a483d80c7c1b94c46d8e0d0f6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

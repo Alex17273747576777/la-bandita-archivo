@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kyougaru-drafts--mihonyaku.json",
   "sha256": "53cbc66b219329976a3ef6d68e53c532b2578176c01feaf15e0806b7e885d91c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

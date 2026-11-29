@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/g8row--centuryplay.json",
   "sha256": "7cacb878d61a6af2c3524905ab4eea301b87c3ff767d7e2e9920dc8ff04e48fe"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

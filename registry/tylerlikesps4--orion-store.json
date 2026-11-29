@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tylerlikesps4--orion-store.json",
   "sha256": "ea6a6198addeb603829933cea33f8421ca2ec72184e0bb713b1b7ef3ec227cd6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

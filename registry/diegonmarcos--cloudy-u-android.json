@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/diegonmarcos--cloudy-u-android.json",
   "sha256": "1788d391d1ea07ed8b1568a1c413a94db93b8257b2e0a5b6edc5cfad26147324"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

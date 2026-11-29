@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/reindex-ot--microg-re.json",
   "sha256": "5ce9f44344c5c819fde2db533341a60c5b8587f6a028b3bd94c2134c718ae9cd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

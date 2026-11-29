@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vilhelm-theone--jht.json",
   "sha256": "8778fb65a729c4ee6ba467377ab872d26dd855d76fb63c12cf3b0e75fdfca257"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

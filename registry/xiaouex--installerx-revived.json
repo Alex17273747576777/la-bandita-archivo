@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xiaouex--installerx-revived.json",
   "sha256": "465967f5aad508a512b030c5d05a0851f4850b05c5567f2f1067ebd6304b1010"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

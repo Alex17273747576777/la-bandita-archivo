@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hera-garra--garrarust.json",
   "sha256": "2b5a6808d3c8e1153f8ee37060af8b5636cd18fb0f2cb2251a91529873dce58f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

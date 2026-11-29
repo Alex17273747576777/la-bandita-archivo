@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pkok1099--imgtxd-studio.json",
   "sha256": "1a4e3a296e5f1d71100b961b03b21c57b66ab9ccaa23429ab7303321e2c05d42"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/saintsichou--fmhy.json",
   "sha256": "25803ce16e0df4f6a9e0ed85d59f4db3e273eb8d1e01096db12b64ef66ee2c07"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

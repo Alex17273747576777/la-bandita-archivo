@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/maseulov238-oss--airi.json",
   "sha256": "23ce30b2e85f37dbfc8e7bbab0a9cf816d36c321bfa23af490608aeafca1014b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

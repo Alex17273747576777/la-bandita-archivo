@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/harshthakur750556--airi.json",
   "sha256": "638ebbc1ff2b712ba63368fa9dbaa1a1160016e7876f9f06fb763b9639a0ed50"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

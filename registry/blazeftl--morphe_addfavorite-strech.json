@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/blazeftl--morphe_addfavorite-strech.json",
   "sha256": "bd0b4c00f2dd038985cb701cb1a7371db11dd9aa63910df479b0ca2af002c72d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

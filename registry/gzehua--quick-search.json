@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gzehua--quick-search.json",
   "sha256": "ae03b19e44423562d4c459fedbe5e424f4d0b42fa4ec7cf3ee82e9bbde3a3952"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yando93--codeassist.json",
   "sha256": "83b6f9511d2d94c2066832955ae0eb4db7faa7936c73f0e8a6ad9f7705aa77af"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

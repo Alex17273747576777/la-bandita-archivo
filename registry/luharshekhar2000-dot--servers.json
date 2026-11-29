@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/luharshekhar2000-dot--servers.json",
   "sha256": "155e7691554728ddbf7cef91621dd908443feee15c9101f3666540960ed4ec07"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

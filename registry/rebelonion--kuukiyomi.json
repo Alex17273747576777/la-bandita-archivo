@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rebelonion--kuukiyomi.json",
   "sha256": "5829c5cf601abac5293bb7f990983d1b50f3ccb7f83f366ddc9e7a8c43d91a3e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

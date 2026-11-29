@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/qiuyuscl--komikku.json",
   "sha256": "162fdbf0faddf161aa3aa27be6cef6846ee02f8b0979014f2d36f50236b01275"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

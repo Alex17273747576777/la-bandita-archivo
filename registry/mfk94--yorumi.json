@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mfk94--yorumi.json",
   "sha256": "6c3a4b2d740d0a6be97c2fc01b31bca8fedf820b72717d97d277f194ba0cc47d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

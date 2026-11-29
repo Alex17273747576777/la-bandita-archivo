@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/farfromrefug--koma.json",
   "sha256": "84a3b19034e61351dd262d9a60ae4a6813436c8f14e9f80d9770e9fcd56b2559"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

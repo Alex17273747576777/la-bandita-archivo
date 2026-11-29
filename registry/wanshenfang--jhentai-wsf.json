@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wanshenfang--jhentai-wsf.json",
   "sha256": "5954f33508a7a1605b65e18b20f3c09b68dcb9ffc653fede167499f3aa02cda3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

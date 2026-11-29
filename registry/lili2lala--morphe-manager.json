@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lili2lala--morphe-manager.json",
   "sha256": "b37f3996dfd6dcc4eeaabfa87bcba2d0f670d6f07c5e776e1415053c09e9fa62"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

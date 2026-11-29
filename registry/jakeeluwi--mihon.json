@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jakeeluwi--mihon.json",
   "sha256": "86984cd16cc4c34c47de6ad4f3c23b2592e7c4db8ecfac69431dab8cf6498d64"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

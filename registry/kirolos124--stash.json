@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kirolos124--stash.json",
   "sha256": "d5d422adc4d6d67b79ba8875873f22e6311d59a986bd2fc9ee5ec0415668adf1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

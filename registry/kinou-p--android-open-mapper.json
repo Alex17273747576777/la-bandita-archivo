@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kinou-p--android-open-mapper.json",
   "sha256": "24a57e48a62951c19894988ff9e72b6e405a6d68166929e8f514f12d6c053543"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

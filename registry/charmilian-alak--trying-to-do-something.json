@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/charmilian-alak--trying-to-do-something.json",
   "sha256": "87820dbbb84f388ed9c8e2be0703c6f0b83a8712edce565274480d0948911df4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

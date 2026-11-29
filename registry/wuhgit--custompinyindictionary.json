@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wuhgit--custompinyindictionary.json",
   "sha256": "7668e9335bc590f9426b1cd7c20fd7bd6e3c8f256c7f4c305b17c0b4cedd2fb7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

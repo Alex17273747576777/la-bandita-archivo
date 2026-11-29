@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chenxiaoming233--installerx-revived.json",
   "sha256": "f471441d7c4cdb07ff49c4bb7c87b5f2bd8f6f62158564c036864a2a3f5d0b10"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/djlaserman--vectras-vm-android.json",
   "sha256": "06fbbd5c32a3e5c9a07eec7189c1a41cf52a59885c10a2baf2d852068aa473f5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

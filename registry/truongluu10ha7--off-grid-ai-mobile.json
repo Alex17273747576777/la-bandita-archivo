@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/truongluu10ha7--off-grid-ai-mobile.json",
   "sha256": "3fbdf1bc8827d65ebf82ec17f6b4c32e713f9d89cb371b3a38b6c9bb48dc80c2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

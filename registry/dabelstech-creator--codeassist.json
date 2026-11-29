@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dabelstech-creator--codeassist.json",
   "sha256": "2456408286ba14303c77a52aa3e532949385b23900c79ddf436de510d0f38ae6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

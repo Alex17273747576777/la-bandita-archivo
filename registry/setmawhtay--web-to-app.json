@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/setmawhtay--web-to-app.json",
   "sha256": "6a77cd9327a49272b3d71cdfc65139cf723de0e1b4d87fc769b0dde770c4474a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

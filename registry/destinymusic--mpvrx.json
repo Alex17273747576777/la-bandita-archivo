@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/destinymusic--mpvrx.json",
   "sha256": "b0c7e619f7fe790e59d79d8fad1d457e03bf2214fd6a26953310368fda0fc06f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

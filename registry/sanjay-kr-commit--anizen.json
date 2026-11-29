@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sanjay-kr-commit--anizen.json",
   "sha256": "091cc90568efb42d9c67a529a9b717a48b45d012566bb19ddb920bb93810f67b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

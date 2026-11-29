@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hercules261188--fmhy-movies.json",
   "sha256": "4e473ba1ec706142eb2b27cba1d91415c28f7e5b4d9f5cbcbca6e4c1dd514347"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/snowingseas--yokai.json",
   "sha256": "0736abb331cd6705f2708d66628153bf8ee5f3f1a1c2aeabda8a9b83b5a49a48"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

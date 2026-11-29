@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ant0071--maple.json",
   "sha256": "18df8dafc89f090530330765ad3b5940d5e6bfa20cf2cb7efb4dbcf642707f1c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

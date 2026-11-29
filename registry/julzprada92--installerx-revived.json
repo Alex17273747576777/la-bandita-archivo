@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/julzprada92--installerx-revived.json",
   "sha256": "ebdc183440162410834b51229a928b9ba4a87dd55ddb2965be43f1fb0375b7fb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

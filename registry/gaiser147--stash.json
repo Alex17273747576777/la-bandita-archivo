@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gaiser147--stash.json",
   "sha256": "ddc4e1d5da2ad44dbea1a6af4fda968f5d9e283bbb3292d79ed623d24b01768d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

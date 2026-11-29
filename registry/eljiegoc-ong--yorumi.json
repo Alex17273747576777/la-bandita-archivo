@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/eljiegoc-ong--yorumi.json",
   "sha256": "1307c5deeb15cee0cb489849fcc672574076fe8aed0c260db7d7d408db83aff2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

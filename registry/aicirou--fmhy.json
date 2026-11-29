@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aicirou--fmhy.json",
   "sha256": "47a0474330a7ef42e9e2c9285d8a6e911a17753ab08482e7ad4d8dc159945a29"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

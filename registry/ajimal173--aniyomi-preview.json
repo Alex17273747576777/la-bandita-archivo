@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ajimal173--aniyomi-preview.json",
   "sha256": "67bc85d8bfb914a1631b4d579e4f3f636d7549c7bf8c9585e57027b523874851"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

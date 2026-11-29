@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/okami-horo--mihon.json",
   "sha256": "9b47e22c03cdb6db3f913c84d98bec46a9ce5f31dcad8326d11419e4a3e94c52"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

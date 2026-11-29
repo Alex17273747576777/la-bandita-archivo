@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/linuxkernel44--openterminal.json",
   "sha256": "407e008663625b5ee20789fb96dbb4bf3848d2791a24a1110bb3071a1c2f3477"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

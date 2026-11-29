@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rom1v--sndcpy.json",
   "sha256": "452cbcf4f1a6f378ce5ab58f54e70874d8e0cc01017d5dedf7a3daa0341b2220"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/forrestgump618--mobile-agent.json",
   "sha256": "f76f90f35c68b87b9980350a5bf19640ab30b3919c88c9b1a75367f21de13b7a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

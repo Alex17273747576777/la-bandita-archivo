@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mentalissue--aniyomi.json",
   "sha256": "04b04218959929884e8ac0a019fb4301c724b47fbe6774afb6f2eeee30888027"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

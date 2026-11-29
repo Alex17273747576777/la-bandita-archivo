@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sonnylazuardi--servers.json",
   "sha256": "0e946ccca219602ec0ebe212b0413409561e610cd83cb63ee491862f7f52e37a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

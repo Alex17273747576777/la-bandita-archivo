@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/madchem514514--stash.json",
   "sha256": "a52479058c38021f41df5194bedffec4a5144655f0a90b5fe6bdf98d996a7a54"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

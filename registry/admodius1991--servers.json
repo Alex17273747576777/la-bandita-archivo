@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/admodius1991--servers.json",
   "sha256": "22734920ef56bf520bb05cc436f3ad401203d57aa130c9d98a3d6c4e74a22a04"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

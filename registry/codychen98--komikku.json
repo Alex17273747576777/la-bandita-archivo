@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/codychen98--komikku.json",
   "sha256": "db68f049bd861838b2876ebef7e08da76fd310ed3635b3744e860a993c7c8c34"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

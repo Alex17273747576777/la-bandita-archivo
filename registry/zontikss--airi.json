@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/zontikss--airi.json",
   "sha256": "78bc414e6d9b190ffdddaff7611a9ec1451c2332472e8a4bd1f143766b335329"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

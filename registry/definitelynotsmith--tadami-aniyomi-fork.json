@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/definitelynotsmith--tadami-aniyomi-fork.json",
   "sha256": "023b673feb98cf92b57c13dfcdf8c8d8c0ec8d73879d91e2cb491a8a65a4263c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

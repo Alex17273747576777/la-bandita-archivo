@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shan-test-project--anizen.json",
   "sha256": "39d376b76c39948c4ea9af8264397d2181ca1faaa0c6c6d0105a873f1c1b2874"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

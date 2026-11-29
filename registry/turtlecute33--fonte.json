@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/turtlecute33--fonte.json",
   "sha256": "a63e873ac1d92cd9e1761fc0645a5f3060a22158ed26b6835ad79d335e555fbe"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "nodo REST + GraphQL el 3-nov-2026, con README y LICENSE leídos en crudo",

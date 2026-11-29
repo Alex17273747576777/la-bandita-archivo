@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cykgle--openomnibot.json",
   "sha256": "09262e69439fc1f653d53361f0dbb397589247ef765fd7f0b8d9afd29a10fd28"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/atharv-pingle--wdialer.json",
   "sha256": "747c5d6873c5519a86c71fbac8a428d479039ec5c12aa831c62d2f3d8afaa35a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

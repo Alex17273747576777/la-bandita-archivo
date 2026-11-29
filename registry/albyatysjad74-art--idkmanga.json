@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/albyatysjad74-art--idkmanga.json",
   "sha256": "efd2f400ee0a5e3dfd40c9c1a1bd1be61fc2ac44a12932c47f4ce1cc0025cf82"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

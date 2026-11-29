@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/laucher23--tiktokmodcloud.json",
   "sha256": "c9516cc9feac9748393bda85fe5371ff18fb0d34cfb7889bb59e6b087c7f394f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ashurajo--morphe-manager.json",
   "sha256": "a7afbc54d48fe20d1910a12339e68b1a9b6f2d6f8c4ecbd1b650cd56b62220ba"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

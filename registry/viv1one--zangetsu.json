@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/viv1one--zangetsu.json",
   "sha256": "91f62b0c4e9163becd3b1b491c91a865fbc5d7dbb5fd4d86dccfc476b4d3915d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

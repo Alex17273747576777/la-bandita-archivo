@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dunecache--morphe-manager.json",
   "sha256": "2ec12a08c6b2308b40501c3809892d36576470d759ebe82be0f9b1875ba45881"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

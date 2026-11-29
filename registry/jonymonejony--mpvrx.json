@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jonymonejony--mpvrx.json",
   "sha256": "d164a7cf32e5f036b72f7b10e7ec529f69d27c3d86ea501ba1c4405ac515dcab"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

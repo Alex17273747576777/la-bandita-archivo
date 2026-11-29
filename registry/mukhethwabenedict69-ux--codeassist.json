@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mukhethwabenedict69-ux--codeassist.json",
   "sha256": "345e3c96ff75d1870ad5ec12be0138886bb359259d01cfec6961a860809a2d94"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

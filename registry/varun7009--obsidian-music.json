@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/varun7009--obsidian-music.json",
   "sha256": "78f3d0e0be5f5f1f65fe9d740b27fd96325721633a892e2161c35acf9a3f8edf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

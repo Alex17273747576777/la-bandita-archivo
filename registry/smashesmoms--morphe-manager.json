@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/smashesmoms--morphe-manager.json",
   "sha256": "99aca9ab062f8a7289ba9ab08ac92753e4079372b02030b6125bcb7998496e3b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

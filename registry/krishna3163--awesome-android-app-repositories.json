@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/krishna3163--awesome-android-app-repositories.json",
   "sha256": "597bc4a07f2fdf985058907035d9c0ac3972cc49baba8a22c86200051aef9818"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/uni7corn--vectras-vm-android-1.json",
   "sha256": "d8b68acd74e4c424bc7c31d2bab47828f498e68b642e559d45edca6ac219ae1d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aeshikifujin--usagi.json",
   "sha256": "71126dab77978673332754f88e831d51058afd40155659f16a127b55a2b42ca8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

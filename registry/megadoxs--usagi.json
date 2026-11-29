@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/megadoxs--usagi.json",
   "sha256": "61fa479368446a03a5307dfd77e8d470a00e7de5dde47d89ed7b93ba0a96eac9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jiujiapx--codeassist.json",
   "sha256": "ada612260b1f5145e38e755b95403b419bc739cc6d32146bd3f65d896019bc42"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kilvz--tinyai.json",
   "sha256": "9ce8f40b4625c98082832351b57ca6cdb7b41ae16377afae572f0101903485f4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

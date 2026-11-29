@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kqnguyen0000--komikku-kaeeede.json",
   "sha256": "7d3724b20ef51dd448884d35a634a76598d9fb4d1294627ef6a406a3cf4c9010"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

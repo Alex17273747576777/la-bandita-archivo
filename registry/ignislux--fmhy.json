@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ignislux--fmhy.json",
   "sha256": "d0455d8f9d496e80f30ba2d4a9238e3884d1a4bf7c148d5480aa635a506e460a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rockystevejobs--yokai.json",
   "sha256": "0f94595b525503530eab220adf5398a2bf3d9bdbe3e7f9588dfa585758f9e1e1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/leongodwin--fmhy.json",
   "sha256": "d32f1b927c40cfc8bef9819ace96f39b63553a0934f645abe3bcb850c5f456b9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

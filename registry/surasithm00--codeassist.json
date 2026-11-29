@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/surasithm00--codeassist.json",
   "sha256": "f7e54bf8ab01853c49be2604377bcd019389cd4b52e9ab522c352ccda0bf6d4f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

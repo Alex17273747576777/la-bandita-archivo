@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/n4igme--microg-re.json",
   "sha256": "f234ef29137c96b27367aa7aec8e8371f06a1bfd900d606fecfbe328b6ce1bec"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

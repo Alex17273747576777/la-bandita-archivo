@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/benjamin-fighting--fmhy.json",
   "sha256": "b642758d712ffb7d85eb80380005f96bef8bf20654a7567f8b16b09b62b792bf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

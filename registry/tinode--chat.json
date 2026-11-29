@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tinode--chat.json",
   "sha256": "f62ad36d9535cc0789a93cea0ac40f617ca15e8a5e1e45e36de1f4e34249cfc8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

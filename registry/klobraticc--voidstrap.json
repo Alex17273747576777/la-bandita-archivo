@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/klobraticc--voidstrap.json",
   "sha256": "077138d8b4b0cb0b4e27c6ad5c6aa0e49e80f117f99e7d40ec37b2964e5cbae9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

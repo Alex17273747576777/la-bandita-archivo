@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ccasteele--quantumshelf.json",
   "sha256": "e60ca4a7e5823a3ee87abb4b6156ca4fa02a4ccb2d5e2c53f7b99e949c7dcc98"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

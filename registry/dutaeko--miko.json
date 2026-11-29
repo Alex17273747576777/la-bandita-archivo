@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dutaeko--miko.json",
   "sha256": "9ca917688f2575eaa1e823794770916e84888b0a081b95e21e13b3f8b98ea0a3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

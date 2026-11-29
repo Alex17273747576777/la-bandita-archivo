@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jpritchard83--acs---ogam.json",
   "sha256": "c0cf71517ee0eefae89bf59f167e3960beb4d9623919ebaf34ec131f88335959"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

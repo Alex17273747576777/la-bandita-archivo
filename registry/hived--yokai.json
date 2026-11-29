@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hived--yokai.json",
   "sha256": "a66fe3469589f9cd0c4bed47ee680df9f98afbb0e3c420835fed94d85067bbf6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

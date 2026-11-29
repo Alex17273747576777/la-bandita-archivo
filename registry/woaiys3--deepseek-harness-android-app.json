@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/woaiys3--deepseek-harness-android-app.json",
   "sha256": "40b5775bb996c72204354c6aad58e92e2f8e5b657de397672ecfbc0727418c82"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos devolvió 404: el repositorio no existe o fue retirado",

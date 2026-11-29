@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sachin2dehury--morphe-manager.json",
   "sha256": "c8d378221cc11281e5e1846ad67f605fe9a1b040cfa5ded3cc69ce1a85151197"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

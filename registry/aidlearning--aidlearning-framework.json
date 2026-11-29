@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aidlearning--aidlearning-framework.json",
   "sha256": "a830202e07e37e480c0a86d39fbf57dc18f71955c4b4d81c09ac86ce8a8c9d85"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

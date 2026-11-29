@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sa-sujon--orion-store.json",
   "sha256": "54d842022f8810fceebadab3be83dca1cd8efe9372a76c8694b54c8e54fd7c0e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

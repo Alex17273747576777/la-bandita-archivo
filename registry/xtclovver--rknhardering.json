@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xtclovver--rknhardering.json",
   "sha256": "6499f4d1d105e7cc6a403b1f183b207a2e9c43185b7cb50f37d1b9a02cb5340d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

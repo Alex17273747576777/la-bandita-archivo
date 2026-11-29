@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lxsdd--gmscore-cast.json",
   "sha256": "d89b8d28cb6b3e18d8c116db0b84b259c958dee2dcf3b6e596710f22620d45b9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

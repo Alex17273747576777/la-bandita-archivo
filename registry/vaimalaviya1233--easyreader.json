@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vaimalaviya1233--easyreader.json",
   "sha256": "ab5b8b3d81913cae76b78fc29ac1d4c2141d7592ecc1550e1596750a956656de"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

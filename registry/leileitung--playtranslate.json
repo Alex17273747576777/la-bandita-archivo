@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/leileitung--playtranslate.json",
   "sha256": "068b5b20c0a7f54a9071ca6e70eff9228e5926be904777a98a43570aad18e57b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

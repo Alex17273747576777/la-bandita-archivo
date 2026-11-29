@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mcprepository--servers.json",
   "sha256": "e401d59b16d5bc00e6810ff33907e50e7301db4cd81fd2a92affea822c22b010"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

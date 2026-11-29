@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/openstf--stf.json",
   "sha256": "ff8c4724e5200f2b4d68b25c0c872d92423e51ee96deb1b151998bd794e77a3d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

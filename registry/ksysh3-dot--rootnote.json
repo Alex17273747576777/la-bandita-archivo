@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ksysh3-dot--rootnote.json",
   "sha256": "4f6307be4dd4680d3732f8a1215b066323a4f435e53316ae3f01d6fce108d6f4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

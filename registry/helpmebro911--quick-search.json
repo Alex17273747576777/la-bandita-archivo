@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/helpmebro911--quick-search.json",
   "sha256": "7cdf66121dbcf57372ca75451c5e85de0fcf44677be0ba6ed20050a72c921399"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

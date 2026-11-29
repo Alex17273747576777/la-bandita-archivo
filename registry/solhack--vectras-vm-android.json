@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/solhack--vectras-vm-android.json",
   "sha256": "38b68adc99f0224a8e1e0cf1d93c34a85e39ccf9b6264822413d4cd39c6d6736"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

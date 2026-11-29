@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/skywind3000--awesome-cheatsheets.json",
   "sha256": "1e4a33481e9a2705bcd2e0b166c21a3154e54d0e3b7c07c1c101bf5836004f70"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

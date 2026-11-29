@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gen-alpha235--anythingllm-mobile.json",
   "sha256": "ac9697e7c5d9c78748636998f8181c85a6793930408f050d07695ed8bd345c81"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

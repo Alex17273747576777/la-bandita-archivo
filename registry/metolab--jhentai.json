@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/metolab--jhentai.json",
   "sha256": "3d1f2ef26f5705216578aaedfc515ffab9b2f91eef142f50373c863f4c5a8915"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

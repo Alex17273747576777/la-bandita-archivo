@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/honjow--jhentai.json",
   "sha256": "2445e90b5f01d44ac7d2fd3338467017f67acd68c2cdc456524da3266380863f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

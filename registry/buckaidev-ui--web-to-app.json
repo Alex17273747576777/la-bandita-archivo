@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/buckaidev-ui--web-to-app.json",
   "sha256": "8b11c9e0c33fdd59892a775eb671838f0bfc6b432bc2b3991009ded030b05143"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

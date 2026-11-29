@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/usamakarim--quick-search.json",
   "sha256": "696d0790b62052d1a91e85757d257fb89968a9138ad5b196103bb23b7ca8634f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

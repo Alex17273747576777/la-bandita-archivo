@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/swimmingsea--mangayomi.json",
   "sha256": "a1f6d5b81f04d4d4b8f7e91ffe87b071b496646bd5ec4c5af38e52f6445cffc0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

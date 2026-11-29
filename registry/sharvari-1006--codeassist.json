@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sharvari-1006--codeassist.json",
   "sha256": "96cfe3a98945c24ef3792b7977cb023b90c49cd47a29fa936f997b3e39f63007"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/omansh-krishn--installerx-revived.json",
   "sha256": "c1f6ca8b190c3fea2a693861a0c3f5390e924c0b0b604bba4b45300c0b6252d1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

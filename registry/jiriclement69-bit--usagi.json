@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jiriclement69-bit--usagi.json",
   "sha256": "355740cb9f93bd2a9a3e6128ca026084770fe85ec852f6704165ee4077c863ed"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

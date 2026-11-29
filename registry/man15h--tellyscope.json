@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/man15h--tellyscope.json",
   "sha256": "e8df3f8f7a1e449bf9c1b188a77df4689d0cb058f958e19b3d1ece4e9e620245"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "nodo REST + GraphQL el 3-nov-2026, con README y LICENSE leídos en crudo",

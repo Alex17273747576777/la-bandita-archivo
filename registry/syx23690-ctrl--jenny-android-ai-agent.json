@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/syx23690-ctrl--jenny-android-ai-agent.json",
   "sha256": "4442b4a64c984e757e3db1df82dc695735b9ca0ab4c7dd6b74e19f7cd5876f18"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

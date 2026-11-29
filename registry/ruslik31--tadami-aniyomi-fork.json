@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ruslik31--tadami-aniyomi-fork.json",
   "sha256": "2534a7e57b592b5050b8de61fcd692e844b6b41d1d9fca658fe00004d8a89cca"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

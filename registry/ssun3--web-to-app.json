@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ssun3--web-to-app.json",
   "sha256": "74e43694549f96e9edb79668ae3d43ee1d2af89001fd6d0fc1fc18c39cbc9636"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

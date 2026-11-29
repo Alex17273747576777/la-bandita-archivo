@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/juliousnovachrono9767-sketch--microg-re.json",
   "sha256": "6b44f337a2560ba732636e9fa78ef8ea5a2a9a5ba957e6fa4c8eece864e39e67"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/edengilbertus--morphe-manager.json",
   "sha256": "85e328f65cd4b0c16f013127e45b31bd785d0138b8cf93e8a5a31a0eb47e77a8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

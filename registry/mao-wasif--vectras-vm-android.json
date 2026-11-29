@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mao-wasif--vectras-vm-android.json",
   "sha256": "99111b931d24cb5d7f64f49d77b0f180f920a895e5abe67bcc647a4d3c48db76"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

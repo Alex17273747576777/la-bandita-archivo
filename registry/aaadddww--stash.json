@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aaadddww--stash.json",
   "sha256": "a5629feb24899f1bd4efe3e4098f2759c0f50ab8dc19dcd4aaad2b0f8d615b8f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/meeks233--jhentai-rpm.json",
   "sha256": "aaeca016d02c9c251218d64defcf58df3722a8083a610f03fc62e8cb4df7788c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

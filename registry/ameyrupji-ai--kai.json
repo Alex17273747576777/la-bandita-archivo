@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ameyrupji-ai--kai.json",
   "sha256": "13c018ffc2aefd3dd44c2fba49bb2235e561eee67f679ccdb79586e9c4ef3646"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dennyho0917--kai.json",
   "sha256": "39366b7d675a066b9c60ba5a8fd5eb50726afddbcb22e74d8a40901bfbb834a3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

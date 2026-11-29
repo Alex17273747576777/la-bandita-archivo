@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/maxfreedompollard--compartment.json",
   "sha256": "c4fbafc9919bfe26b8d40093b0919bd27e218107c8b40c4483d340c5bd0f2752"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/muneeb-shafi--jhentai.json",
   "sha256": "f07dcb83407500695ae8229f723b4cf61de34dab42c1c4b9cbc96898085d2097"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

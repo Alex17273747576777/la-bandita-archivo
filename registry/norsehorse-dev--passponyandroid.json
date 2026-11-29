@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/norsehorse-dev--passponyandroid.json",
   "sha256": "16cc7997a84f2dac2680d51554d88360cd49b7b4c2e1f2aeee55bcef09fb4946"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "nodo REST + GraphQL el 3-nov-2026, con README y LICENSE leídos en crudo",

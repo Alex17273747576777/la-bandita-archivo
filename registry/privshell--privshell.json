@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/privshell--privshell.json",
   "sha256": "13e1129628b68a81145d6a3431e52ceecaa5c18cc3786c3de20e28c1a5a6f264"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

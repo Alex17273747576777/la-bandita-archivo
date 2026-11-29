@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kargisa--mihon.json",
   "sha256": "48ec9ae2e243758f5120de8af5516354b7d16b3cb8463855c34e23c0462be5e4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

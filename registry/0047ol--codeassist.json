@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/0047ol--codeassist.json",
   "sha256": "f6a7036044479d17906ad3a37b5e7e9f2fb80727c969f35b4dc85969d7cb4e8b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

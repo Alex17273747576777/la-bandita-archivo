@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xexxed--morphe-manager-auto-update.json",
   "sha256": "e6941ebf6cae05ddb98eb1c10bdb8fd6d86700625c9635b1c02a53784a02da26"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

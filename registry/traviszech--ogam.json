@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/traviszech--ogam.json",
   "sha256": "e32d1cd9bba398914b353ae0129ef3ea964e2dc90cb719d338cebc30dcd0df98"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

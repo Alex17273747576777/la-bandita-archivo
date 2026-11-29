@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ayazssy963-cmyk--codeassist.json",
   "sha256": "938cbe4dc6524831a52f4475afd2eb870cdc7e4e18bbd17ad6cd8d2f47145629"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

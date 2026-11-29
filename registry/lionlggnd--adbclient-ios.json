@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lionlggnd--adbclient-ios.json",
   "sha256": "e86b8df2395bf16f466fa75708b06b74614c45c7668671d869d1edf06b8430a8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

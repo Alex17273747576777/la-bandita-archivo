@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wuliao00--pricelens.json",
   "sha256": "4c258bd91208548fea3651a3f6a21fc3b88f3b917a2f4dca942e38b61ceec34a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

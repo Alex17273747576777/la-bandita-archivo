@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/serverxl--stellar.json",
   "sha256": "2d47676a33ffb7f99747fdd369c23e14768a1f10c805abe3963f19e646fca5c8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

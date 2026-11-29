@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/qiansheng1987--fmhy.json",
   "sha256": "95f1d088b2d0c747d3e02b1623896c6195f96a33afbe3b0c990b8278968b97de"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

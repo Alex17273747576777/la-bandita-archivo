@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xirious--morphe-manager.json",
   "sha256": "e34d9592e854ce2caf5b7765a90db93931cbbb558532f32f9bce75231d15e1df"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

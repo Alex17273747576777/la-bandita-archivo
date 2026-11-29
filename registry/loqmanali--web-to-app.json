@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/loqmanali--web-to-app.json",
   "sha256": "3de96cf3825852445a1024362d6b5bd4bc2aa7dd93801774a4d3ff3eb2b53a07"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

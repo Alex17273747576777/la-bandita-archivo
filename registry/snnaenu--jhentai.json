@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/snnaenu--jhentai.json",
   "sha256": "3b10ec104799abd2a3891ac7dd26e7c15838e04b8bf8973de25e175a026af6bc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

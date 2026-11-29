@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/b0r1s-69--ghostlock-x6840.json",
   "sha256": "e77412085acfdb0983ee7a9945725c6add6eb8aeffc36f2df9846388d8319717"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

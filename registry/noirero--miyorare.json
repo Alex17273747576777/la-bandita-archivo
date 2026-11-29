@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/noirero--miyorare.json",
   "sha256": "e439f9972342c83c9abbd698350e564a3b987753f23a9609f227bfb2c7cda706"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

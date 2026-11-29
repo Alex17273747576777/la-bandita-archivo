@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/budakbar90-tech--usagi.json",
   "sha256": "ebf72e9ba31d1531f417419cf6574ae74bce9e48dc997b368455c422b47ddc49"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

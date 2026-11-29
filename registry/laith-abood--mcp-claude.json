@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/laith-abood--mcp-claude.json",
   "sha256": "52df08371ed0777e4a7bff07b39e8b3c7b24ac2ef94f0b25f60180352f29c777"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

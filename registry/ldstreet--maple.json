@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ldstreet--maple.json",
   "sha256": "a01f372921e5f1ca9b1289373d43c3f8bff22d11db4f6ef24265f004eb80d63f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

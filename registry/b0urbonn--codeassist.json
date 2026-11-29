@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/b0urbonn--codeassist.json",
   "sha256": "3bf6dc99e4b8c24dc80c63675c798c31d4c608c43e6582d826b476ea59a691c2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

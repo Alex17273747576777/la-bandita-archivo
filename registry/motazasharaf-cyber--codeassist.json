@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/motazasharaf-cyber--codeassist.json",
   "sha256": "1b0294bf7959ace2b4d68d40f652d79ce8f6258bcf7a6bc46f24ad5ac05827eb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

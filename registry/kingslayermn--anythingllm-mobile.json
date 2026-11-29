@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kingslayermn--anythingllm-mobile.json",
   "sha256": "9d496ef61816c555a38fc13a52cc3cbf5c343205cd2cf250412fadc7152a3812"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

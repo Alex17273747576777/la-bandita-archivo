@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/higedamc--firedown.json",
   "sha256": "b568b7b75a65802c221c1feb5b5619e91f5bd2b0e008965dc0dc27442c5aca6c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",
