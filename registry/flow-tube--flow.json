@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/flow-tube--flow.json",
   "sha256": "de7cc54ab7e69b0c9895e22055a962c5d1a1b39e629d64ec2c91b9eb37c743b2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

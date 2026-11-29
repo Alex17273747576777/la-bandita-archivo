@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/danial-23--komikku-per.json",
   "sha256": "8625fa584d1d9eb28159f0b51a76a2e50c3ccb88c8a4f53f0477b4ce06f90159"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

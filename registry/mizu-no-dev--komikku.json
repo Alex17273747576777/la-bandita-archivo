@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mizu-no-dev--komikku.json",
   "sha256": "537e652ca4f78303bb57d57db842881477ca24a8b91073ea7550f5ccc8c5621a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

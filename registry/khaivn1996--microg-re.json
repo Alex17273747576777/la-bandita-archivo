@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/khaivn1996--microg-re.json",
   "sha256": "82fed9d4082e1e096f03918815a1757681b5889991edc8510cf4d9f40df1d0df"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

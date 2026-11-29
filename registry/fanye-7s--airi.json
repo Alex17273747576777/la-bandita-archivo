@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/fanye-7s--airi.json",
   "sha256": "c0ddd291dec8a4b903a47413c31a3874ad22e50163e20d4f6a31d4ce1b1ab56b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

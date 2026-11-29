@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/baihasdus--fit.json",
   "sha256": "b61f0d0740d212215646028905a15c6a4b63da0453b1f552d2bae679ff9bcb58"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

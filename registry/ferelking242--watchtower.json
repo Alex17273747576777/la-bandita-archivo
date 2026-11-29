@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ferelking242--watchtower.json",
   "sha256": "76a98b64a8b757dbe2aaaeb0ebdd08d7505a14129ff7b371fc0047c6df658929"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

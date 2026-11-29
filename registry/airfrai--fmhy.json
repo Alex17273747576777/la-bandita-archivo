@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/airfrai--fmhy.json",
   "sha256": "58a3d56b431f84c81524d4bec13d3b89a0176d966bb47a649eb7f8ec483980fc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

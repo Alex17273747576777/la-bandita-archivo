@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/winch08--stash.json",
   "sha256": "448c493804bb9b5b3e155f9869cfa43c76ea1a2f7198fa0bae60a869e08f06f0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

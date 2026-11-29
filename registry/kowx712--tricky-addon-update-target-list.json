@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kowx712--tricky-addon-update-target-list.json",
   "sha256": "4d617e5ffeeb0e43a8a52a8fe1b1909462d87257391b86a7d22c639707a79d5c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

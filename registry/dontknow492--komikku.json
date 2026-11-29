@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dontknow492--komikku.json",
   "sha256": "5313ff670f680e204d11c227d9c817bff564b4761aea310e2b4f514f8cf10c2c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

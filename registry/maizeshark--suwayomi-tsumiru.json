@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/maizeshark--suwayomi-tsumiru.json",
   "sha256": "0c579a308816b1b8f207f973d034f2c1d04550a339fc7f33a50b115555b77169"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

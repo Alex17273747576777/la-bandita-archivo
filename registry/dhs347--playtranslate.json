@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dhs347--playtranslate.json",
   "sha256": "a7cf5344b15523d7143106ef290a054fb3a6f751c06ed3a7c0a2b630cf7ca317"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

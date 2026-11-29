@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/runoob-coder--shizuku-api-flutter-plugin.json",
   "sha256": "7ef6ceb9fca2e6e13cbb1de4ffb53e288b67d991c609e8d6fc9776cc847ef2ed"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

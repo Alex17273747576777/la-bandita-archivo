@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/molabasehiwe-jpg--servers.json",
   "sha256": "c304879277d912293d8eb52aa9e776d24e57ab43d6681c6824978f90d365ff67"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

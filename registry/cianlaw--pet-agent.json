@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cianlaw--pet-agent.json",
   "sha256": "91d237fff0ac36415307c2115d5eab022ef588bc56e58edf70293c6d4465ee2b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

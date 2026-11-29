@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ahmedaldoubiey--codeassist.json",
   "sha256": "b5b9edb8c1e80f2ce3c211e128ca9ff2f5e10c19942c35871dd6627fdce48edc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

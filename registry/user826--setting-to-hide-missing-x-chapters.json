@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/user826--setting-to-hide-missing-x-chapters.json",
   "sha256": "3f638abe95661d555bd8447ff80b4d00a4a776d5a7452cfac7d544ada1260d07"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

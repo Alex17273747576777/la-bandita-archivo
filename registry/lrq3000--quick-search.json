@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lrq3000--quick-search.json",
   "sha256": "fc0fe14658adf2e97d85ebae3d18d2d1a47168782b4bdfa1ff4ff169d6ca37e9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

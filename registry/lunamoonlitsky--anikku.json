@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lunamoonlitsky--anikku.json",
   "sha256": "b6ef56f39c5f7ac5f0b646b3ee0b3db8f6d2924569f337c12d483be16d7fa352"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

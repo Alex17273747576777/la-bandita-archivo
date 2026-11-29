@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mikux-dev--kototoro.json",
   "sha256": "2be19c93c49823bac3f4d28e90eaf83423b7603c9dc995aa7cd83e72be0831a2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

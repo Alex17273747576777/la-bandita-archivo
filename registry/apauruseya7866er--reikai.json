@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/apauruseya7866er--reikai.json",
   "sha256": "a849bbea2e0ba6ad6d4582b411c7adafaba66af810db9d976219b926e43abc75"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

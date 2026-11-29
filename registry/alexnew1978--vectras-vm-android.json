@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/alexnew1978--vectras-vm-android.json",
   "sha256": "f2e4cb3d2d090ee7ef02d06f9379d5e1d659df6df9af3005c6c9f7517852da9d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

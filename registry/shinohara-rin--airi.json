@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shinohara-rin--airi.json",
   "sha256": "a9e86bc287c6e169a0002dcd4ea193c58c4e49bcc825829a9be27a82a7004e97"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

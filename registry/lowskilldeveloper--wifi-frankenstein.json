@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lowskilldeveloper--wifi-frankenstein.json",
   "sha256": "c76a36184c9526df0494966a14e70fa298e76ffd9682b0ddf369be9b417e5b17"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

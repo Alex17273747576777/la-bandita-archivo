@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/garlicvread--playtranslate.json",
   "sha256": "cd005c5d9594df0d11a28243fdcb2f8e1d0f45ae83efacdf333b46ab3381b5a1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

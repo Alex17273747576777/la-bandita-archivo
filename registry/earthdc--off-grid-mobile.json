@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/earthdc--off-grid-mobile.json",
   "sha256": "5a14d72a4a5d69e93590ad0026a417618983094994dd952d265eea29af60d46b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

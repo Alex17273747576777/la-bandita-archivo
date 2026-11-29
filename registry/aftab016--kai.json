@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aftab016--kai.json",
   "sha256": "8f5094ceaccb75e6f459eeebb14fe65cc19a3fc4d35a04e1e07502b0643d925b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

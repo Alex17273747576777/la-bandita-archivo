@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/siathalysedi--off-grid-mobile.json",
   "sha256": "ca0efd4a98f6ca28b97fb981c2b0fe39a26b2c6019507443eaf547c74c0cd833"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

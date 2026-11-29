@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aldrosoh--anikku.json",
   "sha256": "4f60299e7e86f6afb29e977f35e312aaca83a196597ef8f8dda69699d7997a4d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

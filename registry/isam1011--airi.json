@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/isam1011--airi.json",
   "sha256": "7b771c284e9a9f1f964bb492116865df706995758be8ffa9a27739d298f9d3f0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

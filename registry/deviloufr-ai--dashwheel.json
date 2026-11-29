@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/deviloufr-ai--dashwheel.json",
   "sha256": "f7965f4edf5b8a0c2ab963129325fd68dfe2f7b909fa1de4ef93837c96988359"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

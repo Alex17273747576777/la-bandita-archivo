@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kolmakov7--yokai.json",
   "sha256": "6a80ab3bdc5c2f1b3651504f3693d45d50ed4ac6bd8dc86f4ccf486ab50a0364"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

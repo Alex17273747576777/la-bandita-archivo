@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/batchen57--airi.json",
   "sha256": "478279a1c8b76db6269fee49607b63e5fcb4f55421a61d2be4c999cca2ec676e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

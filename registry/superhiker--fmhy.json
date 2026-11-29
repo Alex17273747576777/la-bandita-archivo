@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/superhiker--fmhy.json",
   "sha256": "eca24403b56b5a2d8a9784e86fd335eebcd020705b80e07f9d6f5071349bb716"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/amroalhamedi2022-hue--app-commander.json",
   "sha256": "2384632ea327ddcca4b2535648a24e532f82d227353469b7a830d06382707e4b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

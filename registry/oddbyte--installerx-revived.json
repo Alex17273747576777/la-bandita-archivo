@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/oddbyte--installerx-revived.json",
   "sha256": "529436953a48c207e92f1e1836398e17deaaed0d01885546a9264bd0beefd10f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

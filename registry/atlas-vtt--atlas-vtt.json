@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/atlas-vtt--atlas-vtt.json",
   "sha256": "d13a9f5a8feea94ec333b668c5bbb320d83c9d2f3d94e1c9a0c8e19d197b4101"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

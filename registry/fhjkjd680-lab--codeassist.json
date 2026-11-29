@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/fhjkjd680-lab--codeassist.json",
   "sha256": "1cd3df19f557a21e954ab9e181e9fb8b181ae735ec5e6aa0e822f3055ba39418"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

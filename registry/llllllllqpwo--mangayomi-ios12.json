@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/llllllllqpwo--mangayomi-ios12.json",
   "sha256": "436dd0f9870f23db888a42c3d1275353d6366b8f416871c15c81e9e996d48fa1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/luojixinhao--stellar.json",
   "sha256": "b9458b9c2109d4c5bd58bf23e57951cd436caa8cdc8be7904ec0b329841b913e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

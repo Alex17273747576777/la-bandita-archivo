@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/user95040--orion-store.json",
   "sha256": "a5210b3f87e4c57140ce1aad3d91c734fb0d8e14f89b5378951936bd1df78ceb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

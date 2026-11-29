@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/empy94--ayn-thor-wifi-recovery.json",
   "sha256": "c1c22ff95451ad93bd504846f2e6468ac3418af92bf80b38445810b0f17ef45e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

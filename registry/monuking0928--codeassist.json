@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/monuking0928--codeassist.json",
   "sha256": "d049e86f1ff971618c1dff4c2672d3799f04b166a30360a3d4664ca66d09363d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

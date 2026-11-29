@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yangyixuan790--shizukuterminal.json",
   "sha256": "a8389554a56b0fad69537313a082a5e32ca12ebd796156b66dd83f7addfd12b8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

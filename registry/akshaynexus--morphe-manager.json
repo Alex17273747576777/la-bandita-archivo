@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/akshaynexus--morphe-manager.json",
   "sha256": "fe1be1f69c7e860eb523f84d324a588f46bdac4ca39bd5a4a886e6e9ff012a71"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

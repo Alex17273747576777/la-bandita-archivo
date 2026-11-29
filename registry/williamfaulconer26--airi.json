@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/williamfaulconer26--airi.json",
   "sha256": "020811bb222584ab7dbc88bb4c03b86c98f5578d7cd03a8763943cda86293e35"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

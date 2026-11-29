@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aws0a0-design--miko.json",
   "sha256": "2713e20c3c9049e5b7b91a75b0e57842592763532deda4ebbbb435c9c90c1d11"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

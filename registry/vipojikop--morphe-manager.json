@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vipojikop--morphe-manager.json",
   "sha256": "02faae64c4d84a58f0a20ff561a4e32a5a11846b561203577c9fa60332fe8869"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

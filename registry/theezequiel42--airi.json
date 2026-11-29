@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/theezequiel42--airi.json",
   "sha256": "ef4041277f6977ae6cb0beb27d9d99b8c3c053d454ddc3d7069d5b0ac808c825"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

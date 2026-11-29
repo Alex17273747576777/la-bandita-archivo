@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rpcarvalheira--komikku.json",
   "sha256": "44af795cad0d84b0737f9760211c3d0bdcc78a1dcd995d1ce7da55a927f75519"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

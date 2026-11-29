@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/noolldave--ogam.json",
   "sha256": "f56602a0dd45b81301fd22423b5308325b3c8870caa2bcef5ffc4172a453d02c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

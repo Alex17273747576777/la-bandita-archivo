@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hancony--komikku.json",
   "sha256": "b27be8610f91395de668c27844e463365bb2517c595cac1e8414fa564d5ab24f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

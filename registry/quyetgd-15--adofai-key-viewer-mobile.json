@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/quyetgd-15--adofai-key-viewer-mobile.json",
   "sha256": "606c8f042508c36165a2ef25688926a65328d621f44b6e641f648537e9360fee"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

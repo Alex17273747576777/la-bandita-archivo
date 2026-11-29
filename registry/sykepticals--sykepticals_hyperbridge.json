@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sykepticals--sykepticals_hyperbridge.json",
   "sha256": "00db601ad5a907dfe0401c9dc95998bbd8d2c60e0f3ff935bf1ef720e65b0151"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

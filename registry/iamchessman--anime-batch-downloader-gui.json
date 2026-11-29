@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/iamchessman--anime-batch-downloader-gui.json",
   "sha256": "7f772ac2263a2c5ac8a66db705f78e2fcaa5bcf1a5a0d72c6957ed3c8453f8dc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

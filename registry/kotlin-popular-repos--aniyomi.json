@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kotlin-popular-repos--aniyomi.json",
   "sha256": "94568e075ead6c0f8a58467ee4ba1b21b49716cd342dd1a857b5d3d87e2089d0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

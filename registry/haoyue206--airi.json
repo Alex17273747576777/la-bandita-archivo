@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/haoyue206--airi.json",
   "sha256": "917f9d4f01db2c598528603024f9a5e1a2e8a354f03b4220833006a3b7f3ccd8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

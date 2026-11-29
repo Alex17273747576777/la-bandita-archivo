@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dominostars--playtranslate.json",
   "sha256": "d467f2490ff56a70e1a7d1cc5412b2baba23da63f5cc18fadc89268cb8784d33"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

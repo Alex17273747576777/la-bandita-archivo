@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/adrianwibi--airi.json",
   "sha256": "203111e7e04599281e6f3b03cf908196d30cf32828f8d8bb6a308a234a8ca496"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

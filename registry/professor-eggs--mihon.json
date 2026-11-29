@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/professor-eggs--mihon.json",
   "sha256": "866a7bcc93f4d88e0967e1a2d46b74e5260e1e295225893c021ce6a87bd1934c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

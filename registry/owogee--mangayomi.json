@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/owogee--mangayomi.json",
   "sha256": "75250cd6841cd2d6ea45e46829e537e9a4c0bd29e2bc9a9b540088ac8414a43a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/robertkohahimn--airi.json",
   "sha256": "c7349a07e366f5409231ec302f97153f8ecf93e7eaab2c335add9e34e3812e83"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

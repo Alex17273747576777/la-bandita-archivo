@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/beardoverflow--microg-re.json",
   "sha256": "1a652d77353286a31f5da0a852c8a5efebd6084d899c310979aebef2aef71f6c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lonely7fox--tiktokmodcloud.json",
   "sha256": "2b8b4785351a2a5687acf5e15364b91e865aa2cbdf93f0fd186c5e73f6a20b08"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

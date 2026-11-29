@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/startech04--yorumi.json",
   "sha256": "42ec38278d233d25e31a73ca31f6f998f2f978cbf8ae01cd514a3db5149b52f9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

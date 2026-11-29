@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ppeach--off-grid-mobile-ai.json",
   "sha256": "0c21e5fc98dd20b7e4fb3811a49e9efbc118c01a669f24ac8e2d57e19a79a579"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

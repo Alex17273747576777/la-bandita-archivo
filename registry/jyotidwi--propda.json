@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jyotidwi--propda.json",
   "sha256": "bf2f863b14c70d93e9a0528e721af2b6155b90d1088a977c19f4cf666006df75"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

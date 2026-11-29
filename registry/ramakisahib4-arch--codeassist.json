@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ramakisahib4-arch--codeassist.json",
   "sha256": "6627bb1012c8fadca43595b98e218f05a67ab710ed22dc88fbaac6a581e82fb3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

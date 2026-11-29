@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dhananjaybhosale--hilight-studio.json",
   "sha256": "a9197bd61d1b02b1ba927369751a2b23aecb28166024024d3c6a0d8263e00c46"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

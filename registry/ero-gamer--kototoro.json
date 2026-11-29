@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ero-gamer--kototoro.json",
   "sha256": "a6f6b88132515ea43ffcf53a8d5d226b5a06cb9f8934519c74b34a7c321e8f36"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

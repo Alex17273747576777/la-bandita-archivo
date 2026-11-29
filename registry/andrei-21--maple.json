@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/andrei-21--maple.json",
   "sha256": "91b872eddf959dd08e3cfe0cc13093c03ad66061b2b28e9a44ce99503a315b7b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

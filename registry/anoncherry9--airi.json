@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/anoncherry9--airi.json",
   "sha256": "312dccb3098d6943c480260551561cd28446682d59a7a99c3db9a0fa50b4867a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mlm-games--flicky.json",
   "sha256": "ef275d1deb4670517be3eba7a47e4cb5364b31ab84b6a486b450fb32f1513054"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

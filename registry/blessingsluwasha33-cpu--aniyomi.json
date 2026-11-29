@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/blessingsluwasha33-cpu--aniyomi.json",
   "sha256": "faabe7efaabb121a6613b26284508fa81e46c9d9ecf2b68dc598f80bad774008"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

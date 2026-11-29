@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/freezeyou--freezeyou.json",
   "sha256": "ac7b146bacf513589a85e145d2815ed496907bf91f835c84a1faa9388fea2666"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

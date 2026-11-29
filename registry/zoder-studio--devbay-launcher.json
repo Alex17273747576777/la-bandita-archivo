@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/zoder-studio--devbay-launcher.json",
   "sha256": "e55c6cc1145cf9fca05c6e2d79d8b06c2f6add7be55cfd56b2d2b12690a97bcb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

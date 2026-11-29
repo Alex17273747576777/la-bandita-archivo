@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wodenas--fmhy.json",
   "sha256": "85b129988d38c4d3cfaac911720d95e4720de21e71fd1f0e2566f8ba57ec1918"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

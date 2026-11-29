@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/local1stdotapp--xfiles.json",
   "sha256": "ce296819dccac08e1bc76b36dde75c5c8431f947a6ae45ed5dd3281bd578b8f9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

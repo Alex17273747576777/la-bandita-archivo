@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kerollosmakary-ai--quick-search.json",
   "sha256": "fbd2ae4b96b888ec95bf7ca8c056d2630b862a598ce5b2573b52fec1dadaa133"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

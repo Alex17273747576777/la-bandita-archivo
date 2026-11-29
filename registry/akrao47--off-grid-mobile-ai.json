@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/akrao47--off-grid-mobile-ai.json",
   "sha256": "a46d6d8f0bd46737aecd7dbc9134d80467f3689154367e04b3515d78f942485c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

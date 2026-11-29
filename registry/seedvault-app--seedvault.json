@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/seedvault-app--seedvault.json",
   "sha256": "d53ed68e9e5451c65055297aad8da69ad9d2bd6989a1a5a5a642936976cf6aea"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

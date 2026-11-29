@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/luqzainal--orion-store.json",
   "sha256": "9fa32a7129ee2391350d3fe826f09cff8d41d4f45d765ac3284745bccab60739"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

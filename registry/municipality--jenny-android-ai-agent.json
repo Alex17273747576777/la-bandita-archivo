@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/municipality--jenny-android-ai-agent.json",
   "sha256": "db11f9a86f6c69a458d6d16df00c61ed7a0d105abb9a5341ecd08dd610d345b2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

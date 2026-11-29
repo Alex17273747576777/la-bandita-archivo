@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rve27--rvsystem-monitor.json",
   "sha256": "b39385a7e08e0b196b8e5d135e7f75b500f6999ad1e74212cfe571d8b1cc7e55"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

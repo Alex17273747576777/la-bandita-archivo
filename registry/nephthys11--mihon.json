@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nephthys11--mihon.json",
   "sha256": "e0e2e54d4fd83e6ac44d2cc700fb6b6ad1aec5b1bd63d0ed8fb4c27b308a80ee"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

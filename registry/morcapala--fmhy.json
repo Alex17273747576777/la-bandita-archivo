@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/morcapala--fmhy.json",
   "sha256": "af3a513d65bde615a8e4c906d1ad86d860c3a6ae9b3b0d58616c95de253a0dda"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

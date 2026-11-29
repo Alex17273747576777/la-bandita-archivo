@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shojikumaru--airi.json",
   "sha256": "6f30ff77b48cb61bec3b151fbfd91ca295fc9940a7f0f7de0e52f61daf035e6a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

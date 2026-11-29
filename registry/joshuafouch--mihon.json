@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/joshuafouch--mihon.json",
   "sha256": "23c293e40e498a0313f7a7fadf4b5ddf33f14b9c0ea32f1b08b37d7252ff9342"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

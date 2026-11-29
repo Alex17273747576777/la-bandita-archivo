@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/samer1234567890--morphe-manager.json",
   "sha256": "c9d3f9c33920711d0a39e2141b7c92b1c5f6a5594a1c4e8e948841aef051cb08"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

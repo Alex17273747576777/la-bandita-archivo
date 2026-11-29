@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/julyandaugust--sozo-read.json",
   "sha256": "41064b06c4d0b8b3571dee1ec72d4f72529d8914b0577d309d44b7e2bb0d1149"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

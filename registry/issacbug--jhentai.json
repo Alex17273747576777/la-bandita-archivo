@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/issacbug--jhentai.json",
   "sha256": "71855cc571db03f54f72fbbc7c1b1b570967018da3165cad443ec9ef373dfc3b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

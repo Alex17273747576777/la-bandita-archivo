@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kupieaceh--airi.json",
   "sha256": "c68106d3deaf36d4396c28857db6d355b09cfd5a803ac5b46c95aa11d0d0685f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

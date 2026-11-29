@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/abdurazaaqmohammed--mp-manager.json",
   "sha256": "b04c6b9815dc6d33c5edcceabc4af20ba57ed29f15d2c4ac1f97290ae9d6d66c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

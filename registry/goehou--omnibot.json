@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/goehou--omnibot.json",
   "sha256": "ed34e7e00b3ea9c73b7c2f55bc89098ca04e902784af8b4720f9b29a7d311881"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

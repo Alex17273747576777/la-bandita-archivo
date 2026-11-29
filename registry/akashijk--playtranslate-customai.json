@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/akashijk--playtranslate-customai.json",
   "sha256": "f64fb6aae13b5190649af9ab43f697b21d3b4a5e6581199b19c778b5ffae9f34"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

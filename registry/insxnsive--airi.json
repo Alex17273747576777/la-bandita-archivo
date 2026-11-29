@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/insxnsive--airi.json",
   "sha256": "8146f18c59ea6b7766537fc104e8f2786ebbd1040872927e63361b8548ec582a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

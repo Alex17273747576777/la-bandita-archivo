@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/zachheu--codeassist.json",
   "sha256": "a1527fcc7a53efc19382ab263a7b9fbd588a1026a75af550129058eb8c2a81ae"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

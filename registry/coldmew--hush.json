@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/coldmew--hush.json",
   "sha256": "6c3475c2c935baeb8a3f5243bded89ec181b0cdc95b5054091e06e9b47d4b9c7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

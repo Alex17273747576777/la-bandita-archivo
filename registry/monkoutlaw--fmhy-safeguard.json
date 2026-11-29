@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/monkoutlaw--fmhy-safeguard.json",
   "sha256": "28d33824bae46612009234391c85e448a930e442367103370ddd77f8e0311e48"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

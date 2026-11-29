@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/teamnewpipe--newpipe.json",
   "sha256": "2c179b4e3c9acb98af2a4da3de7190c30fa64f95df4dca059baa1d4646711e3c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

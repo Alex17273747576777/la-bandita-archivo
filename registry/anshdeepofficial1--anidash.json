@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/anshdeepofficial1--anidash.json",
   "sha256": "b20a3d4b2e23c71ae80ccc860e0ca2817f76a904e8e5b10e53cf33a2c1a96a8a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

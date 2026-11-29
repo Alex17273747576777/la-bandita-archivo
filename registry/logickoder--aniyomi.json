@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/logickoder--aniyomi.json",
   "sha256": "6f1a6b93ded76d1c9176a4960badeac6d4ca4b479aa76e113fc5d534111eb2c8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rottenwheel--obtainx.json",
   "sha256": "0cb5a66954701535b3c2ae1241f7a1c9bd950843843524c1e462710295a0fe7b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

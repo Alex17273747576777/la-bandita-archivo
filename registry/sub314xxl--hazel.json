@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sub314xxl--hazel.json",
   "sha256": "0e728d4d65e2abcd5afabf06b3be7b949289d1b4247740032504e18a52c65121"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

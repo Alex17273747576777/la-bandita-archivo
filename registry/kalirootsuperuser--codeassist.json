@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kalirootsuperuser--codeassist.json",
   "sha256": "a110fc1e1f0ddafe2e3e08a8f98d6fd4ff2d7ecfc884291b89440af10dde03ee"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pacoa-kdbg--yokai.json",
   "sha256": "c2d6d30e3c56760f1f4ac64f917dc3f15013f9b366cd3afe7e104f798b2d20cd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

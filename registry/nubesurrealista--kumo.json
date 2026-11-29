@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nubesurrealista--kumo.json",
   "sha256": "fae6277bb4b7bee8b33cf6327a5fe4274f878f4bdc57fbabad402cefed0394f4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

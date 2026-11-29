@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tokhirdzhon--clearphone.json",
   "sha256": "fee82b8ba923678564172b5d8a1504449d2b83f2b811a49067d38d3b1f2d8068"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

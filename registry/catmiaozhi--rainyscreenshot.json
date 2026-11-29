@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/catmiaozhi--rainyscreenshot.json",
   "sha256": "04ff132b0c4eeebabca9713172634a5c0867f1afbdb7a6c6fb743a41f0777e95"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

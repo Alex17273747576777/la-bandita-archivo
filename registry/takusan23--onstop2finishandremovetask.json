@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/takusan23--onstop2finishandremovetask.json",
   "sha256": "9e06cd2e03b61a820ac97a9d35ba25e518d41a4c29b1a879102c8c47399b232f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

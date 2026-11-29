@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dayye7--mangaaa.json",
   "sha256": "71b72226974714526de96a46c4aad36cbdf13b255f67f90f9ed01dd2eb84a4ec"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nightdavisao--multilocale.json",
   "sha256": "05f8ff69a28e3e76d83235577f01dcb9883f0282339f2ff510b713f01dbaa6e4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

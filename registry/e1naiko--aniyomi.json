@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/e1naiko--aniyomi.json",
   "sha256": "196212b4d76d3fc1e8c6fc2bf28c56feb151d2115da382553a797d122995ab07"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

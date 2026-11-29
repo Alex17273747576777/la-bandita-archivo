@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kwisma--installerx-revived.json",
   "sha256": "64c12d7110837461851fa22975927647a2bfb7c3b1880e6a4fe509459e1dc8db"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

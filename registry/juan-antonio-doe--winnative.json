@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/juan-antonio-doe--winnative.json",
   "sha256": "3fbce886a7035408f58377204c2901e17c4b66053e2c8f8144e7b31a1077b305"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

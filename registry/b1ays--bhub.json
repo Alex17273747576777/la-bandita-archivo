@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/b1ays--bhub.json",
   "sha256": "482547b87ee055aaa8400652c19ac38501b1c2acbe843040a1d87e3f8cf9d1d4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

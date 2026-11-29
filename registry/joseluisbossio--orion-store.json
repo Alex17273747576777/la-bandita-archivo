@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/joseluisbossio--orion-store.json",
   "sha256": "0e2f4f8e770f57d28cca817d4cd58e3cd65ad81b50e393d75b585e500be7a1e6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

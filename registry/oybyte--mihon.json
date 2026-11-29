@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/oybyte--mihon.json",
   "sha256": "1b85846cdc6e2755921fd5fe41c1616cfce0411683bc37a6d933fc0a6c6e29ab"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

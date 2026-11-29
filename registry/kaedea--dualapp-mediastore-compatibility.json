@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kaedea--dualapp-mediastore-compatibility.json",
   "sha256": "fa252ccb1782eba8018a0e733c8e92d619d3e0ea621a7da9c4a353b7cf044b28"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

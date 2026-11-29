@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/psychonautweb--zangetsu-4tv.json",
   "sha256": "55c49290232c312c02658bc31b5034a45d3a2e33b9dbbe85e673f16e02f07248"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

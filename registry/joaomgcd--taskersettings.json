@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/joaomgcd--taskersettings.json",
   "sha256": "e1294225155e83ff9157e9d7a66d7d37cbd6459c9f04e577a9c7c4eaae7bb036"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

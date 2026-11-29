@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/asdoll--skana_ehentai.json",
   "sha256": "30841ce4eb3ea11f46777a74c895d5a370ac2a92e26659e7029caa3c6dcdfbb0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

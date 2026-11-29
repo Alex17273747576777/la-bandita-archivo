@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/fcitx5-android--fcitx5-android.json",
   "sha256": "bf988e0e9723e1ede83c7d9fc64cf164a99d06ff8fcfb520ae57a55e3ad60001"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

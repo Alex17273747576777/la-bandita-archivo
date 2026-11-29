@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vashshawn--mangayomi.json",
   "sha256": "95261e6d33686eb638d33f505a5161f0849c146e6b40fe5ed187078cb938bb45"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

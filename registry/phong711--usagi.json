@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/phong711--usagi.json",
   "sha256": "ae27a21e421fbcad078bdc5b0869cd6e1ff68b80db22c46ba01963b0acd8a757"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

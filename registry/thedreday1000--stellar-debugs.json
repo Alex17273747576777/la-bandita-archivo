@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thedreday1000--stellar-debugs.json",
   "sha256": "cb4b857ecb268faaa53c99760f1c713d05ead7afc3cbadebd430cb5bfc5f2990"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

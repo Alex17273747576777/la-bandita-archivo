@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/spyou--zangetsu.json",
   "sha256": "c34f6d526deaeaa429e3053a57f2fa6bf4681b15554b0424158ea34ff226d73f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

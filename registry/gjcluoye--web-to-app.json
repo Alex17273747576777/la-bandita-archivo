@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gjcluoye--web-to-app.json",
   "sha256": "a33e554b15d9ed496bbb2474eb9cba7728e3462b2f7e4172fcb75bf12f8d78e9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

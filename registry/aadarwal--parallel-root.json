@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aadarwal--parallel-root.json",
   "sha256": "a8f43287fddf6ec9f60ace1eb9ad858674c0321533210a7fcba648b3eae0e323"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

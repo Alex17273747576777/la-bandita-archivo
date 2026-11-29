@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ochimizuhatsuka--suwayomi-tsumiru.json",
   "sha256": "89dd40c2c71915e0f2cb01da1e7caef19f3e98ba36434e25ec2b249cced5eb5a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

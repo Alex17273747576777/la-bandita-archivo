@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ayushsuri8--anythingllm-mobile.json",
   "sha256": "0196adae45be77e3979d074d7fbdc2d3226c64de71f3ed7443c7506ac44fc0bd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

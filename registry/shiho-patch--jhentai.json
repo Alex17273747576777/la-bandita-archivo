@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shiho-patch--jhentai.json",
   "sha256": "10dbd578a130d1a763a1226f7ca4a9e0b9677a6dfb77a66761cb40733a325039"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

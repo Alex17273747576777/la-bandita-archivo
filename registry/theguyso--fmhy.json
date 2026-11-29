@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/theguyso--fmhy.json",
   "sha256": "07e4175361b8bffdbfd8769ccb219303ab1e02793707a98944cf198863fa26b3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

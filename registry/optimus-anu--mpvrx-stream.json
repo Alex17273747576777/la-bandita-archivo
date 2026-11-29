@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/optimus-anu--mpvrx-stream.json",
   "sha256": "41bc147312847814b2cb73e7d2b52502a3a30e866c4326a5e1189638f0ecc925"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hazrashish--mpvrx.json",
   "sha256": "93d668cf2b0c97f6a7685e761d0d64fc75ab9a9652522fdc8edde47fa20d178e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xyayi--usagi.json",
   "sha256": "3f1845ac06e911b7e3cb305b368b2a75e2a60bfd8e07e43fe3a8b8e6b120aa97"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

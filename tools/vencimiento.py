@@ -148,13 +148,20 @@ def _estado_ficha(ficha: dict, ventanas: dict[str, int], hoy: date) -> dict:
         motivo = f"evidencia de hace {dias_evidencia if dias_evidencia is not None else 0} días"
 
     # Verificar si la fecha declarada coincide con la evidencia
-    fecha_declarada_valida = False
+    # Tres valores, no dos. `False` significa «declara una fecha que su evidencia
+    # desmiente», y eso es un delito de la casa. `None` significa «no hay fecha posible»
+    # porque el objeto no existe (404): la última evidencia que puede existir es anterior
+    # a su desaparición, y medir hoy algo que dejó de existir no es medir. Mezclar los dos
+    # casos hacía que G16 contara 73 fichas imposibles de arreglar como si fueran falsas.
+    fecha_declarada_valida = None
     if medido_en_declarado and fecha_evidencia:
         try:
             fecha_dec = date.fromisoformat(str(medido_en_declarado)[:10])
             fecha_declarada_valida = fecha_dec == fecha_evidencia
         except ValueError:
             pass
+    if estado == "sin_objeto" and fecha_declarada_valida is False:
+        fecha_declarada_valida = None
 
     proxima_remedicion = None
     if estado == "por_vencer" and dias_evidencia is not None:

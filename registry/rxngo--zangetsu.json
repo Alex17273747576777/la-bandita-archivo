@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rxngo--zangetsu.json",
   "sha256": "99e1b5ef122ec9485aff17d812d3b3cf40e357d9fc2c98f9a3848cbae93fb6ef"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

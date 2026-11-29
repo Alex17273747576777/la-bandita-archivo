@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yossikiszner-ops--kai.json",
   "sha256": "15b32c36583378add04c24bf8e2d4c94bde78d0f696c9f732695dd0086e5d959"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

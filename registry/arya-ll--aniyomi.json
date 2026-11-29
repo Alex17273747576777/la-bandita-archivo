@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/arya-ll--aniyomi.json",
   "sha256": "9271788135c7eccdd9f389e780b9caaa2729c95e465584ad324b6e939aaac85f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

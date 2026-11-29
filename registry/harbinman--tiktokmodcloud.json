@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/harbinman--tiktokmodcloud.json",
   "sha256": "2bb68971a6fb141d0c8f2695d6628bbc6e38cd7817d74d78b688b7f84f2232b5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

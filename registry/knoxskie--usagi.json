@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/knoxskie--usagi.json",
   "sha256": "c8afeb3bbf9a3ea5f1364978d367c5d95b07546ac45fd03a3ca10f730d3ef2f2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

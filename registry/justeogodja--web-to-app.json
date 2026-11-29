@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/justeogodja--web-to-app.json",
   "sha256": "80fe80e46b56195e868e05072daa0026bc590d95938de8ea88b95cb43279cd9b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

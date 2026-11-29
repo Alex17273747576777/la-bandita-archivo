@@ -58,6 +58,16 @@ class Compuerta:
     pasa: bool
     detalle: str
     fallos: list[str] = field(default_factory=list)
+    # Cuántos objetos ha mirado de verdad. `None` = la compuerta no lo declara, y entonces no
+    # se la puede juzgar por ello. Un cero no es lo mismo que un verde: una compuerta que no
+    # ha mirado nada no ha aprobado nada, ha estado apagada. Cinco compuertas de este árbol
+    # llevaban meses en ✓ con cero piezas, y el informe no lo distinguía.
+    vigilados: int | None = None
+
+    @property
+    def apagada(self) -> bool:
+        """En verde, pero sin haber mirado nada."""
+        return self.pasa and self.vigilados == 0
 
 
 @dataclass
@@ -71,6 +81,11 @@ class InformeVara:
     @property
     def todas_pasan(self) -> bool:
         return all(c.pasa for c in self.compuertas)
+
+    @property
+    def apagadas(self) -> list["Compuerta"]:
+        """Las que están en verde sin haber mirado nada. No tumban la salida: se declaran."""
+        return [c for c in self.compuertas if c.apagada]
 
 
 def _leer_json(path: Path) -> dict | None:
@@ -157,7 +172,7 @@ def g0_piezas(informe: InformeVara) -> None:
     detalle = f"{total} piezas · {con_firma} con 💓 · {con_dateline} con dateline"
     if fallos:
         detalle += f" · {len(fallos)} fallos"
-    informe.compuertas.append(Compuerta("G0", "piezas", "puerta", pasa, detalle, fallos))
+    informe.compuertas.append(Compuerta("G0", "piezas", "puerta", pasa, detalle, fallos, vigilados=total))
 
 
 def g1_esquema(informe: InformeVara) -> None:
@@ -184,30 +199,67 @@ def g1_esquema(informe: InformeVara) -> None:
 
 
 def g2_frescura(informe: InformeVara) -> None:
-    """G2: frescura de los datos (umbral 180 días)."""
+    """G2: frescura de los datos (umbral de la ventana de ficha).
+
+    Tres cosas que la versión anterior no hacía y que esta sí:
+
+    * Cuenta las seis categorías del esquema, incluida `sin_objeto` (repositorio que
+      devuelve 404) y `desconocido` (ficha sin bloque `frescura`). Antes, una ficha sin
+      veredicto no entraba en ningún contador y el informe se pronunciaba con el 4 % del
+      registro.
+    * Exige que la suma dé el total. Si no da, la compuerta falla por incoherencia, que es
+      un fallo distinto de «hay fichas vencidas» y hay que poder distinguirlo.
+    * Calcula la edad máxima y la mediana a partir de `dias`. Antes eran las constantes
+      «4 d» y «4 d» escritas en el texto del informe: un número que parece medido y no lo está.
+    """
     fichas = [p for p in REGISTRO.glob("*.json") if not p.name.startswith("_")]
     total = len(fichas)
-    vigentes = 0
-    por_vencer = 0
-    vencidas = 0
-    sin_respaldo = 0
-    hoy = _fecha_hoy()
+    cuenta = {
+        "vigente": 0,
+        "por_vencer": 0,
+        "vencida": 0,
+        "sin_respaldo": 0,
+        "sin_objeto": 0,
+        "desconocido": 0,
+    }
+    dias: list[int] = []
     for p in fichas:
         d = _leer_json(p)
         if d is None:
+            cuenta["desconocido"] += 1
             continue
-        frescura = d.get("frescura", {})
-        estado = frescura.get("estado", "desconocido")
-        if estado == "vigente":
-            vigentes += 1
-        elif estado == "por_vencer":
-            por_vencer += 1
-        elif estado == "vencida":
-            vencidas += 1
-        elif estado == "sin_respaldo":
-            sin_respaldo += 1
-    pasa = vencidas == 0
-    detalle = f"edad máxima 4 d · mediana 4 d · umbral 180 d · vigentes {vigentes} · por_vencer {por_vencer} · vencidas {vencidas} · sin_respaldo {sin_respaldo}"
+        frescura = d.get("frescura") or {}
+        estado = frescura.get("estado")
+        if estado in cuenta:
+            cuenta[estado] += 1
+        else:
+            # Sin bloque frescura, o con un estado que el esquema no admite: se declara,
+            # no se esconde dentro de «vigente» ni se descarta en silencio.
+            cuenta["desconocido"] += 1
+        valor = frescura.get("dias")
+        if isinstance(valor, int) and not isinstance(valor, bool):
+            dias.append(valor)
+
+    suma = sum(cuenta.values())
+    coherente = suma == total
+    if dias:
+        dias.sort()
+        edad_max = dias[-1]
+        mediana = dias[len(dias) // 2] if len(dias) % 2 else (dias[len(dias) // 2 - 1] + dias[len(dias) // 2]) // 2
+        medida = f"edad máx {edad_max} d · mediana {mediana} d (n={len(dias)})"
+    else:
+        medida = "edad sin datos: ninguna ficha lleva `dias`"
+
+    pasa = cuenta["vencida"] == 0 and coherente
+    detalle = (
+        f"{medida} · "
+        f"vigentes {cuenta['vigente']} · por_vencer {cuenta['por_vencer']} · "
+        f"vencidas {cuenta['vencida']} · sin_respaldo {cuenta['sin_respaldo']} · "
+        f"sin_objeto {cuenta['sin_objeto']} · desconocido {cuenta['desconocido']} · "
+        f"total {total}"
+    )
+    if not coherente:
+        detalle += f" · INCOHERENTE: la suma da {suma} y el registro tiene {total}"
     informe.compuertas.append(Compuerta("G2", "frescura", "puerta", pasa, detalle))
 
 
@@ -352,7 +404,7 @@ def g6_anti_plantilla(informe: InformeVara) -> None:
     detalle = f"{parrafos_total} párrafos largos en {len(piezas)} piezas · máxima repetición interna {peor[1]}× en {peor[0][:60]}"
     if fallos:
         detalle += f" · {len(fallos)} fallos"
-    informe.compuertas.append(Compuerta("G6", "anti-plantilla", "medidor", pasa, detalle, fallos))
+    informe.compuertas.append(Compuerta("G6", "anti-plantilla", "medidor", pasa, detalle, fallos, vigilados=len(piezas)))
 
 
 def g7_enlaces(informe: InformeVara) -> None:
@@ -369,7 +421,7 @@ def g7_enlaces(informe: InformeVara) -> None:
                 binarios.append(f"{nombre}: {url[:70]}")
     pasa = len(binarios) == 0
     detalle = f"{enlaces} enlaces revisados · {len(binarios)} binarios recetados"
-    informe.compuertas.append(Compuerta("G7", "enlaces", "puerta", pasa, detalle, binarios))
+    informe.compuertas.append(Compuerta("G7", "enlaces", "puerta", pasa, detalle, binarios, vigilados=enlaces))
 
 
 def g8_presupuesto(informe: InformeVara) -> None:
@@ -400,7 +452,7 @@ def g8_presupuesto(informe: InformeVara) -> None:
     detalle = " · ".join(resumen) if resumen else "sin canales con banda declarada"
     if fallos:
         detalle += f" · {len(fallos)} fallos"
-    informe.compuertas.append(Compuerta("G8", "presupuesto", "medidor", pasa, detalle, fallos))
+    informe.compuertas.append(Compuerta("G8", "presupuesto", "medidor", pasa, detalle, fallos, vigilados=len(resumen)))
 
 
 def g9_envios(informe: InformeVara) -> None:
@@ -493,7 +545,9 @@ def g10_bandas(informe: InformeVara) -> None:
     detalle = f"{piezas_dentro} piezas dentro de su banda"
     if faltantes:
         detalle += f" · {len(faltantes)} piezas sin banda declarada"
-    informe.compuertas.append(Compuerta("G10", "bandas", "puerta", pasa, detalle, faltantes))
+    informe.compuertas.append(
+        Compuerta("G10", "bandas", "puerta", pasa, detalle, faltantes, vigilados=piezas_dentro + piezas_fuera)
+    )
 
 
 def g11_manual_v3(informe: InformeVara) -> None:
@@ -517,7 +571,7 @@ def g12_firma_literal(informe: InformeVara) -> None:
             fallos.append(f"{nombre}: sin fecha declarada")
     pasa = len(fallos) == 0
     detalle = f"{con_firma} de {len(piezas)} con firma literal · {len(fallos)} sin fecha"
-    informe.compuertas.append(Compuerta("G12", "firma literal", "puerta", pasa, detalle, fallos))
+    informe.compuertas.append(Compuerta("G12", "firma literal", "puerta", pasa, detalle, fallos, vigilados=len(piezas)))
 
 
 def g13_novedad(informe: InformeVara) -> None:
@@ -530,7 +584,9 @@ def g13_novedad(informe: InformeVara) -> None:
     ) if PUBLICACIONES.exists() else []
     if not piezas:
         informe.compuertas.append(
-            Compuerta("G13", "novedad", "puerta", True, "SIN PIEZAS · serie retirada (M24–M28 inactivo)")
+            Compuerta(
+                "G13", "novedad", "puerta", True, "SIN PIEZAS · serie retirada (M24–M28 inactivo)", vigilados=0
+            )
         )
         return
 
@@ -546,7 +602,7 @@ def g13_novedad(informe: InformeVara) -> None:
     fallos.extend(revisar_calendario(CALENDARIO_NOVEDADES, _fecha_hoy()))
     pasa = not fallos
     detalle = f"{verdes}/{len(piezas)} piezas pasan M24–M28 · calendario: " + ("OK" if pasa else "con fallos")
-    informe.compuertas.append(Compuerta("G13", "novedad", "puerta", pasa, detalle, fallos))
+    informe.compuertas.append(Compuerta("G13", "novedad", "puerta", pasa, detalle, fallos, vigilados=len(piezas)))
 
 
 def g14_atestacion_firmada(informe: InformeVara) -> None:
@@ -570,6 +626,7 @@ def g16_fecha_respaldo(informe: InformeVara) -> None:
     fichas = [p for p in REGISTRO.glob("*.json") if not p.name.startswith("_")]
     total = len(fichas)
     sin_respaldo = 0
+    no_medibles = 0
     vencidas = 0
     vigentes = 0
     fallos: list[str] = []
@@ -578,16 +635,23 @@ def g16_fecha_respaldo(informe: InformeVara) -> None:
         if d is None:
             continue
         frescura = d.get("frescura", {})
-        if not frescura.get("fecha_declarada_valida", True):
+        # `None` no es `False`. Una ficha cuyo objeto ya no existe (404) no puede declarar
+        # una fecha respaldada, y eso no es una fecha falsa: es un objeto que dejó de ser
+        # medible. Contarlas juntas hacía que 73 fichas imposibles de arreglar bloqueasen
+        # la compuerta, y que un fallo de verdad se perdiera entre ellas.
+        respaldo = frescura.get("fecha_declarada_valida")
+        if respaldo is False:
             sin_respaldo += 1
             fallos.append(f"{d.get('id', p.name)}: declara una fecha que su evidencia no respalda")
+        elif respaldo is None:
+            no_medibles += 1
         estado = frescura.get("estado", "")
         if estado == "vencida":
             vencidas += 1
         elif estado == "vigente":
             vigentes += 1
     pasa = sin_respaldo == 0
-    detalle = f"sin respaldo {sin_respaldo} · vencidas {vencidas} · vigentes {vigentes}"
+    detalle = f"sin respaldo {sin_respaldo} · no medibles {no_medibles} · vencidas {vencidas} · vigentes {vigentes}"
     if fallos:
         detalle += f" · {len(fallos)} fallos"
         for f in fallos[:5]:
@@ -657,13 +721,39 @@ def main() -> int:
     for _, fn in TODAS:
         fn(informe)
     for c in informe.compuertas:
-        icono = "✓" if c.pasa else "✗"
+        if not c.pasa:
+            icono = "✗"
+        elif c.apagada:
+            # En verde sin objeto que vigilar: la puerta está abierta porque no hay puerta.
+            icono = "∅"
+        else:
+            icono = "✓"
         tipo = "[puerta] " if c.tipo == "puerta" else "[medidor] "
         print(f"{icono} {c.codigo} {tipo}{c.nombre}  {c.detalle}")
         for f in c.fallos:
             print(f"     · {f}")
+    # Dos maneras de estar en rojo y una sola cuenta de fallos: la que no se ve.
+    # Una puerta puede cerrarse sin añadir un fallo a la lista (G2 cerraba por «hay fichas
+    # vencidas» sin escribir el nombre de ninguna, y el resumen decía «fallos: NINGUNO»
+    # con la puerta en ✗). El código de salida salía 0 y `make verificar` daba por bueno un
+    # árbol que tenía una puerta cerrada. Ahora se cuentan las dos cosas: fallos nombrados
+    # y puertas cerradas.
     total = informe.total_fallos
+    cerradas = [c for c in informe.compuertas if not c.pasa]
+    if total == 0 and cerradas:
+        print(f"\nfallos: NINGUNO nombrados, pero {len(cerradas)} puerta(s) en rojo sin detallar:")
+        for c in cerradas:
+            print(f"     · {c.codigo} {c.nombre} — {c.detalle}")
+        return 1
     print(f"\nfallos: {'NINGUNO' if total == 0 else total}")
+    if cerradas:
+        print(f"puertas cerradas: {', '.join(c.codigo for c in cerradas)}")
+    if informe.apagadas:
+        print(
+            "sin objeto que vigilar: "
+            + ", ".join(f"{c.codigo} {c.nombre}" for c in informe.apagadas)
+            + f" ({len(informe.apagadas)} de {len(informe.compuertas)})"
+        )
     return 0 if total == 0 else 1
 
 

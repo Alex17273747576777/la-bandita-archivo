@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gamerfreefire5099-collab--animeze.json",
   "sha256": "23dbd9aa5c9ec62a2da18d315b4a3a94e53de4bca7b1e0a7fd67fb6470d0f709"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

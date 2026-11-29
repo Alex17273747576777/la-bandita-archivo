@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/taseen-t--tapoff.json",
   "sha256": "bd8b9bec9f90a8bfed036f6c89880ee3989062789d9fa3ebab3c5ff8d8e5fd65"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

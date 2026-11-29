@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hrxander--mihon.json",
   "sha256": "6e53fb2c12c810c8e453a2d4b06b910b4b61b5ad6d6b82600c76f7eb7e6fe1ad"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

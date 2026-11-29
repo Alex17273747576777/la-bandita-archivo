@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/firebolt9907--droid-mirror.json",
   "sha256": "eebaf16cf41b969775bbafc5ee4060ed29faa9254ef11681a94d6dd5ed0bc535"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

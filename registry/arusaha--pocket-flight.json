@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/arusaha--pocket-flight.json",
   "sha256": "1e5783a1f381b822bb5da302ebf24a85fa5f7df58bfc3cb2be38bc46ff831eeb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mah24698-maker--mangayomi.json",
   "sha256": "73318d547b9a17ce0f2fa65810f80f633c4da6b134f2ae7209edd27082597bec"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/suponkhan--orion-store.json",
   "sha256": "7dd930950f93a341843d18796516c91f66bc165b2b480fac9e3a081540b6bd2c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mhmtmohd148--fixupxer.json",
   "sha256": "0e5bfe913776131c45fc9b56cfa9fb8ae68fee06f49b2dc6e7935dda3a2d61df"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

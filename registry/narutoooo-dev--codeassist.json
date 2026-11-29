@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/narutoooo-dev--codeassist.json",
   "sha256": "b346321378008ca98e0b32ad7bd94079872e99e3be8d06ddb688c722b222c260"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

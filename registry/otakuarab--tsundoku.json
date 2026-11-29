@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/otakuarab--tsundoku.json",
   "sha256": "c3b837e9c7c686301d7800831b5a103337e5bc0ca6e8508803524db005655b0f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/romank2311--appbooster.json",
   "sha256": "3710b48e50c30ac0015a13630a27ad156be6beddb2622ce35f44b0905aee22d8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

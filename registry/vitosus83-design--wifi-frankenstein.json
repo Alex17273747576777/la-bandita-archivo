@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vitosus83-design--wifi-frankenstein.json",
   "sha256": "aa554f97f871187bd69f8bb5ed86d9480adea94c1c094136dffb890e16dbcd65"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

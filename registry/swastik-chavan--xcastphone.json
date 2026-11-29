@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/swastik-chavan--xcastphone.json",
   "sha256": "1e6aeb677d0b24477e1a5b82e9c66e2fd3152c82949d9c1ca367d5ecbcb7f775"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

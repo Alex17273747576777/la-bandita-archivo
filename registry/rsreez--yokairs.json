@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rsreez--yokairs.json",
   "sha256": "ba5044ac338beef0c9d138f806bd37cc7e0b30da9747ab1beab24c1311c2e866"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

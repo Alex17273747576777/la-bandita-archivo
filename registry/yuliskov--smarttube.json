@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yuliskov--smarttube.json",
   "sha256": "7565a4006246d48ac438559d4e113f110a92566e82a1598d3ae1c6b15e8a4313"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

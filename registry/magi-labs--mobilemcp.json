@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/magi-labs--mobilemcp.json",
   "sha256": "869b3d1a4517db1419b87a7f970adbe0f1a6a6993ea4e57940152109ed6acaef"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

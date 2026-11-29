@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/senpainat--airi.json",
   "sha256": "a4adaba7fa6e3dd2a4c2f68da2d4edb54dfcd592f0a69af361ba35d3f2fe3d8f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

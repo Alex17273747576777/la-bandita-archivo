@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/farizgd--vectras-vm-android-nativeqemu.json",
   "sha256": "7d41489ee943c07be8f4f99185f1cae0695ced0f6b4b00fe1017ab79fe530521"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

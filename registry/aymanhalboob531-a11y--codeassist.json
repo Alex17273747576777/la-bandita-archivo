@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aymanhalboob531-a11y--codeassist.json",
   "sha256": "d62e75aacefcdcf0028e268204e3a4c4b0944f3d42854eae44c2d904c60cd13b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

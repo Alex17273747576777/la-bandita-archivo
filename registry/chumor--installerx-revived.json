@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chumor--installerx-revived.json",
   "sha256": "543f449af24b3f7af3ce6035a397d883e9cf919e469f968e6131cb464dba7f31"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

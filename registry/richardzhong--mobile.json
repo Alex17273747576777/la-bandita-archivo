@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/richardzhong--mobile.json",
   "sha256": "becc66f6addd5cb6d7a3de983a18b1a917b82bef86f48d03bb197aafb12c19e9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

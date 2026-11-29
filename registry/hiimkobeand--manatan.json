@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hiimkobeand--manatan.json",
   "sha256": "6dd5efb25113f05feb82ad61d96431df5ed091b8e739f5053606b20ac4c0a6e9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

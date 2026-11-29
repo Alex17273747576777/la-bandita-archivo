@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/s1aryal--fmhy.json",
   "sha256": "cf756e68643deadc6c127fafb1214e5c5c394874fe3d969f1bff0be9334912c3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

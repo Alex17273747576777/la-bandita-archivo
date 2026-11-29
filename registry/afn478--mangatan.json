@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/afn478--mangatan.json",
   "sha256": "7facff82b59b7632adcd35789d1e4ca848a0303b0fbab286f2e3d6ce9f7906be"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

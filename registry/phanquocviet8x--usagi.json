@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/phanquocviet8x--usagi.json",
   "sha256": "ad7c0590a3240101f0f1aa1ff117bda989e6ae121b38153815a21186895ef169"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

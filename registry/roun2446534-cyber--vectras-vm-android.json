@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/roun2446534-cyber--vectras-vm-android.json",
   "sha256": "6beaefc3bbeb93336d043974429a32f2a88365be81f7c6a8756b936c9c03e6cc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

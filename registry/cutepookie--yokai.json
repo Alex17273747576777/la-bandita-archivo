@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cutepookie--yokai.json",
   "sha256": "928b756106f7f6d11ff2ed8a616df81f0a8dd31266b479f4c6bd64c5579d6ae6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

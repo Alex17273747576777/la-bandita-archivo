@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/adrianoftyriel--svt-mdm-android.json",
   "sha256": "e90d77952cda3635fb35c4be2a0092a8535df10f6b6d895adecb58ba1ce0731a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

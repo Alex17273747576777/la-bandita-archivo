@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/haydenhildreth--fmhy.json",
   "sha256": "8d26dc497cf74ac14918528b7e627d3d417fd5f38277d91334d62f28a6299625"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

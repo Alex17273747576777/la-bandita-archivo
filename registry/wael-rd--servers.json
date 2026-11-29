@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wael-rd--servers.json",
   "sha256": "f408b331e8878f6da3dbb62d8ba04ec01c33031a7b45a9283e606f9ee2f4e7fd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rnyminate--vectras-vm-android.json",
   "sha256": "393805a93cc68bf3f3320f7a4111f423674cdd68e38c4d3f77b9961ceed95173"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

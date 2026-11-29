@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sachinarya05--zangetsu.json",
   "sha256": "34d6ff8963cba5dc072e2e0d3eeb6228f2ab2fdefd696124682d8f9d4236180a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/poprox24--stash.json",
   "sha256": "81a9d4c0162b44b536392a462106f95d2a51c493d7db0bddc6b9a859150dea11"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/luqijun9--installerx-revived.json",
   "sha256": "d4ae6a15fb05ea22e5472bc88f9cb5296de4214147f85c8e59eeda1f7460bdab"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

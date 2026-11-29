@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/liviafontes--installerx-revived.json",
   "sha256": "3b8111d38012b6b69ef4b0704ee8bc4550f0aa2744e0b9af6745f349396b9d6e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

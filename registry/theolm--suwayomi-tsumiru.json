@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/theolm--suwayomi-tsumiru.json",
   "sha256": "9bc6f3b0c2de3a74667e5534c49ca2a86e4c57d38f641939c371d2cf0df27df7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

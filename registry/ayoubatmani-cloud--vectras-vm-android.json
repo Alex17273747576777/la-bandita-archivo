@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ayoubatmani-cloud--vectras-vm-android.json",
   "sha256": "19d4888cf9dce086430833c7ba375f321b5636b3efeadf1b199d7c87805f0635"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

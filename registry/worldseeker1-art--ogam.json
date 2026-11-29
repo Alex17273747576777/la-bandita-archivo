@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/worldseeker1-art--ogam.json",
   "sha256": "96b90f0d17af79308c92c099bc9bf6ef15053830840903571dad637ec27047a9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

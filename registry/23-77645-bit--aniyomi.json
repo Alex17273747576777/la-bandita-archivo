@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/23-77645-bit--aniyomi.json",
   "sha256": "d112d139c687fd3e56512fd07c6ad9fec05847b4588a795b1cdaf7f6c79b58ef"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

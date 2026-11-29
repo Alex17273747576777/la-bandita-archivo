@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mrissaoussama--aniyomi.json",
   "sha256": "327268d2487e6c112ea3f63452d1fc6ef94f9ce69f414af84fa5aaa525a94343"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shiki-tm--playtranslate.json",
   "sha256": "9c242ccd7d37b1a823cc30b5c77bb91e285e489a6d9a168b99f6bc71632f2f0a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

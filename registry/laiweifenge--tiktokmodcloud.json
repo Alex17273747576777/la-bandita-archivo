@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/laiweifenge--tiktokmodcloud.json",
   "sha256": "de827a4bd95b0b06c62d7657267b804e51734ecae0cf363f120eb88f160fb899"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ohmygaugh-crypto--off-grid-mobile.json",
   "sha256": "41a52f433aed0930593e2452c3ef7a05e21fce5a3d2e93f127227307ac5637e9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

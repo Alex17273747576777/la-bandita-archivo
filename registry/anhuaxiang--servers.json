@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/anhuaxiang--servers.json",
   "sha256": "bb1140949558f7de87a39175114ca39a37dd24adab360de85a46ce56c794b0e4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

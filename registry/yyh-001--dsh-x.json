@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yyh-001--dsh-x.json",
   "sha256": "0921875a3224f056d8677639772cc5d9cc94a93c49a7c3f1122a294af4bd51ff"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/imeeki--playtranslate.json",
   "sha256": "1327595f282de4a55390a94a75ae7e198c32764d5d2b8574df49fc7405e271ab"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

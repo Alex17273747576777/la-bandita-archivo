@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kevinleroy103--omnibot.json",
   "sha256": "cef0114b9479c0f69753ad9585bfd55c54fa0adc842bff4fa2193ace3dfed688"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

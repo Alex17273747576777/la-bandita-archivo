@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/biplobsd--running_services_monitor.json",
   "sha256": "424f378afc577f9990e394a2a3ea7dd31494bfe3f1153ec4c5274a803c6de693"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

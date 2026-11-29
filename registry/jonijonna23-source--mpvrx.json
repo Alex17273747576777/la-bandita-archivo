@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jonijonna23-source--mpvrx.json",
   "sha256": "b511fae85c54ae7688194c1652b52ea5623bd8daf9ab045cf4d1ad9e54791321"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

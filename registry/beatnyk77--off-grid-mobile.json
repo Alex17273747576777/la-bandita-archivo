@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/beatnyk77--off-grid-mobile.json",
   "sha256": "1ead1cfa0e01d42617740ce148e0cdd00eefd4c0ed4956abd6dcac62657050aa"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jimmy-xuzimo--dsh-for-android.json",
   "sha256": "31eb0d09f7f4eab403be8971754fd317e8f54ae2e27a68c614f7e9558152eb74"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

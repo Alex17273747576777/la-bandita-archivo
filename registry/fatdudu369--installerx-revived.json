@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/fatdudu369--installerx-revived.json",
   "sha256": "2169c72741a4e3809b0f86e03b4662e1b4ce41595465d2d68e31db6ff43235b6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

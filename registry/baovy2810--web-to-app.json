@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/baovy2810--web-to-app.json",
   "sha256": "493d329c6635b3b12b5983833f9521345906826dea500d5637a955badf236708"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

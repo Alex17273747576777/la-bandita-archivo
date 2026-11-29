@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/teaqariawtf--obtainx.json",
   "sha256": "7fd13901a938a7934cb2354c430fd4a7719e91ed9b90ce7b0d9f27576620389d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

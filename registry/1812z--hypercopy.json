@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/1812z--hypercopy.json",
   "sha256": "73fb1d78e86e6dc2440e78613df84d8604fe9025bfe2baf3203d60fb353b055f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

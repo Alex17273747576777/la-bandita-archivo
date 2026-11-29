@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kushagrasinghx--bitchord.json",
   "sha256": "616c70dd91f9b4dcae1375aeb5f2fdf35f200f55e8cbf6ce0d15b6039cfeac15"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

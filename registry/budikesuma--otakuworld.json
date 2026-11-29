@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/budikesuma--otakuworld.json",
   "sha256": "64210198a7cc815d4813f75e90c3f0279219c7e98ba33f7b3fd74a759fd48c4e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

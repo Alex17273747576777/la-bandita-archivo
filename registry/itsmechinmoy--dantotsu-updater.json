@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/itsmechinmoy--dantotsu-updater.json",
   "sha256": "a01c60b5db14f2c65e1e039a61e68ea0ce72e8fcc1dcc85ae7573997c2251a05"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tanakrit-d--mangayomi.json",
   "sha256": "9d2e215f1df87550d28c5dbf6fbec1c1c5e471cf0be77cf08313b4c892dab983"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",
