@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aonzog--ogam.json",
   "sha256": "1d8cda48130dae6c7a2d8c7396ae7afd7e3626960496afd72811d6ebf599ef04"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

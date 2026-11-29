@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/barrylk--pixel-ims-5g.json",
   "sha256": "59282db68c288c3f20d3ae78c47525d8a27ce653a8a08833bc0073f57b759637"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

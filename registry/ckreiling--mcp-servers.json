@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ckreiling--mcp-servers.json",
   "sha256": "fc7c3614e3213d26a946b67329b8b2fbc0753619c0bafa1e07a7f779f5784cac"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

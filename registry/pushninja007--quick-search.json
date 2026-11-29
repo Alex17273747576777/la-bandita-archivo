@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pushninja007--quick-search.json",
   "sha256": "95add5adf94ade4b648a251e0bf4f8d25ddffe2257bf02d7036c8f3a32e0e052"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

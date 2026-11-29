@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kiarajugnu-stack--mpvrx.json",
   "sha256": "d9c4c8f8fd34700db160feae12290cb9df7ec7e4b13cdb79cc2cb2c403da8554"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

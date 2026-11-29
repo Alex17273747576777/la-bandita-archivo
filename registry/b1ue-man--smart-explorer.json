@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/b1ue-man--smart-explorer.json",
   "sha256": "ee9dec00b44ccd08ce8370e497bd6561df998852cd2bc01e8cf71adfa31a3c58"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

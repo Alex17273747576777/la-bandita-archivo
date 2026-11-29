@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mahmutaunal--adaptive-hz.json",
   "sha256": "f443bf196444a394e5db0f581c94b630d0e7f3a24d52b4b570585d76d9f1d121"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

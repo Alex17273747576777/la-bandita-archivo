@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/leocshark--ogam.json",
   "sha256": "197d9eece849c0edcd14b768f73c6228c63e15125252db6ad5d859e72f3d00ce"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

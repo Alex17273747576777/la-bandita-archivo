@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ciddwd--overlay-translator.json",
   "sha256": "cc9806bec1e0607fb57dfc7dc8c6107d1b0ce174a3d504fd84e80eedad37beb3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

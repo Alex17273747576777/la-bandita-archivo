@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/bryuen--airi.json",
   "sha256": "defc63779f239b3386f750dbe2ad77dc489f7450c36e54318f9d44b9e4f048a7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

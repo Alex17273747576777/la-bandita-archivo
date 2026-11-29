@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/apexphantomx--apex-phantom-mobile.json",
   "sha256": "cbbc620b56efb1486cab94103d6804f079a594ed090db4159e69dc443d4fc049"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

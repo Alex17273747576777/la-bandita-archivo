@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yuronir--airi.json",
   "sha256": "4a97dab9a86fb38da23a52d52dd47b8f8392a9d2f10f4459f92beccc66b70e8f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

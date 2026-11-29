@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/marukon--installerx-revived.json",
   "sha256": "264a611657344524de0472dc28c1271c7b6ff286d0f2eb129a9d210e64810416"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/researchxxl--syncthing-android.json",
   "sha256": "baa021c6ae36a3168a9ea232987e2223bf602e30a0538834f3bab19467d641b0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

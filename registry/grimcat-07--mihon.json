@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/grimcat-07--mihon.json",
   "sha256": "47d304d9fd04b0c8626e39d3533fd111ec7f28a8bb812e9502907d343edb28b5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

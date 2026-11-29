@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yashb404--orion-store.json",
   "sha256": "71a33d7f46c8404686a51108452b6c41bf9bf918d77d4d7b353c05ffb3793d0f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

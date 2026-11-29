@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thotspotta--quick-search.json",
   "sha256": "a841dc85b2a4610190378c0ac624569db77ea1f8836eeb28fac06fd8abee5199"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

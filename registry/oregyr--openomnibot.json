@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/oregyr--openomnibot.json",
   "sha256": "a61ef7e0d047ebbd1e62be2a1f2e9d772cbdecd8d3d4e40214e4c70a6718094a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

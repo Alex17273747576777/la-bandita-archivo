@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/meow-emperor--openomnibot.json",
   "sha256": "46e0a0ee290eb1f120dffc6839ec83a6b5c8da82cbf584e7b6f5e97355255f9f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

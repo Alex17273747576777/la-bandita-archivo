@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/senjou69--aniyomi-s.json",
   "sha256": "3c5aa79e70ed2e971a8e8eb05f3292bfc73081f4bd640a4cf3ee01daa40bb043"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

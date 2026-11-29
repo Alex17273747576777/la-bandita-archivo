@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/2113apps--verified-android-apps.json",
   "sha256": "e6aa2d2aeb22955288d2ab539d73c01c841094c55ff550ae4a92d5847674ff7e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

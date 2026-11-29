@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wanfeng090525--xiaomi-biaopan.json",
   "sha256": "c19e37daebe6b5474bfb6d71542ddf7dfab6e066503631be0aa097558585346e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kerneldroid--nightzuku.json",
   "sha256": "66553710f38994638241717ff211d5a76bae773e814a358c35e3b14266f4861f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "consulta GraphQL del nodo repository; campos exactos, sin inferencias",

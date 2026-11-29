@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ero-gamer--usagi.json",
   "sha256": "c8f951eb568ef8246bbf0e9b53ae848c6b141eb5a02c845699e90ce1dbea2f87"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

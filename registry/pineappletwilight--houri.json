@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pineappletwilight--houri.json",
   "sha256": "689c7ced18b0cbb26cb64743e3cf6492441b292ecad6465f843aeb860a68e749"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

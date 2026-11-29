@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/zh3ka11--vectras-vm-android.json",
   "sha256": "f08fefbb23710fff397a345e3e5e3e63ebec1552461b0b2cedb808f532708ad0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wxxsfxyzm--installerx-revived.json",
   "sha256": "60d05172e6bd8c3fe28a9f61b31cc38e04a6f4d11e7adafa3c7d000b45d47ef0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

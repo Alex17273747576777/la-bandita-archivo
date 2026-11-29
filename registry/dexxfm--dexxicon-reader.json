@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dexxfm--dexxicon-reader.json",
   "sha256": "2ca369874b0b43ba3d942cd3f2db893c46a2f4a7e350dfde2020b948ac456070"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/oliverkhanal20-web--vectras-vm-android.json",
   "sha256": "b78d4c4441cb7ace379f7fcde8fccc38ed4991054c82c2d7c14a8642311dcfe2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

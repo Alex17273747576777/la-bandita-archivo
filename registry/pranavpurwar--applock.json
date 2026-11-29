@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pranavpurwar--applock.json",
   "sha256": "f31db202fb3ce02591baafbb4e857400f2edad9d93417ce1f48eec580fbd3cac"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

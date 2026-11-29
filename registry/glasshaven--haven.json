@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/glasshaven--haven.json",
   "sha256": "591b5b15576e49b0a92d44b9eebf9f130f973d940bcea69d510b80f1ccecb99f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/agueloedzel8-lang--usagi.json",
   "sha256": "5184ad91f9dd7905df28388ac9a1f1819437b86fc60dd2d7764a00d6bb6b83f9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

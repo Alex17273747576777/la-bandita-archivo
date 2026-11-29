@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/leiblitz31--kai.json",
   "sha256": "33dcaef36bbb133b7480888ad0c03e3587ae3388a5bed9f5faf5b2c1878c453c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

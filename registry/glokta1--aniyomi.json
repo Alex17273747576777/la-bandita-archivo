@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/glokta1--aniyomi.json",
   "sha256": "ecfc19ce8e013169b504e859e14740f1b7ba4d1473eefc4059f2aba4b3f0473c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

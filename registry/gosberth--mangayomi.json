@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gosberth--mangayomi.json",
   "sha256": "99cb21e6f3a99c69f97adc0779fadb7b46317b8f73f7fa7eb94e9ea5343270d5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

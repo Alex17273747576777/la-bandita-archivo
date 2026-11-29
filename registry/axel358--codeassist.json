@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/axel358--codeassist.json",
   "sha256": "8f7ea4441d92ff06a73e1d539155f22d2d61b3d4eb8e4ff8168cdaf898086e3e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

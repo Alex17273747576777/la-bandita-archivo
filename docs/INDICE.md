@@ -144,7 +144,7 @@
 | [`RESPUESTA-ISSUE-7162-nbats.md`](RESPUESTA-ISSUE-7162-nbats.md) | RESPUESTA ISSUE 7162 nbats | Fair question — I should have been clearer. **Not a new section.** Here's what I'd actually suggest, based on how you already do it: | 82 |
 | [`RETIRADA-ISSUES-2026-11-27.md`](RETIRADA-ISSUES-2026-11-27.md) | Retirada de issues propios sin respuesta · 2026-11-27 | La cuenta tiene **89 issues abiertos** en repositorios de terceros. **76 no han recibido una sola respuesta de nadie.** Algunos llevan más de año y… | 121 |
 | [`TAREAS.md`](TAREAS.md) | TABLERO DE TAREAS | Cada tarea vive en la pieza que la engendra, como una línea `#task NNN · texto`. | 145 |
-| [`VENCIMIENTOS.md`](VENCIMIENTOS.md) | VENCIMIENTOS DEL REGISTRO | — sin primera oración con cuerpo — | 6851 |
+| [`VENCIMIENTOS.md`](VENCIMIENTOS.md) | VENCIMIENTOS DEL REGISTRO | — sin primera oración con cuerpo — | 6877 |
 | [`01.md`](almas/01.md) | 01 | TITULO: La huella o el silencio: veinte programas nacidos en los últimos cuatro meses, ocho que firman y doce que te piden fe RESUMEN: De los 87… | 160 |
 | [`02.md`](almas/02.md) | 02 | TITULO: La música que no se cae: veinticuatro programas de audio medidos uno por uno, y solo cuatro dicen qué te están dando RESUMEN: De veinticuatro… | 154 |
 | [`03.md`](almas/03.md) | 03 | TITULO: La caja fuerte del bolsillo: trece programas de contraseñas y cifrado medidos hoy, y los dos que firman son los que menos fama tienen… | 133 |
@@ -350,9 +350,9 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`sync_fuentes.py`](../tools/sync_fuentes.py) | sync_fuentes.py · pone al día los créditos y las versiones de lo que la biblioteca cita. | 104 |
 | [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 326 |
 | [`tres_lecturas.py`](../tools/tres_lecturas.py) | TRES LECTURAS · la misma medición, tres veces y por tres caminos distintos. | 303 |
-| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 672 |
+| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 762 |
 | [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 125 |
-| [`vencimiento.py`](../tools/vencimiento.py) | VENCIMIENTO · qué ficha sigue vigente, cuál está por vencer y cuál hay que volver a medir. | 299 |
+| [`vencimiento.py`](../tools/vencimiento.py) | VENCIMIENTO · qué ficha sigue vigente, cuál está por vencer y cuál hay que volver a medir. | 306 |
 | [`verificar_checksums_byte.py`](../tools/verificar_checksums_byte.py) | Verificación byte a byte: hash descargado vs hash publicado. | 84 |
 | [`web.py`](../tools/web.py) | WEB · arma la página pública del archivo, en un solo archivo, sin nada externo. | 273 |
 

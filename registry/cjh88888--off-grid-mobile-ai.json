@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cjh88888--off-grid-mobile-ai.json",
   "sha256": "c1675f7c9f53a5df6f2e0333bf230c27b7a99b84877bc1d0ed326e9d2eb0d8eb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

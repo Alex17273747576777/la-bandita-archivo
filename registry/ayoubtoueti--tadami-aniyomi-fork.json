@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ayoubtoueti--tadami-aniyomi-fork.json",
   "sha256": "efcb123b777edf23e1c59423e7724454e815a63d6018544f77787f951c40fd7b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

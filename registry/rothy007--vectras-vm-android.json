@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rothy007--vectras-vm-android.json",
   "sha256": "82611cd5e77399bd8dba0cb7fa7d181016b11c053369481c1399de63ab99b429"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

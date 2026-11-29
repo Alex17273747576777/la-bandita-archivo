@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cr1437--shizustore.json",
   "sha256": "208db9c2fd604b7f8f0e098d259cb59271f065cb38108daed9c78f049bd02fdf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xiaolinshao--jhentai.json",
   "sha256": "f191a394f26c80de91ee4f4bc073934266bd83b3b9c9feb587943a568addcede"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

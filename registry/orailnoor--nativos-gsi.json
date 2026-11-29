@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/orailnoor--nativos-gsi.json",
   "sha256": "5693d66fb0ea095886a5e22b9b6df1383e4baf0a017f84bcacd3501e023b3e1e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

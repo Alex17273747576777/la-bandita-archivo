@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aabi007k-hue--codeassist.json",
   "sha256": "32bfcf1bc35434b2316100cf38649bde1264a324f722f97511a8c6577c037b76"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

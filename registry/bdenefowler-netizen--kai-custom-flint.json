@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/bdenefowler-netizen--kai-custom-flint.json",
   "sha256": "a32c0a897f6249e88220bbb09db3f51c3ae2355c81555fab10cc555d4641ed10"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

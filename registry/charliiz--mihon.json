@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/charliiz--mihon.json",
   "sha256": "c34e18efefa8521b31e3830acaf7637484f379ad8ec42cb569887c4ecb6e3342"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

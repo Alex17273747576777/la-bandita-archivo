@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/trungcang165--web-to-app.json",
   "sha256": "4d73ded3675593b1379692838f2a0c247f1888513423525ffa48fdb9782030e4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

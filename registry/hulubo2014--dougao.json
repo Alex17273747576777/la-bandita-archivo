@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hulubo2014--dougao.json",
   "sha256": "6d66c4e69d7f80b0a0c07e29ea0eaccb0bd27473cb8bb2fa8cfe0ff2ef96aee5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

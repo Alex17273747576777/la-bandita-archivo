@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/elvistony--aniyomi-tv-beta.json",
   "sha256": "a71b8da28e2a89954e47a4aa3883202849ba499fc1958cad589119f3bf3f815a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

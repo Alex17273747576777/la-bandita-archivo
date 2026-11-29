@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/meganiffer2000--manatan.json",
   "sha256": "974b19a8622f2cff3455306b31c0603bf9877fe50d3ba6eb4cc4a002eb547a59"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

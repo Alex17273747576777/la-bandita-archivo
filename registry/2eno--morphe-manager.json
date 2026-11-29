@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/2eno--morphe-manager.json",
   "sha256": "32edbf02e3e4506051d5577b36a29401be1653ba1762df972510ccf145606029"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

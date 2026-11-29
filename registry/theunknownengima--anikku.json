@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/theunknownengima--anikku.json",
   "sha256": "8b0037d66ea820b9a08c4b23c6f05a0628d8ce0ed6dc779e2d90e417db1b6f38"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

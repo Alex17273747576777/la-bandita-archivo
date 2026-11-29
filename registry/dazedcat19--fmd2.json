@@ -1,55 +1,55 @@
 {
- "id": "dazedcat19--fmd2",
- "repo": "dazedcat19/fmd2",
- "nombre": "FMD2",
- "descripcion": "Repositorio del cruce EverythingMoe (dazedcat19/fmd2).",
- "web": "https://github.com/dazedcat19/FMD2",
- "medido_en": "2026-11-27",
- "fuente": {
-  "primaria": "github-api",
-  "secundarias": [],
-  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md"
- },
- "licencia": {
-  "spdx": "GPL-2.0",
-  "archivo": "license.txt",
-  "metodo": "endpoint-license",
-  "verificado_en": "2026-11-27"
- },
  "actividad": {
-  "ultimo_push": "2026-11-27",
   "estado": "vivo",
+  "release_en": "2025-03-17",
   "semantica_http": 200,
   "ultima_release": "2.0.34.5",
-  "release_en": "2025-03-17"
+  "ultimo_push": "2026-11-27"
  },
- "merito": {
-  "stars": 1183,
-  "stars_por_mes": null,
-  "scorecard": null,
-  "scorecard_en": null
- },
+ "descripcion": "Repositorio del cruce EverythingMoe (dazedcat19/fmd2).",
  "evidencia": {
-  "sha256": "1cef208ce6113d4a6ceac6aa4d96dde5f84978a3f1b3a45fb7152d9a38850692",
+  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado",
   "payload_ref": "registry/_evidencia/dazedcat19--fmd2.json",
-  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado"
+  "sha256": "1cef208ce6113d4a6ceac6aa4d96dde5f84978a3f1b3a45fb7152d9a38850692"
  },
- "frescura_dias": 0,
  "frescura": {
-  "dias": 0,
+  "dias": 2,
   "estado": "vigente",
   "evidencia_en": "2026-11-27",
   "fecha_declarada_valida": true,
-  "motivo": "medido hoy contra la API",
+  "motivo": "evidencia de hace 2 días",
   "proxima_remedicion": null,
   "ventana_dias": 180
  },
- "procedencia": {
-  "swhid": null,
-  "commit": null,
-  "atestacion": null,
-  "swh_estado": null,
-  "swh_solicitud": null
+ "frescura_dias": 0,
+ "fuente": {
+  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md",
+  "primaria": "github-api",
+  "secundarias": []
  },
- "piezas": []
+ "id": "dazedcat19--fmd2",
+ "licencia": {
+  "archivo": "license.txt",
+  "metodo": "endpoint-license",
+  "spdx": "GPL-2.0",
+  "verificado_en": "2026-11-27"
+ },
+ "medido_en": "2026-11-27",
+ "merito": {
+  "scorecard": null,
+  "scorecard_en": null,
+  "stars": 1183,
+  "stars_por_mes": null
+ },
+ "nombre": "FMD2",
+ "piezas": [],
+ "procedencia": {
+  "atestacion": null,
+  "commit": null,
+  "swh_estado": null,
+  "swh_solicitud": null,
+  "swhid": null
+ },
+ "repo": "dazedcat19/fmd2",
+ "web": "https://github.com/dazedcat19/FMD2"
 }

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shiki-tm--mangatan.json",
   "sha256": "21e46aeca2ee16fe02bf624f1befdf428b24851772338ef4d35021cc31ea0897"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

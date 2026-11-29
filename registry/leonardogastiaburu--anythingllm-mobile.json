@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/leonardogastiaburu--anythingllm-mobile.json",
   "sha256": "25003859fc96f8007a7f58b2e87dc74bd3d614022a00ed5113d5ddf8cdf93f32"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

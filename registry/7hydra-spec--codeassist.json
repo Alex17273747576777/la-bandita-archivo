@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/7hydra-spec--codeassist.json",
   "sha256": "ee0e7e2059adf4baa919a035f3628a9c7f81eab48d8ce06281ce08f6ea726c89"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

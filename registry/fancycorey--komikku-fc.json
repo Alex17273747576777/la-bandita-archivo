@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/fancycorey--komikku-fc.json",
   "sha256": "6cdfb806fbcf643830538fa1742b14cec69f67f90950df3dd00bdb1aaca31f32"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jacqueb-1337--project-v7.json",
   "sha256": "1bb659ff1610680f65c5cd7c05b1531ea04a9ea4f14700f7dde3a5b5c732d3e4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

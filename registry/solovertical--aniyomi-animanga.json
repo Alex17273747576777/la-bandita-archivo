@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/solovertical--aniyomi-animanga.json",
   "sha256": "c296b962c7b1ef0816f317e2d0afc90b8804f4fd04dc073c9acd4f165bcf13ed"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

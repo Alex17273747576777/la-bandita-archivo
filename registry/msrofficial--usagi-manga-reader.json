@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/msrofficial--usagi-manga-reader.json",
   "sha256": "63bb6e47dc7a449e82abbcea9bb946715e48208b075ea4aa19e633822f1714cc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/piyushbhaim--fmhy.json",
   "sha256": "32d8b9d57e0b44d7eaf661f89e797cfab5129867827ddc2a54a4c121b324c918"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pathwaypioneersfoundationinc--airi.json",
   "sha256": "43ccee5c3e6ec267ad40095429603592f7d4ba6b8d322906f7e05b3dcecb5b92"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gozen0410--kaizen-app.json",
   "sha256": "bc7e9341d3344ef1201b2e25d8e4467157898ea13d69238436052d904d83587a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

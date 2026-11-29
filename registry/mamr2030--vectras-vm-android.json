@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mamr2030--vectras-vm-android.json",
   "sha256": "db80788952e1454d353190c2c49df1cde5cc924dc809d982e0f40765d78325b8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

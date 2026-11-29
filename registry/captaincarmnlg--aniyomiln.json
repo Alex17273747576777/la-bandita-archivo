@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/captaincarmnlg--aniyomiln.json",
   "sha256": "1a39cffe03368a0303e79f40dc9560b8bfb7b4a82e4dc8a693b00242e319e881"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

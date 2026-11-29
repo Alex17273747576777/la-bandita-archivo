@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/denissonleal--garrarust.json",
   "sha256": "574cb1b9abbc60840fc21ab514d8451a989307111ff7d90ccbf507f0863189fa"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

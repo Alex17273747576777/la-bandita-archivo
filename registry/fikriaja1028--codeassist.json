@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/fikriaja1028--codeassist.json",
   "sha256": "75b7999c9121f9eb3bc078a0e63b34f093f94a0a68804d07acad3ad7e439ab47"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

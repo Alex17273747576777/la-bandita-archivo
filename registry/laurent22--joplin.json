@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/laurent22--joplin.json",
   "sha256": "464291d1161e72f3e5edb1bb5a09f042f8f6d72e19a293b3bd1e8bdf8bdd863a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

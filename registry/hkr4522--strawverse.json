@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hkr4522--strawverse.json",
   "sha256": "9ed4183f7a20ace55987b70461b8bc85095baaeb8bca1ae882c65fe4f658ec37"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

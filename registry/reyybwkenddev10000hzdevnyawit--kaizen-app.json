@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/reyybwkenddev10000hzdevnyawit--kaizen-app.json",
   "sha256": "412fdd5dedaa82b3ba0d2cf827b706d04e1c605cceca1945c37b9cfce0399b3e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

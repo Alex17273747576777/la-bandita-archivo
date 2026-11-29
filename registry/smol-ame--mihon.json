@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/smol-ame--mihon.json",
   "sha256": "f2c7a43e9cfc5262a65dab667a4d2c7a61398253796b8dbdc8fc13ed8953dd01"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

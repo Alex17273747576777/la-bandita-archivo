@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lehvictor24--vikomikku.json",
   "sha256": "439c21284229901cf3cece22339b4eb106d64fbce6029f960cdb905557cad6a6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

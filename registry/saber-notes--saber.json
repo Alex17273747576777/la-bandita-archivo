@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/saber-notes--saber.json",
   "sha256": "7686bfb251986a4b263286f328b227aded3b64a129c3aef7dcc90a0968fb9fb8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

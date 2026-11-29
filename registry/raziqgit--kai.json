@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/raziqgit--kai.json",
   "sha256": "1b172db8d5569b7d4d733d97c44dbcdf32a12a16007905ebfea4ebf3f87055ab"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

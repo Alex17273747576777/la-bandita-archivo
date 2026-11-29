@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aa2013--clipshare.json",
   "sha256": "ab3ddebd7bf4ee404d7fc4d54d5cad9417a2111da992c611beb3e641215491f2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

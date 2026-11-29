@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rekulous--fmhy.json",
   "sha256": "7990a45859e7d1722b77063df94f829b4e8e21e2f79821349073b65a63f7c829"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/noxyhub--codeassist.json",
   "sha256": "41d69f25c22dfc981ee834361af9d58a457a43e73ea2ad88117ed8dbd0557830"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

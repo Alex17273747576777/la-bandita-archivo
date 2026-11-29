@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kellenok--chimahon.json",
   "sha256": "9399c3b045afa3fde26129e48cd1772a2584c2bb2cced433944849515313eff1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

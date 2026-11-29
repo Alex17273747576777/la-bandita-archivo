@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/waterbottle4269--mangayomi.json",
   "sha256": "e0a9070e80c5d85325af5f451f2f75e25c76d43621fbcf3c70b067011caba0e3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

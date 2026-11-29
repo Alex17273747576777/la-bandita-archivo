@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/arora-sir--dualclone.json",
   "sha256": "349e7adf746d2078d03ea1c7847126fde95df2aa647ea34c07f1541b98baca24"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

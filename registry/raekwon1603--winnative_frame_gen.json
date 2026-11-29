@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/raekwon1603--winnative_frame_gen.json",
   "sha256": "7d6e9f2639b7b997b56bb33edb242ba41404a55daea8f4a310e2e8da96ca6ee5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

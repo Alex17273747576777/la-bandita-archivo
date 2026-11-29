@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/luffuy69--source-download.json",
   "sha256": "017c3d1a9afcfd2094759ca40547693bb537877773f2373e6f4a6e4a37b85c4d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

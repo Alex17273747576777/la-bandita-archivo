@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/santhosh-d-subramani--shizuku-plugin.json",
   "sha256": "4c0f1722847280d1793a9ed6740b6a3e3b01f786a6537ef3a029b469bd75a219"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thejaustin--sharemove.json",
   "sha256": "7ae298f7fb5ad47551076ec6231788b4b6071f627264a6a8c943aa2e77b60d0a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

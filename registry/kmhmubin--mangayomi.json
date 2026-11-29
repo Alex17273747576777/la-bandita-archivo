@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kmhmubin--mangayomi.json",
   "sha256": "d823ce8603e1c40e80c0df63da6c8995aa92ff4ad7d8d8732042b127a1f72764"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

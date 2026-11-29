@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jrmahapatra--mobile.json",
   "sha256": "cb6aec45dbe4a6597d317da1407a4c5722acad1f2324a84eb61fbd146ad9ffe3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

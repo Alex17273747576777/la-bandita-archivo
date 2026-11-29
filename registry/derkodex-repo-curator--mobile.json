@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/derkodex-repo-curator--mobile.json",
   "sha256": "5a961d4f093d0a9f3fa400067f798e1326d4df623f21f54072dfb8fe93ea9d47"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

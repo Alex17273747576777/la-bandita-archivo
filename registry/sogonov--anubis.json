@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sogonov--anubis.json",
   "sha256": "64864dc7edbf28ecbc90e4ad61f6af2aacbf7fc59f5fc46e114d187bce48aa61"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

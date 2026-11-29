@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aiyakuaile--easy_tv_live.json",
   "sha256": "ca9d451e80d05d55b1515f534faa0010a425909ac411aa058b188d3538dd8bca"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

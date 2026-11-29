@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/imxeren--obtainx.json",
   "sha256": "7c01895fb91e18136b90d37ff2c6d592fef2d3c474184fbce5983cf29f549a25"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

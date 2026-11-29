@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sylent-sys--yokai.json",
   "sha256": "5d71fec958f08687490ca88c4b5ceedc16f6d8459a62b47bd8bc03fc81f523a5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

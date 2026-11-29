@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wenhuayiyang--vectras-vm-android.json",
   "sha256": "accac967fcc2e1c4fe89bd8f4bb4155893d040b7a52ff22c8edf12aae83d2ce6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

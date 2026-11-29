@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yangwenyuan--fmhy.json",
   "sha256": "e925cb572fbda1a6afff3520ff87fc3f16bf2ce9e72683ea168b5275c39ea9f0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

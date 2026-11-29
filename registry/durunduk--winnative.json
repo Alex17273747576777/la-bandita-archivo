@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/durunduk--winnative.json",
   "sha256": "a53ed31f70844ac71d06262a08350f8e23b31a63353c43ef17c50d7859d84bec"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

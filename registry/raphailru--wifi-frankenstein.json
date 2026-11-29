@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/raphailru--wifi-frankenstein.json",
   "sha256": "0b11ba7eb1d678754bb7bbddc04a9fc2d78254b718b151b2afd18d501631906b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

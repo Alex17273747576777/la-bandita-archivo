@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hoo-dles--morphe-manager-contribute.json",
   "sha256": "53acacf4139b5b78d88aad44ebfa89f01dee75bb474341abf8b5e74edc5bbece"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

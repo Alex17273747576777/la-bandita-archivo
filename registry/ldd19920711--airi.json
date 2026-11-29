@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ldd19920711--airi.json",
   "sha256": "31f14a68e16d7a01a605b038b7c42bde2cbf9d556036a19e7b34140ebad01b6e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

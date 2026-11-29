@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chookee--web-to-app.json",
   "sha256": "348973fb82ade3c8a6d62c380f34439ca23d8e974441f20d89b4c1f19553a9e9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

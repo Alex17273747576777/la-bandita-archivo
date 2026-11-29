@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ospinaesteban151-prog--airi.json",
   "sha256": "b81aed601e9623fed74a94d82458e322bd09a322f0118394370a8e3391d85125"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

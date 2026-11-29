@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pimkbvr149--airi.json",
   "sha256": "39d3094bb68a6acc2e3b17dae85d969bcd6e67cb45bb0a6e00795c022c68ded9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

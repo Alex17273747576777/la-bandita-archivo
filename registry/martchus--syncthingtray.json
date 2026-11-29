@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/martchus--syncthingtray.json",
   "sha256": "9c651866c4fd8b6d24354c0cf371227d25f22840bb1d84ac405b43c36b8f3fd0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

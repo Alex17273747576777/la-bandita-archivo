@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wsknnew--diautonew.json",
   "sha256": "6d2721d99ecc5b5547a650fe8655a3a99f2bb2cd0563d9205200fec624e3ddaf"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

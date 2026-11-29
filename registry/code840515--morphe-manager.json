@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/code840515--morphe-manager.json",
   "sha256": "1b310216676085c5f23a2b3693e83d3fd4363a7ceb14aa9bfd55ef965582f9db"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

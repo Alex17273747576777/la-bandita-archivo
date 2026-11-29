@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jovinull--winnative.json",
   "sha256": "94aceda7733d56114497386fe07719811acd1312d130a801c5a88dc2b340fc4d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

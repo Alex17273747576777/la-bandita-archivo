@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/liu123456789000--airi.json",
   "sha256": "24ee0b2332c20a6dfc2ad8cb33a4b73eb7affa9360232a6432ded2b7335d15f2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lyravoid--folkpatch.json",
   "sha256": "9816ccb96c274e4e3bcfb3fb998d85a93ffbe482505c175087fec6c5331def26"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

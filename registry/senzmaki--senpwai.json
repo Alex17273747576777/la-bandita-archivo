@@ -1,55 +1,55 @@
 {
- "id": "senzmaki--senpwai",
- "repo": "senzmaki/senpwai",
- "nombre": "Senpwai",
- "descripcion": "Repositorio del cruce EverythingMoe (senzmaki/senpwai).",
- "web": "https://github.com/SenZmaKi/Senpwai",
- "medido_en": "2026-11-27",
- "fuente": {
-  "primaria": "github-api",
-  "secundarias": [],
-  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md"
- },
- "licencia": {
-  "spdx": "GPL-3.0",
-  "archivo": "LICENSE",
-  "metodo": "endpoint-license",
-  "verificado_en": "2026-11-27"
- },
  "actividad": {
-  "ultimo_push": "2026-11-06",
   "estado": "vivo",
+  "release_en": "2026-11-06",
   "semantica_http": 200,
   "ultima_release": "v3.0.1",
-  "release_en": "2026-11-06"
+  "ultimo_push": "2026-11-06"
  },
- "merito": {
-  "stars": 414,
-  "stars_por_mes": null,
-  "scorecard": null,
-  "scorecard_en": null
- },
+ "descripcion": "Repositorio del cruce EverythingMoe (senzmaki/senpwai).",
  "evidencia": {
-  "sha256": "ed4c3b1c95b797f7f213cb791b96a16c4415b5790a5c3e43d5a04f76a607ec31",
+  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado",
   "payload_ref": "registry/_evidencia/senzmaki--senpwai.json",
-  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado"
+  "sha256": "ed4c3b1c95b797f7f213cb791b96a16c4415b5790a5c3e43d5a04f76a607ec31"
  },
- "frescura_dias": 0,
  "frescura": {
-  "dias": 0,
+  "dias": 2,
   "estado": "vigente",
   "evidencia_en": "2026-11-27",
   "fecha_declarada_valida": true,
-  "motivo": "medido hoy contra la API",
+  "motivo": "evidencia de hace 2 días",
   "proxima_remedicion": null,
   "ventana_dias": 180
  },
- "procedencia": {
-  "swhid": null,
-  "commit": null,
-  "atestacion": null,
-  "swh_estado": null,
-  "swh_solicitud": null
+ "frescura_dias": 0,
+ "fuente": {
+  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md",
+  "primaria": "github-api",
+  "secundarias": []
  },
- "piezas": []
+ "id": "senzmaki--senpwai",
+ "licencia": {
+  "archivo": "LICENSE",
+  "metodo": "endpoint-license",
+  "spdx": "GPL-3.0",
+  "verificado_en": "2026-11-27"
+ },
+ "medido_en": "2026-11-27",
+ "merito": {
+  "scorecard": null,
+  "scorecard_en": null,
+  "stars": 414,
+  "stars_por_mes": null
+ },
+ "nombre": "Senpwai",
+ "piezas": [],
+ "procedencia": {
+  "atestacion": null,
+  "commit": null,
+  "swh_estado": null,
+  "swh_solicitud": null,
+  "swhid": null
+ },
+ "repo": "senzmaki/senpwai",
+ "web": "https://github.com/SenZmaKi/Senpwai"
 }

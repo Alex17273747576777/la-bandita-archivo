@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yunho-c--aniyomi.json",
   "sha256": "d5d4aa344aa7f5132ba640eb9c33f12f2e805e68376824500bba63591b4c21ae"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

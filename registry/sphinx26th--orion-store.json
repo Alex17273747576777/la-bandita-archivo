@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sphinx26th--orion-store.json",
   "sha256": "4c50883736ee658ed1fbd5cdcc8c2739e49fc366918d20e685ab3dc3d806e3af"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

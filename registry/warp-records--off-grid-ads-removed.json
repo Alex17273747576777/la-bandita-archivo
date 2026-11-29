@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/warp-records--off-grid-ads-removed.json",
   "sha256": "ed64971e101b3f3257fef45da7db56e50d2ca16c64006bcdbc94d7b3bd707d4b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

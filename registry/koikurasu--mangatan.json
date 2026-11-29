@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/koikurasu--mangatan.json",
   "sha256": "2e08c6ccb8c826e4dd8ead46ffe653d7bb3b220bc79dc004e736377e68f46000"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

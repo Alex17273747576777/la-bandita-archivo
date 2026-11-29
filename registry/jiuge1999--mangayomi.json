@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jiuge1999--mangayomi.json",
   "sha256": "5830faf7529186f59cb82368d16c7fdb1b190e4e3bbed7e9c00c70fd7db74fce"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/noir-lime--microg-re.json",
   "sha256": "43191043ce1be94e1fa62c06dee5d733847107013aea6f4be5f152089f6db1f8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

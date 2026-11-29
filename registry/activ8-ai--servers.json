@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/activ8-ai--servers.json",
   "sha256": "9f60df709f57621991d61496c3dd9b7a75e548711d12baf562d5d9b6f6d7e85c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

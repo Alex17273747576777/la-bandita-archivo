@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/theweebsamurai--chimahon.json",
   "sha256": "6e9aac9389002039c36a2c2fe8831433859e2033dc991b27f4c084d84f260484"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

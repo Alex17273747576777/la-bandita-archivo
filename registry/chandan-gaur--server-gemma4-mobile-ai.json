@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chandan-gaur--server-gemma4-mobile-ai.json",
   "sha256": "9a900b0c1fe8d05532f283de9ac7b2ea3df64db399eec5ae38b39e2cc90a7e1b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

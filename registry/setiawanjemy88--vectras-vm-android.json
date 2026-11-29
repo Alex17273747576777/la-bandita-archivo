@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/setiawanjemy88--vectras-vm-android.json",
   "sha256": "1594d9916438c7fcea2a823190f1e659037725e60bc65101cd1857339f17cd3b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

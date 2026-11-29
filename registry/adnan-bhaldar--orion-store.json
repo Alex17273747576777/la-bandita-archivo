@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/adnan-bhaldar--orion-store.json",
   "sha256": "2f65a9ac7bbb55c246f216208bde8b6becde9a909cd3c5ea7e29f54b5d4c6ecc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

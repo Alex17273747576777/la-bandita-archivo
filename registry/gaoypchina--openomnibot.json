@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/gaoypchina--openomnibot.json",
   "sha256": "39c14b0cba0dd8e118efe2ca1aefffe21b0d8918505f0c5035ec2c5b1a868861"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

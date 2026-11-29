@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kkurootetsuro--koma.json",
   "sha256": "128629d6a39084cf767b1070c96557e2b31faee2b8c0e160ae784f196ff0a23e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

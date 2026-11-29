@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/argenbarajas92--mihon.json",
   "sha256": "7ec69857cdef24a788bb52a68d36cac0181ef86571ccbc6719257bcfe52d01b7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

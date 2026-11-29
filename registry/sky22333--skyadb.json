@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sky22333--skyadb.json",
   "sha256": "f9e3d8d35a53cc85666e9458cf0609b6d1f1af1b3663dc44b21be658ea3c2b69"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

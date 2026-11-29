@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rajputvishal77--aniyomi.json",
   "sha256": "80db40e353238ad6f34e8a1be9a1f475513f5b66d0fa8acf59300ea1048ac216"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kybackup--yokai.json",
   "sha256": "5c20f4ab9a7a22272956e0d534b9de5ea496aa803918dfc00d6a4bea7aa6bcec"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

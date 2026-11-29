@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/inkflow-gab--muimex11.json",
   "sha256": "cb801019dd1ed6171a2e3dcd155dd84d9c48e0f473dd22b33793f549b249b112"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

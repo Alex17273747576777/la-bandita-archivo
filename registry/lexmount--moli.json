@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lexmount--moli.json",
   "sha256": "e3e3f29a0f7e2588c703a575c223b37313d5e51f2ae70c3c12af1a2767316960"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

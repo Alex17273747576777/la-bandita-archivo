@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/smart-home-user--portalpad.json",
   "sha256": "5608685b8c92f18d80af7a5edac43f69162dfdb14cff683d2c82a1a838c279f0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

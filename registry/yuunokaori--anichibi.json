@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/yuunokaori--anichibi.json",
   "sha256": "8b19d78cc9a13fb1666bd52e5a42ca67cfd88ee8e60c1c6d3ffe0f714ab4cba9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

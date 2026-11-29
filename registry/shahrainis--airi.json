@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shahrainis--airi.json",
   "sha256": "fe333c1249fd6964b3349e4b2d5acfc045a02b51d77e8fddce5b5efc30d57d97"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

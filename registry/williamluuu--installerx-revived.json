@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/williamluuu--installerx-revived.json",
   "sha256": "c5900f17ed1d957937f2f606bd097391da313fea8d44a798d353d92117b1998f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

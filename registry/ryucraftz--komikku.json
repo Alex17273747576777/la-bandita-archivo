@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ryucraftz--komikku.json",
   "sha256": "8d667be02764465e8c731b5d81cfba7f7169eb7b5efc0ed86960b92aa439d732"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

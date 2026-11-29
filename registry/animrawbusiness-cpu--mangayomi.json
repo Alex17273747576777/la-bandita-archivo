@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/animrawbusiness-cpu--mangayomi.json",
   "sha256": "4d31440444422282e85849ccf182648f0be3f87e5db063096db15073d2ba7614"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

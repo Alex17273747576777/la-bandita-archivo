@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wized2--codeassist.json",
   "sha256": "b36223715fb2c1258f663a191cc87dbacb9e4ad9dbc5acdf5307da97e28901a2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

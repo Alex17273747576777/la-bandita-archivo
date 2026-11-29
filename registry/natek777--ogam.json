@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/natek777--ogam.json",
   "sha256": "9feda20e70e0a96178c820da2170a536582ad60ed68e871a2ac6cc39ef94a925"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

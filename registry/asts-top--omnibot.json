@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/asts-top--omnibot.json",
   "sha256": "826ec16511b785d75d7c2f42774ecdd58a8f8f71e1523f7498f30c7f07a86ce6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

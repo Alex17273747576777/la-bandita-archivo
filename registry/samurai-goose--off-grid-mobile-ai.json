@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/samurai-goose--off-grid-mobile-ai.json",
   "sha256": "5c3f776234df10cc13c1b4ccfeb61815c606e495c6c628bec61ce1254384334b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

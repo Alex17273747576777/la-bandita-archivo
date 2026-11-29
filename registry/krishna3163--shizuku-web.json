@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/krishna3163--shizuku-web.json",
   "sha256": "bed6685c32b329b9c7a4fac4622dfc6d1a74ef6b6a6c8249d3f01dab2fefccd7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

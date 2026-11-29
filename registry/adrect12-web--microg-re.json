@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/adrect12-web--microg-re.json",
   "sha256": "c5b5ed08f64f553c5dc9b25a043d570491d6c4ae9b8a679ce81d2ef306ed2898"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

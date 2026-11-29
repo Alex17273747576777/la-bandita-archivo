@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/proxy-e23--anikku.json",
   "sha256": "ad1bb1ff2eced424cb266821f17336813f091ac7426387ef1ed07da13b44c90c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

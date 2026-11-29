@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tecno-gaming--codeassist.json",
   "sha256": "9e8ee5963dcf00195cf12ea1d1e450e31a67969dfd5aa54a3eb6fd6efc461ce7"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

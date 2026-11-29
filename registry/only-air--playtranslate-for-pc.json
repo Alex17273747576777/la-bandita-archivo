@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/only-air--playtranslate-for-pc.json",
   "sha256": "8433e53f7d9b3664e2e4c49a6dc4045b0bfa7460bad615b6d577ae119cab77ac"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

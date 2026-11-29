@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wanhe--openomnibot.json",
   "sha256": "31e8fe97f0e18f6606bcad8c7e628ab7be563f410b4cacd053267892e9e07dfd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

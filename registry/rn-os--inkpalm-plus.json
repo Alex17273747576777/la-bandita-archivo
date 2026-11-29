@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rn-os--inkpalm-plus.json",
   "sha256": "5680f77a8bc4343df75a691b5a89dd1b738c587f2f875c90babc8fa690d26b14"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

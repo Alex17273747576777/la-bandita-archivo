@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/srikousik--komikku.json",
   "sha256": "976f00114db1ad8c1c7efb888a3f5cca5b485a4ff81a6fb01f9ad29ec12c3b13"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

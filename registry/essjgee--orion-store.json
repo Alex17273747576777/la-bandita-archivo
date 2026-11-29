@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/essjgee--orion-store.json",
   "sha256": "6fe0f9d05e275d9336e3b4f9a7bcd90199b1a470ae8ca7857d1fdfe6b0b54f35"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

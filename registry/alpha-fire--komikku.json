@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/alpha-fire--komikku.json",
   "sha256": "74c920647a77c94c8f136962b2539d964f83f81da490ce007b6bb38edb200fe6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

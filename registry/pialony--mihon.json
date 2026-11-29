@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/pialony--mihon.json",
   "sha256": "765553d9d00a97b3d5f83516a7347f9d20569723c5c7a63fcaa4ec089b0e2c6c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kladenets-codes--android-keymapper.json",
   "sha256": "15550c59738e457c4b07eb0d799b3f5c8e44a271254f0e71b694b91e88a521a9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

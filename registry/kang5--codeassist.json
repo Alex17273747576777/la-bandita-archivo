@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kang5--codeassist.json",
   "sha256": "be9bf5bd6e76df11f517170b0ce15662688e21a767c94c27bf7420538e4184c8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

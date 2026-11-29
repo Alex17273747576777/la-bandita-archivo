@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kingokksa--winnative.json",
   "sha256": "8feccb088398d2edc91b26007267977d3d49d356020a98899e1b56abca606a92"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

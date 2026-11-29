@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aigigi--orion-store.json",
   "sha256": "67caf24e860817fea1bbc77f4b2ecd0d330af3a61984a5462afec8fb5a7d8763"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

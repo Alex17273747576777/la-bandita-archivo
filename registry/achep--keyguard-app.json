@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/achep--keyguard-app.json",
   "sha256": "3379fb0978cce7da161f71c3573b217f5e0f54e2f5297fce41664d88a170ecba"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

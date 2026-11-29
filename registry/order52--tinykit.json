@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/order52--tinykit.json",
   "sha256": "379ed623f2d5cc15e3940b2ed6af0ce5c9373e4ae9664ff02c353c3ea3196540"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/joselofarias-byte--axmanagerd.json",
   "sha256": "dd7a2ff5382416b04544acd3e2218089c03aa847d8bb39593f154b836819e39d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

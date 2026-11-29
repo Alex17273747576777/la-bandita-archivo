@@ -1,55 +1,55 @@
 {
- "id": "cranci1--luna",
- "repo": "cranci1/luna",
- "nombre": "Luna",
- "descripcion": "Repositorio del cruce EverythingMoe (cranci1/luna).",
- "web": "https://github.com/cranci1/Luna",
- "medido_en": "2026-11-27",
- "fuente": {
-  "primaria": "github-api",
-  "secundarias": [],
-  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md"
- },
- "licencia": {
-  "spdx": "GPL-3.0",
-  "archivo": "LICENSE",
-  "metodo": "endpoint-license",
-  "verificado_en": "2026-11-27"
- },
  "actividad": {
-  "ultimo_push": "2026-10-11",
   "estado": "muerto",
+  "release_en": "2026-02-22",
   "semantica_http": 200,
   "ultima_release": "v1.0.0",
-  "release_en": "2026-02-22"
+  "ultimo_push": "2026-10-11"
  },
- "merito": {
-  "stars": 305,
-  "stars_por_mes": null,
-  "scorecard": null,
-  "scorecard_en": null
- },
+ "descripcion": "Repositorio del cruce EverythingMoe (cranci1/luna).",
  "evidencia": {
-  "sha256": "6cfe4f5e94f72b685d0899a8df7c1e6df11dcc5c05d5ea6e4221f7459f55bb4e",
+  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado",
   "payload_ref": "registry/_evidencia/cranci1--luna.json",
-  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado"
+  "sha256": "6cfe4f5e94f72b685d0899a8df7c1e6df11dcc5c05d5ea6e4221f7459f55bb4e"
  },
- "frescura_dias": 0,
  "frescura": {
-  "dias": 0,
-  "estado": "vigente",
+  "dias": 2,
+  "estado": "sin_objeto",
   "evidencia_en": "2026-11-27",
   "fecha_declarada_valida": true,
-  "motivo": "medido hoy contra la API",
+  "motivo": "el repositorio no existe: la API devolvió 404",
   "proxima_remedicion": null,
   "ventana_dias": 180
  },
- "procedencia": {
-  "swhid": null,
-  "commit": null,
-  "atestacion": null,
-  "swh_estado": null,
-  "swh_solicitud": null
+ "frescura_dias": 0,
+ "fuente": {
+  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md",
+  "primaria": "github-api",
+  "secundarias": []
  },
- "piezas": []
+ "id": "cranci1--luna",
+ "licencia": {
+  "archivo": "LICENSE",
+  "metodo": "endpoint-license",
+  "spdx": "GPL-3.0",
+  "verificado_en": "2026-11-27"
+ },
+ "medido_en": "2026-11-27",
+ "merito": {
+  "scorecard": null,
+  "scorecard_en": null,
+  "stars": 305,
+  "stars_por_mes": null
+ },
+ "nombre": "Luna",
+ "piezas": [],
+ "procedencia": {
+  "atestacion": null,
+  "commit": null,
+  "swh_estado": null,
+  "swh_solicitud": null,
+  "swhid": null
+ },
+ "repo": "cranci1/luna",
+ "web": "https://github.com/cranci1/Luna"
 }

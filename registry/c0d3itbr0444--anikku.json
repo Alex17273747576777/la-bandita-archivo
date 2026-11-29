@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/c0d3itbr0444--anikku.json",
   "sha256": "8e438376f8fcbae7c026357844d23dacae06be4e773d2a7aeef10938a3a9d5c1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

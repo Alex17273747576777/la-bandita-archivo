@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/1832047675--fmhy.json",
   "sha256": "76d641c2fe324c1c6b0c73176c271f66893bb4254988e1960608d9a771749972"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

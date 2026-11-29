@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/teemo4621--origin-tweaks.json",
   "sha256": "14d5716e211da05fa01bf773641bf44e6c0dbba9c0098211d38bd4b8202d9b35"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hero7749--morphe-manager.json",
   "sha256": "63e67e93f1c985e3d2e11763ed6a85c2cd20931c60ecd6ef51d334f3c028612a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

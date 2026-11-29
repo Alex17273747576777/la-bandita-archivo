@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/imonchakraborty--kaizen-app.json",
   "sha256": "003e90682a458b9bc029513b14cf97e700944a6a1fd9895891a912bfccb3ca72"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

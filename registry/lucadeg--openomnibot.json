@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lucadeg--openomnibot.json",
   "sha256": "93aa5d4dc1d4f0cf8c267583c908a9b0b843720cc647bb787865e4c380a52901"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

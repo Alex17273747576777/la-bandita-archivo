@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xhgvj--installerx-revivedzo1ng.json",
   "sha256": "d75d66dd825fc6207ee5b09d89122d635b0755ea78720261467450479c3b4bc3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

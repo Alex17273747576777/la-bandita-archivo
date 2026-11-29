@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/105125-ship-it--zangetsu.json",
   "sha256": "daebdac55a2b528a8e1a1c2fe19a6fc93834c640b4d1a8c68cd6a57280756d46"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

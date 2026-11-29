@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shikochin--installerx-revived.json",
   "sha256": "c2b223ea7f21aacaf71b4d6b62cfccef7bd530ba5bed7e19d73b4dfa42fe623d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

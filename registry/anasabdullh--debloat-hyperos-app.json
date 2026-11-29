@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/anasabdullh--debloat-hyperos-app.json",
   "sha256": "85c066f21573230c61287fc90cf7d4a768e52d345478db0a84915148f1700fab"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

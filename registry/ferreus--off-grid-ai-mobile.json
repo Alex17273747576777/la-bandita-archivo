@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ferreus--off-grid-ai-mobile.json",
   "sha256": "535d8bb27c7a871c678371e9a59ac7ca321fe58b87f85e0120987945016ebb92"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

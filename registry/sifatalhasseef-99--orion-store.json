@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sifatalhasseef-99--orion-store.json",
   "sha256": "8ba64a39f3379a1ed5d364cffc2b91a36a68194fe8939269406df9f4c7016a60"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

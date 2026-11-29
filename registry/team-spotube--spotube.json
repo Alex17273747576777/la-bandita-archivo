@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/team-spotube--spotube.json",
   "sha256": "4264a6d2838be786ced1d41b904c00e083ec66c9aa3a90be471bbeae85ff6f2f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

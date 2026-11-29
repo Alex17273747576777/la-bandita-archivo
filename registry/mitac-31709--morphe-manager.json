@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mitac-31709--morphe-manager.json",
   "sha256": "059dc985a1d48247e4b36fd01793bf1eb66c0e79f1ac0a4da4478270a133467b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

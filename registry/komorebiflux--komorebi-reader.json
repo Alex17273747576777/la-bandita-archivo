@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/komorebiflux--komorebi-reader.json",
   "sha256": "854637e9b039cb78a8b13ff2aef55a78c95703138dbf9c91ef07e8af67ea3c45"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

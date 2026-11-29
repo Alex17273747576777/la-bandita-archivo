@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/aniyomiorg--aniyomi.json",
   "sha256": "02d9b9ed8bc482cd24142f621e429df076902d7f93c03cdcbf98e8e17cfd39f9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

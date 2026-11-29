@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/keypop3750--miko.json",
   "sha256": "0eff3970b90aac2f40cd13e13fd921bb47cf7a85478c100c0da4616772cd8d39"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/bijoyism--mpvgx.json",
   "sha256": "a157a66b1827779ebb43872a8c69e90eded68c63b42c3313882401015891deda"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

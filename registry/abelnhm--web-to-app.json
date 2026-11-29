@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/abelnhm--web-to-app.json",
   "sha256": "21b19b81c0fe3f76e8a158ed9b5ae04a7bfe40f5db4cfb4bf90f95ee9a46d786"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

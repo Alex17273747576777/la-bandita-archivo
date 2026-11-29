@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/rezaconz--yokai.json",
   "sha256": "4838449c329641fd7588c70aeda122f5e68fe3f59da491480fab00ac88958f0a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vower2993--winnative-wayland.json",
   "sha256": "d097ce122703e2d84200278f3a76255978d06cbedc2866939760548f28fd63e8"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

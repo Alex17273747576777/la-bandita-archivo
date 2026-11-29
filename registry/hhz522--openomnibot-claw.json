@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hhz522--openomnibot-claw.json",
   "sha256": "625ba5ed48920ca2d09a5c1d843186b4b78c1e2d1bfbdf533483a506d035e29f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tanujnotes--olauncher.json",
   "sha256": "bcd4a93a5d8b031ff0005f84597dda1f9fd68c01f4681898b15d9345abb7ef17"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/uxio90--mihon.json",
   "sha256": "26b4a805cbd9a2aceb2991d81859a4dbae97d22ae42ae23834ccf02776380f45"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

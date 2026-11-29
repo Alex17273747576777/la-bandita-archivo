@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jyotidwi--installerx-revived.json",
   "sha256": "e8bbc7e6c18b9a6bb980339d8968cb5eed3a726c2c2768c85daca0480b457425"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

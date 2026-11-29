@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/onder1e--usbpdbs.json",
   "sha256": "6f27eca83feb19cf4a00d9ff03dd4f18ca19129311f099ba1ed7fdde6ac09d9f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

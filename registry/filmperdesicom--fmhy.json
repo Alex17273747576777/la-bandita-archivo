@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/filmperdesicom--fmhy.json",
   "sha256": "e96c22dadc9d1927d4425e2c45b2fdc695fc906f4bb3e169566f0719a6720a9e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

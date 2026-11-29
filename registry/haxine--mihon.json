@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/haxine--mihon.json",
   "sha256": "dbb7bfbebf16c4dd2ed60e2b152a3164943c265b604ebb9c5a67ede4171b01ca"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

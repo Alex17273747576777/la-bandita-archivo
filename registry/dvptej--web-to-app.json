@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dvptej--web-to-app.json",
   "sha256": "09cf35a7c27250b5b39a694a48e6f2a540366c653dd3be75bcb82aa3236c1b8c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

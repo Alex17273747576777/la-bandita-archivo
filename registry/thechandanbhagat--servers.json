@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/thechandanbhagat--servers.json",
   "sha256": "ef81ae4d0602c136878743e18427f8ed6839dc0d33a7efca62c2d20bc0185aba"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shreyashdelmade0744--otakuworld.json",
   "sha256": "17d28b1adfc6187f27bab2055a14324c90303d8bbfeb39be9b2856a7f1b1ae6f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

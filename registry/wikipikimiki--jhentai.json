@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/wikipikimiki--jhentai.json",
   "sha256": "bc9d22a47d2c1d57710d36d911b152e4c5982b258b529fc2e8299a47025fd50c"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

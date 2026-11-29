@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ddwwbb--kototoro.json",
   "sha256": "e2395fe4b568ef766c8ec196cde284dead15083e0fcc41870602ed9a8a479866"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

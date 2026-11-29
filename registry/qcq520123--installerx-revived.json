@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/qcq520123--installerx-revived.json",
   "sha256": "32c8ebe63a27bf3485baf2a3f69fe3a7b3dfdaa2bb6d6899a73ab3c62447681e"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/abhi20hsh--au-wine.json",
   "sha256": "262a743849f91d59c8d40bd6143455ec95c7b54555a5516163127fb382a6ce06"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

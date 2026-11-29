@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/exostansdyelxxx--usagi.json",
   "sha256": "cc15f84fdcdbfd4a0ed193a7b87c216d9f686ba54ae94e0440bf88227ef71f39"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

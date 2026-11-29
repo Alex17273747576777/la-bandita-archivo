@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nurmuhammedjoy--appbooster.json",
   "sha256": "f55ff127f41af49dd606f974a97f74d67c1a9058544dc82e0660763ac4d8c320"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

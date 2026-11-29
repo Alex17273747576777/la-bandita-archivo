@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/guflly--yokai.json",
   "sha256": "4def90b913b68ca50375ebebdefc5375797c8bc8b5960ab4829eeccdcbdd1914"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ravengod1--strawverse.json",
   "sha256": "f9254781374ed4426441c0c3f61d5f4ddd3eea55a951accacf4619a65b0961d0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

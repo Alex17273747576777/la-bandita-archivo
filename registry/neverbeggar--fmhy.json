@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/neverbeggar--fmhy.json",
   "sha256": "195aa0cafb5cd3e71a0d8f491d9265e02f181a403b0f9358b91ef502bda41977"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

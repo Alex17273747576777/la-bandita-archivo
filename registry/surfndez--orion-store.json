@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/surfndez--orion-store.json",
   "sha256": "66ae653f59674e0700d6696e0e67c522a89d2f5e8eced98df97f04b3fb61d93a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

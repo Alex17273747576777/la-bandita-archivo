@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/emilioz10--anythingllm-mobile.json",
   "sha256": "5a5fc1ab7e7f28dd509ae04c46efca4b330491cf1e23b3b3fcd05c666bd1d4c9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

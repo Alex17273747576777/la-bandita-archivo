@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/farkerwork--winnative.json",
   "sha256": "b706ed7bfbf78576a22e777d2b37e6eb0b0de4996a43b61fe6fcdda6098bf1cd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

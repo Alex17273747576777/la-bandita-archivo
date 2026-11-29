@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/amhuang10--komikku.json",
   "sha256": "b2f2386ad0939e54dc5de6c5fbadfaa76ab5b39f3bd43227938352898da31ee2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

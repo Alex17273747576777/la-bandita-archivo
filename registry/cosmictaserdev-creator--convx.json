@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cosmictaserdev-creator--convx.json",
   "sha256": "26e2f3483c4a5dffd19ac7211e7e701517c0bed7fd97dcd240ae25efc5b2836d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

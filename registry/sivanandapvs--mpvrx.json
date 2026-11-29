@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/sivanandapvs--mpvrx.json",
   "sha256": "8b0ed1a99ce11bf2f9da8117ba0beeda2d3d64a2b7cb734f2822c5fba61c3fb1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/diegogruhn--off-grid-mobile-ai.json",
   "sha256": "34e97d518ce2b35cc16dcbd6a214feceafa89f78c0c5a697cb245a27f5578334"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

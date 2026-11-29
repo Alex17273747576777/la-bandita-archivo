@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hugolumazzini--haval-trip.json",
   "sha256": "862aca48d4c624a7fd81a99c4f5704b073b5a1c7249e585b8f1760cccc5141c1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

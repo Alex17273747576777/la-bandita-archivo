@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/asgardoracle--off-grid-mobile-ai.json",
   "sha256": "fb1bc287509ff9fc8445b7efeb7c9b03be880bcf0d5884e1ee169145b4d4889b"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

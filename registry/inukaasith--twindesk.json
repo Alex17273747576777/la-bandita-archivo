@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/inukaasith--twindesk.json",
   "sha256": "92c91c7c710c8a03f17044bf8fa881a119f581cc7fa7a373b3b95bd8c9054c20"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "nodo REST + GraphQL el 3-nov-2026, con README y LICENSE leídos en crudo",

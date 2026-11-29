@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hzzmonetcute--installerx-revived.json",
   "sha256": "dfb86ed32fee5c9d76c01dffb5aa388ac15eb5998487e50beca7e902b77b8484"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

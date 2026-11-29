@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/vy97--vectras-vm-android.json",
   "sha256": "23aa73df6ea4db924d086cec3efa9772c941f5402ff2011e443fbe2d24e3e9f5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

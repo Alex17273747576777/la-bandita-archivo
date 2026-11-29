@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/steindekker--chimahon.json",
   "sha256": "d206a32cc240c7600a649e53e8ca24c16b42b1994d00247fc8128194bec2c0bd"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

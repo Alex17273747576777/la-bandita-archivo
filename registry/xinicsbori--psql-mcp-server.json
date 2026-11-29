@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xinicsbori--psql-mcp-server.json",
   "sha256": "77fe1bc894249ff0ede9d90c21ddf6e75f088a03882c98d0f54f2f2afe70673a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

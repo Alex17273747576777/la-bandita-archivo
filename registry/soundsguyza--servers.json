@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/soundsguyza--servers.json",
   "sha256": "b0ac5e4677f00e9bffa4c36d0dcfea6ab715de4e3236b52bac26912f649912f2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

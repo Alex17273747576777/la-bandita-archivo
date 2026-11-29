@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mutantbloodcell--lunix-sandbox.json",
   "sha256": "efdcb3e3cd691f2b87132bc5de9184adc0816c113e097508c5b3953c98f1bb1a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

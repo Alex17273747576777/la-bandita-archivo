@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jonemlmm--mcp-servers.json",
   "sha256": "ad177446d4f017ae00b34d54335cf79628f62d878c57612395285e3735e70ae1"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

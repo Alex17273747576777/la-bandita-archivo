@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/ezequiellimasantos595-png--codeassist.json",
   "sha256": "535fd9c8141a4dd34ba32182c2cd3ea56f0cf9479c56fbab23b4fe70f8f9422d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

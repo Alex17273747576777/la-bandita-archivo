@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/soymadip--mangayomi-fork.json",
   "sha256": "f713de956666f9e2bd8a7b4af0a7d62c0e6d7405dc33d224e7b4b0a5c43a2226"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

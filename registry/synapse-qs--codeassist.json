@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/synapse-qs--codeassist.json",
   "sha256": "7812f3fc147fbc437d5139f41e65f61688c46edca6e53ada3825f97a4a4f4f59"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

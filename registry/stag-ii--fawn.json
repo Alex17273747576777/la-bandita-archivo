@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/stag-ii--fawn.json",
   "sha256": "e1e60c28db90b02e580ad3a7267cf3e40f589fc3dba81a50b078b7e833c48cd2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

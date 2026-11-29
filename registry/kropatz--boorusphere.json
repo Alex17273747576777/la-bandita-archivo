@@ -1,55 +1,55 @@
 {
- "id": "kropatz--boorusphere",
- "repo": "kropatz/boorusphere",
- "nombre": "boorusphere",
- "descripcion": "Repositorio del cruce EverythingMoe (kropatz/boorusphere).",
- "web": "https://github.com/Kropatz/boorusphere",
- "medido_en": "2026-11-27",
- "fuente": {
-  "primaria": "github-api",
-  "secundarias": [],
-  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md"
- },
- "licencia": {
-  "spdx": "BSD-3-Clause",
-  "archivo": "LICENSE.md",
-  "metodo": "endpoint-license",
-  "verificado_en": "2026-11-27"
- },
  "actividad": {
-  "ultimo_push": "2026-11-22",
   "estado": "vivo",
+  "release_en": "2026-11-22",
   "semantica_http": 200,
   "ultima_release": "1.5.5",
-  "release_en": "2026-11-22"
+  "ultimo_push": "2026-11-22"
  },
- "merito": {
-  "stars": 90,
-  "stars_por_mes": null,
-  "scorecard": null,
-  "scorecard_en": null
- },
+ "descripcion": "Repositorio del cruce EverythingMoe (kropatz/boorusphere).",
  "evidencia": {
-  "sha256": "4a7baef813aa9c16d968b6585d1b83b2def9984186a2d616955d2e417969e7bf",
+  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado",
   "payload_ref": "registry/_evidencia/kropatz--boorusphere.json",
-  "nota": "hash del payload medido el 2026-11-28; incluye checksum_publicado, digest_api y estado"
+  "sha256": "4a7baef813aa9c16d968b6585d1b83b2def9984186a2d616955d2e417969e7bf"
  },
- "frescura_dias": 0,
  "frescura": {
-  "dias": 0,
+  "dias": 2,
   "estado": "vigente",
   "evidencia_en": "2026-11-27",
   "fecha_declarada_valida": true,
-  "motivo": "medido hoy contra la API",
+  "motivo": "evidencia de hace 2 días",
   "proxima_remedicion": null,
   "ventana_dias": 180
  },
- "procedencia": {
-  "swhid": null,
-  "commit": null,
-  "atestacion": null,
-  "swh_estado": null,
-  "swh_solicitud": null
+ "frescura_dias": 0,
+ "fuente": {
+  "metodo": "GET /repos, /license y /releases/latest con token fine-grained; declaración de todo lo no medido en docs/CORTE-EMO-2026-11-28.md",
+  "primaria": "github-api",
+  "secundarias": []
  },
- "piezas": []
+ "id": "kropatz--boorusphere",
+ "licencia": {
+  "archivo": "LICENSE.md",
+  "metodo": "endpoint-license",
+  "spdx": "BSD-3-Clause",
+  "verificado_en": "2026-11-27"
+ },
+ "medido_en": "2026-11-27",
+ "merito": {
+  "scorecard": null,
+  "scorecard_en": null,
+  "stars": 90,
+  "stars_por_mes": null
+ },
+ "nombre": "boorusphere",
+ "piezas": [],
+ "procedencia": {
+  "atestacion": null,
+  "commit": null,
+  "swh_estado": null,
+  "swh_solicitud": null,
+  "swhid": null
+ },
+ "repo": "kropatz/boorusphere",
+ "web": "https://github.com/Kropatz/boorusphere"
 }

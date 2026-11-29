@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mmazune--fmhy-safeguard.json",
   "sha256": "655e35244469205b8b3472d5b34a4fc7cc3288aa9c592420cf138315cf5239c3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

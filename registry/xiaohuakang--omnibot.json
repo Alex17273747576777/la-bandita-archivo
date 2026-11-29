@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xiaohuakang--omnibot.json",
   "sha256": "e8212ce37f77634f3816fce36c84ab510840298931cf8414f9dce8e72f1b9387"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

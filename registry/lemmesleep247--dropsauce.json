@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lemmesleep247--dropsauce.json",
   "sha256": "5474cdefdd5a8f6c0fd8e05d150f3ec976eee33f4b0d46abeb098ff2fd1975cb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

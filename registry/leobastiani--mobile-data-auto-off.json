@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/leobastiani--mobile-data-auto-off.json",
   "sha256": "b2238d5842f3aec47a9546ac53a6f84c6b706a2acaaab08cac1eae8c84561da4"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

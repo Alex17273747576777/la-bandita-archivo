@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/h80r--mugen.json",
   "sha256": "e9197c6e74e04fa8d01115524004670a7bea220076f68286f120e3a92c36e9e9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

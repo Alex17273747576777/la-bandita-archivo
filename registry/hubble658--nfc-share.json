@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hubble658--nfc-share.json",
   "sha256": "2904e1447d0f4b69e1f4d675743ad3cb9be913ee8dac6c53fac359c9dac19ed9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

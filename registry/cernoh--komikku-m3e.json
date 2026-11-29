@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cernoh--komikku-m3e.json",
   "sha256": "dd49ca6c8b0754146dfee6c997709ed2104cd8cb07fde64fb124ee3c2c28e870"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

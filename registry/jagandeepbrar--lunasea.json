@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jagandeepbrar--lunasea.json",
   "sha256": "a7e97765308b3e4af64639c6e7673a06be4ba2d434c07187b50c502bced0d3c6"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

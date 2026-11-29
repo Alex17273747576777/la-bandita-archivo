@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/lovelmxa--stellar.json",
   "sha256": "883e96a0c48ad2658809de39e4c2b743436b08db24cfe72f4468daa74684fae3"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

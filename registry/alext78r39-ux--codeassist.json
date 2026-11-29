@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/alext78r39-ux--codeassist.json",
   "sha256": "eaf4d861337c49242a0d13b1f53df750d3fcf523b6ac6ae13610f14413c96a14"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

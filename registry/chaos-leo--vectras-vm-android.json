@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/chaos-leo--vectras-vm-android.json",
   "sha256": "22d9628a23b717db1228bcc15f2f290c21e6085710ed9e3282758430881dcc6d"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

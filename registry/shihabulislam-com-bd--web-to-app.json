@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shihabulislam-com-bd--web-to-app.json",
   "sha256": "3b1c76b40868b6063a5b5d7d7a7fcd99a5169f4fbc09b79e196a2d0d471c23ed"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

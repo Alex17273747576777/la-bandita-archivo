@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/dmzz-yyhyy--lightnovelreader.json",
   "sha256": "995fe95549f363cb3f5942ceaad45a97ce2dbc78853cd57f0204d245bd8693ed"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

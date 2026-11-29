@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/charlswane-cell--obtainx.json",
   "sha256": "16b7399febcd3d398e7e0a43037e8a223baf4cbc367363e03515a4249d840ea2"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

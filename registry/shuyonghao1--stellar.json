@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/shuyonghao1--stellar.json",
   "sha256": "5a5d33cd7f662053f2a8ec553784c2b6ef204611ec5f7ac2d1d4c2b912aee951"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

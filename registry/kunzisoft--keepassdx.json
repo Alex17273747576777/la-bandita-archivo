@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/kunzisoft--keepassdx.json",
   "sha256": "b26ff9ca4536d30c52b0053398b5c71907a82d0743dce678f0890c7ae0586dd0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

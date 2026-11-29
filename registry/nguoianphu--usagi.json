@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/nguoianphu--usagi.json",
   "sha256": "080c7f4658dbee9fdc0ddc827cbab8fcdc45f6c2f24ba4088c4eae0dcd13c719"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

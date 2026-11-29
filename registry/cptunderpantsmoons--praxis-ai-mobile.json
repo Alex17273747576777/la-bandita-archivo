@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/cptunderpantsmoons--praxis-ai-mobile.json",
   "sha256": "2ec74d9745c87d58d0a9b6c47355e6855d9ee22a00ad04e036b3e1b453e41ea0"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

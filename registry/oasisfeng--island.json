@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/oasisfeng--island.json",
   "sha256": "a0a00b14ae5227c2dd27bb0f8679fc6d4c585182a7a5a2eca6dbf56305b3ff73"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

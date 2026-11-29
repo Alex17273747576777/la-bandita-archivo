@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/starpilotmaster--jhentai-respaldo.json",
   "sha256": "773251ce24ba5fd569145059257180aa9afde83140bfd1b69bc8f4e4d82dda12"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

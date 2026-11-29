@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/hirezmingd--knowe-agent-groupchat.json",
   "sha256": "8563bb42732a3052bb555c71d3bcdab42d61e60c7b12613ba0e56d82b12a155a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

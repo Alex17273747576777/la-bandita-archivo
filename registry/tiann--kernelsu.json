@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/tiann--kernelsu.json",
   "sha256": "760b3e314368b18051fe49f70927d78b8893f01d3f27d90f67def5b716ad99c5"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

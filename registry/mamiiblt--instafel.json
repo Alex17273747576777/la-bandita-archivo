@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mamiiblt--instafel.json",
   "sha256": "6f39b1768f02c7351c57ac2a70801f833b8cb3720751d40c09afc83dc8826477"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

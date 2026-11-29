@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/soaringwinds--otakuworld.json",
   "sha256": "da29ed333a9b50a1de34b7c9e8d51ab3a859b840fd497dfcbda313fd9a7fa7d9"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

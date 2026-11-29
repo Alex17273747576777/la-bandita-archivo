@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/devtexas--servers.json",
   "sha256": "d9a5b51ffdbe8464d47502b6f8581f9e791cbae53d77ad4d5bf1c4f396c14e42"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

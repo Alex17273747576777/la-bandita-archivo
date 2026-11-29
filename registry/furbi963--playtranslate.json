@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/furbi963--playtranslate.json",
   "sha256": "475bf96c4b7b98f67d7b503563a965e3d05d923af29f729f7e7401bba9fac661"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/jason5545--tailgate.json",
   "sha256": "98a9ef3799f7cf43ff3e9d1f9b703bb5dc1288cf6ce550dc5234bdd1336b7844"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

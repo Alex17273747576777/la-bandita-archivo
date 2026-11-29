@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/mouradchaouche--aniyomi.json",
   "sha256": "999129c8684c00ccbe6067d785b605676883af6c6485e15d21a116d9c1582433"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

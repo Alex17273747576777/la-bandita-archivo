@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/xiaoancute--stellar.json",
   "sha256": "79b11e4c9433bad0a8d419bd6291ecb47b639bb35e62a34e2fd1c71ff4fed4eb"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

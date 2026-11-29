@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/surfingsways--aniyomi.json",
   "sha256": "7b7bbc2b9715c89d9d2f7ee3ba1aec7b9df5aa5d0af1489e52905dd133f30cdc"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "campos del censo de la casa medidos contra la API oficial de GitHub; sin inferencias",

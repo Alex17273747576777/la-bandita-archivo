@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/newbiechen1024--novelreader.json",
   "sha256": "58b1f9202cd1a20281cb003d4ab0a576e44e836b8f6a8d5ad33f0cf09ffcb28f"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",

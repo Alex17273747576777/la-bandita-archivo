@@ -12,6 +12,15 @@
   "payload_ref": "registry/_evidencia/erickok--transdroid.json",
   "sha256": "43667a8dc76b8a05ba3a8b8cf3cfc8b860525035f2395fe7bad1123542132a1a"
  },
+ "frescura": {
+  "dias": 2,
+  "estado": "vigente",
+  "evidencia_en": "2026-11-27",
+  "fecha_declarada_valida": true,
+  "motivo": "evidencia de hace 2 días",
+  "proxima_remedicion": null,
+  "ventana_dias": 180
+ },
  "frescura_dias": 0,
  "fuente": {
   "metodo": "GET /repos, /releases/latest, /license y /commits?per_page=1 con token; payload sellado",
