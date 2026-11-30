@@ -546,7 +546,8 @@
     "min": 24781,
     "max": 24881
    }
-  }
+  },
+  "_vivo": false
  },
  "whatsapp": {
   "piezas": {
@@ -582,7 +583,8 @@
    }
   },
   "min": 900,
-  "max": 70000
+  "max": 70000,
+  "_vivo": false
  },
  "posts-comunidad": {
   "min": 900,
@@ -601,7 +603,8 @@
     "min": 4415,
     "max": 4515
    }
-  }
+  },
+  "_vivo": false
  },
  "es-dominicano": {
   "min": 900,
@@ -617,10 +620,24 @@
    "01": {
     "maestro": "01-La-huella-o-el-silencio-veinte-programas-nacidos-en-los-ultimos-cuatro-meses-ocho-que-firman-y-doce-que-te-piden-fe-es-dominicano-MAESTRO-2026-11-14.md",
     "cuerpo": 12488,
-    "banda": "OK"
+    "banda": "OK",
+    "_retirada": "2026-11-15, con toda la serie (ADDENDUM DE RETIRO). Se conserva como historial: su texto está en el historial de git, no en el árbol."
+   },
+   "02": {
+    "maestro": "02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-MAESTRO-2026-11-29.md",
+    "cuerpo": 10545,
+    "banda": "OK",
+    "_nota": "medido el 2026-11-29 con len() sobre el maestro, como exige el CORAZON §14",
+    "derivados": [
+     "02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-Facebook-2026-11-29.md",
+     "02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-Instagram-2026-11-29.md",
+     "02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-Telegram-2026-11-29.md",
+     "02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-WhatsApp-2026-11-29.md"
+    ]
    }
   },
-  "_nota": "bandita por idioma creada el 2026-11-14; sustituye la division por red (facebook/whatsapp). Ambas se comparten en Telegram."
+  "_nota": "bandita por idioma creada el 2026-11-14; sustituye la division por red (facebook/whatsapp). Ambas se comparten en Telegram. · Corte 2026-11-29: CANAL VIVO otra vez. Se reabre la serie con la pieza 02, escrita y medida el 29-nov tras dos semanas de retiro (ADDENDUM DE RETIRO en CORAZON-LA-BANDITA.md). Los derivados de cada pieza se declaran en `derivados` y no se bandean: son cortes del maestro.",
+  "_vivo": true
  },
  "en-ingles": {
   "min": 900,
@@ -639,7 +656,8 @@
     "banda": "OK"
    }
   },
-  "_nota": "bandita por idioma creada el 2026-11-14; sustituye la division por red (facebook/whatsapp). Ambas se comparten en Telegram."
+  "_nota": "bandita por idioma creada el 2026-11-14; sustituye la division por red (facebook/whatsapp). Ambas se comparten en Telegram. · Corte 2026-11-29: canal declarado NO VIVO. No tiene ninguna pieza escrita; la serie se reabrió solo en es-dominicano con la pieza 02. Su banda (6.000–45.000) queda declarada para cuando se escriba.",
+  "_vivo": false
  },
  "_nota_retiro": "HISTORIAL, no banda viva. Las series de canal se retiraron el 2026-11-15 (ADDENDUM DE RETIRO en CORAZON-LA-BANDITA.md) y con ellas se borraron los archivos que estas entradas miden. Medido el 2026-11-29 con `tools/vara.py` G19: 99 piezas declaradas en este fichero, 90 de facebook, 2 de posts-comunidad, 1 de es-dominicano, 1 de en-ingles sin archivo en el árbol; las 5 de whatsapp que sí existen están en `docs/envios/`, que es su envío congelado. Las entradas se conservan como historial fechado —borrarlas borraría la prueba de lo que se publicó— pero no son banda de nada. Si la serie se reabre, este campo se retira con acta."
 }

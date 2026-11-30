@@ -177,6 +177,14 @@ def calendario(ruta: Path, corte: date | None = None) -> list[str]:
     if not entradas:
         return ["calendario sin ninguna novedad registrada"]
     fallos = []
+    # Un id repetido rompe la referencia: la pieza que cita «NOV-2026-002» ya no se sabe a cuál de
+    # las dos apunta. Pasó el 2026-11-29: se añadió una entrada sin mirar los ids que ya había.
+    vistos: dict[str, int] = {}
+    for e in entradas:
+        vistos[e.get("id", "?")] = vistos.get(e.get("id", "?"), 0) + 1
+    for ident, veces in vistos.items():
+        if veces > 1:
+            fallos.append(f"novedad {ident}: aparece {veces} veces; el id tiene que ser único")
     for e in entradas:
         falta = [c for c in CAMPOS_CALENDARIO if not e.get(c)]
         if falta:

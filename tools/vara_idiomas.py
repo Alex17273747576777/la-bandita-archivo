@@ -55,6 +55,17 @@ def g22(carpeta, base, canal):
             largos = [l for l in t.splitlines() if re.match(r"\d+/\d+", l) and len(l) > 280]
             if largos:
                 probs.append(f"X con {len(largos)} tweets >280")
+        if canal == "es-dominicano" and p == "WhatsApp":
+            # Tope de casa 4.000 por mensaje (docs/envios/COMO-SE-MANDA.md). Se mide por mensaje,
+            # no por archivo: un archivo de 8.600 con dos mensajes de 4.300 sigue estando mal.
+            trozos = [t for t in t.split("\n\n⸻\n\n") if t.strip()]
+            if len(trozos) == 1 and len(t) > 4000:
+                probs.append(f"WhatsApp sin partir ({len(t)} car. en un mensaje)")
+            for t in trozos:
+                if len(t) > 4000:
+                    probs.append(f"WhatsApp mensaje de {len(t)}>4000")
+                if "💓" not in t:
+                    probs.append("WhatsApp mensaje sin la firma 💓")
         if canal == "en-ingles" and p == "Discord":
             chunks = re.split(r"― mensaje \d+/\d+ ―", t)[1:]
             if chunks and max(len(c) for c in chunks) > 2000:

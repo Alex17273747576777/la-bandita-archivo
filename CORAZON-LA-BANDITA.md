@@ -1733,3 +1733,44 @@ G17 lo declara en su propia línea de detalle desde hoy.
 **Cómo se comprueba.** `python3 tools/vara.py` (21 compuertas) y
 `python3 -m unittest discover -s tests -p "test_*.py"` — **51 pruebas**, con 7 nuevas de G18 probadas
 por mutación: quitar G18 de la lista de la vara hace fallar la suite.
+
+## NOTA DE REAPERTURA DE LA SERIE — la pieza 02 y lo que obligó a arreglar — domingo 29 de noviembre de 2026 (UTC-4)
+
+**Decisión del dueño:** reabrir la serie de `es-dominicano` con una pieza. La serie se había borrado
+el 15-nov («son basura»); esta pieza no es la serie vieja: es la primera que se escribe **después de
+medir** y la primera que cuenta lo que se midió, incluido lo que salió mal. Vuelve la carpeta
+`Arena-Reimagined/01-PUBLICACIONES/` con un solo canal vivo y un solo maestro.
+
+**Qué es la pieza 02.** «Diecisiete programas que no estaban y ahora están, y los dos que no se
+pudieron arreglar». 10.545 caracteres de cuerpo (banda 6.000–45.000: OK), 4 derivados declarados,
+envío congelado en `docs/envios/02-2026-11-29/`, y las cifras tiradas del trabajo de auditoría del
+mismo día: 9.671 apps censadas, 3.492 candidatas, 2.542 tras las reglas, 17 propuestas, 10 medidas,
+4 de banda de descubrimiento. Nada de lo que dice la pieza está sin medir.
+
+**Los seis defectos de la casa que la pieza destapó, y que se arreglaron hoy:**
+
+1. **`derivar_plataformas.py` fechaba con la hora del servidor.** Firmó el 30-nov una pieza escrita
+   el 29. Ahora usa `fecha_casa.hoy`, la misma que `atestar.py`.
+2. **WhatsApp salía en un solo bloque de 8.604 caracteres.** El tope de casa es 4.000 por mensaje y
+   el corte de WhatsApp se come la firma. Ahora el generador parte en mensajes numerados con la
+   firma en cada uno (3 mensajes, el más largo 3.564).
+3. **G22 no medía WhatsApp.** Medía Facebook, Instagram, X y Discord. Un canal sin compuerta es un
+   canal sin freno: ahora mide tope por mensaje y firma por mensaje.
+4. **Los derivados de WhatsApp llevaban markdown que el canal no dibuja** (`#` y `**`). Ahora se
+   convierten a lo que WhatsApp sí pinta.
+5. **G8 y G10 bandeaban los recortes.** La banda es del maestro (CORAZON §14) y los derivados «no se
+   bandean»; las dos compuertas metían el epígrafe de Instagram (590 car.) en la misma lista y
+   cerraban la puerta por un recorte que la norma excluye.
+6. **G13 pedía M24 a los recortes de Instagram y WhatsApp**, que no llevan fichas por diseño.
+
+**Y dos errores míos del mismo día, que también quedan escritos:**
+
+- **Dupliqué un `id` en el calendario de novedades** (`NOV-2026-002` ya existía). El registro tenía
+  siete entradas y añadí la octava sin mirar. Ahora `novedad_gate.calendario` falla si un id se repite.
+- **Escribí una ruta vieja dentro de una prueba**, y `referencias.py` la cazó como ruta viva rota.
+  Las pruebas que necesitan un nombre de carpeta mudada lo construyen por partes.
+
+**El estado:** `tools/vara.py` → **21 compuertas, fallos: NINGUNO** (solo G7 «enlaces» sin objeto,
+porque los enlaces viven en la pieza y aún no hay revisión de URLs de esta serie).
+`tools/vara_idiomas.py` → **NINGUN ROJO** con 4/4 derivados. **61 pruebas.** Sello del lote
+`2026-11-29` encadenado al anterior.

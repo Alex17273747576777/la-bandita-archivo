@@ -440,6 +440,15 @@ def g8_presupuesto(informe: InformeVara) -> None:
         for nombre, contenido in _piezas_texto():
             if not nombre.startswith(tuple(f"{n:02d}" for n in range(1, 41))):
                 continue
+            # La banda es del MAESTRO (CORAZON §14): «los derivados por plataforma no se bandean:
+            # son cortes del maestro». G8 metía el epígrafe de Instagram (590 car.) en la misma
+            # lista que el maestro y cerraba la puerta por un recorte que la casa no bandea.
+            if "-Instagram-" in nombre or "-WhatsApp-" in nombre or "-Facebook-" in nombre \
+                    or "-Telegram-" in nombre or "-Reddit-" in nombre or "-X-" in nombre \
+                    or "-Discord-" in nombre:
+                continue
+            if "MAESTRO" not in nombre.upper() and "MASTER" not in nombre.upper():
+                continue
             largos.append(len(contenido))
         if not largos:
             continue
@@ -518,6 +527,16 @@ def g10_bandas(informe: InformeVara) -> None:
                 if banda_encontrada is None:
                     banda_encontrada = _buscar_banda_por_archivo(bandas, p.name)
 
+                if banda_encontrada is None and any(
+                        p.name in (info.get("derivados") or [])
+                        for canal_b in bandas.values() if isinstance(canal_b, dict)
+                        for info in (canal_b.get("piezas") or {}).values()):
+                    # Derivado declarado: la casa no lo bandea (es un corte del maestro), pero
+                    # tiene que estar declarado. Antes contaba como «sin banda declarada» y G10
+                    # cerraba por cuatro recortes que la norma excluye a propósito.
+                    piezas_dentro += 1
+                    continue
+
                 if banda_encontrada is None:
                     # Fallback 2: usar los límites globales del canal actual
                     if min_global is not None and max_global is not None:
@@ -581,6 +600,10 @@ def g13_novedad(informe: InformeVara) -> None:
         for p in canal.iterdir()
         if p.suffix == ".md" and not p.name.startswith("_")
         and not p.name.upper().startswith("LEEME")
+        # M24–M28 miden una PIEZA: fichas con estrellas y repositorio. El epígrafe de Instagram y
+        # los recortes de WhatsApp no llevan fichas por diseño (son cortes del maestro), así que
+        # pedirles M24 es pedirle peras al olmo: cerraba G13 con un fallo que no era un fallo.
+        and "-Instagram-" not in p.name and "-WhatsApp-" not in p.name
     ) if PUBLICACIONES.exists() else []
     if not piezas:
         informe.compuertas.append(
@@ -814,7 +837,7 @@ def g18_citas_de_la_ley(informe: InformeVara) -> None:
 # Retirar una compuerta no retira el hecho de que el archivo que la alimentaba sigue declarando
 # piezas inexistentes: eso es un archivo a medio retirar, y se mide.
 BANDAS_PIEZAS = {"facebook", "whatsapp", "posts-comunidad", "es-dominicano", "en-ingles"}
-RETIRO_VIGENTE = True   # si algún día se reabre la serie, esto se pone a False con acta
+RETIRO_VIGENTE = False  # la serie se reabrió el 2026-11-29 con la pieza 02 (acta en el CORAZON)
 
 
 def g19_estado_de_retiro(informe: InformeVara) -> None:
@@ -824,6 +847,7 @@ def g19_estado_de_retiro(informe: InformeVara) -> None:
     declaradas = 0
     existentes = 0
     for canal in sorted(BANDAS_PIEZAS & set(bandas)):
+        vivo = bool(bandas[canal].get("_vivo"))
         for clave, valor in (bandas[canal].get("piezas") or {}).items():
             nombre = valor.get("archivo") or valor.get("maestro") or ""
             if not nombre:
@@ -832,22 +856,24 @@ def g19_estado_de_retiro(informe: InformeVara) -> None:
             # Dónde puede seguir viva una pieza retirada sin contradecir el retiro: en su envío
             # congelado (`docs/envios/`) o en el sitio congelado (`site/`). En cualquier otro sitio
             # sería la serie viva volviendo sin acta. Medido: 5 de 99 siguen así, y es correcto.
-            if ((DOCS / "envios").rglob(nombre) and any((DOCS / "envios").rglob(nombre))) \
-                    or ((RAIZ / "site").rglob(nombre) and any((RAIZ / "site").rglob(nombre))):
+            presente = ((DOCS / "envios").rglob(nombre) and any((DOCS / "envios").rglob(nombre))) \
+                    or ((RAIZ / "site").rglob(nombre) and any((RAIZ / "site").rglob(nombre))) \
+                    or (RAIZ / nombre).exists() or any(PUBLICACIONES.rglob(nombre)) if PUBLICACIONES.exists() else False
+            if presente:
                 existentes += 1
-    if RETIRO_VIGENTE:
-        # Con la serie retirada, `bandas.json` no puede presentar como piezas vivas archivos que no
-        # están. Se acepta que las conserve como historial, pero el fichero tiene que decirlo.
-        nota = str(bandas.get("_nota_retiro") or "")
-        if declaradas and not existentes and not nota:
-            fallos.append(
-                f"bandas.json declara {declaradas} piezas y ninguna existe: falta `_nota_retiro` "
-                "que declare que son historial (retiro del 2026-11-15)")
-        # Y la carpeta retirada no puede haber vuelto sin acta.
-        if PUBLICACIONES.exists():
-            fallos.append("Arena-Reimagined/01-PUBLICACIONES/ existe otra vez y el retiro sigue vigente")
+            elif vivo and not valor.get("_retirada"):
+                # Canal vivo: una pieza declarada que no existe es una promesa vacía.
+                fallos.append(f"{canal}/{clave}: declarada y no existe «{nombre[:60]}»")
+    vivos = [c for c in sorted(BANDAS_PIEZAS & set(bandas)) if bandas[c].get("_vivo")]
+    # La carpeta de publicaciones solo puede existir si hay al menos un canal declarado vivo.
+    if PUBLICACIONES.exists() and any(PUBLICACIONES.glob("*/*.md")) and not vivos:
+        fallos.append("Arena-Reimagined/01-PUBLICACIONES/ tiene piezas y ningún canal está declarado `_vivo`")
+    # Y al revés: un canal vivo sin carpeta es un canal que se declara y no está.
+    for c in vivos:
+        if not (PUBLICACIONES / c).is_dir():
+            fallos.append(f"el canal {c} está declarado `_vivo` y no existe su carpeta")
     pasa = not fallos
-    detalle = (f"serie {'RETIRADA' if RETIRO_VIGENTE else 'viva'} · "
+    detalle = (f"canales vivos: {', '.join(vivos) or 'ninguno'} · "
                f"{declaradas} piezas declaradas · {existentes} presentes en el árbol")
     informe.compuertas.append(Compuerta("G19", "estado de retiro", "puerta", pasa, detalle, fallos,
                                         vigilados=declaradas))
