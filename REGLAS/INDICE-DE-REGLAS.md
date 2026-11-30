@@ -114,6 +114,15 @@ toca, con nota fechada.*
   comparten `_resuelve_cita`. 87 pruebas. Ver la «NOTA DE REGLA — G18 mira también los cortes» del
   CORAZON.
 
+- **(30-nov-2026 — el molde se comprueba, y G9 deja de escribir su cero):** `docs/bandas.json` gana
+  `paquete_minimo` por canal (mapa 5-12, «En una página» 3-5 párrafos, preguntas 6-12, fichas con
+  licencia, y la lista de lo exigible); `tools/manual_gate.py` cuenta párrafos y preguntas de verdad,
+  reconoce el canal por idioma, exige la cabecera con fecha larga en vez de una palabra suelta y
+  distingue pieza de derivado declarado; `tools/vara.py` reescribe **G9** (mensajes con firma, tope de
+  WhatsApp, `LEEME` sin maestros ausentes y huella del maestro comparada con la de hoy) y **G7** deja
+  de mandar a la API las rutas propias. Con eso se escribe la **pieza 03** y su envío congelado
+  (`docs/envios/03-2026-11-30/`). 97 pruebas. Ver «NOTA DE REGLA — G9 medía archivos, no mensajes».
+
 ## Cómo se cambia una regla
 
 1. Nota fechada en el CORAZON (o addendum a una nota existente).

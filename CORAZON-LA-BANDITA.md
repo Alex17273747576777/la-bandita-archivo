@@ -1803,6 +1803,33 @@ es siempre la que nadie mira. Ahora las dos usan la misma función de resolució
 `registry/`), y toda tabla de «archivos de este corte» nombra archivos que existen o dice que no.
 Lo vigila G18. **87 pruebas.** 23 documentos · 189 citas · 0 muertas.
 
+## NOTA DE REGLA — G9 medía archivos, no mensajes; y el molde se comprueba en una compuerta
+### domingo 29 de noviembre de 2026, cerrada el 30 (UTC-4)
+
+Al escribir la pieza 03 salió el hueco que hacía imposible cumplir la ley sin hacer trampa:
+
+1. **La banda declaraba longitud y nada más.** Una pieza podía estar «en banda» sin mapa, sin
+   preguntas y sin notas. El mínimo del molde (§ Anexo A) se declara ahora en `docs/bandas.json`
+   (`paquete_minimo`) y `manual_gate` lo exige de verdad: cuenta los párrafos de «En una página» y
+   las preguntas de la sección, no la presencia del letrero.
+2. **`manual_gate` no conocía el canal por idioma.** Bandeba una pieza de `es-dominicano` «contra
+   cualquiera» de las bandas del archivo; ahora la reconoce por la carpeta y mide contra su banda.
+3. **M13 buscaba «domingo» en cualquier parte**, no la cabecera con fecha larga. Una crónica escrita
+   un domingo sin nombrar el día salía en rojo; una que hablaba de una reunión del domingo, en verde.
+4. **Un derivado declarado no es una pieza.** Los recortes de Instagram y WhatsApp no llevan mapa,
+   preguntas ni fichas: se les piden firma, meme, remate y nada que engañe, y el resto se declara
+   «no aplica» con su motivo. Un epígrafe corto de Instagram tampoco puede llevar bloque de notas.
+5. **G9 tenía el cero escrito a mano.** `fallos = 0`, inicializado y nunca tocado: contaba archivos
+   `.md` y aprobaba. Ahora mide firma en cada mensaje, tope de 4.000 de WhatsApp por trozo, que el
+   `LEEME` del envío no cite un maestro ausente y que la huella declarada sea la del maestro de hoy:
+   si el maestro cambia y no se recongela, la puerta se cierra. Ese caso existía: el maestro de la
+   02 cambió el 30-nov y su envío seguía diciendo la huella vieja. Se recongeló.
+6. **G7 ya no pregunta a GitHub por las rutas de la casa.** `docs/MEDICION-…json` casa el patrón
+   `owner/repo`; la API contestaba 404 y la compuerta acusaba a la pieza de citar un fantasma.
+
+**Regla que queda:** ninguna compuerta puede inicializar su contador de fallos y no tocarlo nunca;
+y toda cifra que se publique deja su JSON en el árbol, con hora. **97 pruebas.**
+
 ## NOTA DE MEDICIÓN — las compuertas nuevas, puestas a prueba — domingo 29 de noviembre de 2026 (UTC-4)
 
 Lo que la primera pasada dejó sin probar, probado. Tres hallazgos, y los tres eran míos:
