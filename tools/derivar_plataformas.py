@@ -6,7 +6,15 @@
 # renderiza (45/45 piezas viejas las llevaban).
 import re, sys, datetime, pathlib
 
-FECHA = datetime.date.today().isoformat()
+# La fecha es la de la CASA (Santo Domingo), no la del servidor: `date.today()` en un servidor en
+# UTC vive en mañana desde las 8 de la noche, y así firmó el 30-nov una pieza escrita el 29. Es la
+# misma errata que ya está documentada en `tools/atestar.py::_fecha_hoy`.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+try:
+    from fecha_casa import hoy as _hoy_casa
+    FECHA = _hoy_casa().isoformat()
+except Exception:
+    FECHA = datetime.date.today().isoformat()
 FIRMA = "*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*"
 
 ES = {"Facebook", "WhatsApp", "Instagram", "Telegram"}
@@ -53,7 +61,8 @@ def derivar_es(txt):
     titulo = next((l for l in txt.splitlines() if l.startswith("# ")), "").lstrip("# ").strip()
     d = {}
     d["Facebook"] = sin_bold(sin_vallas(tablas_a_listas(txt)))
-    d["WhatsApp"] = txt
+    # WhatsApp se parte: el tope de casa es 4.000 por mensaje y la firma va en cada uno.
+    d["WhatsApp"] = partir_whatsapp(txt, FIRMA)
     cap = f"{titulo}\n\n" + seccion(txt, "⚡")
     cap = sin_bold(tablas_a_listas(cap))
     cap = recorta(cap, 2000)
@@ -95,7 +104,56 @@ def derivar_en(txt):
         ["― mensaje 1/{} ―".format(len(msgs))] + msgs[1:]) if msgs else ""
     d["Discord"] = "\n\n".join(f"― mensaje {i+1}/{len(msgs)} ―\n{m}" for i, m in enumerate(msgs))
     d["Telegram"] = txt + "\n\n✂️ Telegram splits at 4,096 characters per message: post in 2-3 sends if longer."
+    # WhatsApp: tope de casa 4.000 caracteres por mensaje, y la firma viaja en CADA uno porque el
+    # corte de WhatsApp se come el final. Antes esta función devolvía el texto entero (8.604 car.
+    # para la pieza 02) y ningún canal lo partía: G22 no medía WhatsApp.
+    d["WhatsApp"] = partir_whatsapp(txt, FIRMA)
     return d
+
+
+TOPE_WHATSAPP = 3960
+
+
+def a_whatsapp(txt: str) -> str:
+    """Markdown → lo que WhatsApp sí dibuja: *negrita*, sin `#` de encabezado y sin vallas.
+
+    Medido en la pieza 02: el derivado salía con `# Título` y `**negrita**` literales, que WhatsApp
+    muestra tal cual. No es un detalle de estilo: el canal no renderiza markdown y la pieza llegaba
+    con almohadillas a la vista.
+    """
+    txt = sin_vallas(txt)
+    txt = re.sub(r"^#{1,6}\s*", "", txt, flags=re.M)          # encabezados: fuera la almohadilla
+    txt = re.sub(r"\*\*(.+?)\*\*", r"*\1*", txt, flags=re.S)   # **negrita** → *negrita*
+    txt = re.sub(r"^\s*[-*]\s+", "• ", txt, flags=re.M)        # viñetas
+    txt = re.sub(r"\n{3,}", "\n\n", txt)
+    return txt.strip()
+
+
+def partir_whatsapp(txt: str, firma: str) -> str:
+    """Parte el maestro en mensajes de ≤ 3.960 caracteres, con la numeración y la firma en cada uno."""
+    txt = a_whatsapp(txt)
+    lineas = txt.splitlines()
+    # El encabezado va a ser la primera línea del mensaje 1: se quita del cuerpo para no repetirlo.
+    if lineas and len(lineas[0]) < 200 and not lineas[0].endswith("."):
+        txt = "\n".join(lineas[1:]).strip()
+    bloques = [b.strip() for b in txt.split("\n\n") if b.strip()]
+    if firma in bloques:
+        bloques.remove(firma)
+    mensajes, actual = [], ""
+    tope_util = TOPE_WHATSAPP - len(firma) - 40      # la firma y la numeración van en cada mensaje
+    for b in bloques:
+        piezas = [b] if len(b) <= tope_util else [b[i:i + 1500] for i in range(0, len(b), 1500)]
+        for intento in piezas:
+            if len(actual) + len(intento) + 2 > tope_util:
+                mensajes.append(actual.strip())
+                actual = intento
+            else:
+                actual = (actual + "\n\n" + intento).strip()
+    if actual.strip():
+        mensajes.append(actual.strip())
+    total = len(mensajes)
+    return ("\n\n⸻\n\n".join(
+        f"*{i}/{total}*\n\n{m}\n\n{firma}" for i, m in enumerate(mensajes, 1)))
 
 def main():
     ruta = pathlib.Path(sys.argv[1])

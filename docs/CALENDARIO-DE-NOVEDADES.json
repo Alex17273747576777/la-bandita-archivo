@@ -155,6 +155,7 @@
    "id": "NOV-2026-002",
    "medido_en": "2026-11-03",
    "titulo": "El turno de los que nacieron este trimestre: 1.238 novedades encontradas, 12 que aguantan el escrutinio",
+   "por_que_es_nuevo": "No están en el catálogo de la tienda auditada (0 de 4 paquetes repetidos) y no salen en las listas de siempre: las cuatro llevan menos de quinientas estrellas. Lo nuevo no es que existan: es que se midieron el 2026-11-29 leyendo su manifiesto, y ninguna ficha de tienda lo había hecho.",
    "repos": [
     {
      "repo": "Gathin23/cleanyourtv",
@@ -349,7 +350,111 @@
      "rol": "ficha con nota"
     }
    ],
-   "por_que_es_nuevo": "Doce proyectos creados entre el 19 de julio y el 31 de octubre de 2026, elegidos por nota de escrutinio (9 señales con pesos declarados y 4 penalizaciones) sobre 298 repositorios creados en los últimos 120 días, no por estrellas. Cada uno con presentación y licencia leídas en crudo, diez entregas con adjuntos y descargas, contribuyentes y commit de cabeza. Sostiene la pieza 01 de Facebook del 3-nov-2026, segunda versión."
+   "_nota": "Medido con la API de GitHub y con herramientas/04_banco_apk.py (manifiesto AXML real) el 2026-11-29. Los cuatro paquetes de esta entrada se leyeron del binario, no de la ficha de ninguna tienda."
+  },
+  {
+   "id": "NOV-2026-008",
+   "medido_en": "2026-11-29",
+   "titulo": "Cuatro de la banda de descubrimiento: menos de quinientas estrellas y paquete medido en el APK",
+   "por_que_es_nuevo": "No están en el catálogo de la tienda auditada (0 de 4 paquetes repetidos) y no salen en las listas de siempre: las cuatro llevan menos de quinientas estrellas. Lo nuevo no es que existan: es que se midieron el 2026-11-29 leyendo su manifiesto, y ninguna ficha de tienda lo había hecho.",
+   "repos": [
+    {
+     "repo": "parawanderer/opentagviewer",
+     "estrellas": 497,
+     "creado": "2025-03-18",
+     "empujon": "2026-11-29",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "estable, v1.2.0; solo arm64 y x86_64 (no hay build de 32 bits publicada)",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "1.2.0",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "dev.wander.android.opentagviewer",
+      "sha256": "e18a1c202b10bf7c9540341bf61f63dbf09f5b3e687de50603f2cbd96f50852a",
+      "archivo": "OpenTagViewer-1.2.0.apk",
+      "abis": [
+       "arm64-v8a",
+       "x86_64"
+      ],
+      "veredicto": "APTO (solo arm64-v8a,x86_64)"
+     }
+    },
+    {
+     "repo": "mjaakko/neostumbler",
+     "estrellas": 496,
+     "creado": "2023-10-10",
+     "empujon": "2026-11-29",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "estable, v2.4.3; la build medida es la de F-Droid y el paquete lo dice (xyz.malkki.neostumbler.fdroid)",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "2.4.3",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "xyz.malkki.neostumbler.fdroid",
+      "sha256": "126d88a588a124b456ae913ff3b4ddef5a36834d13378cd4c7438c27085d745a",
+      "archivo": "app-fdroid-default-release.apk",
+      "abis": [
+       "arm64-v8a",
+       "armeabi-v7a"
+      ],
+      "veredicto": "APTO"
+     }
+    },
+    {
+     "repo": "confeden/nova-android",
+     "estrellas": 497,
+     "creado": "2026-02-21",
+     "empujon": "2026-11-20",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "proyecto de 2026, v1.35.2; versionado alto con dos builds por release",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "1.35.2",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "com.brent.nova",
+      "sha256": "9879f8736c89a093a7589526f0fd4c3e98616bc02b07426357970282f3d279ef",
+      "archivo": "Nova_1.35.2-fdroid.apk",
+      "abis": [
+       "arm64-v8a",
+       "armeabi-v7a"
+      ],
+      "veredicto": "APTO"
+     }
+    },
+    {
+     "repo": "leanbitlab/flauncherl",
+     "estrellas": 496,
+     "creado": "2026-01-16",
+     "empujon": "2026-11-29",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "activo, versión 2026.11.28 (un día antes de la pieza); solo arm64",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "2026.11.28",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "com.leanbitlab.ltvL",
+      "sha256": "ef42c74c0dbe9f47135449e07c5ee0b4dd224452397da48f3ded25c7e8169f9c",
+      "archivo": "LTvLauncher-arm64-v8a-release.apk",
+      "abis": [
+       "arm64-v8a"
+      ],
+      "veredicto": "APTO (solo arm64-v8a)"
+     }
+    }
+   ],
+   "_nota": "Medido con la API de GitHub y con herramientas/04_banco_apk.py (manifiesto AXML real) el 2026-11-29. Los cuatro paquetes de esta entrada se leyeron del binario, no de la ficha de ninguna tienda."
   }
  ]
 }

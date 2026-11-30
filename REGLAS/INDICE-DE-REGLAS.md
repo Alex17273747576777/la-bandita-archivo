@@ -89,6 +89,14 @@ toca, con nota fechada.*
   PROCESOS/05 sin reescribir ninguna acta. Ver `CORAZON-LA-BANDITA.md`, «NOTA DE REGLA — G18, G19 y
   G24», y `tests/test_vara_g18.py` (7 pruebas, probadas por mutación).
 
+- **(29-nov-2026 — reapertura de la serie con la pieza 02):** vuelve `Arena-Reimagined/01-PUBLICACIONES/`
+  con **un canal vivo** (`es-dominicano`) y un maestro de 10.545 car.; `docs/bandas.json` gana `_vivo`
+  por canal, `_retirada` en la pieza 01 y la lista `derivados` de la 02. La pieza destapó seis
+  defectos de herramientas y dos errores míos, todos corregidos y con prueba: fecha del generador,
+  WhatsApp sin partir, G22 sin medir WhatsApp, markdown en WhatsApp, G8 y G10 bandeando recortes, G13
+  pidiendo M24 a un epígrafe, un `id` duplicado en el calendario y una ruta vieja dentro de una prueba.
+  Envío congelado en `docs/envios/02-2026-11-29/`. Ver la «NOTA DE REAPERTURA» del CORAZON.
+
 ## Cómo se cambia una regla
 
 1. Nota fechada en el CORAZON (o addendum a una nota existente).
