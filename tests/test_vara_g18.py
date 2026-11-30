@@ -54,6 +54,42 @@ class CitasDeLaLey(unittest.TestCase):
         self.assertEqual(g.codigo, "G18")
         return g
 
+    # ── El hueco que destapó el corte de EverythingMoe (2026-11-29) ────────────────────────────
+    # `docs/CORTE-EMO-2026-11-27.md` cerraba con una tabla «Archivos de este corte» que nombraba
+    # `medidos-36-2026-11-27.json`, `cruce.json`, `medir_cruce.py` y `parsear.py`. Ninguno de los
+    # cuatro estaba en el árbol. G18 no los veía porque solo medía citas con prefijo de carpeta.
+    def test_un_nombre_de_archivo_prometido_y_ausente_cierra_la_puerta(self):
+        self.ley("docs/CORTE.md",
+                 "## 6 · Archivos de este corte\n\n"
+                 "| Archivo | Qué es |\n| :--- | :--- |\n"
+                 "| `medidos-36.json` | Los 34 medidos, campo a campo. |\n")
+        g = self.mide()
+        self.assertFalse(g.pasa, "prometer un archivo que no existe es una cita muerta, con ruta o sin ella")
+        self.assertIn("medidos-36.json", g.fallos[0])
+
+    def test_un_nombre_de_archivo_que_si_existe_pasa(self):
+        (self.raiz / "docs" / "medidos-36.json").write_text("{}", encoding="utf-8")
+        self.ley("docs/CORTE.md",
+                 "| Archivo | Qué es |\n| :--- | :--- |\n"
+                 "| `medidos-36.json` | Los 34 medidos. |\n")
+        self.assertTrue(self.mide().pasa)
+
+    def test_un_nombre_que_el_arbol_no_tiene_en_la_raiz_pero_si_en_una_carpeta_pasa(self):
+        (self.raiz / "registry" / "cruce.json").write_text("{}", encoding="utf-8")
+        self.ley("docs/CORTE.md", "| Archivo | Qué es |\n| :--- | :--- |\n| `cruce.json` | El cruce. |\n")
+        self.assertTrue(self.mide().pasa)
+
+    def test_una_cita_que_se_declara_retirada_es_prueba_y_no_se_cobra(self):
+        self.ley("docs/CORTE.md",
+                 "La tabla nombraba `fantasma-2026.json`, que ya no existe en el árbol.\n")
+        self.assertTrue(self.mide().pasa)
+
+    def test_una_tabla_antes_ahora_es_un_mapa_de_mudanza_y_no_un_inventario(self):
+        (self.raiz / "docs" / "nuevo.md").write_text("# nuevo\n", encoding="utf-8")
+        self.ley("docs/MUDANZA.md",
+                 "| Antes | Ahora |\n| :--- | :--- |\n| `viejo-doc.md` | `nuevo.md` |\n")
+        self.assertTrue(self.mide().pasa)
+
     def test_la_compuerta_esta_enchufada_en_la_vara(self):
         # La primera mutación que probé fue quitar G18 de TODAS: las siete pruebas seguían en verde
         # porque llamaban a la función a mano. Una compuerta que existe pero no se ejecuta es

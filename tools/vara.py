@@ -786,10 +786,17 @@ LEY = (
     "docs/REGLAS-DE-PUBLICACION-Y-ARCHIVO.md",
 )
 LEY_DIRS = ("PROCESOS", "CIMIENTOS")
+# Todo lo de `docs/` es documentación medida, pero solo algunas piezas mandan. Desde el 2026-11-29 la
+# compuerta mira también los cortes y las mediciones de `docs/`: la tabla de archivos que prometía
+# cuatro inexistentes estaba en `docs/CORTE-EMO-2026-11-27.md`, y un corte publicado es una promesa
+# igual que una ley. Se exceptúa lo que nace fechado y no manda: actas y addenda.
+_DOCS_MEDIDOS = re.compile(r"^(?:CORTE|MEDICION|MEDIDO|CENSO|TABLERO|INFORME)", re.I)
+_DOCS_EXENTOS = re.compile(r"ACTA|ADDENDUM|HISTOR|CIERRE|SUPERAD|RETIRO", re.I)
 # Una cita deja de ser una promesa cuando la propia línea dice que esa ruta se retiró: entonces es
 # historia fechada, y la historia no se corrige, se fecha.
 _HISTORIA = re.compile(r"retirad|ya no existe|no existe|borrad|eliminad|hist[oó]ric|mud[oó]|se movi|"
-                       r"no rige|dej[oó] de|retiro|suprim|opcional|sin medici", re.I)
+                       r"no rige|dej[oó] de|retiro|suprim|opcional|sin medici|no est[aá]n|no estaba|"
+                       r"se borr[oó]|sobrevive|sin respaldo|no se puede volver a medir", re.I)
 _NOMBRE_INVENTADO = re.compile(r"AAAA|NN|0X|XX|<[^>]+>|\{\{")
 # Cifras que los documentos afirman sobre el propio árbol. Se miden, no se creen.
 def _fichas_del_registro() -> int:
@@ -817,12 +824,30 @@ CIFRAS = {
 }
 _CIFRA_EN_TEXTO = re.compile(r"([\d.]{3,9})\s*(?:fichas del registro|fichas|envíos congelados)")
 
+# Nombres sueltos de archivo citados en backticks. Se miden porque una tabla que dice «estos son los
+# archivos de este corte» es una promesa, y el 2026-11-29 se encontró una que prometía cuatro
+# archivos inexistentes. `_CITA_EN_BACKTICKS` acepta ruta y nombre suelto; el sufijo `.sh` queda
+# fuera a propósito: los manuales de la casa citan scripts que viven dentro de un módulo de Magisk o
+# de un APK decompilado, y ahí `service.sh` es contenido medido, no una herramienta propia.
+_CITA_EN_BACKTICKS = re.compile(r"`([A-Za-z0-9_./<>-]{5,120}\.(?:py|json|md|txt|csv|ya?ml|db|html|css|js|toml|apk|zip))`")
+def _nombres_del_arbol() -> set[str]:
+    """Todos los nombres de archivo del árbol, sin rutas: `cruce.json` vale esté donde esté."""
+    nombres: set[str] = set()
+    for p in RAIZ.rglob("*"):
+        if ".git" in p.parts or not p.is_file():
+            continue
+        nombres.add(p.name)
+    return nombres
 
-def _documentos_de_la_ley() -> list[Path]:
-    docs = [RAIZ / f for f in LEY]
-    for d in LEY_DIRS:
-        docs += sorted((RAIZ / d).glob("*.md"))
-    return [p for p in docs if p.is_file()]
+
+def nombre_de_archivo_huerfano(citados: set[str], arbol: set[str] | None = None) -> set[str]:
+    """De un conjunto de nombres citados, los que no existen en ninguna carpeta del árbol.
+
+    Sin caché a propósito: el árbol cambia entre una pieza y la siguiente (y una prueba con carpeta
+    temporal reutilizada daría verde con el índice viejo, que sería el defecto de siempre otra vez).
+    """
+    arbol = _nombres_del_arbol() if arbol is None else arbol
+    return {c for c in citados if c not in arbol and _NOMBRE_INVENTADO.search(c) is None}
 
 
 def _entero(texto: str) -> int:
@@ -830,10 +855,21 @@ def _entero(texto: str) -> int:
     return int(re.sub(r"[^\d]", "", texto))
 
 
+def _documentos_de_la_ley() -> list[Path]:
+    docs = [RAIZ / f for f in LEY]
+    for d in LEY_DIRS:
+        docs += sorted((RAIZ / d).glob("*.md"))
+    for p in sorted((RAIZ / "docs").glob("*.md")):
+        if _DOCS_MEDIDOS.match(p.name) and not _DOCS_EXENTOS.search(p.name):
+            docs.append(p)
+    return [p for p in docs if p.is_file()]
+
+
 def g18_citas_de_la_ley(informe: InformeVara) -> None:
     """G18: ninguna ruta ni cifra de la ley apunta a algo que el árbol ya no sostiene."""
     fallos: list[str] = []
     citas = 0
+    arbol = _nombres_del_arbol()   # una sola vez por pasada: 15.000 archivos no se recorren por documento
     for p in _documentos_de_la_ley():
         rel = p.relative_to(RAIZ).as_posix()
         lineas = p.read_text(encoding="utf-8", errors="ignore").splitlines()
@@ -846,7 +882,7 @@ def g18_citas_de_la_ley(informe: InformeVara) -> None:
             contexto = " ".join(lineas[n - 1:n + 2])   # la línea y las dos siguientes
             if _HISTORIA.search(contexto) or re.search(r"\bAntes\b", encabezado_tabla):
                 continue  # cita fechada de algo retirado o mudado: es prueba, no promesa
-            for m in re.finditer(r"`([A-Za-z0-9_./<>-]{6,120})`", linea):
+            for m in re.finditer(r"`([A-Za-z0-9_./<>-]{5,120})`", linea):
                 ruta = m.group(1)
                 if not ruta.startswith(("Arena-Reimagined/", "registry/", "docs/", "tools/",
                                         "guia-maestra/", "CIMIENTOS/", "PROCESOS/", "REGLAS/",
@@ -862,6 +898,34 @@ def g18_citas_de_la_ley(informe: InformeVara) -> None:
                 citas += 1
                 if not (RAIZ / ruta).exists():
                     fallos.append(f"{rel}:{n}: cita «{ruta}», que ya no existe")
+        # Segunda pasada: nombres sueltos de archivo citados en backticks, sin carpeta delante
+        # (`medidos-36-2026-11-27.json`). La primera versión de G18 exigía prefijo de carpeta y por
+        # eso la tabla «Archivos de este corte» de CORTE-EMO-2026-11-27.md prometía cuatro archivos
+        # que no existían y salía en verde. Un nombre de archivo es una promesa aunque no lleve ruta.
+        citados = {m.group(1) for m in _CITA_EN_BACKTICKS.finditer(
+            p.read_text(encoding="utf-8", errors="ignore"))}
+        huerfanos = nombre_de_archivo_huerfano(citados, arbol)
+        encabezado_tabla = ""
+        for linea_n, linea in enumerate(lineas, 1):
+            if linea.lstrip().startswith("|") and re.search(r"\bAntes\b", linea):
+                encabezado_tabla = linea
+            elif not linea.lstrip().startswith("|"):
+                encabezado_tabla = ""
+            if not linea.lstrip().startswith(("|", "-", "*")):
+                continue
+            # Las mismas exenciones que la primera pasada: una cita fechada de algo retirado es
+            # prueba, no promesa; y una tabla «Antes | Ahora» es un mapa de mudanza, no un inventario.
+            contexto2 = " ".join(lineas[max(0, linea_n - 3):linea_n + 2])
+            if _HISTORIA.search(contexto2) or re.search(r"\bAntes\b", encabezado_tabla):
+                continue
+            for m in _CITA_EN_BACKTICKS.finditer(linea):
+                nombre = m.group(1)
+                if "/" in nombre:
+                    continue  # con carpeta delante ya lo midió la primera pasada
+                if nombre in huerfanos:
+                    fallos.append(f"{rel}:{linea_n}: cita el archivo «{nombre}», que no existe en el árbol")
+                    citas += 1
+
         # cifras afirmadas sobre el árbol
         for m in _CIFRA_EN_TEXTO.finditer(p.read_text(encoding="utf-8", errors="ignore")):
             dicho, contexto = _entero(m.group(1)), m.group(0)
