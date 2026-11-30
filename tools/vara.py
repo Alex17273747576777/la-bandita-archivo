@@ -430,7 +430,16 @@ def g7_enlaces(informe: InformeVara) -> None:
             if re.search(r"\.(apk|exe|msi|dmg|iso|zip|rar|7z|bin)(\?|$)", url, re.IGNORECASE):
                 binarios.append(f"{nombre}: {url[:70]}")
         for m in re.finditer(r"`([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)`", contenido):
-            repos.setdefault(m.group(1).lower(), nombre)
+            repo = m.group(1)
+            # Una ruta del árbol (`docs/MEDICION-…json`, `tools/medir_…py`) también casa el patrón
+            # de «owner/repo», y el 2026-11-30 la compuerta la mandó a la API, que contestó 404 y la
+            # contó como repositorio inexistente. Falso positivo que acusaba a la pieza de citar un
+            # fantasma. Si el nombre tiene extensión de archivo, es una ruta, no un repositorio.
+            if re.search(r"\.[a-z0-9]{2,5}$", repo, re.IGNORECASE):
+                continue
+            if (RAIZ / repo).exists():
+                continue
+            repos.setdefault(repo.lower(), nombre)
 
     fallos: list[str] = list(binarios)
     medidos = 0
