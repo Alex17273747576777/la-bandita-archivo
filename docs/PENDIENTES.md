@@ -20,6 +20,9 @@ Derivados de la 03: Facebook 17.870 · Telegram 18.259 · Instagram 2.430 · Wha
 **Lo que falta para publicar la 03:** nada técnico. Los textos están, el envío está congelado y la
 vara está en verde. Publicar es pulsar el botón, y eso lo hace el dueño.
 
+**Carpeta de entrega:** `/home/user/entrega-2026-11-29/` con el maestro, los cuatro derivados, las
+instrucciones de envío, el LEEME de la pieza y el resumen de lo que cambió en las reglas.
+
 ## Las compuertas, hoy
 
 21 en `tools/vara.py` · `fallos: NINGUNO` · 97 pruebas. Las que se arreglaron entre el 29 y el 30 de
