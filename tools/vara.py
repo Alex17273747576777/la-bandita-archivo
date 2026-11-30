@@ -734,6 +734,26 @@ def g16_fecha_respaldo(informe: InformeVara) -> None:
     informe.compuertas.append(Compuerta("G16", "fecha respaldada", "puerta", pasa, detalle, fallos))
 
 
+def _nombres_del_arbol() -> set[str]:
+    """Todos los nombres de archivo del árbol, sin rutas: `cruce.json` vale esté donde esté."""
+    nombres: set[str] = set()
+    for p in RAIZ.rglob("*"):
+        if ".git" in p.parts or not p.is_file():
+            continue
+        nombres.add(p.name)
+    return nombres
+
+
+def nombre_de_archivo_huerfano(citados: set[str], arbol: set[str] | None = None) -> set[str]:
+    """De un conjunto de nombres citados, los que no existen en ninguna carpeta del árbol.
+
+    Sin caché a propósito: el árbol cambia entre una pieza y la siguiente (y una prueba con carpeta
+    temporal reutilizada daría verde con el índice viejo, que sería el defecto de siempre otra vez).
+    """
+    arbol = _nombres_del_arbol() if arbol is None else arbol
+    return {c for c in citados if c not in arbol and _NOMBRE_INVENTADO.search(c) is None}
+
+
 def g17_rutas_vivas(informe: InformeVara) -> None:
     """G17: rutas vivas — ningún documento cita una ruta del repositorio que ya no exista."""
     # Solo material vivo: las piezas. Las actas de docs/ son registro histórico de mudanzas
@@ -755,7 +775,7 @@ def g17_rutas_vivas(informe: InformeVara) -> None:
             if re.search(r"NN|0X|XX|\{\{", ruta) or not (ruta.endswith("/") or re.search(r"\.[a-z0-9]{2,5}$", ruta)):
                 continue
             citadas += 1
-            if not (RAIZ / ruta).exists():
+            if not _resuelve_cita(ruta):
                 fallos.append(f"{nombre[:40]}: cita «{ruta}», que ya no existe")
     # Deduplicar: la misma ruta rota citada diez veces es un fallo, no diez.
     fallos = sorted(set(fallos))
@@ -830,26 +850,6 @@ _CIFRA_EN_TEXTO = re.compile(r"([\d.]{3,9})\s*(?:fichas del registro|fichas|env�
 # fuera a propósito: los manuales de la casa citan scripts que viven dentro de un módulo de Magisk o
 # de un APK decompilado, y ahí `service.sh` es contenido medido, no una herramienta propia.
 _CITA_EN_BACKTICKS = re.compile(r"`([A-Za-z0-9_./<>-]{5,120}\.(?:py|json|md|txt|csv|ya?ml|db|html|css|js|toml|apk|zip))`")
-def _nombres_del_arbol() -> set[str]:
-    """Todos los nombres de archivo del árbol, sin rutas: `cruce.json` vale esté donde esté."""
-    nombres: set[str] = set()
-    for p in RAIZ.rglob("*"):
-        if ".git" in p.parts or not p.is_file():
-            continue
-        nombres.add(p.name)
-    return nombres
-
-
-def nombre_de_archivo_huerfano(citados: set[str], arbol: set[str] | None = None) -> set[str]:
-    """De un conjunto de nombres citados, los que no existen en ninguna carpeta del árbol.
-
-    Sin caché a propósito: el árbol cambia entre una pieza y la siguiente (y una prueba con carpeta
-    temporal reutilizada daría verde con el índice viejo, que sería el defecto de siempre otra vez).
-    """
-    arbol = _nombres_del_arbol() if arbol is None else arbol
-    return {c for c in citados if c not in arbol and _NOMBRE_INVENTADO.search(c) is None}
-
-
 def _entero(texto: str) -> int:
     """«6.838» → 6838, «1 747» → 1747. Un punto o un espacio son separadores, no decimales."""
     return int(re.sub(r"[^\d]", "", texto))
