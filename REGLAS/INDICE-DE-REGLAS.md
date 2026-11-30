@@ -30,6 +30,11 @@ toca, con nota fechada.*
   retirado del todo o se declara historial) y G24 (frontera de la casa: ninguna herramienta
   escribe en el flujo de aprobación de un tercero). G17 deja de decir «0 rutas · 0 rotas» como si
   fuera un logro: declara que no vigila la ley.
+  **Corte 2026-11-29 (segunda pasada):** G7 deja de ser una compuerta sin objeto. Antes solo contaba
+  `https?://` y, con una pieza que cita los repositorios en `backticks`, informaba «0 enlaces» y
+  pasaba sin abrir nada. Ahora pide cada `owner/repo` a la API y cierra si está borrado o archivado;
+  un error de red se informa como «sin medir», no se cobra a la pieza. G19 y G24 tienen 12 pruebas,
+  G7 tiene 6. **79 pruebas.**
   Las compuertas que miden piezas (G0, G6, G8, G10, G12, G13-piezas) quedan **retiradas hasta
   nuevo aviso** desde el 2026-11-15: informan «SIN PIEZAS» y pasan; no miden aire. Desde el
   2026-11-21 `tools/vara_idiomas.py` sigue el mismo criterio en ausencia de `01-PUBLICACIONES`

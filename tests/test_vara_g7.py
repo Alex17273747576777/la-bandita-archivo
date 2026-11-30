@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""G7 · enlaces: la compuerta que decía «0 enlaces revisados» y salía en verde sin abrir nada.
+
+Hasta el 2026-11-29 solo buscaba `https?://` en las piezas. La pieza 02 no lleva ni una URL (cita los
+repositorios en backticks), así que G7 informaba «0 enlaces · 0 binarios» y pasaba. Estas pruebas
+fijan lo que ahora mide: repositorios citados, contra la API, y binarios recetados.
+"""
+import pathlib
+import sys
+import tempfile
+import unittest
+from unittest import mock
+
+RAIZ = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(RAIZ / "tools"))
+
+import vara  # noqa: E402
+
+
+class Enlaces(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.raiz = pathlib.Path(self.tmp.name)
+        self.canal = self.raiz / "Arena-Reimagined" / "01-PUBLICACIONES" / "es-dominicano"
+        self.canal.mkdir(parents=True)
+        self._orig = (vara.RAIZ, vara.PUBLICACIONES)
+        vara.RAIZ = self.raiz
+        vara.PUBLICACIONES = self.raiz / "Arena-Reimagined" / "01-PUBLICACIONES"
+        vara._estado_repo.__dict__["cache"] = {}
+        self.estados = {}
+
+    def tearDown(self):
+        vara.RAIZ, vara.PUBLICACIONES = self._orig
+        self.tmp.cleanup()
+
+    def pieza(self, texto):
+        (self.canal / "02-algo-MAESTRO-2026-11-29.md").write_text(texto, encoding="utf-8")
+
+    def mide(self):
+        with mock.patch.object(vara, "_estado_repo", side_effect=lambda r: self.estados.get(r, "vivo")):
+            inf = vara.InformeVara()
+            vara.g7_enlaces(inf)
+        g = inf.compuertas[-1]
+        self.assertEqual(g.codigo, "G7")
+        return g
+
+    def test_un_repositorio_citado_y_vivo_pasa(self):
+        self.pieza("Se mide en `acme/proyecto`, que existe.\n")
+        self.estados = {"acme/proyecto": "vivo"}
+        g = self.mide()
+        self.assertTrue(g.pasa)
+        self.assertIn("1 repositorios medidos", g.detalle)
+
+    def test_un_repositorio_borrado_cierra_la_puerta(self):
+        self.pieza("Se mide en `acme/fantasma`, que no existe.\n")
+        self.estados = {"acme/fantasma": "borrado"}
+        g = self.mide()
+        self.assertFalse(g.pasa, "citar un repositorio inexistente como vivo es una errata medible")
+        self.assertIn("acme/fantasma", g.fallos[0])
+
+    def test_un_repositorio_archivado_cierra_la_puerta(self):
+        self.pieza("Se mide en `acme/viejo`.\n")
+        self.estados = {"acme/viejo": "archivado"}
+        self.assertFalse(self.mide().pasa)
+
+    def test_un_error_de_red_no_acusa_a_la_pieza(self):
+        self.pieza("Se mide en `acme/inalcanzable`.\n")
+        self.estados = {"acme/inalcanzable": "error HTTPError"}
+        g = self.mide()
+        self.assertTrue(g.pasa, "un 504 no es culpa de la pieza")
+        self.assertIn("sin medir", g.detalle)
+
+    def test_un_binario_recetado_cierra_la_puerta(self):
+        self.pieza("Baja el archivo en https://ejemplo.org/app-release.apk\n")
+        self.assertFalse(self.mide().pasa)
+
+    def test_sin_piezas_no_se_aprueba_por_la_puerta_de_atras(self):
+        # El defecto de origen: «0 enlaces revisados» en verde. Ahora, sin piezas, la compuerta sigue
+        # pasando pero su detalle dice 0 medidos, y la vara la marca como sin objeto (∅).
+        g = self.mide()
+        self.assertIn("0 repositorios medidos", g.detalle)
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

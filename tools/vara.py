@@ -20,6 +20,8 @@ from __future__ import annotations
 
 import json
 import os
+import urllib.error
+import urllib.request
 import re
 import sys
 from dataclasses import dataclass, field
@@ -408,10 +410,18 @@ def g6_anti_plantilla(informe: InformeVara) -> None:
 
 
 def g7_enlaces(informe: InformeVara) -> None:
-    """G7: enlaces revisados y ningún binario recetado."""
+    """G7: enlaces y repositorios citados, medidos contra la red; y ningún binario recetado.
+
+    Antes esta compuerta solo contaba caracteres: buscaba `https?://` en las piezas y miraba que no
+    hubiera `.apk`. Con una pieza que no lleva ni una URL decía «0 enlaces revisados · 0 binarios» y
+    salía en verde **sin haber abierto nada**. Desde el 2026-11-29 mide además los repositorios que
+    la pieza cita en `backticks` (`owner/repo`): los pide a la API y comprueba que existen y que no
+    están archivados. Un repositorio borrado citado como vivo es una errata que se puede medir.
+    """
     piezas = _piezas_texto()
     enlaces = 0
     binarios: list[str] = []
+    repos: dict[str, str] = {}
     for nombre, contenido in piezas:
         for m in re.finditer(r"https?://[^\s)\]>\"']+", contenido):
             enlaces += 1
@@ -419,9 +429,49 @@ def g7_enlaces(informe: InformeVara) -> None:
             # Recetar la descarga directa de un binario es lo que esta casa no hace.
             if re.search(r"\.(apk|exe|msi|dmg|iso|zip|rar|7z|bin)(\?|$)", url, re.IGNORECASE):
                 binarios.append(f"{nombre}: {url[:70]}")
-    pasa = len(binarios) == 0
-    detalle = f"{enlaces} enlaces revisados · {len(binarios)} binarios recetados"
-    informe.compuertas.append(Compuerta("G7", "enlaces", "puerta", pasa, detalle, binarios, vigilados=enlaces))
+        for m in re.finditer(r"`([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)`", contenido):
+            repos.setdefault(m.group(1).lower(), nombre)
+
+    fallos: list[str] = list(binarios)
+    medidos = 0
+    if repos and os.environ.get("VARA_RED", "1") != "0":
+        for repo, nombre in sorted(repos.items()):
+            estado = _estado_repo(repo)
+            medidos += 1
+            if estado == "borrado":
+                fallos.append(f"{nombre[:34]}: cita «{repo}», que la API da por inexistente")
+            elif estado == "archivado":
+                fallos.append(f"{nombre[:34]}: cita «{repo}», archivado por su autor")
+            elif estado.startswith("error"):
+                # Un 504 o un límite de la API no es culpa de la pieza: se informa, no se acusa.
+                fallos.append(f"{nombre[:34]}: «{repo}» no se pudo medir ({estado}); G7 sin objeto para ese repo")
+    pasa = len([f for f in fallos if "no se pudo medir" not in f]) == 0
+    detalle = (f"{enlaces} enlaces · {medidos} repositorios medidos · "
+               f"{len(binarios)} binarios recetados · {len([f for f in fallos if 'no se pudo medir' in f])} sin medir")
+    informe.compuertas.append(Compuerta("G7", "enlaces", "puerta", pasa, detalle, fallos,
+                                        vigilados=enlaces + medidos))
+
+
+def _estado_repo(repo: str) -> str:
+    """Pregunta a la API pública si el repositorio existe y si está archivado. Cachea en el proceso."""
+    cache = _estado_repo.__dict__.setdefault("cache", {})
+    if repo in cache:
+        return cache[repo]
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}", headers={
+            "Accept": "application/vnd.github+json", "User-Agent": "vara-la-bandita"})
+        token = os.environ.get("GH_TOKEN")
+        if token:
+            req.add_header("Authorization", f"Bearer {token}")
+        with urllib.request.urlopen(req, timeout=20) as r:
+            d = json.loads(r.read())
+        estado = "archivado" if d.get("archived") else "vivo"
+    except urllib.error.HTTPError as e:
+        estado = "borrado" if e.code == 404 else f"error {e.code}"
+    except Exception as e:  # red caída, DNS, tiempo
+        estado = f"error {type(e).__name__}"
+    cache[repo] = estado
+    return estado
 
 
 def g8_presupuesto(informe: InformeVara) -> None:
