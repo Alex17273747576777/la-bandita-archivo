@@ -1,4 +1,35 @@
-# MATRIZ DE PENDIENTES · estado al 3 de noviembre de 2026
+# MATRIZ DE PENDIENTES · estado al 30 de noviembre de 2026
+
+> **Corte del 30-nov.** Esta matriz se escribió el 3-nov y seguía anunciando como abiertas cosas que
+> ya estaban cerradas —y al revés: no mencionaba las publicaciones, que se retiraron el 15-nov y se
+> reabrieron el 29-nov con dos piezas vivas—. Lo que sigue es el estado medido hoy, no el de hace
+> cuatro semanas.
+
+## Las publicaciones, hoy (canal `es-dominicano`)
+
+| Pieza | Maestro | Estado | Envío congelado |
+|---|---|---|---|
+| 01 · La huella o el silencio | retirada el 15-nov | historial en git | — |
+| 02 · Diecisiete programas que no estaban | 10.637 car. | **VERDE** en `manual_gate` · publicada | `docs/envios/02-2026-11-29/` |
+| 03 · Los estrenos que sí firman | 17.240 car. | **VERDE** en `manual_gate` · lista para enviar | `docs/envios/03-2026-11-30/` |
+
+Derivados de la 03: Facebook 17.870 · Telegram 18.259 · Instagram 2.430 · WhatsApp **6 mensajes**
+(el más largo, 3.596 car.). Cifras medidas con `tools/medir_estrenos.py` y guardadas en
+`docs/MEDICION-ESTRENOS-2026-11-29.json`, con la hora del corte.
+
+**Lo que falta para publicar la 03:** nada técnico. Los textos están, el envío está congelado y la
+vara está en verde. Publicar es pulsar el botón, y eso lo hace el dueño.
+
+## Las compuertas, hoy
+
+21 en `tools/vara.py` · `fallos: NINGUNO` · 97 pruebas. Las que se arreglaron entre el 29 y el 30 de
+noviembre porque aprobaban sin mirar: **G7** (no abría nada: contaba URLs), **G9** (`fallos: 0`
+escrito a mano), **G18** (no veía los cortes ni los nombres sueltos, y medía desde la raíz), **G24**
+(no veía su propio caso). Retiradas hasta nuevo aviso: las que miden piezas que no existen (G0 y
+compañía) ya no lo están: hay piezas y las están midiendo.
+
+## Historia: la matriz del 3 de noviembre de 2026
+
 
 Cada pendiente con su estado real: **hecho** (existe, corre y está probado), **medido** (hay cifra
 publicada, no decisión), **bloqueado por el dueño** (no lo puedo decidir yo) o **pendiente** (falta
