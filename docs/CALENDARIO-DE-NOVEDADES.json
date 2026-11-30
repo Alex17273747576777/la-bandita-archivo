@@ -1,7 +1,7 @@
 {
  "_nota": "Registro de novedades de la casa. Cada entrada es un hallazgo MEDIDO contra la API de GitHub, con fecha. Una pieza no puede presentar como nuevo nada que no esté aquí: el testigo G13 lo comprueba (docs/CALENDARIO-DE-NOVEDADES.json). Sin fecha no hay novedad, hay opinión.",
  "_regla": "Se mide el día que se usa. Si la medida tiene más de 90 días, G13 la marca rancias y obliga a re-medir.",
- "_corte": "2026-11-03",
+ "_corte": "2026-11-29",
  "novedades": [
   {
    "id": "NOV-2026-001",
@@ -455,6 +455,123 @@
     }
    ],
    "_nota": "Medido con la API de GitHub y con herramientas/04_banco_apk.py (manifiesto AXML real) el 2026-11-29. Los cuatro paquetes de esta entrada se leyeron del binario, no de la ficha de ninguna tienda."
+  },
+  {
+   "id": "NOV-2026-009",
+   "medido_en": "2026-11-29",
+   "titulo": "Siete de la cola: estrenos de Android con menos de quinientas estrellas, medidos uno por uno",
+   "por_que_es_nuevo": "Nacieron entre mayo y octubre de 2026, ninguno pasa de quinientas estrellas y ninguno sale en las listas de siempre. La novedad no es que existan: es que se midió su entrega, su licencia y su huella el mismo día que se citan, y dos de ellos (TaoSheng y PixelMusic) se midieron por primera vez aquí.",
+   "repos": [
+    {
+     "repo": "0xCoach/TaoSheng",
+     "estrellas": 496,
+     "creado": "2026-10-24",
+     "empujon": "2026-11-29",
+     "licencia": "NOASSERTION",
+     "archivado": false,
+     "madurez": "v0.6.0 del 2026-11-26; 8 adjuntos; publica su propia firma o suma",
+     "ultima_release": {
+      "tag": "v0.6.0",
+      "fecha": "2026-11-26",
+      "adjuntos": 8
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "jiayuxuan123/YunGet",
+     "estrellas": 493,
+     "creado": "2026-08-25",
+     "empujon": "2026-11-29",
+     "licencia": "AGPL-3.0",
+     "archivado": false,
+     "madurez": "v2.7.51 del 2026-11-29; 8 adjuntos; publica su propia firma o suma",
+     "ultima_release": {
+      "tag": "v2.7.51",
+      "fecha": "2026-11-29",
+      "adjuntos": 8
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "lllucccian/Deekseep",
+     "estrellas": 483,
+     "creado": "2026-07-15",
+     "empujon": "2026-11-05",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v1.7.5.1 del 2026-09-21; 2 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v1.7.5.1",
+      "fecha": "2026-09-21",
+      "adjuntos": 2
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "hxreborn/morphe-patches",
+     "estrellas": 483,
+     "creado": "2026-07-17",
+     "empujon": "2026-11-29",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v1.91.0 del 2026-11-29; 1 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v1.91.0",
+      "fecha": "2026-11-29",
+      "adjuntos": 1
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "shardulvs/xnotes-android",
+     "estrellas": 482,
+     "creado": "2026-05-23",
+     "empujon": "2026-11-23",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "v0.9.11 del 2026-11-23; 1 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v0.9.11",
+      "fecha": "2026-11-23",
+      "adjuntos": 1
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "ianshulyadav/PixelMusic",
+     "estrellas": 477,
+     "creado": "2026-06-26",
+     "empujon": "2026-11-19",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v1.8.11 del 2026-10-31; 4 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v1.8.11",
+      "fecha": "2026-10-31",
+      "adjuntos": 4
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "SysAdminDoc/HushFeed",
+     "estrellas": 471,
+     "creado": "2026-09-05",
+     "empujon": "2026-11-30",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v0.85.0 del 2026-11-25; 2 adjuntos; publica su propia firma o suma",
+     "ultima_release": {
+      "tag": "v0.85.0",
+      "fecha": "2026-11-25",
+      "adjuntos": 2
+     },
+     "rol": "banda de descubrimiento"
+    }
+   ],
+   "fuente": "docs/MEDICION-ESTRENOS-2026-11-29.json · tools/medir_estrenos.py",
+   "pieza": [
+    "03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md"
+   ]
   }
  ]
 }
