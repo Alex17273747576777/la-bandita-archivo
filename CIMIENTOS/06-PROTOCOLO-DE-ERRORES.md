@@ -28,7 +28,7 @@ re-sellar el lote entero.
 
 ## 5 · Dejar rastro
 
-Todo arreglo se anota en `docs/ERRATA-AAAA-MM-DD.md` o en el acta del lote, con: qué estaba mal, cómo
+Todo arreglo se anota en `docs/ERRATA-<fecha>.md` o en el acta del lote, con: qué estaba mal, cómo
 se detectó, qué se cambió y qué compuerta lo confirma. Una corrección sin acta es una corrección que
 volverá.
 

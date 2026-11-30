@@ -43,6 +43,8 @@ redes, y qué interacción se ha medido**. Se genera, no se escribe.
 
 ### Contrato de `docs/interacciones.json`
 
+> **Nota del 2026-11-29.** Este archivo **es opcional y hoy no existe**: el proceso lo describe para cuando se reanude la medición de interacción. Si no está, cada tarjeta dice «sin medición declarada» — es el comportamiento correcto, no un fallo.
+
 ```json
 {"generado": "2026-11-02",
  "redes": {"facebook": {"seguidores": 1200, "publicaciones": 140, "alcance": 8400,

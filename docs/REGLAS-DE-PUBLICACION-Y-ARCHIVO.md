@@ -1,6 +1,6 @@
 # Reglas vigentes de publicación y archivo de La Bandita
 
-> Corte operativo: **21 de noviembre de 2026**.  
+> Corte operativo: **29 de noviembre de 2026**.  
 > Precedencia: `CORAZON-LA-BANDITA.md` · `CIMIENTOS/01-PRECEDENCIA.md` · `REGLAS/INDICE-DE-REGLAS.md`.
 
 ## Método Richard Feynman (4 pasos obligatorios)
@@ -24,6 +24,20 @@
 | **Serie canal viva** | `Arena-Reimagined/01-PUBLICACIONES/` | **Retirada (15-nov-2026)** | `CORAZON-LA-BANDITA.md` Addendum de retiro · historia en git |
 
 ---
+
+## Las compuertas que vigilan este documento (corte 29-nov-2026)
+
+Cualquier serie que se reabra tiene que pasar, además de `vara_idiomas.py` (G20–G23):
+
+| Compuerta | Qué impide | Dónde se mide |
+| :-- | :-- | :-- |
+| **G18** | que un documento de la ley mande a una ruta o a una cifra que el árbol ya no sostiene | `tools/vara.py` · 171 rutas de 20 documentos |
+| **G19** | que `docs/bandas.json` declare piezas inexistentes sin declararse historial, o que la carpeta retirada vuelva sin acta | `tools/vara.py` · 99 piezas declaradas |
+| **G24** | que una herramienta de `tools/` escriba en el flujo de aprobación de un repositorio ajeno | `tools/vara.py` · 83 herramientas |
+
+Una pieza retirada puede seguir existiendo en su **envío congelado** (`docs/envios/`) o en el
+**sitio congelado** (`site/`); en cualquier otra ruta sería la serie viva volviendo sin acta, y G19
+cierra. Las cinco piezas de WhatsApp que sobreviven en `docs/envios/whatsapp/` son justo ese caso.
 
 ## Checklist obligatorio para reactivar o publicar una serie nueva
 

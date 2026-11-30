@@ -640,5 +640,6 @@
    }
   },
   "_nota": "bandita por idioma creada el 2026-11-14; sustituye la division por red (facebook/whatsapp). Ambas se comparten en Telegram."
- }
+ },
+ "_nota_retiro": "HISTORIAL, no banda viva. Las series de canal se retiraron el 2026-11-15 (ADDENDUM DE RETIRO en CORAZON-LA-BANDITA.md) y con ellas se borraron los archivos que estas entradas miden. Medido el 2026-11-29 con `tools/vara.py` G19: 99 piezas declaradas en este fichero, 90 de facebook, 2 de posts-comunidad, 1 de es-dominicano, 1 de en-ingles sin archivo en el árbol; las 5 de whatsapp que sí existen están en `docs/envios/`, que es su envío congelado. Las entradas se conservan como historial fechado —borrarlas borraría la prueba de lo que se publicó— pero no son banda de nada. Si la serie se reabre, este campo se retira con acta."
 }

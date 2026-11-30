@@ -20,9 +20,16 @@ toca, con nota fechada.*
 - **`docs/bandas.json`** — bandas por canal; manda sobre el texto del CORAZON (CORAZON:442).
   Desde el 2026-11-15 no quedan canales de publicación activos: las claves viven como historial
   y como banda lista si las publicaciones renacen (`es-dominicano`, `en-ingles`: cuerpo 6.000-45.000).
+  **Corte 2026-11-29:** el fichero lleva `_nota_retiro` porque declara 99 piezas de series
+  borradas; G19 impide que vuelva a declarar piezas inexistentes sin decirlo.
 - **`Makefile`** — ritual, verificar, sellar, push. **El push exige `GHP_A`**; sin él, todo queda
   local y espejado.
-- **`tools/vara.py`** (G0-G17) y **`tools/vara_idiomas.py`** (G20-G23) — las compuertas.
+- **`tools/vara.py`** (G0-G19, G24) y **`tools/vara_idiomas.py`** (G20-G23) — las compuertas.
+  **Corte 2026-11-29:** 21 compuertas. Las nuevas son G18 (citas de la ley: ninguna ruta ni cifra
+  de la ley apunta a algo que el árbol no sostiene), G19 (estado de retiro: lo retirado está
+  retirado del todo o se declara historial) y G24 (frontera de la casa: ninguna herramienta
+  escribe en el flujo de aprobación de un tercero). G17 deja de decir «0 rutas · 0 rotas» como si
+  fuera un logro: declara que no vigila la ley.
   Las compuertas que miden piezas (G0, G6, G8, G10, G12, G13-piezas) quedan **retiradas hasta
   nuevo aviso** desde el 2026-11-15: informan «SIN PIEZAS» y pasan; no miden aire. Desde el
   2026-11-21 `tools/vara_idiomas.py` sigue el mismo criterio en ausencia de `01-PUBLICACIONES`
@@ -68,6 +75,19 @@ toca, con nota fechada.*
   cada pieza activa y el calendario de novedades; cualquier pieza ROJA o calendario inválido falla.
   Sin piezas activas conserva la declaración explícita de retiro. Casos positivos y negativos en
   `tests/test_vara_retiro.py`; el árbol sintético de `tools/autoprueba.py` ahora ejercita una serie activa.
+
+- **(29-nov-2026 — G18, G19 y G24, y las citas muertas de la ley):** la vara pasó de 17 a 21
+  compuertas al descubrir que G17 informaba «0 rutas citadas · 0 rotas» en verde durante los catorce
+  días en que cuatro documentos de la ley mandaban a una carpeta borrada (solo miraba las piezas, y
+  las piezas están retiradas). G18 mide las rutas y las cifras de los 20 documentos de la ley —171
+  rutas hoy—, distinguiendo una cita viva de una cita fechada y un patrón `<canal>`; G19 mide que lo
+  declarado retirado lo esté, con `_nota_retiro` en `docs/bandas.json` (99 piezas declaradas, 5
+  conservadas en su envío congelado); G24 prohíbe que una herramienta de `tools/` escriba en el
+  flujo de aprobación de un repositorio ajeno, regla que sale del caso del mismo día: 17 issues
+  abiertos en otra tienda con la etiqueta `approved` puesta, que es la que dispara su bot. Se
+  corrigieron 14 citas muertas en ARQUITECTURA, MANIFIESTO, MAPA, CORAZON, CIMIENTOS/02 y
+  PROCESOS/05 sin reescribir ninguna acta. Ver `CORAZON-LA-BANDITA.md`, «NOTA DE REGLA — G18, G19 y
+  G24», y `tests/test_vara_g18.py` (7 pruebas, probadas por mutación).
 
 ## Cómo se cambia una regla
 

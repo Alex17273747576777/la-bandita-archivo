@@ -6,7 +6,7 @@ sugerencias: son el criterio con el que se acepta o se rechaza un cambio.
 ## 1 · Principios
 
 1. **Una fuente de verdad por cosa.** La ley está en `CIMIENTOS/` y en `corpus-la-bandita/`; las
-   piezas, en `01-PUBLICACIONES`; los datos medidos, en `registry/` y `docs/envios/`. Todo lo demás
+   piezas retiradas, en el historial de git y en las actas; los datos medidos, en `registry/` y `docs/envios/`. Todo lo demás
    enlaza, no copia. Cuando dos documentos dicen lo mismo con palabras distintas, uno de los dos se
    convierte en enlace y se borra su cuerpo.
 2. **El Markdown es fuente; el HTML es salida.** `site/` es un artefacto: se regenera con
@@ -27,7 +27,7 @@ sugerencias: son el criterio con el que se acepta o se rechaza un cambio.
 | Una norma que obliga | `CIMIENTOS/` | número de orden (`01-`, `02-`) |
 | Una habilidad ejecutable | `SKILLS/<slug>/SKILL.md` | el slug, en minúsculas y guiones |
 | Un procedimiento con pasos | `PROCESOS/` | número de flujo |
-| Una pieza publicable | `Arena-Reimagined/01-PUBLICACIONES/<canal>/` | número de pieza, `NN-` |
+| Una pieza publicable (serie retirada el 2026-11-15) | `docs/envios/<canal>/` | número de pieza, `NN-` |
 | Un acta o política fechada | `docs/` | MAYÚSCULAS y `-AAAA-MM-DD` |
 | Un dato medido | `registry/` o `docs/envios/` | según lo genere la herramienta |
 | Un script | `tools/` | verbo en minúsculas (`medir_`, `atestar`, `sitio`) |

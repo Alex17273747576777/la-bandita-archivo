@@ -18,7 +18,7 @@
 |---|---|---|
 | **Ley** | `CIMIENTOS/` · `corpus-la-bandita/` · `PROCESOS/` | Principios, precedencia, criterios C-01 a C-24, Manual de Estilo y Operaciones V3.0, contrato de datos, licencias y raya legal |
 | **Oficio** | `tools/` · `SKILLS/` · `registry/` · `schemas/` | Las 31 herramientas que miden, sellan y comprueban, las habilidades ejecutables y las fichas medidas |
-| **Producto** | `guia-maestra/` · `Arena-Reimagined/01-PUBLICACIONES/` · `site/` | La guía de doce capítulos, las piezas de los dos canales y el sitio generado |
+| **Producto** | `guia-maestra/` · `docs/envios/` · `site/` | La guía de doce capítulos, los envíos congelados y el sitio generado (la serie de canal se retiró el 2026-11-15) |
 
 ---
 
@@ -34,8 +34,8 @@ python3 guia-maestra/herramientas/guia_maestra.py --compuertas --generar --estri
 
 | Canal | Dónde | Banda de longitud | Va |
 |---|---|---|---|
-| Facebook | `Arena-Reimagined/01-PUBLICACIONES/Facebook-dominicano-ES/` | 40.000–45.000 caracteres | primero |
-| WhatsApp | `Arena-Reimagined/01-PUBLICACIONES/WhatsApp-dominicano-ES/` | 63.000–63.099 caracteres | después |
+| Facebook | `docs/envios/facebook/` (serie retirada; se conserva como envío congelado) | 40.000–45.000 caracteres | primero |
+| WhatsApp | `docs/envios/whatsapp/` (serie retirada; se conserva como envío congelado) | 63.000–63.099 caracteres | después |
 
 La segunda no es la primera recortada: es otro texto, porque la compuerta M23 prohíbe párrafos idénticos entre canales. En las dos carpetas la raíz contiene **solo las piezas del ciclo** más un `LEEME-de-la-carpeta.md` con la tabla de estado; todo lo anterior vive en `_ARCHIVO-HISTORICO/` de cada carpeta, ordenado por mes.
 
