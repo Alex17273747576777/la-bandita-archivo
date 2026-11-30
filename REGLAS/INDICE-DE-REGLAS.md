@@ -102,6 +102,18 @@ toca, con nota fechada.*
   pidiendo M24 a un epígrafe, un `id` duplicado en el calendario y una ruta vieja dentro de una prueba.
   Envío congelado en `docs/envios/02-2026-11-29/`. Ver la «NOTA DE REAPERTURA» del CORAZON.
 
+- **(29-nov-2026 — G18 mira los cortes, los nombres sueltos y las mudanzas):** la compuerta abría
+  solo la ley y `PROCESOS/`/`CIMIENTOS/`, así que un corte publicado en `docs/` podía prometer
+  archivos inexistentes sin que nada cerrara —`docs/CORTE-EMO-2026-11-27.md` prometía cuatro y
+  ninguno estaba—. Ahora abre los documentos medidos de `docs/` (CORTE, MEDICION, MEDIDO, CENSO,
+  TABLERO, INFORME; nunca actas ni addenda), mide también los nombres sueltos de archivo citados en
+  backticks y resuelve las citas en tres intentos (exacta, por base, por nombre de archivo), porque
+  la casa mudó `herramientas/` a `tools/` y `datos/apps/` a `guia-maestra/` y las citas vivas se
+  estaban contando como fechadas. **Regla nueva:** toda cifra publicada deja su JSON en el árbol y
+  toda tabla de «archivos de este corte» nombra archivos que existen o dice que no. G17 y G18
+  comparten `_resuelve_cita`. 87 pruebas. Ver la «NOTA DE REGLA — G18 mira también los cortes» del
+  CORAZON.
+
 ## Cómo se cambia una regla
 
 1. Nota fechada en el CORAZON (o addendum a una nota existente).

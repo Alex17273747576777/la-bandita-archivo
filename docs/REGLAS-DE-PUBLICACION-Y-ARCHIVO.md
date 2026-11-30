@@ -17,11 +17,11 @@
 | Bloque | Ruta | Estado | Regla que lo gobierna |
 | :--- | :--- | :--- | :--- |
 | **Guía Maestra** | `guia-maestra/` | **Vigente (12 cap., 70 fichas)** | `make medir-guia` · 4 pasos Feynman (`tools/feynman_verificar.py`) |
-| **Registro medido** | `registry/registro.db` | **Vigente (6.838 fichas)** | `python3 tools/registro_construir.py --verificar` + huella lógica en `atestar.py` |
-| **Envíos congelados** | `docs/envios/` | **Congelado (259 envíos)** | 1 pieza por envío (`docs/envios/COMO-SE-MANDA.md`), tope ≤ 4.000 car. WA, firma `💓` |
+| **Registro medido** | `registry/registro.db` | **Vigente (6.838 fichas en la base; 6.864 archivos en el árbol)** | `python3 tools/registro_construir.py --verificar` + huella lógica en `atestar.py` |
+| **Envíos congelados** | `docs/envios/` | **Congelado (29 envíos en `facebook/` y `whatsapp/`; 252 `.md` contando histórico, medición y la pieza 02)** | 1 pieza por envío (`docs/envios/COMO-SE-MANDA.md`), tope ≤ 4.000 car. WA, firma `💓` |
 | **Moldes canónicos** | `ENTORNO-DE-TRABAJO/moldes/` | **Vigente (ES + EN)** | Referencia G20–G23 verificada por `tools/vara_idiomas.py` |
 | **Web pública** | `web/` | **Congelada en Pages** | Despliegue vía `.github/workflows/pagina.yml` (`HTTP 200`, 3.116 repos) |
-| **Serie canal viva** | `Arena-Reimagined/01-PUBLICACIONES/` | **Retirada (15-nov-2026)** | `CORAZON-LA-BANDITA.md` Addendum de retiro · historia en git |
+| **Serie canal viva** | `Arena-Reimagined/01-PUBLICACIONES/` | **Reabierta el 29-nov-2026 con un canal vivo (`es-dominicano`); la 01 sigue retirada** | `docs/bandas.json` (`_vivo`) · G19 · «NOTA DE REAPERTURA» del CORAZON |
 
 ---
 
@@ -31,7 +31,7 @@ Cualquier serie que se reabra tiene que pasar, además de `vara_idiomas.py` (G20
 
 | Compuerta | Qué impide | Dónde se mide |
 | :-- | :-- | :-- |
-| **G18** | que un documento de la ley mande a una ruta o a una cifra que el árbol ya no sostiene | `tools/vara.py` · 171 rutas de 20 documentos |
+| **G18** | que un documento de la ley o un corte publicado mande a una ruta, a un archivo o a una cifra que el árbol ya no sostiene | `tools/vara.py` · 189 citas de 23 documentos |
 | **G19** | que `docs/bandas.json` declare piezas inexistentes sin declararse historial, o que la carpeta retirada vuelva sin acta | `tools/vara.py` · 99 piezas declaradas |
 | **G24** | que una herramienta de `tools/` escriba en el flujo de aprobación de un repositorio ajeno | `tools/vara.py` · 83 herramientas |
 
