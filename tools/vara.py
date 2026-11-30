@@ -409,6 +409,9 @@ def g6_anti_plantilla(informe: InformeVara) -> None:
     informe.compuertas.append(Compuerta("G6", "anti-plantilla", "medidor", pasa, detalle, fallos, vigilados=len(piezas)))
 
 
+_CARPETAS_DEL_ARBOL = {p.name for p in RAIZ.iterdir() if p.is_dir()}
+
+
 def g7_enlaces(informe: InformeVara) -> None:
     """G7: enlaces y repositorios citados, medidos contra la red; y ningún binario recetado.
 
@@ -437,7 +440,9 @@ def g7_enlaces(informe: InformeVara) -> None:
             # fantasma. Si el nombre tiene extensión de archivo, es una ruta, no un repositorio.
             if re.search(r"\.[a-z0-9]{2,5}$", repo, re.IGNORECASE):
                 continue
-            if (RAIZ / repo).exists():
+            # Tampoco es un repositorio una ruta de la casa que todavía no existe (una cita muerta
+            # de la ley, que mide G18): el primer tramo es una carpeta del árbol.
+            if repo.split("/")[0] in _CARPETAS_DEL_ARBOL:
                 continue
             repos.setdefault(repo.lower(), nombre)
 
