@@ -75,6 +75,24 @@ class Enlaces(unittest.TestCase):
         self.pieza("Baja el archivo en https://ejemplo.org/app-release.apk\n")
         self.assertFalse(self.mide().pasa)
 
+    def test_una_ruta_del_arbol_no_es_un_repositorio(self):
+        # Caso real del 2026-11-30: `docs/MEDICION-ESTRENOS-2026-11-29.json` casa el patrón
+        # `owner/repo`, se pidió a la API, devolvió 404 y la compuerta acusó a la pieza de citar un
+        # repositorio inexistente. Una ruta propia no se mide contra GitHub.
+        (self.raiz / "docs").mkdir(exist_ok=True)
+        (self.raiz / "docs" / "MEDICION-ESTRENOS-2026-11-29.json").write_text("{}", encoding="utf-8")
+        self.pieza("El JSON queda en `docs/MEDICION-ESTRENOS-2026-11-29.json`.\n")
+        self.estados = {}
+        g = self.mide()
+        self.assertTrue(g.pasa)
+        self.assertIn("0 repositorios medidos", g.detalle)
+
+    def test_un_archivo_citado_que_no_existe_tampoco_se_pregunta_a_github(self):
+        self.pieza("El JSON queda en `docs/medicion-que-no-existe.json`.\n")
+        g = self.mide()
+        self.assertTrue(g.pasa, "una ruta muerta la mide G17/G18, no la API de GitHub")
+        self.assertIn("0 repositorios medidos", g.detalle)
+
     def test_sin_piezas_no_se_aprueba_por_la_puerta_de_atras(self):
         # El defecto de origen: «0 enlaces revisados» en verde. Ahora, sin piezas, la compuerta sigue
         # pasando pero su detalle dice 0 medidos, y la vara la marca como sin objeto (∅).
