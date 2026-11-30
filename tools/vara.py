@@ -855,6 +855,30 @@ def _entero(texto: str) -> int:
     return int(re.sub(r"[^\d]", "", texto))
 
 
+def _resuelve_cita(ruta: str) -> bool:
+    """¿El árbol sostiene esta cita?
+
+    Tres intentos, de estricto a laxo: la ruta exacta desde la raíz; la ruta colgada de cada carpeta
+    de primer nivel (`guia-maestra/datos/apps/` sostiene la cita `datos/apps/`, y `tools/` sostiene
+    la vieja `herramientas/novedad_gate.py` por su nombre); y el nombre del archivo en cualquier
+    carpeta. No es laxitud: la casa mudó `herramientas/` a `tools/` y la ley siguió citando la ruta
+    vieja sin que nada cerrara, porque G18 solo miraba desde la raíz. Lo que se persigue es el
+    archivo que no está en ninguna parte, no el que cambió de carpeta.
+    """
+    limpia = ruta.rstrip("/")
+    if (RAIZ / limpia).exists():
+        return True
+    if limpia.startswith(("/", "~")) or re.match(r"^[a-z]+\.[a-z]{2,}/", limpia):
+        return False   # ruta del sistema o URL: no la sostiene este árbol y no es errata suya
+    nombre = limpia.split("/")[-1]
+    for d in RAIZ.iterdir():
+        if not d.is_dir() or d.name == ".git":
+            continue
+        if (d / limpia).exists():
+            return True
+    return nombre in _nombres_del_arbol()
+
+
 def _documentos_de_la_ley() -> list[Path]:
     docs = [RAIZ / f for f in LEY]
     for d in LEY_DIRS:
@@ -896,7 +920,7 @@ def g18_citas_de_la_ley(informe: InformeVara) -> None:
                 if not (ruta.endswith("/") or re.search(r"\.[a-z0-9]{2,5}$", ruta)):
                     continue  # sin extensión ni barra final no es una ruta de archivo
                 citas += 1
-                if not (RAIZ / ruta).exists():
+                if not _resuelve_cita(ruta):
                     fallos.append(f"{rel}:{n}: cita «{ruta}», que ya no existe")
         # Segunda pasada: nombres sueltos de archivo citados en backticks, sin carpeta delante
         # (`medidos-36-2026-11-27.json`). La primera versión de G18 exigía prefijo de carpeta y por

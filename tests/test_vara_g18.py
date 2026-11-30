@@ -90,6 +90,23 @@ class CitasDeLaLey(unittest.TestCase):
                  "| Antes | Ahora |\n| :--- | :--- |\n| `viejo-doc.md` | `nuevo.md` |\n")
         self.assertTrue(self.mide().pasa)
 
+    # ── Citas que se mudaron de carpeta (no son erratas, son mudanzas) ─────────────────────────
+    def test_una_cita_colgada_de_otra_carpeta_pasa(self):
+        # Caso real: la ley cita `datos/apps/` y la carpeta vive en `guia-maestra/datos/apps/`.
+        (self.raiz / "guia-maestra" / "datos" / "apps").mkdir(parents=True)
+        self.ley("MAPA-DEL-ARCHIVO.md", "Los datos en `datos/apps/`.\n")
+        self.assertTrue(self.mide().pasa, "una carpeta que existe con otra base no es una cita muerta")
+
+    def test_una_herramienta_que_cambio_de_nombre_de_carpeta_pasa(self):
+        # Caso real: `herramientas/novedad_gate.py` → hoy es `tools/novedad_gate.py`.
+        (self.raiz / "tools" / "novedad_gate.py").write_text("", encoding="utf-8")
+        self.ley("CORAZON-LA-BANDITA.md", "Lo comprueba `herramientas/novedad_gate.py`.\n")
+        self.assertTrue(self.mide().pasa)
+
+    def test_una_ruta_del_sistema_no_se_cobra_a_la_ley(self):
+        self.ley("CORAZON-LA-BANDITA.md", "Los tokens viven en `~/.boveda/tokens.env`.\n")
+        self.assertTrue(self.mide().pasa, "una ruta de la máquina no es una promesa del árbol")
+
     def test_la_compuerta_esta_enchufada_en_la_vara(self):
         # La primera mutación que probé fue quitar G18 de TODAS: las siete pruebas seguían en verde
         # porque llamaban a la función a mano. Una compuerta que existe pero no se ejecuta es
