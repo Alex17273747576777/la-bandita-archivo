@@ -2,22 +2,29 @@
 
 *Una casa que verifica antes de recomendar. Todo dato que aparece aquí tiene fecha, método y evidencia; lo que no se pudo medir se declara hueco, nunca se rellena.*
 
-**TL;DR —** desde el **15 de noviembre de 2026** este repositorio es una **casa de reglas y un entorno de trabajo**: la ley, la medida operativa y las habilidades, más un **archivo medido** (la guía maestra de 70 fichas y un registro de 6.838 fichas con su evidencia cruda). Las series de canal fueron **retiradas** ese mismo día por orden del dueño: la carpeta `Arena-Reimagined/01-PUBLICACIONES/` ya no existe (458 ficheros borrados; el historial git y las actas los conservan). Todo lo que se declara aquí se comprueba con un comando: `make verificar` (registro + sello + compuertas G0 a G17 + autoprueba sintética). Con prisa: `make doctor`. A leer: `guia-maestra/`. A auditar: `ARQUITECTURA.md` y `REGLAS/INDICE-DE-REGLAS.md`.
+**TL;DR —** desde el **15 de noviembre de 2026** este repositorio es una **casa de reglas y un archivo medido**; desde el **29 de noviembre de 2026** la serie de publicaciones está **reabierta con un canal vivo** (`es-dominicano`) y dos piezas publicadas (02 y 03). Las series viejas siguen retiradas y su ausencia está declarada. Todo lo que se declara aquí se comprueba con un comando: **21 compuertas, `fallos: NINGUNO`, 97 pruebas** (`make verificar`). Con prisa: `make doctor`. A leer: `guia-maestra/`. A auditar: `ARQUITECTURA.md` y `REGLAS/INDICE-DE-REGLAS.md`.
 
 ---
 
-## El retiro del 15 de noviembre de 2026
+## El retiro del 15 de noviembre y la reapertura del 29
 
-Por orden del dueño se **borraron todas las publicaciones**: 458 ficheros rastreables de `Arena-Reimagined/01-PUBLICACIONES/`, carpeta que ya no existe. La constancia vive en el **ADDENDUM DE RETIRO** de `CORAZON-LA-BANDITA.md` y en el **Addendum 3** de `docs/ACTA-RESELLADO-2026-11-14.md`. No se reescribió nada para disimular: lo retirado permanece en el historial git de este repositorio y en las actas históricas. La regla de la casa sigue siendo la misma —lo que se publicó una vez no se retoca— y lo que se retira, se retira con acta fechada.
+El **15 de noviembre de 2026** se borraron por orden del dueño las 458 publicaciones de
+`Arena-Reimagined/01-PUBLICACIONES/`; el **29 de noviembre** la serie se reabrió con **un solo canal
+vivo** (`es-dominicano`) y **dos piezas medidas**: la 02, sobre la auditoría de una tienda ajena, y la
+03, sobre treinta programas nacidos en los últimos cuatro meses. Las piezas retiradas siguen
+retiradas: `docs/bandas.json` lo declara canal por canal (`_vivo`, `_retirada`) y **G19** cierra si lo
+declarado no coincide con el árbol. La constancia está en el CORAZON («ADDENDUM DE RETIRO» y «NOTA DE
+REAPERTURA») y las actas del 29 y del 30 de noviembre.
 
-El sitio generado (`site/`) quedó congelado tal como estaba antes del retiro: es un artefacto histórico, no un producto vivo.
+Lo que se retira se conserva en el historial git y en los envíos congelados (`docs/envios/`); lo que
+se publica, no se retoca.
 
 La casa quedó en **tres capas vivas y un archivo**:
 
 | Capa | Dónde | Qué contiene |
 |---|---|---|
 | **1 · Ley** | `CORAZON-LA-BANDITA.md` · `CIMIENTOS/` · `PROCESOS/` | Principios, precedencia, criterios obligatorios, manual de estilo; §14 sincronizado con las bandas |
-| **2 · Medida operativa** | `REGLAS/INDICE-DE-REGLAS.md` · `docs/bandas.json` · `Makefile` · `tools/vara.py` · `tools/vara_idiomas.py` | Índice de reglas fechado, presupuesto por canal, compuertas **G0 a G17** y **G20 a G23**, ritual de sellado |
+| **2 · Medida operativa** | `REGLAS/INDICE-DE-REGLAS.md` · `docs/bandas.json` · `Makefile` · `tools/vara.py` · `tools/vara_idiomas.py` | Índice de reglas fechado, presupuesto y paquete mínimo por canal, **21 compuertas** (G0–G19, G24) y G20–G23, ritual de sellado |
 | **3 · Habilidades** | `SKILLS/` · `Arena-Reimagined/HABILIDADES/` · `ENTORNO-DE-TRABAJO/` | Habilidades ejecutables, entorno con su LEEME de supervivencia, registro de fallas y contraparches, moldes por idioma |
 | **Archivo** | `guia-maestra/` · `registry/` · `ARCHIVO-HISTORICO/` · `attestations/` | 70 fichas medidas en 12 capítulos, 6.838 fichas con payload crudo, la memoria por meses, sellos SHA-256 encadenados |
 
@@ -25,17 +32,17 @@ La casa quedó en **tres capas vivas y un archivo**:
 
 ---
 
-## Estado hoy (21 de noviembre de 2026)
+## Estado hoy (30 de noviembre de 2026)
 
 | Qué | Valor del corte | Cómo se comprueba |
 |---|---|---|
-| Compuertas de la casa | `fallos: NINGUNO` | `make verificar` |
-| Banditas por idioma | Moldes verificados (retiro vigente) · G20–G23 listas | `python3 tools/vara_idiomas.py` |
+| Compuertas de la casa | 21 compuertas · `fallos: NINGUNO` · 97 pruebas | `make verificar` |
+| Banditas por idioma | Canal vivo `es-dominicano`; `vara_idiomas` sin rojos | `python3 tools/vara_idiomas.py` |
 | Norma Richard Feynman | 12 capítulos + 6 documentos normativos (4/4 pasos) | `python3 tools/feynman_verificar.py` |
 | Fichas del registro | 6.838 válidas (con huella lógica SQL) | `python3 tools/registro_construir.py --verificar` |
 | Sello | lote del día, huella encadenada a la anterior | `python3 tools/atestar.py --verificar` |
 | Guía maestra | `guia-maestra/` · 12 capítulos · 70 fichas | `make medir-guia` |
-| Reglas de publicación | `docs/REGLAS-DE-PUBLICACION-Y-ARCHIVO.md` (envíos congelados en `docs/envios/`, serie canal retirada) | Addendum 3 + nota 2026-11-21 |
+| Piezas vivas | 02 (10.637 car.) y 03 (17.240 car.), VERDE en `manual_gate`, con envío congelado | `python3 tools/manual_gate.py --verificar` |
 
 Las cifras del lote vigente (fecha, archivos, huella y huella anterior) se leen de su JSON en `attestations/`: ningún número se escribe a mano donde un archivo puede decirlo.
 
