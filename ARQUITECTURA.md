@@ -12,7 +12,7 @@
 |---|---|---|---|
 | **Ley** | `CIMIENTOS/` · `corpus-la-bandita/` · `PROCESOS/` · `SKILLS/` | Principios, precedencia, criterios obligatorios, manual de estilo, contrato de datos, raya legal | Se cambia poco y se cambia en acta |
 | **Oficio** | `tools/` · `registry/` · `schemas/` | Las 31 herramientas, las 9.472 fichas medidas y los esquemas que las validan | Cada vez que se mide o se corrige un método |
-| **Producto** | `guia-maestra/` · `Arena-Reimagined/01-PUBLICACIONES/` · `site/` | La guía de doce capítulos, las piezas de los dos canales y el sitio generado | Cada publicación |
+| **Producto** | `guia-maestra/` · `docs/envios/` · `site/` | La guía de doce capítulos, los envíos congelados y el sitio generado (la serie de canal se retiró el 2026-11-15) | Cada publicación |
 
 La separación no es decorativa. Una ley que se puede tocar mientras se publica deja de ser ley; un producto que depende de una herramienta no documentada deja de ser producto y pasa a ser el recuerdo de quien lo hizo. Con las tres capas separadas, **cualquiera puede auditar el producto contra la ley sin leer una línea de código.**
 
@@ -136,7 +136,7 @@ Lo que se declara aquí se puede volver a medir con `make verificar`.
 | `registry/` + `_evidencia/` | La materia prima medida y el payload que la respalda | [`docs/VENCIMIENTOS.md`](docs/VENCIMIENTOS.md) |
 | `registry/` + `schemas/` | La materia prima medida y su contrato | [`docs/INDICE.md`](docs/INDICE.md) |
 | `guia-maestra/` | Datos, textos y páginas de la guía | `guia-maestra/README.md` |
-| `Arena-Reimagined/01-PUBLICACIONES/` | Piezas del ciclo vivo, dos canales | `LEEME-de-la-carpeta.md` de cada canal |
+| `docs/envios/` | Envíos congelados de las piezas ya escritas (1 pieza por envío) | `COMO-SE-MANDA.md` |
 | `docs/` | Actas, políticas, bandas, envíos y tableros | [`docs/INDICE.md`](docs/INDICE.md) |
 | `ARCHIVO-HISTORICO/` | La memoria: todo lo anterior, con su fecha | [`MAPA-DEL-ARCHIVO.md`](MAPA-DEL-ARCHIVO.md) |
 | `.github/workflows/vara.yml` | La puerta de la integración continua | este documento, §3 |

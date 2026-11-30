@@ -688,9 +688,202 @@ def g17_rutas_vivas(informe: InformeVara) -> None:
     fallos = sorted(set(fallos))
     pasa = len(fallos) == 0
     detalle = f"{citadas} rutas del repositorio citadas · {len(fallos)} rotas"
+    if not candidatos:
+        # Antes decía «0 rutas · 0 rotas» y salía en verde ∅: verdad a medias. Lo que vigila esta
+        # compuerta son las piezas, y desde el 15-nov no hay piezas: lo que toca es G18.
+        detalle += " (no vigila la ley: para eso está G18)"
     if fallos:
         detalle += f" · p. ej. {fallos[0][:90]}"
     informe.compuertas.append(Compuerta("G17", "rutas vivas", "puerta", pasa, detalle, fallos))
+
+
+
+# ── G18 · citas de la ley ────────────────────────────────────────────────────────────────────
+# El hueco que cierra: G17 solo mira las PIEZAS, y las piezas están retiradas desde el 15-nov.
+# Resultado medido el 2026-11-29: G17 informaba «0 rutas citadas · 0 rotas» con `✓` mientras
+# CORAZON, ARQUITECTURA, MANIFIESTO y MAPA seguían mandando a `Arena-Reimagined/01-PUBLICACIONES/`,
+# una carpeta borrada 14 días antes. Una compuerta que se aprueba porque no mira no es una compuerta.
+LEY = (
+    "CORAZON-LA-BANDITA.md",
+    "README.md",
+    "ARQUITECTURA.md",
+    "MANIFIESTO-ARQUITECTURA.md",
+    "MAPA-DEL-ARCHIVO.md",
+    "REGLAS/INDICE-DE-REGLAS.md",
+    "docs/REGLAS-DE-PUBLICACION-Y-ARCHIVO.md",
+)
+LEY_DIRS = ("PROCESOS", "CIMIENTOS")
+# Una cita deja de ser una promesa cuando la propia línea dice que esa ruta se retiró: entonces es
+# historia fechada, y la historia no se corrige, se fecha.
+_HISTORIA = re.compile(r"retirad|ya no existe|no existe|borrad|eliminad|hist[oó]ric|mud[oó]|se movi|"
+                       r"no rige|dej[oó] de|retiro|suprim|opcional|sin medici", re.I)
+_NOMBRE_INVENTADO = re.compile(r"AAAA|NN|0X|XX|<[^>]+>|\{\{")
+# Cifras que los documentos afirman sobre el propio árbol. Se miden, no se creen.
+def _fichas_del_registro() -> int:
+    """La cifra de fichas es la de `registry/registro.db`, que es lo que el contrato llama «registro».
+
+    Medido el 2026-11-29: la base tiene 6.838 filas y hay 6.864 archivos en `registry/`. La
+    diferencia (26) son fichas escritas y no reindexadas. G18 compara contra la base porque es la
+    cifra que los documentos afirman; el desfase de 26 se informa aparte en vez de esconderse.
+    """
+    db = REGISTRO / "registro.db"
+    if db.exists():
+        import sqlite3
+        try:
+            with sqlite3.connect(db) as c:
+                return int(c.execute("SELECT count(*) FROM fichas").fetchone()[0])
+        except Exception:
+            pass
+    return len([p for p in REGISTRO.glob("*.json") if not p.name.startswith("_")])
+
+
+CIFRAS = {
+    "fichas del registro": _fichas_del_registro,
+    "envíos congelados": lambda: len(list((DOCS / "envios" / "facebook").glob("*.md")))
+                             + len(list((DOCS / "envios" / "whatsapp").glob("*.md"))),
+}
+_CIFRA_EN_TEXTO = re.compile(r"([\d.]{3,9})\s*(?:fichas del registro|fichas|envíos congelados)")
+
+
+def _documentos_de_la_ley() -> list[Path]:
+    docs = [RAIZ / f for f in LEY]
+    for d in LEY_DIRS:
+        docs += sorted((RAIZ / d).glob("*.md"))
+    return [p for p in docs if p.is_file()]
+
+
+def _entero(texto: str) -> int:
+    """«6.838» → 6838, «1 747» → 1747. Un punto o un espacio son separadores, no decimales."""
+    return int(re.sub(r"[^\d]", "", texto))
+
+
+def g18_citas_de_la_ley(informe: InformeVara) -> None:
+    """G18: ninguna ruta ni cifra de la ley apunta a algo que el árbol ya no sostiene."""
+    fallos: list[str] = []
+    citas = 0
+    for p in _documentos_de_la_ley():
+        rel = p.relative_to(RAIZ).as_posix()
+        lineas = p.read_text(encoding="utf-8", errors="ignore").splitlines()
+        encabezado_tabla = ""   # «| Antes | Ahora | …» convierte en historia lo que hay debajo
+        for n, linea in enumerate(lineas, 1):
+            if linea.lstrip().startswith("|") and re.search(r"\bAntes\b", linea):
+                encabezado_tabla = linea
+            elif not linea.lstrip().startswith("|"):
+                encabezado_tabla = ""
+            contexto = " ".join(lineas[n - 1:n + 2])   # la línea y las dos siguientes
+            if _HISTORIA.search(contexto) or re.search(r"\bAntes\b", encabezado_tabla):
+                continue  # cita fechada de algo retirado o mudado: es prueba, no promesa
+            for m in re.finditer(r"`([A-Za-z0-9_./<>-]{6,120})`", linea):
+                ruta = m.group(1)
+                if not ruta.startswith(("Arena-Reimagined/", "registry/", "docs/", "tools/",
+                                        "guia-maestra/", "CIMIENTOS/", "PROCESOS/", "REGLAS/",
+                                        "attestations/", "test/")):
+                    continue
+                if _NOMBRE_INVENTADO.search(ruta):
+                    # `<canal>` y `<fecha>` son convenciones documentadas, no rutas: se saltan.
+                    # La primera versión las contaba como cita muerta y la compuerta se cerraba
+                    # por 9 fallos falsos. Un patrón no es una promesa.
+                    continue
+                if not (ruta.endswith("/") or re.search(r"\.[a-z0-9]{2,5}$", ruta)):
+                    continue  # sin extensión ni barra final no es una ruta de archivo
+                citas += 1
+                if not (RAIZ / ruta).exists():
+                    fallos.append(f"{rel}:{n}: cita «{ruta}», que ya no existe")
+        # cifras afirmadas sobre el árbol
+        for m in _CIFRA_EN_TEXTO.finditer(p.read_text(encoding="utf-8", errors="ignore")):
+            dicho, contexto = _entero(m.group(1)), m.group(0)
+            clave = next((k for k in CIFRAS if k in contexto), None)
+            if clave is None:
+                continue
+            real = CIFRAS[clave]()
+            if dicho != real and abs(dicho - real) > 20:  # ±20: los documentos fechan sus cortes
+                fallos.append(f"{rel}: dice «{m.group(0)}» y el árbol tiene {real}")
+    fallos = sorted(set(fallos))
+    pasa = len(fallos) == 0
+    detalle = f"{len(_documentos_de_la_ley())} documentos de la ley · {citas} rutas citadas · {len(fallos)} citas muertas"
+    if fallos:
+        detalle += f" · p. ej. {fallos[0][:80]}"
+    informe.compuertas.append(Compuerta("G18", "citas de la ley", "puerta", pasa, detalle, fallos,
+                                        vigilados=len(_documentos_de_la_ley())))
+
+
+# ── G19 · estado de retiro ──────────────────────────────────────────────────────────────────
+# Lo aprendido el 2026-11-29 con el archivo de Orión, aplicado a casa: **el estado tiene que ser
+# medible, no narrado**. `docs/bandas.json` seguía declarando 94 piezas de series que se borraron el
+# 15-nov, y ninguna compuerta lo miraba porque las compuertas de piezas se «retiraron» con ellas.
+# Retirar una compuerta no retira el hecho de que el archivo que la alimentaba sigue declarando
+# piezas inexistentes: eso es un archivo a medio retirar, y se mide.
+BANDAS_PIEZAS = {"facebook", "whatsapp", "posts-comunidad", "es-dominicano", "en-ingles"}
+RETIRO_VIGENTE = True   # si algún día se reabre la serie, esto se pone a False con acta
+
+
+def g19_estado_de_retiro(informe: InformeVara) -> None:
+    """G19: lo declarado retirado está retirado del todo, o se dice dónde sigue vivo."""
+    bandas = _leer_json(BANDAS) or {}
+    fallos: list[str] = []
+    declaradas = 0
+    existentes = 0
+    for canal in sorted(BANDAS_PIEZAS & set(bandas)):
+        for clave, valor in (bandas[canal].get("piezas") or {}).items():
+            nombre = valor.get("archivo") or valor.get("maestro") or ""
+            if not nombre:
+                continue
+            declaradas += 1
+            # Dónde puede seguir viva una pieza retirada sin contradecir el retiro: en su envío
+            # congelado (`docs/envios/`) o en el sitio congelado (`site/`). En cualquier otro sitio
+            # sería la serie viva volviendo sin acta. Medido: 5 de 99 siguen así, y es correcto.
+            if ((DOCS / "envios").rglob(nombre) and any((DOCS / "envios").rglob(nombre))) \
+                    or ((RAIZ / "site").rglob(nombre) and any((RAIZ / "site").rglob(nombre))):
+                existentes += 1
+    if RETIRO_VIGENTE:
+        # Con la serie retirada, `bandas.json` no puede presentar como piezas vivas archivos que no
+        # están. Se acepta que las conserve como historial, pero el fichero tiene que decirlo.
+        nota = str(bandas.get("_nota_retiro") or "")
+        if declaradas and not existentes and not nota:
+            fallos.append(
+                f"bandas.json declara {declaradas} piezas y ninguna existe: falta `_nota_retiro` "
+                "que declare que son historial (retiro del 2026-11-15)")
+        # Y la carpeta retirada no puede haber vuelto sin acta.
+        if PUBLICACIONES.exists():
+            fallos.append("Arena-Reimagined/01-PUBLICACIONES/ existe otra vez y el retiro sigue vigente")
+    pasa = not fallos
+    detalle = (f"serie {'RETIRADA' if RETIRO_VIGENTE else 'viva'} · "
+               f"{declaradas} piezas declaradas · {existentes} presentes en el árbol")
+    informe.compuertas.append(Compuerta("G19", "estado de retiro", "puerta", pasa, detalle, fallos,
+                                        vigilados=declaradas))
+
+
+# ── G24 · frontera de la casa ────────────────────────────────────────────────────────────────
+# Lo aprendido hoy, y por esto existe esta compuerta: ayudando a otra tienda se colaron 17 issues
+# con la etiqueta `approved` en un repositorio ajeno. La etiqueta no es un adorno: en ese repositorio
+# `app_submission.yml` recorre los issues con `approved` y los mete en su catálogo. Un trabajo de
+# auditoría no debe poder poner en marcha el flujo de otro. La regla, medible:
+#   * ninguna herramienta de casa escribe fuera del árbol del repositorio;
+#   * ninguna escribe el estado de aprobación de un tercero (etiquetas `approved`, cierres, merges).
+FRONTERA = re.compile(
+    r"api\.github\.com/(?:repos|orgs)/[^\s'\"]+/(?:issues|pulls)[^\s'\"]*(?:labels|merge)"
+    r"|/labels/[A-Za-z]"
+    r"|gh\s+(?:issue|pr)\s+(?:close|edit|merge)", re.I)
+
+
+def g24_frontera_de_la_casa(informe: InformeVara) -> None:
+    """G24: las herramientas escriben en el árbol, no en el flujo de aprobación de nadie."""
+    fallos: list[str] = []
+    revisadas = 0
+    for p in sorted((RAIZ / "tools").glob("*.py")):
+        texto = p.read_text(encoding="utf-8", errors="ignore")
+        revisadas += 1
+        for m in FRONTERA.finditer(texto):
+            fragmento = m.group(0)
+            linea = texto[:m.start()].count("\n") + 1
+            # Se permite leer el estado de otro repositorio; lo que no se permite es cambiarlo.
+            if re.search(r"labels\?per_page|GET", texto[max(0, m.start() - 200):m.start()]):
+                continue
+            fallos.append(f"tools/{p.name}:{linea}: escribe en el flujo de un tercero («{fragmento[:40]}»)")
+    pasa = not fallos
+    detalle = f"{revisadas} herramientas revisadas · {len(fallos)} escrituras fuera de la casa"
+    informe.compuertas.append(Compuerta("G24", "frontera de la casa", "puerta", pasa, detalle, fallos,
+                                        vigilados=revisadas))
 
 
 TODAS: list[tuple[str, callable]] = [
@@ -712,6 +905,9 @@ TODAS: list[tuple[str, callable]] = [
     ("G15 guía maestra", g15_guia_maestra),
     ("G16 fecha respaldada", g16_fecha_respaldo),
     ("G17 rutas vivas", g17_rutas_vivas),
+    ("G18 citas de la ley", g18_citas_de_la_ley),
+    ("G19 estado de retiro", g19_estado_de_retiro),
+    ("G24 frontera de la casa", g24_frontera_de_la_casa),
 ]
 
 

@@ -31,8 +31,8 @@ máquina pueda decir «este dato es viejo» sin interpretar prosa.
 
 ## Dónde vive cada dato
 
-- `registry/*.json` — fichas individuales (contrato v1).
-- `registry/_indice.json` y `registry/_calidad.json` — índice y salud del censo (generados).
+- `registry/*.json` — fichas individuales (contrato v1). **Corte 2026-11-29:** la base `registry/registro.db` tiene 6.838 filas y hay 6.864 archivos de ficha — 26 escritos y no reindexados. La cifra que los documentos afirman es la de la base; `tools/registro_construir.py --verificar` es lo que cierra la diferencia.
+- `registry/_indice.json` — índice del censo (generado). *(La salud del censo la mide `tools/vara.py` G1–G4; el antiguo archivo de calidad del censo ya no se escribe.)*
 - `docs/envios/_medicion-{canal}.json` — censo de trabajo de los envíos (estrellas, licencia,
   empujón, versión por repo medido para las piezas del canal).
 - `site/datos/registro.json` — proyección compacta para el frontend (generada, no fuente).

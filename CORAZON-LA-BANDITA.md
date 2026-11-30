@@ -814,7 +814,7 @@ Antes: el envío que se copia es el **generado** · no se edita a mano en el can
 
 ## 24. RETIRAR O CORREGIR UNA PIEZA
 
-Orden obligatorio: **acta → pieza → envío → sello**. Saltarse un paso deja huérfanos que rompen G5 o G9 y obliga a re-sellar el lote entero. Toda corrección deja rastro en `docs/ERRATA-AAAA-MM-DD.md` con: qué estaba mal, cómo se detectó, qué se cambió y qué compuerta lo confirma.
+Orden obligatorio: **acta → pieza → envío → sello**. Saltarse un paso deja huérfanos que rompen G5 o G9 y obliga a re-sellar el lote entero. Toda corrección deja rastro en `docs/ERRATA-<fecha>.md` con: qué estaba mal, cómo se detectó, qué se cambió y qué compuerta lo confirma.
 
 **Reinicio declarado.** Si el fallo es de raíz —una lista construida sobre un supuesto equivocado— la casa reinicia la lista desde la 01 y lo dice en voz alta. Reiniciar no es fracasar: es no arrastrar el error. *(Precedente: 2-nov-2026, reinicio de la oleada con retiro de 31 piezas y acta; 3-nov-2026, enmienda de doctrina por el caso Shizuku/OmniShizuku.)*
 
@@ -1178,7 +1178,7 @@ Ver §31, con su bloque `#task` numerado.
 **Local (`/home/user/NUCLEO`, 3,4 MB):** este hiperdocumento, el corpus histórico, las herramientas, el esquema, las licencias, el MCP y esta ley. Nada más.
 **Remoto (`Alex17273747576777/la-bandita-archivo`):** las piezas, el registro de fichas, los envíos, los sellos, el sitio, `docs/` con las actas y `bandas.json`.
 
-**Rutas remotas que importan:** `Arena-Reimagined/01-PUBLICACIONES/{Facebook,WhatsApp}-dominicano-ES/` · `registry/` · `docs/envios/` · `docs/bandas.json` · `docs/CONFORMIDAD-MANUAL-<fecha>.md` · `docs/ERRATA-<fecha>.md` · `docs/CALENDARIO-DE-NOVEDADES.json` · `attestations/` · `tools/` · `site/` · `.github/workflows/vara.yml`.
+**Rutas remotas que importan:** `registry/` · `docs/envios/` · `docs/bandas.json` · `docs/CONFORMIDAD-MANUAL-<fecha>.md` · `docs/ERRATA-<fecha>.md` · `docs/CALENDARIO-DE-NOVEDADES.json` · `attestations/` · `tools/` · `site/` · `.github/workflows/vara.yml`.
 
 **Capacidad:** techo local de 128 MB y 10.000 archivos. Nunca clonar dentro de `/home/user`.
 
@@ -1493,13 +1493,13 @@ De **29.545 archivos / 471 MB a 97 archivos / 4,7 MB**, con 88/88 archivos del n
 
 ## 53. Erratas y correcciones
 
-Toda errata vive en `docs/ERRATA-AAAA-MM-DD.md` con cuatro datos: qué estaba mal, cómo se detectó, qué se cambió y qué compuerta lo confirma. La última registrada al corte es del 31-oct-2026. **Una corrección sin acta es una corrección que volverá.**
+Toda errata vive en `docs/ERRATA-<fecha>.md` (una por día, con la fecha en el nombre) con cuatro datos: qué estaba mal, cómo se detectó, qué se cambió y qué compuerta lo confirma. La última registrada al corte es del 31-oct-2026. **Una corrección sin acta es una corrección que volverá.**
 
 ## 54. Manifiesto de arquitectura (absorbido y actualizado al 3-nov-2026)
 
 Reglas para que el árbol siga siendo mantenible dentro de dos años. No son sugerencias: son el criterio con el que se acepta o se rechaza un cambio.
 
-1. **Una fuente de verdad por cosa.** *Actualizado:* **la ley es este documento**; las piezas, en `Arena-Reimagined/01-PUBLICACIONES/`; los datos medidos, en `registry/` y `docs/envios/`. Todo lo demás enlaza, no copia. Cuando dos archivos dicen lo mismo con palabras distintas, uno se convierte en enlace y se borra su cuerpo —que es exactamente lo que esta versión hizo con 40 documentos.
+1. **Una fuente de verdad por cosa.** *Actualizado:* **la ley es este documento**; las piezas retiradas, en el historial de git y en las actas (la serie se retiró el 2026-11-15); los datos medidos, en `registry/`; los envíos congelados, en `docs/envios/`. Todo lo demás enlaza, no copia. Cuando dos archivos dicen lo mismo con palabras distintas, uno se convierte en enlace y se borra su cuerpo —que es exactamente lo que esta versión hizo con 40 documentos.
 2. **El Markdown es fuente; el HTML es salida.** `site/` es un artefacto: se regenera con `python3 tools/sitio.py` y no se edita a mano. Si el HTML está mal, la pieza está mal.
 3. **Lo generado se marca como generado:** `site/`, `docs/envios/`, `site/datos/*.json`.
 4. **Lo que no se midió, no se escribe.** Un hueco declarado vale más que una estimación: el hueco se cierra mañana, la estimación se queda para siempre.
@@ -1681,4 +1681,55 @@ el calendario con sus campos, fechas y límite de 90 días. Cualquier pieza roja
 hace fallar G13. La serie sigue retirada; el resultado «SIN PIEZAS» permanece válido en ese modo.
 La regresión queda cubierta en `tests/test_vara_retiro.py` y `tools/autoprueba.py`.
 
+## NOTA DE REGLA — G18, G19 y G24: lo que la vara no estaba mirando — domingo 29 de noviembre de 2026 (UTC-4)
 
+**El hecho medido.** Al cerrar el trabajo del día se corrió la vara completa sobre un árbol que
+llevaba catorce días con la serie retirada. Dijo `fallos: NINGUNO` y, en la misma línea, que siete
+compuertas no tenían objeto que vigilar: G0, G6, G7, G8, G10, G12 y G13. Al leer el detalle, G17
+—«rutas vivas»— informaba `0 rutas citadas · 0 rotas` **en verde**, porque solo miraba las piezas y
+no había piezas. Mientras tanto, cuatro documentos de la ley seguían mandando a
+`Arena-Reimagined/01-PUBLICACIONES/`, una carpeta borrada el 15-nov: `ARQUITECTURA.md` (dos veces),
+`MANIFIESTO-ARQUITECTURA.md` (dos), `MAPA-DEL-ARCHIVO.md` (dos tablas) y `CORAZON` §54.1. Y
+`docs/bandas.json` seguía declarando **99 piezas** de series que ya no existen.
+
+Una compuerta que se aprueba porque no mira no es una compuerta. Ese es el error que la casa ya
+había corregido una vez en G2 (una puerta que cerraba el paso sin nombrar el fallo y dejaba el
+resumen en «NINGUNO»); este es el mismo error con otra cara.
+
+**Lo que cambia, y son tres reglas nuevas:**
+
+1. **G18 · citas de la ley.** Ninguna ruta ni cifra de los **documentos de la ley** puede apuntar a
+   algo que el árbol ya no sostiene. Vigila 20 documentos (la ley de la raíz, `REGLAS/`, `CIMIENTOS/`,
+   `PROCESOS/` y `docs/REGLAS-DE-PUBLICACION-Y-ARCHIVO.md`) y hoy mide **171 rutas** y las cifras de
+   fichas del registro y envíos congelados. Una cita **fechada** de algo retirado no es una promesa:
+   se conserva. Un **patrón** (`<canal>`, `<fecha>`) no es una ruta: se salta. Lo que no se salta es
+   una ruta viva que ya no existe, ni una cifra que el árbol desmiente.
+2. **G19 · estado de retiro.** Lo declarado retirado está retirado del todo o se dice dónde sigue
+   vivo. Con el retiro vigente: si `bandas.json` declara piezas que no existen, el fichero tiene que
+   llevar `_nota_retiro` que lo declare historial; y si `Arena-Reimagined/01-PUBLICACIONES/`
+   reaparece sin acta, la puerta se cierra. Las piezas retiradas que sí existen solo se aceptan en
+   su envío congelado (`docs/envios/`) o en el sitio congelado (`site/`).
+3. **G24 · frontera de la casa.** Ninguna herramienta de `tools/` escribe en el flujo de un tercero:
+   ni etiquetas de aprobación, ni cierres, ni merges en repositorios ajenos. Se permite **leer** el
+   estado de otro repositorio para auditarlo; lo que se prohíbe es ponerlo en marcha.
+
+**Por qué la tercera, y con el caso delante.** El mismo día, ayudando a otra tienda, se abrieron 17
+issues en un repositorio ajeno con la etiqueta `approved` puesta. En ese repositorio
+`app_submission.yml` recorre los issues con `approved` y los mete en su catálogo: la etiqueta no era
+un adorno, era apretar el botón de otro. Se corrigió pidiendo al mantenedor que las quitara (el
+token no tiene permiso para editar etiquetas en un repositorio ajeno) y el trabajo queda en issues
+abiertos, sin `approved`. G24 impide que una herramienta de casa vuelva a hacerlo por descuido.
+
+**Las 14 citas muertas que G18 encontró y que se corrigieron el mismo día** (no se reescribió ninguna
+acta: las actas son historia y se fechan, no se corrigen): `ARQUITECTURA.md` dos tablas del árbol,
+`MANIFIESTO-ARQUITECTURA.md` dos, `MAPA-DEL-ARCHIVO.md` tres, `CORAZON` §54.1 y la sección 53 de
+rutas remotas, `CIMIENTOS/02-CONTRATO-DATOS.md` un archivo generado que ya no se escribe, y
+`PROCESOS/05-FRONTEND.md` un contrato que hoy es opcional y no existía.
+
+**Compuertas que siguen sin objeto, y ahora se dice con nombre:** G0, G6, G7, G8, G10, G12 y G13
+miden piezas, y no hay piezas. **No se reactivan hasta que existan**, y no se finge que miden aire:
+G17 lo declara en su propia línea de detalle desde hoy.
+
+**Cómo se comprueba.** `python3 tools/vara.py` (21 compuertas) y
+`python3 -m unittest discover -s tests -p "test_*.py"` — **51 pruebas**, con 7 nuevas de G18 probadas
+por mutación: quitar G18 de la lista de la vara hace fallar la suite.
