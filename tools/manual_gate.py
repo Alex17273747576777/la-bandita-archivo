@@ -69,6 +69,13 @@ def _leer(ruta: Path) -> str:
     return ruta.read_text(encoding="utf-8")
 
 
+# Cabecera con fecha larga: el día escrito y el año, en la misma línea de cabecera.
+_CABECERA_LARGA = re.compile(
+    r"\b(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+\d{1,2}\s+de\s+[a-záéíóú]+\s+de\s+\d{4}\b"
+    r"|\b(?:lunes|martes|miércoles|jueves|viernes|sábado|domingo)\s+\d{1,2}-[a-z]{3}-\d{4}\b",
+    re.I)
+
+
 def _tiene_mapa(contenido: str) -> bool:
     return "🗺️" in contenido
 
@@ -109,6 +116,12 @@ def _canal_de_la_ruta(ruta: Path) -> str | None:
             return "facebook"
         if baja.startswith("whatsapp"):
             return "whatsapp"
+    for parte in reversed(ruta.parts):
+        baja = parte.lower()
+        if "es-dominicano" in baja:
+            return "es-dominicano"
+        if "en-ingles" in baja:
+            return "en-ingles"
     return None
 
 
@@ -149,7 +162,7 @@ def _tiene_una_pagina(contenido: str) -> bool:
     return "En una página" in contenido or "en una página" in contenido.lower()
 
 
-def _tiene_meme_corte(contenido: str) -> bool:
+def _tiene_meme_corte(contenido: str, completo: bool = False) -> bool:
     """Meme original de dos líneas, con guion largo, antes de la firma.
 
     Definición de docs/CONFORMIDAD-MANUAL-2026-11-02.md §M02: «dos líneas con guion
@@ -159,14 +172,19 @@ def _tiene_meme_corte(contenido: str) -> bool:
     todas en VENTANA por un texto que el manual nunca pidió.
     """
     corte = contenido.find("💓")
-    tramo = contenido[:corte] if corte > 0 else contenido[:4000]
+    # En un derivado la firma se repite en cada trozo de WhatsApp, así que cortar por la primera
+    # firma dejaría fuera media pieza. Ahí se busca en todo el texto.
+    tramo = contenido if completo else (contenido[:corte] if corte > 0 else contenido[:4000])
     # La cabecera del fijado («📎 *Comentario fijado · Pieza 01 — La huella…*») también
     # lleva guion largo y casaba el patrón: daba por buenos diez fijados que no tienen
     # meme. No es el meme, es el rótulo. Se descarta antes de mirar.
     tramo = "\n".join(l for l in tramo.splitlines() if not l.strip().startswith("📎"))
     # Dos líneas seguidas, no vacías, con guion largo, y con algo de gracia: no se
     # exige ingenio medible, se exige la forma que el manual describe.
-    return bool(re.search(r"[^\n]{15,}\s+—\s+[^\n]{15,}", tramo))
+    if re.search(r"[^\n]{15,}\s+—\s+[^\n]{15,}", tramo):
+        return True
+    # La otra forma documentada del meme: dos renglones propios, el segundo encabezado por raya.
+    return bool(re.search(r"[^\n]{25,}\n\s*—\s*[^\n]{15,}", tramo))
 
 
 def _tiene_firma(contenido: str) -> bool:
@@ -406,6 +424,62 @@ def _es_post_de_comunidad(ruta: Path) -> bool:
     return "posts-comunidad" in ruta.as_posix().lower() or ruta.name.startswith("post-")
 
 
+def _es_derivado_declarado(ruta: Path, bandas: dict) -> bool:
+    """¿Este texto está declarado como DERIVADO de un maestro en `docs/bandas.json`?
+
+    Un derivado es un corte: no lleva mapa, ni preguntas, ni fichas propias, y no se bandea. La
+    casa lo declara pieza por pieza (`derivados` dentro del canal). Se le siguen pidiendo las reglas
+    que sí le tocan —firma, remate, meme, nada que engañe, ningún secreto— porque esas viajan con
+    el texto a cualquier plataforma.
+    """
+    canal = _canal_de_la_ruta(ruta)
+    datos = bandas.get(canal) if canal else None
+    if not isinstance(datos, dict):
+        return False
+    declarados = {d for p in datos.get("piezas", {}).values() if isinstance(p, dict)
+                  for d in p.get("derivados", [])}
+    return ruta.name in declarados
+
+
+def _es_pieza_de_serie(ruta: Path) -> bool:
+    """¿Esta pieza es de la serie (lleva fichas) o es un recorte/epígrafe?
+
+    Los derivados de Instagram y WhatsApp son cortes del maestro y no llevan fichas por diseño: a
+    ellos no se les pide M08 ni M04. Una pieza de serie —un maestro o su versión de Facebook— sí.
+    """
+    nombre = ruta.name.lower()
+    return not ("-instagram-" in nombre or "-whatsapp-" in nombre or "-telegram-" in nombre)
+
+
+def _parrafos_de_seccion(contenido: str, titulo: str) -> list[str]:
+    """Los párrafos de una sección `## <titulo>`, sin el encabezado ni las líneas de adorno."""
+    lineas = contenido.splitlines()
+    ini = next((i for i, l in enumerate(lineas) if titulo.lower() in l.lower() and l.lstrip().startswith("#")), None)
+    if ini is None:
+        ini = next((i for i, l in enumerate(lineas) if titulo.lower() in l.lower()), None)
+    if ini is None:
+        return []
+    fin = len(lineas)
+    for j in range(ini + 1, len(lineas)):
+        if lineas[j].startswith("## "):
+            fin = j
+            break
+    cuerpo = "\n".join(lineas[ini + 1:fin])
+    return [p.strip() for p in re.split(r"\n\s*\n", cuerpo) if len(p.strip()) > 80]
+
+
+def _contar_preguntas(contenido: str) -> int:
+    """Preguntas de la sección de preguntas, contadas por sus signos de interrogación."""
+    bloque = ""
+    for titulo in ("Preguntas frecuentes", "❓", "FAQ"):
+        bloque = "\n".join(_parrafos_de_seccion(contenido, titulo)) if titulo != "FAQ" else bloque
+        if bloque:
+            break
+    if not bloque:
+        return 0
+    return len(re.findall(r"[¿?]", bloque)) // 2 or len(re.findall(r"\?\s*$", bloque, re.M))
+
+
 def _es_comentario_fijado(ruta: Path) -> bool:
     return "comentario-fijado" in ruta.name.lower()
 
@@ -430,7 +504,7 @@ def _evaluar_pieza(ruta: Path, bandas: dict) -> ResultadoPieza:
         rojo = True
 
     # M02: Meme del corte
-    m02 = _tiene_meme_corte(contenido)
+    m02 = _tiene_meme_corte(contenido, completo=_es_derivado_declarado(ruta, bandas))
     criterios.append(Criterio("M02", "meme del corte", m02, "presente" if m02 else "ausente"))
     if not m02:
         ventana = True
@@ -469,14 +543,20 @@ def _evaluar_pieza(ruta: Path, bandas: dict) -> ResultadoPieza:
         rojo = True
 
     # M05: «En una página» 3-5 párrafos
-    m05 = _tiene_una_pagina(contenido)
+    # Antes bastaba la frase «En una página» en cualquier parte; un epígrafe con el título y una
+    # línea vacía pasaba. Ahora se cuentan los párrafos de la sección, sin contar el encabezado.
+    m05 = _tiene_una_pagina(contenido) and len(_parrafos_de_seccion(contenido, "En una página")) >= 3
     criterios.append(Criterio("M05", "«En una página» 3-5 párrafos", m05, "presente" if m05 else "ausente"))
     if not m05:
         ventana = True
 
     # M06: FAQ 6-12 preguntas
-    m06 = bool(re.search(r"❓|Preguntas frecuentes|FAQ", contenido, re.I))
-    criterios.append(Criterio("M06", "FAQ 6-12", m06, "presente" if m06 else "ausente"))
+    # Antes bastaba el emoji ❓ o la palabra «FAQ»: una pieza con el letrero y cero preguntas
+    # pasaba. Ahora se cuentan las preguntas de la sección.
+    preguntas = _contar_preguntas(contenido)
+    m06 = 6 <= preguntas <= 12
+    criterios.append(Criterio("M06", "FAQ 6-12", m06,
+                              f"{preguntas} preguntas" if preguntas else "sin sección de preguntas"))
     if not m06:
         ventana = True
 
@@ -499,8 +579,10 @@ def _evaluar_pieza(ruta: Path, bandas: dict) -> ResultadoPieza:
     if not m07:
         ventana = True
 
-    # M08: Fichas con licencia
+    # M08: Fichas con licencia (y al menos una: una pieza de serie mide repositorios)
     m08, detalle_m08 = _fichas_con_licencia(contenido)
+    if m08 and "sin fichas" in detalle_m08 and _es_pieza_de_serie(ruta):
+        m08, detalle_m08 = False, "pieza de serie sin una sola ficha de repositorio con licencia"
     criterios.append(Criterio("M08", "fichas con licencia", m08, detalle_m08))
     if not m08:
         rojo = True
@@ -539,7 +621,15 @@ def _evaluar_pieza(ruta: Path, bandas: dict) -> ResultadoPieza:
         rojo = True
 
     # M13: Cabecera con fecha larga
-    m13 = bool(re.search(r"lunes|martes|miércoles|jueves|viernes|sábado|domingo", contenido))
+    #
+    # EL FALSO ROJO QUE ESTO CIERRA
+    # -----------------------------
+    # Antes bastaba que la palabra «domingo» apareciera EN CUALQUIER PARTE —una pieza que
+    # cuenta una reunión del domingo pasaba; una crónica escrita un domingo que habla de
+    # «ayer por la tarde» salía en rojo—. El criterio no pide nombrar un día: pide la
+    # cabecera con la fecha larga, que es la línea que la casa escribe
+    # «*La Bandita · domingo 29 de noviembre de 2026 · edición …*». Se busca eso.
+    m13 = bool(_CABECERA_LARGA.search(contenido))
     criterios.append(Criterio("M13", "cabecera con fecha larga", m13, "presente" if m13 else "ausente"))
     if not m13:
         ventana = True
@@ -574,6 +664,18 @@ def _evaluar_pieza(ruta: Path, bandas: dict) -> ResultadoPieza:
             if c.codigo in CRITERIOS_SOLO_DE_PIEZA:
                 criterios[i] = Criterio(c.codigo, c.nombre, True, "no aplica a un comentario fijado")
 
+    # Un derivado declarado no se juzga como pieza: es un corte del maestro.
+    if _es_derivado_declarado(ruta, bandas):
+        for i, c in enumerate(criterios):
+            if c.codigo in ("M04", "M05", "M06", "M08", "M11"):
+                criterios[i] = Criterio(c.codigo, c.nombre, True, "no aplica: derivado declarado de un maestro")
+        # Un epígrafe corto (el de Instagram, con tope de plataforma) no puede llevar bloque de notas:
+        # pedírselo sería pedirle que se pase del límite. Se dice, no se finge que lo tiene.
+        if largo <= 2500:
+            for i, c in enumerate(criterios):
+                if c.codigo == "M10":
+                    criterios[i] = Criterio("M10", c.nombre, True, "no aplica: epígrafe corto sin espacio para notas")
+
     # Un post de comunidad se juzga por las reglas del post: mapa, «En una página» y
     # FAQ son estructura de pieza de serie y no se le piden.
     if _es_post_de_comunidad(ruta):
@@ -585,6 +687,9 @@ def _evaluar_pieza(ruta: Path, bandas: dict) -> ResultadoPieza:
     # El estado se recalcula con los criterios que de verdad le tocan.
     if _es_comentario_fijado(ruta):
         rojo = any(not c.pasa for c in criterios if c.codigo not in CRITERIOS_SOLO_DE_PIEZA)
+    elif _es_derivado_declarado(ruta, bandas):
+        rojo = any(not c.pasa for c in criterios
+                   if c.codigo not in ("M04", "M05", "M06", "M08", "M11"))
     elif _es_post_de_comunidad(ruta):
         rojo = any(not c.pasa for c in criterios if c.codigo not in ("M04", "M05", "M06"))
 

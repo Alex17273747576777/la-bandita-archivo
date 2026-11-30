@@ -63,7 +63,12 @@ def derivar_es(txt):
     d["Facebook"] = sin_bold(sin_vallas(tablas_a_listas(txt)))
     # WhatsApp se parte: el tope de casa es 4.000 por mensaje y la firma va en cada uno.
     d["WhatsApp"] = partir_whatsapp(txt, FIRMA)
-    cap = f"{titulo}\n\n" + seccion(txt, "⚡")
+    # El epígrafe de Instagram lleva la CABECERA de la pieza —titular, fecha larga y medición con
+    # hora— antes de la tesis. Antes empezaba por la tesis, sin fecha ni meme: M13 y M02 salían en
+    # rojo por dos cosas que el recorte había tirado, no porque el maestro no las tuviera.
+    cabecera = [l for l in txt.splitlines()
+                if l.startswith("*La Bandita · ") or "Lectura total" in l]
+    cap = f"{titulo}\n\n" + "\n\n".join(cabecera) + "\n\n" + seccion(txt, "⚡")
     cap = sin_bold(tablas_a_listas(cap))
     cap = recorta(cap, 2000)
     d["Instagram"] = (cap + "\n\n#LaBandita #CodigoAbierto #esdominicano #OpenSource\n\n"
@@ -155,6 +160,24 @@ def partir_whatsapp(txt: str, firma: str) -> str:
     return ("\n\n⸻\n\n".join(
         f"*{i}/{total}*\n\n{m}\n\n{firma}" for i, m in enumerate(mensajes, 1)))
 
+MEME = re.compile(r"^\*([^*\n]{25,})\s+—\s+([^*\n]{15,})\*$", re.M)
+
+
+def con_meme(destino: str, maestro: str) -> str:
+    """Pega el meme del maestro al derivado que no lo lleve.
+
+    El meme es la firma de humor de la pieza y viaja a todas las plataformas, igual que la firma
+    textual. Se saca del maestro para no escribirlo dos veces; si el maestro no lo tiene, no se
+    inventa: el derivado sale sin meme y la compuerta lo dirá.
+    """
+    if MEME.search(destino):
+        return destino
+    m = MEME.search(maestro)
+    if not m:
+        return destino
+    return destino.replace(FIRMA, f"*{m.group(1)} — {m.group(2)}*\n\n" + FIRMA, 1)
+
+
 def main():
     ruta = pathlib.Path(sys.argv[1])
     txt = ruta.read_text(encoding="utf-8")
@@ -176,7 +199,7 @@ def main():
         if solo and p != solo:
             continue
         out = ruta.with_name(base.replace(f"-{tag}-", f"-{tag}-{p}-", 1))
-        contenido = der[p] + (f"\n\n*Derivado de {nombre} por tools/derivar_plataformas.py el {FECHA} "
+        contenido = con_meme(der[p], txt) + (f"\n\n*Derivado de {nombre} por tools/derivar_plataformas.py el {FECHA} "
                               f"· longitud {len(der[p])} car. · maestro en banda: {ok} ({cuerpo} car.)*\n")
         out.write_text(contenido, encoding="utf-8")
         print(f"  -> {out.name}  ({len(contenido)} car.)")
