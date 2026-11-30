@@ -93,6 +93,14 @@ class Enlaces(unittest.TestCase):
         self.assertTrue(g.pasa, "una ruta muerta la mide G17/G18, no la API de GitHub")
         self.assertIn("0 repositorios medidos", g.detalle)
 
+    def test_una_carpeta_de_la_casa_citada_con_un_archivo_que_falta_tampoco_es_un_repositorio(self):
+        # G18 persigue la cita muerta de la ley; G7 no debe mandarla a GitHub. `docs/` es una carpeta
+        # de la casa: lo que venga detrás es una ruta aunque hoy no exista.
+        (self.raiz / "docs").mkdir(exist_ok=True)
+        self.pieza("Falta `docs/un-archivo-que-no-existe.json`.\n")
+        g = self.mide()
+        self.assertIn("0 repositorios medidos", g.detalle)
+
     def test_sin_piezas_no_se_aprueba_por_la_puerta_de_atras(self):
         # El defecto de origen: «0 enlaces revisados» en verde. Ahora, sin piezas, la compuerta sigue
         # pasando pero su detalle dice 0 medidos, y la vara la marca como sin objeto (∅).
