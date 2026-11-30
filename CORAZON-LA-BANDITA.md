@@ -1774,3 +1774,29 @@ mismo día: 9.671 apps censadas, 3.492 candidatas, 2.542 tras las reglas, 17 pro
 porque los enlaces viven en la pieza y aún no hay revisión de URLs de esta serie).
 `tools/vara_idiomas.py` → **NINGUN ROJO** con 4/4 derivados. **61 pruebas.** Sello del lote
 `2026-11-29` encadenado al anterior.
+
+## NOTA DE MEDICIÓN — las compuertas nuevas, puestas a prueba — domingo 29 de noviembre de 2026 (UTC-4)
+
+Lo que la primera pasada dejó sin probar, probado. Tres hallazgos, y los tres eran míos:
+
+1. **G24 no veía su propio caso.** La escribí el mismo día en que abrí 17 issues con la etiqueta
+   `approved` en un repositorio ajeno, y la escribí mirando solo la ruta `/labels`. Un `POST
+   /repos/ajeno/issues` con `labels: ["approved"]` en el cuerpo —exactamente lo que hice— pasaba.
+   Ahora mide la ventana de 400 caracteres alrededor de la ruta del flujo, y las rutas que ya son
+   escritura por sí mismas (`/merge`, `/labels/`). Lo encontró la prueba, no una lectura.
+2. **G24 marcaba `tools/vara.py` tres veces** por contener los patrones que definen qué es una
+   escritura. La compuerta se leía a sí misma: no distinguía código de manual de instrucciones.
+   Ahora pasa el archivo por `_solo_codigo` (fuera docstrings, literales de patrón y comentarios).
+   La prueba de eso también muerde: quitando `_solo_codigo`, falla.
+3. **G7 era una compuerta que aprobaba sin mirar.** Solo buscaba URLs; la pieza 02 no lleva ninguna
+   (cita los repositorios en `backticks`), así que decía «0 enlaces revisados · 0 binarios recetados»
+   y salía en verde. Hoy pide los 4 repositorios a la API y comprueba que existen: **4 medidos, 0
+   borrados, 0 archivados**. Un error de red se declara «sin medir» y no se cobra a la pieza, porque
+   un 504 no es una errata.
+
+Y una cuarta, de la herramienta de idiomas: **marcaba ROJO cualquier canal sin carpeta**, lo que
+obliga a crear una carpeta vacía para contentar a la herramienta. Un canal sin piezas se dice; una
+ruta pedida a mano que no existe sigue fallando.
+
+**Estado al cierre:** 21 compuertas, `fallos: NINGUNO`, **cero compuertas sin objeto** (antes siete),
+**79 pruebas**.
