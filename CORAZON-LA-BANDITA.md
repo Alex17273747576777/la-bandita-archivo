@@ -1803,6 +1803,26 @@ es siempre la que nadie mira. Ahora las dos usan la misma función de resolució
 `registry/`), y toda tabla de «archivos de este corte» nombra archivos que existen o dice que no.
 Lo vigila G18. **87 pruebas.** 23 documentos · 189 citas · 0 muertas.
 
+## NOTA DE PUBLICACIÓN — la pieza 03, y las once reglas de publicación que estaban sin compuerta
+### cerrada el lunes 30 de noviembre de 2026 (UTC-4)
+
+**Qué se publica.** La pieza 03, «Los estrenos que sí firman»: treinta programas nacidos hace menos de
+cuatro meses, medidos uno por uno el 29-nov, 21 que publican su propia firma o suma y 9 que solo tienen
+el hash de GitHub. 17.240 caracteres, VERDE en `manual_gate`, envío congelado en `docs/envios/03-2026-11-30/`.
+
+**Qué hubo que medir antes de escribirla.** El fichero de bandas declaraba longitud y nada más, así que
+una pieza podía estar «en banda» sin mapa, sin preguntas y sin notas. La casa tenía once reglas de
+publicación repartidas y **una sola compuerta de forma que además no sabía de qué canal era la pieza**.
+Ahora el mínimo está en `docs/bandas.json` y se comprueba; el detalle está en la NOTA DE REGLA de los
+seis huecos.
+
+**Lo que no se hace, y por qué se dice en el texto.** No se ejecutó ninguno de los treinta. «Listo»
+significa: publica una entrega con adjuntos, tiene licencia medible y se sabe si firma su descarga. Un
+programa firmado puede ser dañino, y ninguna compuerta de esta casa lo detecta.
+
+**Cadencia.** La serie vuelve con una pieza cada dos o tres días, no a diario: el coste real no es
+escribir, es medir. Un día sin publicar no rompe nada; un día con publicación sin compuerta, sí (§04).
+
 ## NOTA DE REGLA — G9 medía archivos, no mensajes; y el molde se comprueba en una compuerta
 ### domingo 29 de noviembre de 2026, cerrada el 30 (UTC-4)
 
