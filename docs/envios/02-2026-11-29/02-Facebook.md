@@ -1,8 +1,34 @@
-# Diecisiete programas que no estaban y ahora están, y los dos que no se pudieron arreglar
+*Una tienda que decía «aprobado» de lo que ya no estaba: los diecisiete programas que sí entraron y los dos que no se pudieron arreglar*
+
+*La Bandita · domingo 29 de noviembre de 2026 · edición es-dominicano · pieza 02 maestra · un texto, cuatro plataformas*
 
 Ayer por la tarde me puse a mirar una tienda de aplicaciones de código abierto que no es mía. No la administro, no me pidió nada nadie: la miré como se mira una casa con la puerta abierta. Lo que encontré no fue una tienda vieja. Fue una tienda con un problema más raro: decía «aprobado» de cosas que ya no estaban.
 
 Este texto cuenta cómo se mide eso, qué salió, y qué queda distinto después. Todo lo que sigue salió de herramientas que están escritas y se pueden volver a correr; donde no medí, lo digo.
+
+*🗺️ Mapa de esta pieza*
+
+- Lo primero: el bot no perdía las apps, las daba por puestas
+- Cómo se mide una tienda sin creerle nada: tres decisiones y la misma raíz
+- Las diecisiete, una por una, con lo que se descargó y lo que se leyó
+- La banda de descubrimiento: cuatro que casi nadie ha visto
+- Las dos que no se pudieron arreglar, y por qué no es un problema de paquete
+- Lo que este trabajo no demuestra
+- Glosario y preguntas
+
+## ⚡ En una página
+
+Una tienda de aplicaciones de código abierto decía «aprobado» de cosas que ya no estaban. De las 88
+solicitudes que el historial no mostraba, 85 no se perdieron: se retiraron a propósito. Lo que sí
+es cierto, y es peor de cara al público, es la frase fija que el robot contesta antes de mirar.
+
+Se midió el catálogo por su API y se abrieron los binarios: 9.671 apps de código abierto, 20 fichas
+con un «paquete» que no era un paquete (17 reparadas), y de 8.259 candidatas quedaron 17 propuestas
+porque solo se propone lo que se descargó y se abrió. Las diecisiete suman casi 295.000 estrellas y
+las cuatro de la banda de descubrimiento 1.986.
+
+Y el mismo defecto, con otra cara, estaba en mi propia casa: una compuerta llevaba catorce días en
+verde porque no miraba nada. Hoy hay tres más.
 
 ## Lo primero: el bot no perdía las apps, las daba por puestas
 
@@ -28,9 +54,43 @@ De 8.259 candidatas que no estaban y no se parecían a nada de la casa, se queda
 
 Y de esas 2.542 propuse diecisiete. No dos mil quinientas: diecisiete, porque solo propongo lo que descargué y abrí. Proponer dos mil quinientas sin haber mirado un solo binario sería exactamente lo que este texto critica.
 
-Las diecisiete, con las estrellas y las descargas que la tienda de origen les contaba ayer: Magisk (64.405 estrellas · 995 descargas), Kazumi (44.626 · 37), Signal (29.720 · 113), Koodo Reader (29.028 · 221), Gopeed (28.174 · 114), Animeko (22.191 · 187), Lantern (16.978 · 58), Metrolist (15.425 · 147), ByeByeDPI (7.399 · 1.178), LibChecker (7.379 · 60), Minis (6.351 · 207), OuterTune (5.471 · 589), KernelSU-Next (5.024 · 657), 轻小说文库 (3.813 · 2.804), nanoMuse (3.786 · 437), Open Headunit (3.568 · 2.441), Convx (1.536 · 2.205). Casi doscientas noventa y cinco mil estrellas entre las diecisiete, y ni una sola repetía el identificador de una ficha que ya existiera.
+Las diecisiete, con las estrellas y las descargas que la tienda de origen les contaba ayer: Magisk (64.405 estrellas · 995 descargas), Kazumi (44.626 · 37), Signal (29.720 · 113), Koodo Reader (29.028 · 221), Gopeed (28.174 · 114), Animeko (22.191 · 187), Lantern (16.978 · 58), Metrolist (15.425 · 147), ByeByeDPI (7.399 · 1.178), LibChecker (7.379 · 60), Minis (6.351 · 207), OuterTune (5.471 · 589), KernelSU-Next (5.024 · 657), 轻小说文库 (3.813 · 2.804), nanoMuse (3.786 · 437), Open Headunit (3.568 · 2.441), Convx (1.536 · 2.205). Casi doscientas noventa y cinco mil estrellas entre las diecisiete (las de la propuesta), y ni una sola repetía el identificador de una ficha que ya existiera.
 
 Lo comprobable de cada una: se descargó su archivo, se leyó su manifiesto, y las diecisiete tienen firma de las modernas (v2 o v3). Cuatro —Lantern, Minis, Kazumi y nanoMuse— publican solo para arm64, y su ficha lo dice en vez de callarlo.
+
+## 📇 Las diecisiete, ficha por ficha, con lo que se midió en el binario
+
+Estas veinte no son las diecisiete de la propuesta: son las que pasaron el banco de la casa. Cuatro se
+quedaron fuera del envío por razones que se pueden nombrar —`flclash`, `jhentai` y `amnezia-client` no
+instalan en un teléfono arm64; `operit`, `dashbeam` y `omnivore` traen archivos demasiado grandes para
+el límite de la tienda; `mnn`, `antennapod` y `jitsi-meet` no publican APK en su última entrega; y
+`pixez` declara un paquete que no es el del archivo—. El detalle de esos descartes está en el informe,
+no aquí: lo que va abajo es lo que se descargó, se abrió y se midió.
+
+- open-ani/animeko · ★22191 · AGPL-3.0 · `me.him188.ani` · v6.4.1 · arm64-v8a, armeabi-v7a, x86_64 · firma v2 · sha256 `39e03a0b128d55d0…`
+- topjohnwu/magisk · ★64406 · GPL-3.0 · `com.topjohnwu.magisk` · v31.1 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 + v1 · sha256 `89cefac0a318afa3…`
+- koodo-reader/koodo-reader · ★29028 · AGPL-3.0 · `com.koodoreader.expo` · v2.4.9 · arm64-v8a, armeabi-v7a · firma v2 · sha256 `49d78d8965211d7e…`
+- gopeedlab/gopeed · ★28174 · GPL-3.0 · `com.gopeed.gopeed` · v2.0.0 · arm64-v8a, armeabi-v7a, x86_64 · firma v2 · sha256 `8004870f301c0684…`
+- metrolistgroup/metrolist · ★15425 · GPL-3.0 · `com.metrolist.music` · v14.0.1 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 · sha256 `b19178163a6f7616…`
+- openhub-store/github-store · ★ sin medir · GPL-3.0 · `zed.rainxch.githubstore` · v1.9.4 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 · sha256 `98d859045d149f0d…`
+- mewx/light-novel-library_wenku8_android · ★3813 · Apache-2.0 · `org.mewx.wenku8` · v2.1.0 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 · sha256 `229d9aed68b30841…`
+- getlantern/lantern · ★16978 · Apache-2.0 · `org.getlantern.lantern` · v11.0.0 · arm64-v8a · firma v2 · sha256 `8c9df61466acf11e…`
+- andreknieriem/open-headunit · ★3568 · MIT · `com.andrerinas.headunitrevived` · v.4.10-beta2 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 + v1 · sha256 `b8cd84323023cdfd…`
+- solkin/appteka-android · ★1474 · GPL-3.0 · `com.tomclaw.appsend` · v23.0 · sin medir · firma v2 + v1 · sha256 `35bceb28943880ad…`
+- kernelsu-next/kernelsu-next · ★5024 · GPL-3.0 · `com.rifsxd.ksunext` · v3.4.2 · arm64-v8a, riscv64, x86_64 · firma v2 · sha256 `774a5511f7034a49…`
+- droid-ify/client · ★7832 · GPL-3.0 · `com.looker.droidify` · v0.7.8 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2/v3 + v1 · sha256 `3e7934ff9b811c2f…`
+- openminis/openminis · ★ sin medir · MIT · `com.openminis.app` · 1.15 · arm64-v8a · firma v2 · sha256 `bff37aefd97c826b…`
+- predidit/kazumi · ★ sin medir · GPL-3.0 · `com.predidit.kazumi` · 2.4.7 · arm64-v8a · firma v2/v3 + v1 · sha256 `2016c78a63b5a19a…`
+- signalapp/signal-android · ★ sin medir · GPL-3.0 · `org.thoughtcrime.securesms` · v8.37.3 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2/v3 + v1 · sha256 `0ac3e42d7b6c74ac…`
+- nano-muse/nanomuse · ★ sin medir · GPL-3.0 · `io.github.nanomuse.app` · v1.0.10 · arm64-v8a · firma v2 · sha256 `95408119ba2e8b53…`
+- libchecker/libchecker · ★ sin medir · Apache-2.0 · `com.absinthe.libchecker` · 2.5.5.1 · sin medir · firma v2 · sha256 `a553dbda2195246f…`
+- outertune/outertune · ★ sin medir · GPL-3.0 · `com.dd3boh.outertune` · v0.10.1 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 · sha256 `da2e768f0cd63e21…`
+- cosmictaserdev-creator/convx · ★ sin medir · GPL-3.0 · `com.convx.music` · v1.5.2 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 · sha256 `100879ed47c1b2df…`
+- romanvht/byebyedpi · ★ sin medir · MIT · `io.github.romanvht.byedpi` · v.1.8.2 · arm64-v8a, armeabi-v7a, x86, x86_64 · firma v2 + v1 · sha256 `3df9570313c9fb03…`
+
+Cada fila sale del banco: se descargó el adjunto que corresponde a arm64 (no el más pequeño), se leyó
+su manifiesto, se comprobó la firma y el SHA-256 contra el `digest` que publica la API. «Apto» significa
+eso y nada más.
 
 ## La banda de descubrimiento: cuatro que casi nadie ha visto
 
@@ -90,6 +150,43 @@ Una compuerta que se aprueba porque no mira no es una compuerta. Hoy hay tres nu
 
 Una tienda no envejece porque tenga basura. Envejece porque entra poco y se pierde lo que entra. Y lo que entra se pierde casi siempre en el mismo sitio: en la respuesta que se da antes de mirar.
 
+## ❓ Preguntas frecuentes
+
+¿El robot perdía las apps? No: de 88 solicitudes ausentes, 85 se retiraron a propósito. Lo que falla
+es la respuesta: dice «aprobado» antes de comprobar nada.
+
+¿Por qué 17 y no 2.542? Porque solo propongo lo que descargué y abrí. Proponer dos mil sin mirar un
+solo binario sería lo que este texto critica.
+
+¿Qué significa «paquete» en la ficha? El identificador único de la app en el teléfono. Una ficha
+puede decir cualquier cosa; aquí se leyó del manifiesto del archivo.
+
+¿Qué pasa con las tres que no se arreglaron? Dos están mal clasificadas (son programas de
+escritorio) y una no publica adjuntos. Eso no se arregla midiendo: lo decide quien mantiene.
+
+¿Se ejecutaron las diecisiete? No. «Listo» aquí es: instalable, con manifiesto, firmado, con la
+arquitectura del teléfono y el identificador que dice.
+
+¿Qué cambió en la casa? Tres compuertas nuevas y el mismo defecto reconocido: compuertas que
+aprobaban sin mirar.
+
+## 📊 Globo y tabla
+
+• Término · Qué es
+• Paquete · identificador único de la app (`com.ejemplo.app`), leído del binario
+• Firma v2/v3 · bloque de firma moderno del APK; sin firma no instala
+• Banda de descubrimiento · hallazgo con menos de 500★ que no sale en los rankings
+• Retiro deliberado · app quitada a propósito por política o por su autor
+
+## 🗒️ Notas al pie
+
+- (29-nov) Medición del catálogo por su API abierta; 9.671 apps de código abierto de 344.608.
+- (29-nov) Los binarios se abrieron con el banco de la casa: manifiesto AXML, firma y arquitecturas.
+- (29-nov) Las 88 solicitudes ausentes se rastrearon una por una hasta su commit de retiro.
+- (29-nov) Informe y pruebas en el repositorio de la auditoría; esta pieza no aloja ningún archivo.
+
 *💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
 
-*Derivado de 02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-MAESTRO-2026-11-29.md por tools/derivar_plataformas.py el 2026-11-30 · longitud 10524 car. · maestro en banda: OK (10637 car.)*
+*Una compuerta que aprueba sin mirar no es una compuerta: es un sello de goma con el escudo de la casa.*
+
+*Derivado de 02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-MAESTRO-2026-11-29.md por tools/derivar_plataformas.py el 2026-11-30 · longitud 17669 car. · maestro en banda: OK (17902 car.)*
