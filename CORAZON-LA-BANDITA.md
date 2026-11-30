@@ -1775,6 +1775,34 @@ porque los enlaces viven en la pieza y aún no hay revisión de URLs de esta ser
 `tools/vara_idiomas.py` → **NINGUN ROJO** con 4/4 derivados. **61 pruebas.** Sello del lote
 `2026-11-29` encadenado al anterior.
 
+## NOTA DE REGLA — G18 mira también los cortes, los archivos con nombre suelto y las mudanzas
+### domingo 29 de noviembre de 2026 (UTC-4)
+
+Tres huecos de la misma compuerta, encontrados al ir a publicar y no al leer el código.
+
+1. **Un corte publicado promete como una ley.** `docs/CORTE-EMO-2026-11-27.md` cerraba con una tabla
+   «Archivos de este corte» que nombraba cuatro archivos —`medidos-36-2026-11-27.json`, `cruce.json`,
+   `medir_cruce.py`, `parsear.py`— y ninguno de los cuatro estaba en el árbol. G18 no los veía
+   porque solo abría la ley y las carpetas `PROCESOS/` y `CIMIENTOS/`. Ahora abre también los
+   documentos medidos de `docs/` (los que empiezan por CORTE, MEDICION, MEDIDO, CENSO, TABLERO o
+   INFORME) y deja fuera los que nacen fechados: actas, addenda, historiales, cierres y retiros.
+2. **Un nombre suelto es una cita.** La compuerta exigía prefijo de carpeta, así que la tabla de
+   arriba le pasaba por debajo. Hay una segunda pasada que mide nombres de archivo contra el árbol,
+   con las mismas exenciones que la primera. Y el documento se corrigió en el mismo cambio: dice que
+   sus cifras no tienen respaldo y que hay que volver a medir los 36 repos.
+3. **Una mudanza no es una errata.** La compuerta preguntaba «¿existe desde la raíz?» y nada más, así
+   que citas vivas como `datos/apps/` (que vive en `guia-maestra/`) o `herramientas/novedad_gate.py`
+   (hoy `tools/novedad_gate.py`) solo se salvaban por la exención de historia. Se estaban tratando
+   como citas fechadas. Ahora la cita se resuelve en tres intentos —exacta, colgada de cada carpeta
+   de primer nivel, y por nombre de archivo— y las rutas del sistema y las URL no se cobran a la ley.
+
+**Y una cuarta, de coherencia:** G17 y G18 miden lo mismo con dos pareceres, y la que se queda corta
+es siempre la que nadie mira. Ahora las dos usan la misma función de resolución.
+
+**Regla que queda:** toda cifra publicada deja su JSON en el árbol (`docs/MEDICION-*.json` o
+`registry/`), y toda tabla de «archivos de este corte» nombra archivos que existen o dice que no.
+Lo vigila G18. **87 pruebas.** 23 documentos · 189 citas · 0 muertas.
+
 ## NOTA DE MEDICIÓN — las compuertas nuevas, puestas a prueba — domingo 29 de noviembre de 2026 (UTC-4)
 
 Lo que la primera pasada dejó sin probar, probado. Tres hallazgos, y los tres eran míos:
