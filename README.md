@@ -2,7 +2,7 @@
 
 *Una casa que verifica antes de recomendar. Todo dato que aparece aquí tiene fecha, método y evidencia; lo que no se pudo medir se declara hueco, nunca se rellena.*
 
-**TL;DR —** desde el **15 de noviembre de 2026** este repositorio es una **casa de reglas y un archivo medido**; desde el **29 de noviembre de 2026** la serie de publicaciones está **reabierta con un canal vivo** (`es-dominicano`) y dos piezas publicadas (02 y 03). Las series viejas siguen retiradas y su ausencia está declarada. Todo lo que se declara aquí se comprueba con un comando: **21 compuertas, `fallos: NINGUNO`, 97 pruebas** (`make verificar`). Con prisa: `make doctor`. A leer: `guia-maestra/`. A auditar: `ARQUITECTURA.md` y `REGLAS/INDICE-DE-REGLAS.md`.
+**TL;DR —** desde el **15 de noviembre de 2026** este repositorio es una **casa de reglas y un archivo medido**; desde el **29 de noviembre de 2026** la serie de publicaciones está **reabierta con un canal vivo** (`es-dominicano`) y dos piezas publicadas (02 y 03). Las series viejas siguen retiradas y su ausencia está declarada. Todo lo que se declara aquí se comprueba con un comando: **21 compuertas, `fallos: NINGUNO`, 98 pruebas** (`make verificar`). Con prisa: `make doctor`. A leer: `guia-maestra/`. A auditar: `ARQUITECTURA.md` y `REGLAS/INDICE-DE-REGLAS.md`.
 
 ---
 

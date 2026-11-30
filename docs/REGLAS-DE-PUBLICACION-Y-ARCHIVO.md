@@ -31,9 +31,9 @@ Cualquier serie que se reabra tiene que pasar, además de `vara_idiomas.py` (G20
 
 | Compuerta | Qué impide | Dónde se mide |
 | :-- | :-- | :-- |
-| **G18** | que un documento de la ley o un corte publicado mande a una ruta, a un archivo o a una cifra que el árbol ya no sostiene | `tools/vara.py` · 189 citas de 23 documentos |
+| **G18** | que un documento de la ley o un corte publicado mande a una ruta, a un archivo o a una cifra que el árbol ya no sostiene | `tools/vara.py` · las citas de 23 documentos |
 | **G19** | que `docs/bandas.json` declare piezas inexistentes sin declararse historial, o que la carpeta retirada vuelva sin acta | `tools/vara.py` · 99 piezas declaradas |
-| **G24** | que una herramienta de `tools/` escriba en el flujo de aprobación de un repositorio ajeno | `tools/vara.py` · 83 herramientas |
+| **G24** | que una herramienta de `tools/` escriba en el flujo de aprobación de un repositorio ajeno | `tools/vara.py` · 84 herramientas |
 
 Una pieza retirada puede seguir existiendo en su **envío congelado** (`docs/envios/`) o en el
 **sitio congelado** (`site/`); en cualquier otra ruta sería la serie viva volviendo sin acta, y G19
