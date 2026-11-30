@@ -515,19 +515,71 @@ def g8_presupuesto(informe: InformeVara) -> None:
 
 
 def g9_envios(informe: InformeVara) -> None:
-    """G9: envíos verificados sin huérfanos."""
+    """G9: envíos congelados — lo que se manda está entero, firmado y amarrado a su maestro.
+
+    Hasta el 2026-11-30 esta compuerta contaba archivos `.md` y escribía «fallos: 0» con la
+    variable de fallos inicializada a cero y sin tocarla: un cero escrito a mano. Contaba lo que
+    había, no si servía. Ahora mide cuatro cosas por envío congelado (`docs/envios/NN-AAAA-MM-DD/`):
+
+      · que el envío no esté vacío y que cada mensaje lleve la firma 💓;
+      · que un WhatsApp no pase de 4.000 caracteres por mensaje (se parte por el separador ⸻);
+      · que el `LEEME.md` del envío no cite un maestro que no existe;
+      · que la huella que el `LEEME.md` declara del maestro sea **la del maestro de hoy**: si alguien
+        cambia el maestro y no vuelve a congelar, el envío queda apuntando a un texto que ya no es.
+    """
     envios_dir = DOCS / "envios"
-    total_envíos = 0
-    fallos = 0
+    fallos: list[str] = []
+    envios = 0
+    mensajes = 0
+    verificados = 0
     if envios_dir.exists():
-        for sub in envios_dir.iterdir():
-            if sub.is_dir():
-                for f in sub.iterdir():
-                    if f.suffix == ".md":
-                        total_envíos += 1
-    pasa = fallos == 0
-    detalle = f"{total_envíos} · fallos: {fallos} · 0 · fallos: {fallos}"
-    informe.compuertas.append(Compuerta("G9", "envíos", "puerta", pasa, detalle))
+        for sub in sorted(envios_dir.iterdir()):
+            if not sub.is_dir() or not re.fullmatch(r"\d{2}-\d{4}-\d{2}-\d{2}", sub.name):
+                continue
+            envios += 1
+            # Son mensajes los NN-*.md. El `LEEME.md` del envío y el `COMO-SE-MANDA*.md` son las
+            # instrucciones para quien manda: no se publican en ningún muro y pedirles firma sería
+            # pedirle a un sobre que firme la carta.
+            archivos = sorted(p for p in sub.glob("*.md")
+                              if re.fullmatch(r"\d{2}-.+", p.name))
+            if not archivos:
+                fallos.append(f"{sub.name}: envío congelado sin un solo mensaje")
+                continue
+            for f in archivos:
+                texto = f.read_text(encoding="utf-8", errors="ignore")
+                mensajes += 1
+                if "La Bandita informa" not in texto:
+                    fallos.append(f"{sub.name}/{f.name}: mensaje sin la firma de la casa")
+                if "whatsapp" in f.name.lower():
+                    for n, trozo in enumerate(texto.split("⸻"), 1):
+                        if len(trozo) > 4000:
+                            fallos.append(f"{sub.name}/{f.name}: trozo {n} de {len(trozo)} car. "
+                                          f"(tope de WhatsApp: 4.000)")
+            leeme = sub / "LEEME.md"
+            if leeme.exists():
+                declarado = leeme.read_text(encoding="utf-8", errors="ignore")
+                m = re.search(r"`([^`]+\.md)`", declarado)
+                huella = re.search(r"sha256 `([0-9a-f]{12,64})", declarado)
+                if m:
+                    maestro = (PUBLICACIONES / "es-dominicano" / m.group(1))
+                    if not maestro.exists():
+                        maestro = next(PUBLICACIONES.rglob(m.group(1)), None) if PUBLICACIONES.exists() else None
+                    if maestro is None or not maestro.exists():
+                        fallos.append(f"{sub.name}/LEEME.md: cita el maestro «{m.group(1)}», que no está en el árbol")
+                    elif huella:
+                        import hashlib
+                        real = hashlib.sha256(maestro.read_bytes()).hexdigest()
+                        verificados += 1
+                        if not real.startswith(huella.group(1)):
+                            fallos.append(f"{sub.name}/LEEME.md: declara sha256 {huella.group(1)}… y el maestro "
+                                          f"de hoy tiene {real[:12]}… (el maestro cambió después de congelar)")
+    pasa = not fallos
+    detalle = (f"{envios} envíos congelados · {mensajes} mensajes · {verificados} huellas de maestro "
+               f"verificadas · {len(fallos)} fallos")
+    if fallos:
+        detalle += f" · p. ej. {fallos[0][:90]}"
+    informe.compuertas.append(Compuerta("G9", "envíos", "puerta", pasa, detalle, fallos,
+                                        vigilados=mensajes))
 
 
 def g10_bandas(informe: InformeVara) -> None:

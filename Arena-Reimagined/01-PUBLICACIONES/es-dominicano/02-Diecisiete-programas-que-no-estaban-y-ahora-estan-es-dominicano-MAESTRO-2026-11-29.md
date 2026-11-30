@@ -72,6 +72,8 @@ Quedan tres, y las tres tienen el mismo problema de fondo: **no son un problema 
 
 Ahí no hay nada que arreglar midiendo. Hay que cambiar la plataforma de dos fichas y buscar otro origen para la tercera, y eso lo decide quien mantiene el catálogo, no yo.
 
+*Aprobar sin mirar es barato — y sale caro cada vez que alguien vuelve a mandar lo mismo.*
+
 ## Lo que este trabajo no demuestra
 
 **No ejecuté ninguna de las diecisiete.** «Listo» aquí significa: es un archivo instalable, tiene manifiesto, está firmado, trae la arquitectura del teléfono y su identificador es el que dice. **Nada sobre si funciona o si es dañino**: una aplicación maliciosa pasa esta batería entera. Decir lo contrario sería exactamente el error que le critico al robot.

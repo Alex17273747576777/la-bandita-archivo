@@ -72,6 +72,8 @@ Quedan tres, y las tres tienen el mismo problema de fondo: no son un problema de
 
 Ahí no hay nada que arreglar midiendo. Hay que cambiar la plataforma de dos fichas y buscar otro origen para la tercera, y eso lo decide quien mantiene el catálogo, no yo.
 
+*Aprobar sin mirar es barato — y sale caro cada vez que alguien vuelve a mandar lo mismo.*
+
 ## Lo que este trabajo no demuestra
 
 No ejecuté ninguna de las diecisiete. «Listo» aquí significa: es un archivo instalable, tiene manifiesto, está firmado, trae la arquitectura del teléfono y su identificador es el que dice. Nada sobre si funciona o si es dañino: una aplicación maliciosa pasa esta batería entera. Decir lo contrario sería exactamente el error que le critico al robot.
@@ -90,4 +92,4 @@ Una tienda no envejece porque tenga basura. Envejece porque entra poco y se pier
 
 *💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
 
-*Derivado de 02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-MAESTRO-2026-11-29.md por tools/derivar_plataformas.py el 2026-11-30 · longitud 10432 car. · maestro en banda: OK (10545 car.)*
+*Derivado de 02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-MAESTRO-2026-11-29.md por tools/derivar_plataformas.py el 2026-11-30 · longitud 10524 car. · maestro en banda: OK (10637 car.)*

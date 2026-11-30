@@ -634,10 +634,50 @@
      "02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-Telegram-2026-11-29.md",
      "02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-WhatsApp-2026-11-29.md"
     ]
+   },
+   "03": {
+    "maestro": "03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md",
+    "cuerpo": 17240,
+    "banda": "OK",
+    "_nota": "medido con len() sobre el maestro, como exige el CORAZON §14",
+    "medicion": "docs/MEDICION-ESTRENOS-2026-11-29.json",
+    "derivados": [
+     "03-Los-estrenos-que-si-firman-es-dominicano-Facebook-2026-11-29.md",
+     "03-Los-estrenos-que-si-firman-es-dominicano-Instagram-2026-11-29.md",
+     "03-Los-estrenos-que-si-firman-es-dominicano-Telegram-2026-11-29.md",
+     "03-Los-estrenos-que-si-firman-es-dominicano-WhatsApp-2026-11-29.md"
+    ]
    }
   },
   "_nota": "bandita por idioma creada el 2026-11-14; sustituye la division por red (facebook/whatsapp). Ambas se comparten en Telegram. · Corte 2026-11-29: CANAL VIVO otra vez. Se reabre la serie con la pieza 02, escrita y medida el 29-nov tras dos semanas de retiro (ADDENDUM DE RETIRO en CORAZON-LA-BANDITA.md). Los derivados de cada pieza se declaran en `derivados` y no se bandean: son cortes del maestro.",
-  "_vivo": true
+  "_vivo": true,
+  "paquete_minimo": {
+   "_nota": "Corte 2026-11-29: hasta hoy la banda declaraba SOLO longitud, y una pieza podía pasar la banda sin mapa, sin preguntas y sin notas. El mínimo del molde (CORAZON, ANEXO A) se declara aquí para que una compuerta pueda exigirlo: mapa 5-12, «En una página» 3-5, preguntas 6-12, fichas con licencia, meme de dos líneas con raya, notas fechadas, cabecera con fecha larga.",
+   "mapa": [
+    5,
+    12
+   ],
+   "en_una_pagina": [
+    3,
+    5
+   ],
+   "preguntas": [
+    6,
+    12
+   ],
+   "fichas_por_pieza": [
+    1,
+    12
+   ],
+   "exige": [
+    "meme",
+    "notas_fechadas",
+    "cabecera_larga",
+    "glosario",
+    "tabla",
+    "enlaces_al_pie"
+   ]
+  }
  },
  "en-ingles": {
   "min": 900,
