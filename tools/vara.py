@@ -886,10 +886,38 @@ def g19_estado_de_retiro(informe: InformeVara) -> None:
 # auditoría no debe poder poner en marcha el flujo de otro. La regla, medible:
 #   * ninguna herramienta de casa escribe fuera del árbol del repositorio;
 #   * ninguna escribe el estado de aprobación de un tercero (etiquetas `approved`, cierres, merges).
-FRONTERA = re.compile(
-    r"api\.github\.com/(?:repos|orgs)/[^\s'\"]+/(?:issues|pulls)[^\s'\"]*(?:labels|merge)"
-    r"|/labels/[A-Za-z]"
-    r"|gh\s+(?:issue|pr)\s+(?:close|edit|merge)", re.I)
+# Qué cuenta como escritura en un flujo ajeno. Tres formas, y la tercera es la que se me escapó:
+#   1. la ruta de etiquetas, que solo se toca para poner o quitar (`/labels/approved`);
+#   2. la orden de consola que cierra, edita o fusiona (`gh issue close`, `gh pr merge`…);
+#   3. **un POST/PUT/PATCH/DELETE a `/issues` o `/pulls`** — mi error del 29-nov fue exactamente
+#      eso: `POST /repos/ajeno/issues` con `labels: ["approved"]` en el cuerpo. La primera versión
+#      de esta compuerta solo miraba la ruta `/labels` y no lo vio; lo cazó la prueba.
+RUTA_FLUJO = re.compile(r"api\.github\.com/repos/[^\s'\"]+/(?:issues|pulls)")
+ESCRITURA = re.compile(r"method\s*=\s*[\"'](?:POST|PUT|PATCH|DELETE)"
+                       r"|\bdata\s*="
+                       r"|[\"']labels[\"']\s*:"
+                       r"|gh\s+(?:issue|pr)\s+(?:create|close|edit|merge|comment|reopen)")
+SOLO_ETIQUETAS = re.compile(r"/labels(?:/[A-Za-z]|\b)")
+# Fusionar y cerrar van por su propia ruta y no llevan cuerpo: `/pulls/7/merge` es una escritura
+# aunque el `data=` esté tres funciones más arriba (o no exista).
+RUTA_QUE_ES_ESCRITURA = re.compile(r"/(?:merge|labels)(?:[\"'/?]|$)")
+
+
+def _solo_codigo(texto: str) -> str:
+    """Quita comentarios, docstrings y literales `r"…"`.
+
+    Sin esto la compuerta se caza a sí misma: los patrones que definen qué es una escritura son
+    texto dentro de este mismo archivo, y la primera pasada marcó `tools/vara.py` tres veces por
+    contener el patrón `/labels/`. No es un fallo del código: es la compuerta leyendo su propio
+    manual de instrucciones. Se quitan los literales de regex y los comentarios, y lo que queda es
+    código de verdad.
+    """
+    texto = re.sub(r'"""[\s\S]*?"""', "", texto)          # docstrings
+    texto = re.sub(r"r\"[^\"]*\"|r'[^']*'", '""', texto)    # literales de patrón
+    texto = re.sub(r"(?m)^\s*#.*$", "", texto)             # comentarios de línea entera
+    texto = re.sub(r"\s+#[^\n\"']*$", "", texto, flags=re.M)  # comentarios de cola (los que se me
+    #                                                          # escaparon: `/labels/` iba en uno)
+    return texto
 
 
 def g24_frontera_de_la_casa(informe: InformeVara) -> None:
@@ -897,15 +925,23 @@ def g24_frontera_de_la_casa(informe: InformeVara) -> None:
     fallos: list[str] = []
     revisadas = 0
     for p in sorted((RAIZ / "tools").glob("*.py")):
-        texto = p.read_text(encoding="utf-8", errors="ignore")
+        texto = _solo_codigo(p.read_text(encoding="utf-8", errors="ignore"))
         revisadas += 1
-        for m in FRONTERA.finditer(texto):
-            fragmento = m.group(0)
+        for m in SOLO_ETIQUETAS.finditer(texto):
             linea = texto[:m.start()].count("\n") + 1
-            # Se permite leer el estado de otro repositorio; lo que no se permite es cambiarlo.
-            if re.search(r"labels\?per_page|GET", texto[max(0, m.start() - 200):m.start()]):
+            fallos.append(f"tools/{p.name}:{linea}: toca la ruta de etiquetas de un repositorio")
+        for m in RUTA_FLUJO.finditer(texto):
+            linea = texto[:m.start()].count("\n") + 1
+            resto = texto[m.start(): m.start() + 80]
+            if RUTA_QUE_ES_ESCRITURA.search(resto):
+                fallos.append(f"tools/{p.name}:{linea}: la ruta ya es una escritura («{resto[:60]}»)")
                 continue
-            fallos.append(f"tools/{p.name}:{linea}: escribe en el flujo de un tercero («{fragmento[:40]}»)")
+            # La ventana es de 400 caracteres a cada lado: una petición se escribe en varias líneas
+            # y juzgar por renglón dejaba pasar el caso real (la URL en una línea, el `data=` en otra).
+            ventana = texto[max(0, m.start() - 400): m.end() + 400]
+            if ESCRITURA.search(ventana):
+                fallos.append(
+                    f"tools/{p.name}:{linea}: escribe en el flujo de un tercero («{m.group(0)[:60]}»)")
     pasa = not fallos
     detalle = f"{revisadas} herramientas revisadas · {len(fallos)} escrituras fuera de la casa"
     informe.compuertas.append(Compuerta("G24", "frontera de la casa", "puerta", pasa, detalle, fallos,

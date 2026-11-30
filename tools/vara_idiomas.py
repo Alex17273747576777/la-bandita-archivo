@@ -106,13 +106,23 @@ def verificar_retiro_vigente(base_repo: pathlib.Path | None = None) -> int:
 def main():
     if not TIENE_ARG and not RAIZ.exists():
         sys.exit(verificar_retiro_vigente())
+    if TIENE_ARG and not RAIZ.is_dir():
+        # Una ruta que se pide a mano y no existe no es «un canal sin piezas»: es una ruta mal
+        # puesta. Decir «NINGUN ROJO» ahí es aprobar una medición que no se hizo. Lo encontró la
+        # prueba que ya existía para este caso: la primera versión de la exención la tapaba.
+        print(f"ROJO ruta inexistente: {RAIZ}")
+        print("vara_idiomas: 1 ROJOS")
+        sys.exit(1)
 
     rojos = 0
     for canal, plats in CANALES.items():
         carpeta = RAIZ / canal
         if not carpeta.is_dir():
-            print(f"{canal}: SIN CARPETA")
-            rojos += 1
+            # Un canal declarado y vacío no es un rojo: es un canal sin piezas. Marcarlo rojo
+            # obligaba a crear una carpeta vacía para contentar a la herramienta, que es la
+            # definición de compuerta mal puesta. El estado de cada canal lo manda `docs/bandas.json`
+            # (`_vivo`) y lo vigila G19; aquí solo se dice lo que hay.
+            print(f"{canal}: sin carpeta (canal sin piezas)")
             continue
         for m in sorted(carpeta.glob("*MAESTRO-*.md")) + sorted(carpeta.glob("*MASTER-*.md")):
             texto = m.read_text(encoding="utf-8")
