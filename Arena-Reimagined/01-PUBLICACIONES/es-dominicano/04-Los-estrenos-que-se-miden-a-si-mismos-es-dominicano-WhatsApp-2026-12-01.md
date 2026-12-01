@@ -98,7 +98,7 @@ Los seis nombres del ejecutable son distintos —«Windows PDF Editor & Page Org
 
 *Lo que esto es y lo que no es.* Es un hecho medido: un mismo binario publicado como seis programas diferentes, con seis descripciones diferentes, en veintiocho minutos. No es una acusación de nada más: no se ejecutó ninguno de los seis —no hay Windows en esta casa ni se ejecuta código de un desconocido para escribirlo—, así que la pieza no dice «es un virus». Dice lo que se puede decir: *es el mismo archivo, y quien lo baje por una de las seis puertas se lleva lo mismo que por las otras cinco.* Con el nombre que le puso cada autor.
 
-Y una segunda cifra que encaja: en el momento en que se midió esta pieza, esos seis repositorios acumulaban *seis bifurcaciones entre los seis* y todos sus últimos envíos de código eran del mismo día en que fueron creados.
+Y una segunda cifra que encaja: en el momento en que se midió esta pieza, esos seis repositorios acumulaban *ocho bifurcaciones entre los seis* y todos sus últimos envíos de código eran del mismo día en que fueron creados.
 
 🪜 Los siete de la cola
 
