@@ -152,6 +152,12 @@ hora del corte, y el programa que lo hizo también. Sin ese JSON, estas cifras s
 **NOASSERTION** — la API detecta una licencia y no la puede nombrar.
 **Estreno** — repositorio nacido hace menos de cuatro meses en el corte de esta pieza.
 
+## 🧾 Tareas que deja esta pieza
+
+#task 001 · remedir el 3 de diciembre de 2026 los repositorios de esta pieza que publican huella propia y decir cuántos siguen publicándola, con el mismo medidor y la hora del corte al lado.
+#task 002 · comprobar el 7 de diciembre de 2026 si alguno de los repositorios de esta pieza cambió de licencia, dejó de tener entrega etiquetada o pasó a archivado, y publicar la lista de los que se movieron.
+#task 003 · repetir con `coteja.py --pieza --medicion` el cotejo de las cifras de esta pieza contra su medición el día que la pieza se toque otra vez, y anotar en el acta cuántas cifras quedaron fuera.
+
 ## 🗒️ Notas al pie
 
 - (29-nov) Medición hecha con `tools/medir_estrenos.py` contra la API pública de GitHub; el JSON

@@ -48,14 +48,32 @@ class Origen(unittest.TestCase):
     def test_el_tablero_declara_de_donde_sale(self):
         origen = tareas.leer_origen()
         self.assertTrue(origen, "falta docs/TAREAS-ORIGEN.json")
-        for clave in ("generado_en", "piezas", "tareas", "canales", "retiradas_el"):
+        for clave in ("generado_en", "piezas", "tareas", "canales"):
             self.assertIn(clave, origen)
         self.assertEqual(origen["tareas"], tareas.tareas_publicadas())
 
     def test_sin_task_en_piezas_nuevas_se_declara_y_no_se_inventa_un_fallo(self):
-        fallos, avisos = tareas.revisar([], hay_piezas=True)
-        self.assertEqual(fallos, [], "10 piezas nuevas sin #task no es un fallo de contenido")
-        self.assertTrue(any("no declaran tareas" in a for a in avisos))
+        """Dos casos, y hay que poder distinguirlos.
+
+        Mientras el tablero publicado tenía sus 28 piezas retiradas y ninguna viva declaraba `#task`,
+        el silencio de las piezas era correcto y se declaraba con un aviso (era el caso del 29-nov).
+        Desde el 1-dic la 03 sí declara tareas: si de golpe ninguna declara, es que se borraron o que
+        cambió el formato, y entonces SÍ es un fallo. La prueba fija las dos ramas; antes fijaba solo
+        la primera y se quedó mintiendo el día que el archivo cambió.
+        """
+        original = tareas.leer_origen
+        origen = original()
+        try:
+            tareas.leer_origen = lambda: {**origen, "piezas_vivas_con_tareas": [], "piezas_retiradas": True}
+            fallos, avisos = tareas.revisar([], hay_piezas=True)
+            self.assertEqual(fallos, [], "con el tablero histórico y sin piezas que declaren, no es fallo")
+            self.assertTrue(any("no declaran tareas" in a for a in avisos))
+            tareas.leer_origen = lambda: {**origen, "piezas_vivas_con_tareas": ["03-…"]}
+            fallos, _ = tareas.revisar([], hay_piezas=True)
+            self.assertEqual(len(fallos), 1, "si ya había piezas declarando, el silencio total es un fallo")
+            self.assertIn("cambió el formato", fallos[0])
+        finally:
+            tareas.leer_origen = original
 
     def test_sin_piezas_y_sin_origen_si_es_un_fallo(self):
         # el caso que la guarda protege: no hay piezas y no hay nada que declare el tablero
