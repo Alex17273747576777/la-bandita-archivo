@@ -1950,9 +1950,32 @@ adjunto» en los seis y lo decía bien. Lo que no decía es que dentro había **
    caracteres— se pone antes de las etiquetas, porque si no el recorte se lo comía y M02 lo daba por
    ausente en el único derivado que se lee sin abrir nada.
 3. **La cifra de una banda se mide con `len()`, no se estima.** `bandas.json` declaraba 14.868 car.
-   para la 04 y el maestro mide 15.088, con la proporción de
+   para la 04 y el maestro mide 15.341, con la proporción de
    bifurcaciones recontada contra la API: ocho, no una. G8 publica mínimo, mediana y máximo del canal: una cifra de
    borrador ahí no es un detalle de redacción, es la banda contra la que se juzga la pieza.
 
 **Estado al cierre:** 15 textos vivos · VERDE 15 · ROJO 0 · 21 compuertas · `fallos: NINGUNO` ·
 **125 pruebas** · 3 envíos congelados · 11 novedades en el calendario · CI en verde (`d82869700`).
+
+## NOTA DE REGLA — G25: el cotejo deja de ser una costumbre — lunes 1 de diciembre de 2026 (UTC-4)
+
+`tools/coteja.py` nació el 4-nov con una idea buena: ninguna cifra de una pieza sin respaldo en su
+medición. Su problema no era el método, era el horario —se lanzaba cuando alguien se acordaba—. La
+noche del 1-dic lo enseñó con dos ejemplos del mismo texto: una familia de seis repositorios que
+«acumulaba seis bifurcaciones» cuando la API decía ocho, y una proporción que dividía 12.383 estrellas
+entre 1.775 bifurcaciones, que son dos conjuntos distintos.
+
+Desde hoy la vara lo hace en cada push. **G25** recorre las piezas vivas, coge el archivo
+`docs/MEDICION-PIEZA-NN-*.json` que la pieza declara y comprueba cifra por cifra que esté dentro; si
+una no está, la puerta se cierra con su nombre. El cotejo, además, entiende ya el dialecto de la serie
+reabierta (`filas`, `estrellas`, `licencia`, `creado`): antes leía solo `fichas`/`stars`/`lic` y se
+caía con `KeyError` con las mediciones nuevas, o sea que la 04 nunca se había cotejado de verdad.
+
+Lo que la compuerta **no** hace, y se dice para que nadie se apoye en lo que no hay: no juzga si una
+cifra está bien atribuida (que un número exista en el JSON no prueba que hable de ese repositorio), y
+no coteja las piezas que no declaran medición —las nombra y sigue—. El cotejo de atribución sigue
+siendo de `coteja.py --atribucion` y del ojo de quien escribe.
+
+Prueba que muerde: `tests/test_g25_cotejo.py` monta un árbol falso y comprueba las dos direcciones
+(una cifra inventada cierra; una respaldada abre). **131 pruebas.**
+
