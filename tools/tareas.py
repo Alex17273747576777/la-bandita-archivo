@@ -52,13 +52,19 @@ TAREA = re.compile(r"^#task\s+(\d+)\s*·\s*(.+?)\s*$", re.M)
 FECHA = re.compile(r"(\d{4}-\d{2}-\d{2})")
 FILA = re.compile(r"^\|\s*(\d{3})\s*\|(.*)$")
 TLDR = re.compile(r"\*\*TL;DR —\*\*\s+(\d+)\s+tareas abiertas en\s+(\d+)\s+piezas vivas")
-CANALES = {"Facebook-dominicano-ES": "Facebook", "WhatsApp-dominicano-ES": "WhatsApp"}
+# Los canales de hoy. Hasta el 2026-11-30 esta tabla solo conocía las dos carpetas por red
+# (`Facebook-dominicano-ES`, `WhatsApp-dominicano-ES`), que se retiraron el 15 de noviembre. Desde el
+# 29-nov los canales se llaman por idioma (`es-dominicano`, `en-ingles`), así que la herramienta no
+# veía ni una pieza y su guarda de vaciado se disparaba: no era que faltaran las piezas, era que
+# buscaba en carpetas que ya no existen. La lista se saca del árbol y de `docs/bandas.json`.
+CANALES = {"es-dominicano": "es-dominicano", "en-ingles": "en-ingles"}
+_LEGADO = {"Facebook-dominicano-ES": "Facebook", "WhatsApp-dominicano-ES": "WhatsApp"}
 
 
 def piezas() -> list[Path]:
     """Solo las piezas del ciclo vivo: la raíz de cada canal, sin LEEME ni archivo."""
     salida: list[Path] = []
-    for carpeta in CANALES:
+    for carpeta in {**CANALES, **_LEGADO}:
         d = PUBLICACIONES / carpeta
         if not d.exists():
             continue
@@ -67,11 +73,18 @@ def piezas() -> list[Path]:
     return salida
 
 
+def canal_de(p: Path) -> str:
+    for carpeta, canal in {**CANALES, **_LEGADO}.items():
+        if carpeta in str(p):
+            return canal
+    return "?"
+
+
 def cosechar() -> list[dict]:
     halladas: list[dict] = []
     for p in piezas():
         texto = p.read_text(encoding="utf-8", errors="replace")
-        canal = next((v for k, v in CANALES.items() if k in str(p)), "?")
+        canal = canal_de(p)
         m = FECHA.search(p.name)
         for num, cuerpo in TAREA.findall(texto):
             halladas.append({
