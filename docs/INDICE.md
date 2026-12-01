@@ -365,7 +365,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`sync_fuentes.py`](../tools/sync_fuentes.py) | sync_fuentes.py · pone al día los créditos y las versiones de lo que la biblioteca cita. | 104 |
 | [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 398 |
 | [`tres_lecturas.py`](../tools/tres_lecturas.py) | TRES LECTURAS · la misma medición, tres veces y por tres caminos distintos. | 303 |
-| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 1224 |
+| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 1258 |
 | [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 146 |
 | [`vencimiento.py`](../tools/vencimiento.py) | VENCIMIENTO · qué ficha sigue vigente, cuál está por vencer y cuál hay que volver a medir. | 306 |
 | [`verificar_checksums_byte.py`](../tools/verificar_checksums_byte.py) | Verificación byte a byte: hash descargado vs hash publicado. | 84 |
