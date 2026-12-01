@@ -2,7 +2,7 @@
 
 *Generado por `tools/indice_docs.py`. No se edita a mano: se vuelve a correr.*
 
-**TL;DR —** 192 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
+**TL;DR —** 193 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
 
 ## Para qué sirve este índice
 
@@ -117,6 +117,7 @@
 | [`CORTE-37-CHECKSUM-2026-11-27.md`](CORTE-37-CHECKSUM-2026-11-27.md) | Checksum del corte de 37 · corrección medida el 2026-11-27 | El dato del 2026-11-27 traía un campo llamado `has_sha256_asset`. | 68 |
 | [`CORTE-APPS-CATEGORIAS-2026-11-28.md`](CORTE-APPS-CATEGORIAS-2026-11-28.md) | EverythingMoe · las apps por categorías, y por qué las 353 webs no entran al tablero | Se creía que la sección de apps de EverythingMoe tenía **subcategorías aparte de las webs**. | 137 |
 | [`CORTE-EMO-2026-11-27.md`](CORTE-EMO-2026-11-27.md) | Cruce EverythingMoe · corte 2026-11-27 | EverythingMoe tiene **397 entradas**, pero solo **44 son repositorios de GitHub**; las otras 353 son sitios web. | 87 |
+| [`CORTE-ESTRENOS-2026-11-30.md`](CORTE-ESTRENOS-2026-11-30.md) | Tablero de estrenos · corte 2026-11-30 (AST) | GH_TOKEN=… python3 tools/medir_estrenos.py --desde 2026-08-01 --cuantos 30 GH_TOKEN=… python3 tools/vara.py        # G7 pide cada repositorio citado… | 53 |
 | [`DEFECTOS-2026-11-09.md`](DEFECTOS-2026-11-09.md) | Defectos encontrados al hacer medir la vara · 9 de noviembre de 2026 | Las que siguen siendo texto a mano —G11, G13— no se tocan en este paso porque dependen de documentos que hay que rehacer con las piezas; quedan… | 43 |
 | [`ERRORES.md`](ERRORES.md) | Registro de errores · lo que se rompió, cómo se cazó y qué habilidad salió de ahí | Cada error de esta casa, con su número, queda aquí **para siempre**. | 89 |
 | [`ESTADO-2026-11-27.md`](ESTADO-2026-11-27.md) | Estado del archivo · 2026-11-27 | El parte anterior, `docs/_remedicion.json`, decía **4.098 de 4.098** con fecha 2026-11-04; ahora dice **6.788 de 6.788 con 269 inexistentes**. | 81 |
@@ -362,7 +363,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`skill_framework.py`](../tools/skill_framework.py) | HIPER HABILIDAD · framework de skills ejecutables con estado persistente, contratos, | 1224 |
 | [`swhid.py`](../tools/swhid.py) | SWHID POR REVISIÓN MEDIDA · el código que se midió, citado de forma que no se pueda perder. | 155 |
 | [`sync_fuentes.py`](../tools/sync_fuentes.py) | sync_fuentes.py · pone al día los créditos y las versiones de lo que la biblioteca cita. | 104 |
-| [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 326 |
+| [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 339 |
 | [`tres_lecturas.py`](../tools/tres_lecturas.py) | TRES LECTURAS · la misma medición, tres veces y por tres caminos distintos. | 303 |
 | [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 1224 |
 | [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 146 |

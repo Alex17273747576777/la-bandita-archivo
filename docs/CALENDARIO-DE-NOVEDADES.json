@@ -572,6 +572,94 @@
    "pieza": [
     "03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md"
    ]
+  },
+  {
+   "id": "NOV-2026-010",
+   "medido_en": "2026-11-30",
+   "titulo": "El estreno de cuatro meses que firma mejor que el de noventa mil estrellas",
+   "por_que_es_nuevo": "Los cinco nacieron entre agosto y octubre de 2026 y se midieron por primera vez el 29-nov. Lo nuevo no es que existan: es el contraste medido —photocraft y pdfcraft publican 22 y 24 firmas o sumas; dsh-our-free-model, con seis veces más estrellas, publica una sola— y que la cifra de estrellas de los veinte primeros se remedió a las 24 horas para que la pieza no publique un número sin hora.",
+   "repos": [
+    {
+     "repo": "storytold/pdfcraft",
+     "estrellas": 22096,
+     "creado": "2026-09-30",
+     "empujon": "2026-11-30",
+     "licencia": "Apache-2.0",
+     "archivado": false,
+     "madurez": "v0.22.0 del 2026-11-23; 54 adjuntos; 24 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v0.22.0",
+      "fecha": "2026-11-23",
+      "adjuntos": 54
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "storytold/photocraft",
+     "estrellas": 82168,
+     "creado": "2026-09-30",
+     "empujon": "2026-11-30",
+     "licencia": "Apache-2.0",
+     "archivado": false,
+     "madurez": "v0.23.1 del 2026-11-12; 52 adjuntos; 22 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v0.23.1",
+      "fecha": "2026-11-12",
+      "adjuntos": 52
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "KnifeLemon/Filee",
+     "estrellas": 32568,
+     "creado": "2026-09-29",
+     "empujon": "2026-11-29",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "v2.5.0 del 2026-11-16; 20 adjuntos; 10 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v2.5.0",
+      "fecha": "2026-11-16",
+      "adjuntos": 20
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "Niko1221/Strata",
+     "estrellas": 49218,
+     "creado": "2026-09-24",
+     "empujon": "2026-11-28",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "v0.2.23 del 2026-11-27; 47 adjuntos; 6 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v0.2.23",
+      "fecha": "2026-11-27",
+      "adjuntos": 47
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "Ebony-Vinyl/dsh-our-free-model",
+     "estrellas": 90713,
+     "creado": "2026-09-24",
+     "empujon": "2026-11-29",
+     "licencia": "NOASSERTION",
+     "archivado": false,
+     "madurez": "v2.9.2 del 2026-11-29; 3 adjuntos; 1 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v2.9.2",
+      "fecha": "2026-11-29",
+      "adjuntos": 3
+     },
+     "rol": "estreno con huella"
+    }
+   ],
+   "fuente": "docs/MEDICION-ESTRENOS-2026-11-29.json · tools/medir_estrenos.py · remedido 2026-11-30 21:40 AST",
+   "pieza": [
+    "03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md",
+    "docs/CORTE-ESTRENOS-2026-11-30.md"
+   ]
   }
  ]
 }

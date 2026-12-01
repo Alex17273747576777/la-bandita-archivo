@@ -1,0 +1,58 @@
+{
+ "medido_en": "2026-11-30",
+ "medido_a_las": "21:40",
+ "zona": "AST",
+ "fuente": "API de GitHub",
+ "repos": [
+  {
+   "repo": "wainwrightmark/konbini",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "navegador ligero con teclado y lector de artículos para Android"
+  },
+  {
+   "repo": "ThinkerBro/Keyboar",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "teclado flotante de pantalla para Windows"
+  },
+  {
+   "repo": "andrew050604/ShizukuPlus",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "Shizuku mejorado por un tercero"
+  },
+  {
+   "repo": "Hyperion-mk/Hyperion",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "aplicación de gestión para Android"
+  },
+  {
+   "repo": "Bombdog123-code/DamaiHelper",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "ayudante para las entradas del Teatro Nacional de China"
+  },
+  {
+   "repo": "Sam-T-H-Wang/Everywhere",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "utilidad de escritorio"
+  },
+  {
+   "repo": "misakajimmy/bilibili_music_mod",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "cliente de música de Bilibili, modificado"
+  },
+  {
+   "repo": "wcn12867/Vector",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "utilidad de Android"
+  },
+  {
+   "repo": "zequanlinn/STPV",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "utilidad de Android"
+  },
+  {
+   "repo": "StarpathUA/Starpath",
+   "estado": "error HTTP Error 404: Not Found",
+   "nota": "componente de Android"
+  }
+ ]
+}
