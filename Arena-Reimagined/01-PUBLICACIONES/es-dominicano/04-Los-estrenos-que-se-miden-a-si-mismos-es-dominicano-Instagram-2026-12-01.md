@@ -10,7 +10,7 @@ Dieciocho programas abiertos que nacieron este mes. Seis de ellos —todos cread
 
 Eso no se ve leyendo la API. Se ve bajando los seis zips y abriéndolos. La API dice «1.050.048 bytes» y lo dice bien; lo que no dice es que ese 1.050.048 es el mismo número en los seis porque es el mismo archivo.
 
-El resto del lote es lo contrario y conviene decirlo: de los dieciocho, 8 publican su propia suma o firma y 10 no. Y de los dieciocho, 0 no han sido bifurcados nunca o casi nunca —entre una y dos bifurcaciones— mientras los que más estrellas tienen pasan de mil. La proporción entre bifurcaciones y estrellas separa a los dos mundos mejor que la fama.
+El resto del lote es lo contrario y conviene decirlo: de los dieciocho, 8 publican su propia suma o firma y 10 no. Los seis de la familia, juntos, suman ocho bifurcaciones entre 12.383 estrellas: una por cada 1.548. Los otros doce suman 1.775 bifurcaciones entre 59.450 estrellas: una por cada 33. La proporción entre bifurcaciones y estrellas separa a los dos mundos mejor que la fama.
 
 *Seis programas distintos, un solo ejecutable dentro — lo único que cambia es el nombre que le pusieron*
 
@@ -21,4 +21,4 @@ estrellas totales y el conteo con-huella/sin-huella sobre fondo oscuro; epígraf
 
 *💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
 
-*Derivado de 04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md por tools/derivar_plataformas.py el 2026-12-01 · longitud 1925 car. · maestro en banda: OK (14974 car.)*
+*Derivado de 04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md por tools/derivar_plataformas.py el 2026-12-01 · longitud 1960 car. · maestro en banda: OK (15088 car.)*

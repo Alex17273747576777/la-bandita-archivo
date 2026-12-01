@@ -665,7 +665,7 @@
    "id": "NOV-2026-011",
    "medido_en": "2026-12-01",
    "titulo": "Seis programas distintos, un solo ejecutable dentro",
-   "por_que_es_nuevo": "Los seis nacieron el 27-nov entre las 15:09 y las 15:37 UTC, cada uno con una utilidad de Windows distinta y entre 1.968 y 2.160 estrellas en cuatro días. No es que se parezcan: bajados el 1-dic, los seis zips contienen un .exe de 1.050.048 B con el mismo SHA-256 —63d0d02d…— y el mismo libvlc.dll de 2.153.063 B. Lo nuevo es la medición: seis nombres distintos, un solo binario, y seis bifurcaciones entre los seis repositorios.",
+   "por_que_es_nuevo": "Los seis nacieron el 27-nov entre las 15:09 y las 15:37 UTC, cada uno con una utilidad de Windows distinta y entre 1.968 y 2.160 estrellas en cuatro días. No es que se parezcan: bajados el 1-dic, los seis zips contienen un .exe de 1.050.048 B con el mismo SHA-256 —63d0d02d…— y el mismo libvlc.dll de 2.153.063 B. Lo nuevo es la medición: seis nombres distintos, un solo binario, y ocho bifurcaciones entre los seis repositorios.",
    "repos": [
     {
      "repo": "quartzdev666/windows-pdf-editor",
