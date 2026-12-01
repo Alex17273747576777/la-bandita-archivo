@@ -145,7 +145,7 @@
 | [`REPARTO-40-PIEZAS-2026-11-09.md`](REPARTO-40-PIEZAS-2026-11-09.md) | Reparto de las 40 piezas · recursos nuevos (P07) | Los temas **no se inventan**: salen de las secciones reales de fmhy.net (74 secciones en `/mobile`, y las de `/system-tools`, `/file-tools`,… | 68 |
 | [`RESPUESTA-ISSUE-7162-nbats.md`](RESPUESTA-ISSUE-7162-nbats.md) | RESPUESTA ISSUE 7162 nbats | Fair question — I should have been clearer. **Not a new section.** Here's what I'd actually suggest, based on how you already do it: | 82 |
 | [`RETIRADA-ISSUES-2026-11-27.md`](RETIRADA-ISSUES-2026-11-27.md) | Retirada de issues propios sin respuesta · 2026-11-27 | La cuenta tiene **89 issues abiertos** en repositorios de terceros. **76 no han recibido una sola respuesta de nadie.** Algunos llevan más de año y… | 121 |
-| [`TAREAS.md`](TAREAS.md) | TABLERO DE TAREAS | Cada tarea vive en la pieza que la engendra, como una línea `#task NNN · texto`. | 145 |
+| [`TAREAS.md`](TAREAS.md) | TABLERO DE TAREAS | Cada tarea vive en la pieza que la engendra, como una línea `#task NNN · texto`. | 147 |
 | [`VENCIMIENTOS.md`](VENCIMIENTOS.md) | VENCIMIENTOS DEL REGISTRO | — sin primera oración con cuerpo — | 6877 |
 | [`01.md`](almas/01.md) | 01 | TITULO: La huella o el silencio: veinte programas nacidos en los últimos cuatro meses, ocho que firman y doce que te piden fe RESUMEN: De los 87… | 160 |
 | [`02.md`](almas/02.md) | 02 | TITULO: La música que no se cae: veinticuatro programas de audio medidos uno por uno, y solo cuatro dicen qué te están dando RESUMEN: De veinticuatro… | 154 |
@@ -363,7 +363,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`skill_framework.py`](../tools/skill_framework.py) | HIPER HABILIDAD · framework de skills ejecutables con estado persistente, contratos, | 1224 |
 | [`swhid.py`](../tools/swhid.py) | SWHID POR REVISIÓN MEDIDA · el código que se midió, citado de forma que no se pueda perder. | 155 |
 | [`sync_fuentes.py`](../tools/sync_fuentes.py) | sync_fuentes.py · pone al día los créditos y las versiones de lo que la biblioteca cita. | 104 |
-| [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 339 |
+| [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 398 |
 | [`tres_lecturas.py`](../tools/tres_lecturas.py) | TRES LECTURAS · la misma medición, tres veces y por tres caminos distintos. | 303 |
 | [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 1224 |
 | [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 146 |

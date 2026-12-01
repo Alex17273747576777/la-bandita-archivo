@@ -1,0 +1,15 @@
+{
+ "_nota": "De dónde sale docs/TAREAS.md. El tablero se generó el 3-nov-2026 con las piezas del ciclo por red (Facebook y WhatsApp). Esas series se retiraron el 15-nov y sus 90 tareas siguen abiertas como registro histórico: no se cierran por su cuenta ni se borran. La serie reabierta el 29-nov (es-dominicano) todavía no declara ninguna #task, y la primera pieza que lo haga sustituirá el tablero entero en la siguiente corrida de `make tareas`.",
+ "generado_en": "2026-11-03",
+ "piezas": 28,
+ "tareas": 90,
+ "canales": [
+  "Facebook-dominicano-ES",
+  "WhatsApp-dominicano-ES"
+ ],
+ "piezas_retiradas": true,
+ "retiradas_el": "2026-11-15",
+ "piezas_vivas_con_tareas": [],
+ "conservadas_en_los_envios": 29,
+ "como_se_cierra": "Una tarea se cumple y la pieza siguiente lo cuenta con su medición al lado; entonces deja de aparecer. El tablero se encoge solo en la próxima corrida con piezas vivas que declaren tareas."
+}
