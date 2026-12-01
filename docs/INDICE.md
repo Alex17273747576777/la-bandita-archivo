@@ -250,7 +250,7 @@
 
 | Documento | Título | De qué va | Líneas |
 |---|---|---|---|
-| [`PENDIENTES.md`](PENDIENTES.md) | MATRIZ DE PENDIENTES · estado al 1 de diciembre de 2026, 03:45 UTC | Derivados de la 03: Facebook 17.870 · Telegram 18.259 · Instagram 2.430 · WhatsApp **6 mensajes** (el más largo, 3.596 car.). | 201 |
+| [`PENDIENTES.md`](PENDIENTES.md) | MATRIZ DE PENDIENTES · estado al 1 de diciembre de 2026, 03:45 UTC | Derivados de la 03: Facebook 17.870 · Telegram 18.259 · Instagram 2.430 · WhatsApp **6 mensajes** (el más largo, 3.596 car.). | 202 |
 ### Planes · trabajo por delante
 
 | Documento | Título | De qué va | Líneas |
