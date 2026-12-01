@@ -2,7 +2,7 @@
 
 *Generado por `tools/indice_docs.py`. No se edita a mano: se vuelve a correr.*
 
-**TL;DR —** 199 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
+**TL;DR —** 200 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
 
 ## Para qué sirve este índice
 
@@ -32,6 +32,7 @@
 | [`ACTA-PIEZA-03-2026-11-30.md`](ACTA-PIEZA-03-2026-11-30.md) | Acta de la pieza 03 y del corte de compuertas del 29-30 de noviembre de 2026 | Después de reabrir la serie con la pieza 02 (acta del 29-nov), el dueño ordenó seguir **sin pausas** hasta terminar lo que quedaba en el archivo:… | 64 |
 | [`ACTA-PIEZA-03-REHECHA-2026-11-03.md`](ACTA-PIEZA-03-REHECHA-2026-11-03.md) | Acta de la pieza 03 rehecha · Facebook · 3 de noviembre de 2026 | La pieza vieja contaba un autenticador muerto. | 65 |
 | [`ACTA-PIEZA-04-2026-11-03.md`](ACTA-PIEZA-04-2026-11-03.md) | Acta de la pieza 04 · Facebook · 3 de noviembre de 2026 | — sin primera oración con cuerpo — | 48 |
+| [`ACTA-PIEZA-04-2026-12-01.md`](ACTA-PIEZA-04-2026-12-01.md) | Acta · pieza 04: los estrenos que se miden a sí mismos | Envío congelado en `docs/envios/04-2026-12-01/`, con la huella del maestro (`8860d4825dd4…`) y el `LEEME.md` que G9 compara contra el maestro de hoy. | 49 |
 | [`ACTA-PIEZA-04-REHECHA-2026-11-04.md`](ACTA-PIEZA-04-REHECHA-2026-11-04.md) | Acta de la pieza 04 rehecha · Facebook · 4 de noviembre de 2026 | La vieja 04 ordenaba por estrellas y por una lista de enlaces que había llegado por mensajería. | 65 |
 | [`ACTA-PIEZA-04-WA-2026-11-03.md`](ACTA-PIEZA-04-WA-2026-11-03.md) | Acta de la pieza 04 de WhatsApp · 3 de noviembre de 2026 | — sin primera oración con cuerpo — | 30 |
 | [`ACTA-PIEZA-06-2026-11-03.md`](ACTA-PIEZA-06-2026-11-03.md) | Acta de la pieza 06 · Facebook · 3 de noviembre de 2026 | Tres `#task` dentro del texto: el archivo de sumas de comprobación (001), la remedición de los tres linajes el 3 de diciembre (002) y la versión de… | 49 |

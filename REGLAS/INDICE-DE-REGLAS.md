@@ -145,6 +145,16 @@ toca, con nota fechada.*
   «no puedo» no es un «no existe»; si una compuerta se queda sin credencial, la salida lo dice.
   3 pruebas nuevas en `tests/test_vara_g7.py` (113 en total).
 
+
+- **(1-dic-2026 — lo que se puede bajar se baja; el meme va al cierre):** la pieza 04 nace de haber
+  descargado y abierto los seis zips de una familia del 27-nov: mismo `.exe` de 1.050.048 B (SHA-256
+  `63d0d02d…`) y mismo `libvlc.dll` en los seis. **Regla nueva:** cuando una pieza afirme algo sobre el
+  contenido de un adjunto, el adjunto se descarga y la huella se calcula aquí. `tools/derivar_plataformas.py`
+  pega el meme al cierre —no en la primera firma— y en el epígrafe de Instagram antes de las etiquetas,
+  porque el recorte de 2.000 caracteres se lo comía. `docs/bandas.json` declara 14.974 car. medidos con
+  `len()`, no 14.868 estimados. 6 pruebas nuevas (125). Ver la «NOTA DE REGLA — el archivo se mide
+  bajándolo» del CORAZON.
+
 ## Cómo se cambia una regla
 
 1. Nota fechada en el CORAZON (o addendum a una nota existente).
