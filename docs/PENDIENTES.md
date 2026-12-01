@@ -1,4 +1,4 @@
-# MATRIZ DE PENDIENTES · estado al 1 de diciembre de 2026
+# MATRIZ DE PENDIENTES · estado al 1 de diciembre de 2026, 03:45 UTC
 
 > **Corte del 1-dic, 01:20 UTC (21:20 AST del 30-nov).** Esta matriz se escribió el 3-nov y seguía
 > anunciando como abiertas cosas que ya estaban cerradas —y al revés: no mencionaba las
@@ -181,3 +181,20 @@ No la edité: es una pieza publicada y su corrección es una decisión editorial
 | La serie `es-dominicano` no declara `#task` | las diez piezas del 29-nov no traen tareas; el tablero seguirá siendo el histórico del 3-nov hasta que la primera pieza las declare | esta casa, al escribir la 04 |
 | 11 piezas históricas citan `docs/MEDICION-08-noche-2026-11-07.json`, que nunca se commiteó | se arregla al rehacer cada pieza con su medición nueva, no inventando el JSON | esta casa, pieza a pieza |
 | Medir si algún repo de los 30 de la pieza 03 supera las 1.000 estrellas desde el corte | la pieza publica la cifra con hora; la fama se mueve | esta casa, en la próxima medición |
+
+## Lo que añadió la madrugada del 1 (pieza 04)
+
+| Qué | Estado | Evidencia |
+|---|---|---|
+| Pieza 04 escrita, derivada y congelada | **hecho** — maestro de 14.974 car., cuatro derivados, envío en `docs/envios/04-2026-12-01/` | `docs/ACTA-PIEZA-04-2026-12-01.md` |
+| Seis repositorios con el mismo ejecutable | **medido** — zips bajados y abiertos: mismo SHA-256 del `.exe` en los seis | `docs/MEDICION-PIEZA-04-2026-12-01.json` |
+| El meme se perdía a mitad de pieza y en Instagram | **hecho** — va al cierre y antes de las etiquetas | `tests/test_derivar.py` (6 pruebas) |
+| `bandas.json` declaraba 14.868 car. para la 04 | **hecho** — 14.974 medidos con `len()` | G8 |
+
+**Abierto, con nombre:**
+
+| Abierto | Por qué | Quién lo cierra |
+|---|---|---|
+| Publicar la 03 y la 04 | las dos están en verde, congeladas y con su envío; publicar es pulsar el botón | el dueño |
+| Cinco registros de la familia del 27-nov | se midió el archivo, no su comportamiento: no hay Windows aquí ni se ejecuta código ajeno | nadie de esta casa; queda como dato |
+| La serie `es-dominicano` sigue sin declarar `#task` | el tablero seguirá siendo el histórico del 3-nov hasta que una pieza las declare | esta casa, en la 05 |
