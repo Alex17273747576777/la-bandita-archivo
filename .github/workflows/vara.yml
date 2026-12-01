@@ -28,6 +28,12 @@ jobs:
     name: ocho compuertas + integridad + autoprueba
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      # G7 pregunta a la API por cada repositorio que citan las piezas. Sin credencial la API limita
+      # a 60 peticiones por hora y la compuerta se queda a la cuarta: el 1-dic el flujo se puso rojo
+      # con cuatro «error 403» que aquí, con token, se miden en verde. El token del propio flujo es
+      # de solo lectura (`contents: read`) y caduca con el job; no se guarda en ninguna parte.
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 

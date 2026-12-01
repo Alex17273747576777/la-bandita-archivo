@@ -1909,3 +1909,24 @@ rojo, y en cerrar una deuda que el acta del 9-nov había dejado con nombre: **G1
 
 **Estado al cierre:** 21 compuertas · `fallos: NINGUNO` · G11 «10 textos vivos · VERDE 10 · ROJO 0 ·
 VENTANA 0» · `manual_gate` 10 VERDE / 0 ROJO · **110 pruebas** · CI del 1-dic en verde, 24 pasos.
+
+## NOTA DE REGLA — un «no puedo» no es un «no existe», y el flujo tiene que dar con qué medir
+### lunes 1 de diciembre de 2026, 02:40 UTC (22:40 AST del 30)
+
+La integración continua se puso roja a las 01:24 UTC por **G7**, y el motivo era otro de los que
+enseñan: cuatro «error 403». La compuerta pedía a la API los cuatro repositorios que cita la pieza 02
+y la API se los negó —sin credencial son 60 peticiones por hora y la tercera pieza ya las agota—. El
+informe lo anotaba como «G7 sin objeto para ese repo», y eso es confundir tres cosas que no son la
+misma:
+
+1. **El repositorio no existe** (404). Es una errata de la pieza y la compuerta cierra, con razón.
+2. **El repositorio no se pudo mirar por la red** (504, DNS, tiempo agotado). No es culpa de la pieza:
+   se declara «sin medir» y no se acusa. Eso ya estaba.
+3. **La API me negó la credencial** (403, 429). Tampoco es culpa de la pieza, pero **sí es un defecto
+   del entorno**: sin token, la compuerta no mide, y una compuerta que no mide no puede dar verde.
+   Ahora se dice con su nombre —«SIN MEDIR por credencial»— y el flujo pasa `GITHUB_TOKEN` (de solo
+   lectura, caduca con el job). Lo que no se hace es disfrazarlo de fallo de la pieza ni de verde.
+
+**Regla que queda:** *un «no puedo» no es un «no existe»*, y el flujo de integración tiene que dar a
+la vara con qué medir. Si una compuerta se queda sin credencial, la salida lo dice y nombra al culpable
+correcto, que es el flujo. **113 pruebas.**
