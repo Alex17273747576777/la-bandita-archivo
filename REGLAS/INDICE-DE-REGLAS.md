@@ -151,7 +151,7 @@ toca, con nota fechada.*
   `63d0d02d…`) y mismo `libvlc.dll` en los seis. **Regla nueva:** cuando una pieza afirme algo sobre el
   contenido de un adjunto, el adjunto se descarga y la huella se calcula aquí. `tools/derivar_plataformas.py`
   pega el meme al cierre —no en la primera firma— y en el epígrafe de Instagram antes de las etiquetas,
-  porque el recorte de 2.000 caracteres se lo comía. `docs/bandas.json` declara 14.974 car. medidos con
+  porque el recorte de 2.000 caracteres se lo comía. `docs/bandas.json` declara 15.088 car. medidos con
   `len()`, no 14.868 estimados. 6 pruebas nuevas (125). Ver la «NOTA DE REGLA — el archivo se mide
   bajándolo» del CORAZON.
 

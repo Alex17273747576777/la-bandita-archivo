@@ -345,8 +345,17 @@
   "exe_bytes": 1050048,
   "dll_bytes": 2153063,
   "zip_bytes_aprox": 1980600,
-  "forks_de_la_familia": 1,
-  "estrellas_por_hora_aprox": 500
+  "forks_de_la_familia": 8,
+  "estrellas_por_hora_aprox": 500,
+  "forks_por_repo": {
+   "quartzdev666/windows-pdf-editor": 1,
+   "hollow-445/windows-keyboard-manager": 1,
+   "riveran0226/windows-explorer-blur-mica": 2,
+   "Leaf82770/windows-mica-backdrop-customizer": 1,
+   "mist-8659/windows-mouse-keyboard-sharing-kvm": 2,
+   "Quill400/windows-image-viewer": 1
+  },
+  "estrellas_medido_a_las": "03:55 UTC del 1-dic (la familia sigue sumando: 12.383 entre los seis)"
  },
  "cola": {
   "hxreborn/morphe-patches": {
