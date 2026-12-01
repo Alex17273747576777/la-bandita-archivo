@@ -2,7 +2,7 @@
 
 *Generado por `tools/indice_docs.py`. No se edita a mano: se vuelve a correr.*
 
-**TL;DR —** 179 documentos en `docs/`, agrupados en 19 familias, y 83 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
+**TL;DR —** 192 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
 
 ## Para qué sirve este índice
 
@@ -29,6 +29,7 @@
 | [`ACTA-PIEZA-01-REHECHA-2026-11-03.md`](ACTA-PIEZA-01-REHECHA-2026-11-03.md) | Acta de la pieza 01 rehecha · Facebook · 3 de noviembre de 2026 | Al preparar la lista supuse que `btsearch/bunnylock` era un troyano por la sigla «RAT» de su descripción. | 44 |
 | [`ACTA-PIEZA-01-REMEDIDA-2026-11-04.md`](ACTA-PIEZA-01-REMEDIDA-2026-11-04.md) | Acta de la pieza 01 remedida · Facebook · 4 de noviembre de 2026 | Suma de estrellas de los doce: **598 → 614**. | 64 |
 | [`ACTA-PIEZA-02-REHECHA-2026-11-03.md`](ACTA-PIEZA-02-REHECHA-2026-11-03.md) | Acta de la pieza 02 rehecha · Facebook · 3 de noviembre de 2026 | Al pasar el selector de novedad sobre el tema de música, la ola de octubre de 2026 no eran reproductores: eran **programas de fontanería de audio**… | 47 |
+| [`ACTA-PIEZA-03-2026-11-30.md`](ACTA-PIEZA-03-2026-11-30.md) | Acta de la pieza 03 y del corte de compuertas del 29-30 de noviembre de 2026 | Después de reabrir la serie con la pieza 02 (acta del 29-nov), el dueño ordenó seguir **sin pausas** hasta terminar lo que quedaba en el archivo:… | 64 |
 | [`ACTA-PIEZA-03-REHECHA-2026-11-03.md`](ACTA-PIEZA-03-REHECHA-2026-11-03.md) | Acta de la pieza 03 rehecha · Facebook · 3 de noviembre de 2026 | La pieza vieja contaba un autenticador muerto. | 65 |
 | [`ACTA-PIEZA-04-2026-11-03.md`](ACTA-PIEZA-04-2026-11-03.md) | Acta de la pieza 04 · Facebook · 3 de noviembre de 2026 | — sin primera oración con cuerpo — | 48 |
 | [`ACTA-PIEZA-04-REHECHA-2026-11-04.md`](ACTA-PIEZA-04-REHECHA-2026-11-04.md) | Acta de la pieza 04 rehecha · Facebook · 4 de noviembre de 2026 | La vieja 04 ordenaba por estrellas y por una lista de enlaces que había llegado por mensajería. | 65 |
@@ -115,7 +116,7 @@
 | [`CODIGO.md`](CODIGO.md) | EL CÓDIGO, EXPLICADO | Un programa es una receta: entra un ingrediente, se hace un paso, sale un plato. | 212 |
 | [`CORTE-37-CHECKSUM-2026-11-27.md`](CORTE-37-CHECKSUM-2026-11-27.md) | Checksum del corte de 37 · corrección medida el 2026-11-27 | El dato del 2026-11-27 traía un campo llamado `has_sha256_asset`. | 68 |
 | [`CORTE-APPS-CATEGORIAS-2026-11-28.md`](CORTE-APPS-CATEGORIAS-2026-11-28.md) | EverythingMoe · las apps por categorías, y por qué las 353 webs no entran al tablero | Se creía que la sección de apps de EverythingMoe tenía **subcategorías aparte de las webs**. | 137 |
-| [`CORTE-EMO-2026-11-27.md`](CORTE-EMO-2026-11-27.md) | Cruce EverythingMoe · corte 2026-11-27 | EverythingMoe tiene **397 entradas**, pero solo **44 son repositorios de GitHub**; las otras 353 son sitios web. | 78 |
+| [`CORTE-EMO-2026-11-27.md`](CORTE-EMO-2026-11-27.md) | Cruce EverythingMoe · corte 2026-11-27 | EverythingMoe tiene **397 entradas**, pero solo **44 son repositorios de GitHub**; las otras 353 son sitios web. | 87 |
 | [`DEFECTOS-2026-11-09.md`](DEFECTOS-2026-11-09.md) | Defectos encontrados al hacer medir la vara · 9 de noviembre de 2026 | Las que siguen siendo texto a mano —G11, G13— no se tocan en este paso porque dependen de documentos que hay que rehacer con las piezas; quedan… | 43 |
 | [`ERRORES.md`](ERRORES.md) | Registro de errores · lo que se rompió, cómo se cazó y qué habilidad salió de ahí | Cada error de esta casa, con su número, queda aquí **para siempre**. | 89 |
 | [`ESTADO-2026-11-27.md`](ESTADO-2026-11-27.md) | Estado del archivo · 2026-11-27 | El parte anterior, `docs/_remedicion.json`, decía **4.098 de 4.098** con fecha 2026-11-04; ahora dice **6.788 de 6.788 con 269 inexistentes**. | 81 |
@@ -139,7 +140,7 @@
 | [`METODO-FEYNMAN-OBLIGATORIO.md`](METODO-FEYNMAN-OBLIGATORIO.md) | Método de Richard Feynman obligatorio en La Bandita | Para cada tarea, lista de textos, análisis de datos o recurso recomendado, se aplica el **ciclo completo de cuatro pasos** desarrollado por **Richard… | 53 |
 | [`REFERENTES-AUDITORIA-2026-11-27.md`](REFERENTES-AUDITORIA-2026-11-27.md) | Auditoría de los 6 referentes candidatos · 2026-11-27 | El tablero dice **«Referentes maduros (5 de 5) · 100 %»** y **«Total con entregas (9 de 35) · 25,7 %»**. | 129 |
 | [`REGLA-DE-ALMACENAMIENTO-2026-11-04.md`](REGLA-DE-ALMACENAMIENTO-2026-11-04.md) | Regla del dueño · el almacén es GitHub y la revisión va antes | LBT=… python3 tools/preflight.py --tema descarga      # fecha + historial + ecosistema, en ese orden | 47 |
-| [`REGLAS-DE-PUBLICACION-Y-ARCHIVO.md`](REGLAS-DE-PUBLICACION-Y-ARCHIVO.md) | Reglas vigentes de publicación y archivo de La Bandita | — sin primera oración con cuerpo — | 41 |
+| [`REGLAS-DE-PUBLICACION-Y-ARCHIVO.md`](REGLAS-DE-PUBLICACION-Y-ARCHIVO.md) | Reglas vigentes de publicación y archivo de La Bandita | Cualquier serie que se reabra tiene que pasar, además de `vara_idiomas.py` (G20–G23): | 55 |
 | [`REPARTO-40-PIEZAS-2026-11-09.md`](REPARTO-40-PIEZAS-2026-11-09.md) | Reparto de las 40 piezas · recursos nuevos (P07) | Los temas **no se inventan**: salen de las secciones reales de fmhy.net (74 secciones en `/mobile`, y las de `/system-tools`, `/file-tools`,… | 68 |
 | [`RESPUESTA-ISSUE-7162-nbats.md`](RESPUESTA-ISSUE-7162-nbats.md) | RESPUESTA ISSUE 7162 nbats | Fair question — I should have been clearer. **Not a new section.** Here's what I'd actually suggest, based on how you already do it: | 82 |
 | [`RETIRADA-ISSUES-2026-11-27.md`](RETIRADA-ISSUES-2026-11-27.md) | Retirada de issues propios sin respuesta · 2026-11-27 | La cuenta tiene **89 issues abiertos** en repositorios de terceros. **76 no han recibido una sola respuesta de nadie.** Algunos llevan más de año y… | 121 |
@@ -189,6 +190,18 @@
 | [`42.md`](almas/42.md) | 42 | TITULO: Los 38 índices de extensión que nadie había medido: 37.188 estrellas, 148 adjuntos y ni una sola suma RESUMEN: Miyomi lista 47 índices de… | 131 |
 | [`CIERRE-nueve-piezas-medidas.md`](cierres/CIERRE-nueve-piezas-medidas.md) | Las nueve piezas medidas · cierre del 8 de noviembre de 2026 | Las nueve piezas que estaban declaradas «sin medición propia» —24, 25, 26, 27, 28, 29, 32, 33 y 34— se midieron **de verdad** contra la API pública… | 48 |
 | [`CIERRE-publicaciones.md`](cierres/CIERRE-publicaciones.md) | Cierre de las publicaciones · La Bandita | Y ocho piezas cortas (32–39) declaraban un número de pieza que no era el suyo: la 37 decía «pieza 12», la 39 «pieza 14», la 35 «pieza 10». | 44 |
+| [`02-Facebook.md`](envios/02-2026-11-29/02-Facebook.md) | 02 Facebook | Ayer por la tarde me puse a mirar una tienda de aplicaciones de código abierto que no es mía. | 193 |
+| [`02-Instagram.md`](envios/02-2026-11-29/02-Instagram.md) | 02 Instagram | Una tienda de aplicaciones de código abierto decía «aprobado» de cosas que ya no estaban. | 29 |
+| [`02-Telegram.md`](envios/02-2026-11-29/02-Telegram.md) | 02 Telegram | Ayer por la tarde me puse a mirar una tienda de aplicaciones de código abierto que no es mía. | 197 |
+| [`02-WhatsApp.md`](envios/02-2026-11-29/02-WhatsApp.md) | 02 WhatsApp | Ayer por la tarde me puse a mirar una tienda de aplicaciones de código abierto que no es mía. | 215 |
+| [`COMO-SE-MANDA-02-whatsapp.md`](envios/02-2026-11-29/COMO-SE-MANDA-02-whatsapp.md) | Envío · pieza 02 · WhatsApp · 29 de noviembre de 2026 | Ayer por la tarde me puse a mirar una tienda de aplicaciones de código abierto que no es mía. | 131 |
+| [`LEEME.md`](envios/02-2026-11-29/LEEME.md) | Pieza 02 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
+| [`03-Facebook.md`](envios/03-2026-11-30/03-Facebook.md) | 03 Facebook | Treinta programas abiertos nacidos hace menos de cuatro meses. | 172 |
+| [`03-Instagram.md`](envios/03-2026-11-30/03-Instagram.md) | 03 Instagram | Treinta programas abiertos nacidos hace menos de cuatro meses. | 25 |
+| [`03-Telegram.md`](envios/03-2026-11-30/03-Telegram.md) | 03 Telegram | Treinta programas abiertos nacidos hace menos de cuatro meses. | 175 |
+| [`03-WhatsApp.md`](envios/03-2026-11-30/03-WhatsApp.md) | 03 WhatsApp | Treinta programas abiertos nacidos hace menos de cuatro meses. | 206 |
+| [`COMO-SE-MANDA-03-whatsapp.md`](envios/03-2026-11-30/COMO-SE-MANDA-03-whatsapp.md) | Cómo se manda la pieza 03 (WhatsApp en 6 mensajes) | — sin primera oración con cuerpo — | 14 |
+| [`LEEME.md`](envios/03-2026-11-30/LEEME.md) | Pieza 03 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
 | [`COMO-SE-MANDA.md`](envios/COMO-SE-MANDA.md) | CÓMO SE MANDA · reglas y mapa de los envíos | Esto no es un catálogo de archivos: es la decisión de cómo sale el archivo a la calle. | 103 |
 | [`08-La-red-seis-caminos-seis-precios-el-programa-mas-nuevo-del-tema-saca-ochenta-y-los-dos-mas-instalados-no-firman-nada-Facebook-La-Bandita-2026-11-04-dominicano-ES.md`](envios/facebook/08-La-red-seis-caminos-seis-precios-el-programa-mas-nuevo-del-tema-saca-ochenta-y-los-dos-mas-instalados-no-firman-nada-Facebook-La-Bandita-2026-11-04-dominicano-ES.md) | PIEZA 08 · envío para Facebook | La Bandita · pieza 08 · guía del 4-nov-2026 · te la mando hoy en 17 mensajes. | 437 |
 | [`09-Archivos-copias-y-nubes-propias-cuatro-de-diecisiete-dan-la-huella-y-las-dos-herramientas-de-copia-llevan-410-y-185-dias-sin-publicar-Facebook-La-Bandita-2026-11-04-dominicano-ES.md`](envios/facebook/09-Archivos-copias-y-nubes-propias-cuatro-de-diecisiete-dan-la-huella-y-las-dos-herramientas-de-copia-llevan-410-y-185-dias-sin-publicar-Facebook-La-Bandita-2026-11-04-dominicano-ES.md) | PIEZA 09 · envío para Facebook | La Bandita · pieza 09 · guía del 4-nov-2026 · te la mando hoy en 20 mensajes. | 453 |
@@ -229,7 +242,7 @@
 
 | Documento | Título | De qué va | Líneas |
 |---|---|---|---|
-| [`PENDIENTES.md`](PENDIENTES.md) | MATRIZ DE PENDIENTES · estado al 3 de noviembre de 2026 | Cada pendiente con su estado real: **hecho** (existe, corre y está probado), **medido** (hay cifra publicada, no decisión), **bloqueado por el… | 126 |
+| [`PENDIENTES.md`](PENDIENTES.md) | MATRIZ DE PENDIENTES · estado al 30 de noviembre de 2026 | Derivados de la 03: Facebook 17.870 · Telegram 18.259 · Instagram 2.430 · WhatsApp **6 mensajes** (el más largo, 3.596 car.). | 160 |
 ### Planes · trabajo por delante
 
 | Documento | Título | De qué va | Líneas |
@@ -290,7 +303,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`cola.py`](../tools/cola.py) | COLA · el trabajo largo se hace en tramos cortos y se reanuda solo. | 202 |
 | [`coteja.py`](../tools/coteja.py) | COTEJO · comprueba que cada cifra de una pieza exista de verdad en su medición. | 287 |
 | [`cuadre.py`](../tools/cuadre.py) | CUADRE · convierte un JSON de medición en prosa con los números escritos por código. | 115 |
-| [`derivar_plataformas.py`](../tools/derivar_plataformas.py) | (sin docstring) | 128 |
+| [`derivar_plataformas.py`](../tools/derivar_plataformas.py) | (sin docstring) | 209 |
 | [`descubrir.py`](../tools/descubrir.py) | DESCUBRIR · extrae repositorios de una fuente y los cruza contra el registro. | 105 |
 | [`diseno.py`](../tools/diseno.py) | DISEÑO · el sistema visual de la casa, en un solo sitio. | 477 |
 | [`doctor.py`](../tools/doctor.py) | DOCTOR · el primer comando que se corre en una máquina nueva, y el último antes de publicar. | 184 |
@@ -321,10 +334,11 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`leeme_carpeta.py`](../tools/leeme_carpeta.py) | LEEME DE LA CARPETA · cuadra lo que el LEEME dice con lo que hay en el disco. | 173 |
 | [`licencias_resolver.py`](../tools/licencias_resolver.py) | RESUELVE LAS LICENCIAS QUE NO CONCLUYEN · cierra la deuda de las fichas NOASSERTION. | 222 |
 | [`lint_teclado.py`](../tools/lint_teclado.py) | lint_teclado.py · comprueba la biblioteca de instrucciones y la exporta. | 203 |
-| [`manual_gate.py`](../tools/manual_gate.py) | Compuerta del MANUAL DE ESTILO Y OPERACIONES V3.0 (1-nov-2026). | 695 |
+| [`manual_gate.py`](../tools/manual_gate.py) | Compuerta del MANUAL DE ESTILO Y OPERACIONES V3.0 (1-nov-2026). | 800 |
 | [`mcp_conectar.py`](../tools/mcp_conectar.py) | CONEXIÓN REAL A SERVIDORES MCP · handshake, listado de herramientas y llamada de prueba. | 195 |
 | [`medir_censo.py`](../tools/medir_censo.py) | MEDIR EL CENSO · la API REST cobra una petición por repositorio; GraphQL cobra por nodos. | 244 |
 | [`medir_cruce_emo.py`](../tools/medir_cruce_emo.py) | Mide los repositorios del cruce con EverythingMoe y clasifica el checksum de verdad. | 132 |
+| [`medir_estrenos.py`](../tools/medir_estrenos.py) | MEDIR ESTRENOS · los programas nacidos hace poco, medidos el día que se citan. | 227 |
 | [`medir_guia.py`](../tools/medir_guia.py) | MEDIR LA GUÍA MAESTRA · la pieza 05 no se escribe a mano, se mide. | 190 |
 | [`medir_indices.py`](../tools/medir_indices.py) | MIDE LA PIEZA 41 · los índices de extensiones que FMHY no tiene. | 150 |
 | [`medir_indices_42.py`](../tools/medir_indices_42.py) | MIDE LA PIEZA 42 · los 41 índices de Miyomi que nadie había medido. | 154 |
@@ -332,7 +346,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`medir_piezas_24_34.py`](../tools/medir_piezas_24_34.py) | MEDICIÓN DE LAS PIEZAS 24–29 Y 32–34 · lo que nunca se había medido. | 348 |
 | [`merito.py`](../tools/merito.py) | MÉRITO MEDIDO · el Scorecard de OpenSSF sustituye a ★ como señal de mérito. | 150 |
 | [`novedad.py`](../tools/novedad.py) | SELECTOR DE NOVEDAD — encuentra lo nuevo, lo recién publicado y lo desconocido. | 263 |
-| [`novedad_gate.py`](../tools/novedad_gate.py) | TESTIGO DE NOVEDAD Y DE SERIE CORTA — N01–N08, M24–M28, M00. | 248 |
+| [`novedad_gate.py`](../tools/novedad_gate.py) | TESTIGO DE NOVEDAD Y DE SERIE CORTA — N01–N08, M24–M28, M00. | 256 |
 | [`parsear_everythingmoe.py`](../tools/parsear_everythingmoe.py) | Parser de EverythingMoe · lee las secciones guardadas y cuenta lo que hay de verdad. | 68 |
 | [`preflight.py`](../tools/preflight.py) | PREFLIGHT · la revisión obligatoria antes de sondear cualquier pieza. | 212 |
 | [`pulso.py`](../tools/pulso.py) | PULSO · mide repositorios en fuente primaria y escribe fichas con evidencia cruda. | 553 |
@@ -350,8 +364,8 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`sync_fuentes.py`](../tools/sync_fuentes.py) | sync_fuentes.py · pone al día los créditos y las versiones de lo que la biblioteca cita. | 104 |
 | [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 326 |
 | [`tres_lecturas.py`](../tools/tres_lecturas.py) | TRES LECTURAS · la misma medición, tres veces y por tres caminos distintos. | 303 |
-| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 762 |
-| [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 125 |
+| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 1224 |
+| [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 146 |
 | [`vencimiento.py`](../tools/vencimiento.py) | VENCIMIENTO · qué ficha sigue vigente, cuál está por vencer y cuál hay que volver a medir. | 306 |
 | [`verificar_checksums_byte.py`](../tools/verificar_checksums_byte.py) | Verificación byte a byte: hash descargado vs hash publicado. | 84 |
 | [`web.py`](../tools/web.py) | WEB · arma la página pública del archivo, en un solo archivo, sin nada externo. | 273 |
