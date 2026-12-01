@@ -1,17 +1,17 @@
-# MATRIZ DE PENDIENTES · estado al 30 de noviembre de 2026
+# MATRIZ DE PENDIENTES · estado al 1 de diciembre de 2026
 
-> **Corte del 30-nov.** Esta matriz se escribió el 3-nov y seguía anunciando como abiertas cosas que
-> ya estaban cerradas —y al revés: no mencionaba las publicaciones, que se retiraron el 15-nov y se
-> reabrieron el 29-nov con dos piezas vivas—. Lo que sigue es el estado medido hoy, no el de hace
-> cuatro semanas.
+> **Corte del 1-dic, 01:20 UTC (21:20 AST del 30-nov).** Esta matriz se escribió el 3-nov y seguía
+> anunciando como abiertas cosas que ya estaban cerradas —y al revés: no mencionaba las
+> publicaciones, que se retiraron el 15-nov y se reabrieron el 29-nov con dos piezas vivas—. Lo que
+> sigue es el estado medido hoy, no el de hace cuatro semanas.
 
 ## Las publicaciones, hoy (canal `es-dominicano`)
 
 | Pieza | Maestro | Estado | Envío congelado |
 |---|---|---|---|
 | 01 · La huella o el silencio | retirada el 15-nov | historial en git | — |
-| 02 · Diecisiete programas que no estaban | 10.637 car. | **VERDE** en `manual_gate` · publicada | `docs/envios/02-2026-11-29/` |
-| 03 · Los estrenos que sí firman | 17.240 car. | **VERDE** en `manual_gate` · lista para enviar | `docs/envios/03-2026-11-30/` |
+| 02 · Diecisiete programas que no estaban | 18.491 car. | **VERDE** en `manual_gate` · publicada | `docs/envios/02-2026-11-29/` |
+| 03 · Los estrenos que sí firman | 17.974 car. | **VERDE** en `manual_gate` · lista para enviar | `docs/envios/03-2026-11-30/` |
 
 Derivados de la 03: Facebook 17.870 · Telegram 18.259 · Instagram 2.430 · WhatsApp **6 mensajes**
 (el más largo, 3.596 car.). Cifras medidas con `tools/medir_estrenos.py` y guardadas en
@@ -25,10 +25,12 @@ instrucciones de envío, el LEEME de la pieza y el resumen de lo que cambió en 
 
 ## Las compuertas, hoy
 
-21 en `tools/vara.py` · `fallos: NINGUNO` · 97 pruebas. Las que se arreglaron entre el 29 y el 30 de
-noviembre porque aprobaban sin mirar: **G7** (no abría nada: contaba URLs), **G9** (`fallos: 0`
-escrito a mano), **G18** (no veía los cortes ni los nombres sueltos, y medía desde la raíz), **G24**
-(no veía su propio caso). Retiradas hasta nuevo aviso: las que miden piezas que no existen (G0 y
+21 en `tools/vara.py` · `fallos: NINGUNO` · **110 pruebas**. Las que se arreglaron entre el 29 de
+noviembre y el 1 de diciembre porque aprobaban sin mirar: **G7** (no abría nada: contaba URLs),
+**G9** (`fallos: 0` escrito a mano), **G18** (no veía los cortes ni los nombres sueltos, y medía
+desde la raíz), **G24** (no veía su propio caso) y **G11**, que era la peor: devolvía `pasa=True` y
+publicaba «5/5 piezas VERDE» mientras el manual contaba 10 textos vivos. Hoy G11 importa el manual y
+evalúa con su mismo código; su prueba le quita la firma a la pieza 03 y comprueba que se pone roja. Retiradas hasta nuevo aviso: las que miden piezas que no existen (G0 y
 compañía) ya no lo están: hay piezas y las están midiendo.
 
 ## Historia: la matriz del 3 de noviembre de 2026
@@ -157,3 +159,23 @@ No la edité: es una pieza publicada y su corrección es una decisión editorial
   primera que hay que reescribir con este censo.
 - **Siguiente lote del reinicio:** 01 → 05 de Facebook, con fecha y hora vivas, censo TMO
   nuevo y revisión pieza contra pieza para que no quede párrafo compartido (M23).
+
+## El 1 de diciembre de 2026 · lo que se cerró de madrugada
+
+| Pendiente | Estado | Evidencia |
+|---|---|---|
+| CI en rojo desde el 30-nov (paso 16, «Índice de documentos generado») | **hecho** — `docs/INDICE.md` regenerado y commiteado | run `c8c0c24c4`, 24 pasos en verde |
+| CI en rojo otra vez (paso 15, «Tablero íntegro») | **hecho** — la herramienta buscaba en las carpetas por red retiradas el 15-nov; ahora lee los canales del árbol | `tools/tareas.py`, `tests/test_tareas.py` |
+| El tablero decía «90 tareas en 28 piezas vivas» y esas piezas no existían | **hecho** — declara su corte (3-nov) en el documento y en `docs/TAREAS-ORIGEN.json`; sus 90 filas no se tocan | `docs/TAREAS.md` |
+| G11 era un adorno | **hecho** — evalúa `manual_gate` y no se pone verde sin piezas | `tests/test_vara_g11.py` |
+| La deuda del acta del 9-nov (G11 y G13 «pendientes, no verdes») | **cerrada con nombre y fecha** | `docs/DEFECTOS-2026-11-09.md` |
+| Servidor MCP sin autoprueba local (`ModuleNotFoundError: mcp`) | **resuelto aquí, no en la CI**: `pip install "mcp>=2,<3"` y `probar.py` responde «PRUEBA MCP: OK» con las seis herramientas. La CI ya lo instalaba y el paso 19 estaba en verde; lo que faltaba era el paquete en este entorno | run `c8c0c24c4`, paso 19 |
+
+### Lo que sigue abierto, y esta vez con nombre
+
+| Abierto | Por qué | Quién lo cierra |
+|---|---|---|
+| Publicar la pieza 03 | los textos están, el envío está congelado y el manual está en verde; publicar es pulsar el botón | el dueño |
+| La serie `es-dominicano` no declara `#task` | las diez piezas del 29-nov no traen tareas; el tablero seguirá siendo el histórico del 3-nov hasta que la primera pieza las declare | esta casa, al escribir la 04 |
+| 11 piezas históricas citan `docs/MEDICION-08-noche-2026-11-07.json`, que nunca se commiteó | se arregla al rehacer cada pieza con su medición nueva, no inventando el JSON | esta casa, pieza a pieza |
+| Medir si algún repo de los 30 de la pieza 03 supera las 1.000 estrellas desde el corte | la pieza publica la cifra con hora; la fama se mueve | esta casa, en la próxima medición |
