@@ -71,6 +71,12 @@ def derivar_es(txt):
     cap = f"{titulo}\n\n" + "\n\n".join(cabecera) + "\n\n" + seccion(txt, "⚡")
     cap = sin_bold(tablas_a_listas(cap))
     cap = recorta(cap, 2000)
+    meme = MEME.search(txt)
+    if meme:
+        # El epígrafe se recorta a 2.000 caracteres y el meme del maestro va casi al final: sin esta
+        # línea se queda fuera del recorte y M02 sale «ausente» en Instagram. El meme viaja con el
+        # texto a todas las plataformas, así que se pone delante de las etiquetas.
+        cap = cap.rstrip() + f"\n\n*{meme.group(1)} — {meme.group(2)}*"
     d["Instagram"] = (cap + "\n\n#LaBandita #CodigoAbierto #esdominicano #OpenSource\n\n"
         "IMAGEN SUGERIDA (no va en el epígrafe): tarjeta 1080x1350 con el título, la cifra de\n"
         "estrellas totales y el conteo con-huella/sin-huella sobre fondo oscuro; epígrafe arriba."
@@ -175,7 +181,13 @@ def con_meme(destino: str, maestro: str) -> str:
     m = MEME.search(maestro)
     if not m:
         return destino
-    return destino.replace(FIRMA, f"*{m.group(1)} — {m.group(2)}*\n\n" + FIRMA, 1)
+    if FIRMA not in destino:
+        return destino
+    # En un texto largo —el de Facebook, el de Telegram— la primera firma aparece en el mensaje 1 y
+    # pegarla ahí deja el meme a mitad de la pieza. Se pega al final, que es donde el maestro lo
+    # tiene: antes de la última firma, que es la del cierre.
+    i = destino.rfind(FIRMA)
+    return destino[:i] + f"*{m.group(1)} — {m.group(2)}*\n\n" + destino[i:]
 
 
 def main():

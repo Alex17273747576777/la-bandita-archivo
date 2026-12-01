@@ -660,6 +660,60 @@
     "03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md",
     "docs/CORTE-ESTRENOS-2026-11-30.md"
    ]
+  },
+  {
+   "id": "NOV-2026-011",
+   "medido_en": "2026-12-01",
+   "titulo": "Seis programas distintos, un solo ejecutable dentro",
+   "por_que_es_nuevo": "Los seis nacieron el 27-nov entre las 15:09 y las 15:37 UTC, cada uno con una utilidad de Windows distinta y entre 1.968 y 2.160 estrellas en cuatro días. No es que se parezcan: bajados el 1-dic, los seis zips contienen un .exe de 1.050.048 B con el mismo SHA-256 —63d0d02d…— y el mismo libvlc.dll de 2.153.063 B. Lo nuevo es la medición: seis nombres distintos, un solo binario, y seis bifurcaciones entre los seis repositorios.",
+   "repos": [
+    {
+     "repo": "quartzdev666/windows-pdf-editor",
+     "estrellas": 2139,
+     "empujon": "2026-11-27",
+     "madurez": "v4.0.4 del 27-nov 15:09; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "hollow-445/windows-keyboard-manager",
+     "estrellas": 2062,
+     "empujon": "2026-11-27",
+     "madurez": "v4.0.0 del 27-nov 15:16; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "riveran0226/windows-explorer-blur-mica",
+     "estrellas": 1968,
+     "empujon": "2026-11-27",
+     "madurez": "v4.4.0 del 27-nov 15:23; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "Leaf82770/windows-mica-backdrop-customizer",
+     "estrellas": 2160,
+     "empujon": "2026-11-27",
+     "madurez": "v4.0.5 del 27-nov 15:26; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+     "estrellas": 2010,
+     "empujon": "2026-11-27",
+     "madurez": "v4.4.1 del 27-nov 15:28; 1 adjunto; con SHA256SUMS propio",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "Quill400/windows-image-viewer",
+     "estrellas": 2039,
+     "empujon": "2026-11-27",
+     "madurez": "v4.1.5 del 27-nov 15:37; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    }
+   ],
+   "fuente": "docs/MEDICION-PIEZA-04-2026-12-01.json · zips descargados y abiertos el 1-dic",
+   "pieza": [
+    "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md"
+   ]
   }
  ]
 }

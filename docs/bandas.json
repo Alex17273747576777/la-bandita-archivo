@@ -647,6 +647,19 @@
      "03-Los-estrenos-que-si-firman-es-dominicano-Telegram-2026-11-29.md",
      "03-Los-estrenos-que-si-firman-es-dominicano-WhatsApp-2026-11-29.md"
     ]
+   },
+   "04": {
+    "maestro": "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md",
+    "cuerpo": 14868,
+    "banda": "OK",
+    "_nota": "medido con len() sobre el maestro, como exige el CORAZON §14",
+    "medicion": "docs/MEDICION-PIEZA-04-2026-12-01.json",
+    "derivados": [
+     "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-Facebook-2026-12-01.md",
+     "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-Instagram-2026-12-01.md",
+     "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-Telegram-2026-12-01.md",
+     "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-WhatsApp-2026-12-01.md"
+    ]
    }
   },
   "_nota": "bandita por idioma creada el 2026-11-14; sustituye la division por red (facebook/whatsapp). Ambas se comparten en Telegram. · Corte 2026-11-29: CANAL VIVO otra vez. Se reabre la serie con la pieza 02, escrita y medida el 29-nov tras dos semanas de retiro (ADDENDUM DE RETIRO en CORAZON-LA-BANDITA.md). Los derivados de cada pieza se declaran en `derivados` y no se bandean: son cortes del maestro.",
