@@ -2,7 +2,9 @@
 
 *Una casa que verifica antes de recomendar. Todo dato que aparece aquí tiene fecha, método y evidencia; lo que no se pudo medir se declara hueco, nunca se rellena.*
 
-**TL;DR —** desde el **15 de noviembre de 2026** este repositorio es una **casa de reglas y un archivo medido**; desde el **29 de noviembre de 2026** la serie de publicaciones está **reabierta con un canal vivo** (`es-dominicano`) y dos piezas publicadas (02 y 03). Las series viejas siguen retiradas y su ausencia está declarada. Todo lo que se declara aquí se comprueba con un comando: **21 compuertas, `fallos: NINGUNO`, 98 pruebas** (`make verificar`). Con prisa: `make doctor`. A leer: `guia-maestra/`. A auditar: `ARQUITECTURA.md` y `REGLAS/INDICE-DE-REGLAS.md`.
+*Corte de estas cifras: **1 de diciembre de 2026, 02:15 UTC** (22:15 AST del 30-nov). El bloque del 30-nov que sigue se conserva como lo que fue; las cifras de este corte van marcadas.*
+
+**TL;DR —** desde el **15 de noviembre de 2026** este repositorio es una **casa de reglas y un archivo medido**; desde el **29 de noviembre de 2026** la serie de publicaciones está **reabierta con un canal vivo** (`es-dominicano`) y dos piezas escritas y en verde (02 y 03), la 02 publicada y la 03 lista. Las series viejas siguen retiradas y su ausencia está declarada. Todo lo que se declara aquí se comprueba con un comando: **21 compuertas, `fallos: NINGUNO`, 110 pruebas** y la integración continua en verde (`make verificar`). Con prisa: `make doctor`. A leer: `guia-maestra/`. A auditar: `ARQUITECTURA.md` y `REGLAS/INDICE-DE-REGLAS.md`.
 
 ---
 
@@ -26,23 +28,23 @@ La casa quedó en **tres capas vivas y un archivo**:
 | **1 · Ley** | `CORAZON-LA-BANDITA.md` · `CIMIENTOS/` · `PROCESOS/` | Principios, precedencia, criterios obligatorios, manual de estilo; §14 sincronizado con las bandas |
 | **2 · Medida operativa** | `REGLAS/INDICE-DE-REGLAS.md` · `docs/bandas.json` · `Makefile` · `tools/vara.py` · `tools/vara_idiomas.py` | Índice de reglas fechado, presupuesto y paquete mínimo por canal, **21 compuertas** (G0–G19, G24) y G20–G23, ritual de sellado |
 | **3 · Habilidades** | `SKILLS/` · `Arena-Reimagined/HABILIDADES/` · `ENTORNO-DE-TRABAJO/` | Habilidades ejecutables, entorno con su LEEME de supervivencia, registro de fallas y contraparches, moldes por idioma |
-| **Archivo** | `guia-maestra/` · `registry/` · `ARCHIVO-HISTORICO/` · `attestations/` | 70 fichas medidas en 12 capítulos, 6.838 fichas con payload crudo, la memoria por meses, sellos SHA-256 encadenados |
+| **Archivo** | `guia-maestra/` · `registry/` · `ARCHIVO-HISTORICO/` · `attestations/` | 70 fichas medidas en 12 capítulos, 6.864 fichas con payload crudo, la memoria por meses, sellos SHA-256 encadenados |
 
 **Cambiar una regla cuesta cuatro pasos** (consta en `REGLAS/INDICE-DE-REGLAS.md`): nota fechada en CORAZON, `docs/bandas.json` sincronizado el mismo día, acta y resello si se toca material sellado, y entrada en el índice. No hay atajo.
 
 ---
 
-## Estado hoy (30 de noviembre de 2026)
+## Estado hoy (corte del 1 de diciembre de 2026, 02:15 UTC)
 
 | Qué | Valor del corte | Cómo se comprueba |
 |---|---|---|
-| Compuertas de la casa | 21 compuertas · `fallos: NINGUNO` · 97 pruebas | `make verificar` |
+| Compuertas de la casa | 21 compuertas · `fallos: NINGUNO` · **110 pruebas** · CI en verde (24 pasos) | `make verificar` |
 | Banditas por idioma | Canal vivo `es-dominicano`; `vara_idiomas` sin rojos | `python3 tools/vara_idiomas.py` |
 | Norma Richard Feynman | 12 capítulos + 6 documentos normativos (4/4 pasos) | `python3 tools/feynman_verificar.py` |
-| Fichas del registro | 6.838 válidas (con huella lógica SQL) | `python3 tools/registro_construir.py --verificar` |
-| Sello | lote del día, huella encadenada a la anterior | `python3 tools/atestar.py --verificar` |
+| Fichas del registro | 6.864 válidas (con huella lógica SQL) | `python3 tools/registro_construir.py --verificar` |
+| Sello | lote del día · **14.523 archivos** · huella encadenada a la anterior | `python3 tools/atestar.py --verificar` |
 | Guía maestra | `guia-maestra/` · 12 capítulos · 70 fichas | `make medir-guia` |
-| Piezas vivas | 02 (10.637 car.) y 03 (17.240 car.), VERDE en `manual_gate`, con envío congelado | `python3 tools/manual_gate.py --verificar` |
+| Piezas vivas | 02 (**18.491 car.**, publicada) y 03 (**17.974 car.**, lista), VERDE en `manual_gate`, con envío congelado | `python3 tools/manual_gate.py --verificar` |
 
 Las cifras del lote vigente (fecha, archivos, huella y huella anterior) se leen de su JSON en `attestations/`: ningún número se escribe a mano donde un archivo puede decirlo.
 
