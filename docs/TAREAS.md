@@ -2,7 +2,9 @@
 
 *Generado por `tools/tareas.py` el día que se corre. No se edita a mano: se vuelve a correr.*
 
-**TL;DR —** 90 tareas abiertas en 28 piezas vivas, numeradas dentro de cada pieza, de 007 a 116. Numeración sin huecos ni repetidos dentro de cada pieza. El tablero se regenera con `make tareas` y la integración continua comprueba que no haya huecos.
+**TL;DR —** 90 tareas abiertas, numeradas dentro de cada pieza, de 007 a 116. **Este tablero es del
+3 de noviembre de 2026 y sus 28 piezas se retiraron el 15 de noviembre**: es registro histórico, no
+estado de hoy (ver `docs/TAREAS-ORIGEN.json`). La serie reabierta el 29-nov todavía no declara tareas. Numeración sin huecos ni repetidos dentro de cada pieza. El tablero se regenera con `make tareas` y la integración continua comprueba que no haya huecos.
 
 ## De dónde salen
 

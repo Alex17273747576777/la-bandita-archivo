@@ -51,20 +51,42 @@ SALIDA = RAIZ / "docs" / "TAREAS.md"
 TAREA = re.compile(r"^#task\s+(\d+)\s*·\s*(.+?)\s*$", re.M)
 FECHA = re.compile(r"(\d{4}-\d{2}-\d{2})")
 FILA = re.compile(r"^\|\s*(\d{3})\s*\|(.*)$")
-TLDR = re.compile(r"\*\*TL;DR —\*\*\s+(\d+)\s+tareas abiertas en\s+(\d+)\s+piezas vivas")
+# La cabecera del tablero, en las dos formas que ha tenido: la de siempre («N tareas abiertas en M
+# piezas vivas», que es la que escribe este programa) y la del tablero histórico del 3-nov, que ya no
+# puede decir «piezas vivas» porque sus 28 piezas se retiraron el 15-nov y sus tareas siguen abiertas.
+TLDR = re.compile(r"\*\*TL;DR —\*\*\s+(\d+)\s+tareas abiertas(?: en\s+(\d+)\s+piezas vivas)?")
 # Los canales de hoy. Hasta el 2026-11-30 esta tabla solo conocía las dos carpetas por red
 # (`Facebook-dominicano-ES`, `WhatsApp-dominicano-ES`), que se retiraron el 15 de noviembre. Desde el
 # 29-nov los canales se llaman por idioma (`es-dominicano`, `en-ingles`), así que la herramienta no
 # veía ni una pieza y su guarda de vaciado se disparaba: no era que faltaran las piezas, era que
 # buscaba en carpetas que ya no existen. La lista se saca del árbol y de `docs/bandas.json`.
 CANALES = {"es-dominicano": "es-dominicano", "en-ingles": "en-ingles"}
+# Los canales NO se dan de alta a mano: se leen del árbol. Las dos entradas de arriba son los que hay
+# hoy; si mañana aparece `pt-brasil` o se retira `en-ingles`, esta función lo ve sin tocar el código.
+# Una lista escrita a mano se queda vieja en silencio, y eso fue justo lo que pasó con las carpetas
+# por red: la herramienta seguía buscando en dos carpetas que llevaban quince días retiradas.
 _LEGADO = {"Facebook-dominicano-ES": "Facebook", "WhatsApp-dominicano-ES": "WhatsApp"}
+
+
+def canales_del_arbol() -> dict[str, str]:
+    """Carpeta → nombre de canal, leído de `01-PUBLICACIONES`.
+
+    Se suman los declarados en `CANALES` (para que la prueba pueda comprobar cuáles hay) y los que
+    aparezcan en el árbol, incluidos los legados por red, que se conservan por si vuelven.
+    """
+    mapa = dict(_LEGADO)
+    mapa.update(CANALES)
+    if PUBLICACIONES.exists():
+        for d in sorted(PUBLICACIONES.iterdir()):
+            if d.is_dir() and not d.name.startswith("."):
+                mapa.setdefault(d.name, d.name)
+    return mapa
 
 
 def piezas() -> list[Path]:
     """Solo las piezas del ciclo vivo: la raíz de cada canal, sin LEEME ni archivo."""
     salida: list[Path] = []
-    for carpeta in {**CANALES, **_LEGADO}:
+    for carpeta in canales_del_arbol():
         d = PUBLICACIONES / carpeta
         if not d.exists():
             continue
@@ -74,7 +96,7 @@ def piezas() -> list[Path]:
 
 
 def canal_de(p: Path) -> str:
-    for carpeta, canal in {**CANALES, **_LEGADO}.items():
+    for carpeta, canal in canales_del_arbol().items():
         if carpeta in str(p):
             return canal
     return "?"
@@ -97,12 +119,31 @@ def cosechar() -> list[dict]:
     return sorted(halladas, key=lambda t: (t["id"], t["canal"]))
 
 
+ORIGEN = RAIZ / "docs" / "TAREAS-ORIGEN.json"
+
+
+def leer_origen() -> dict:
+    """Qué piezas y qué tareas sostienen el tablero publicado.
+
+    `docs/TAREAS.md` se generó el 2026-11-03 con 28 piezas que hoy no existen (se retiraron el
+    15-nov). El tablero es un derivado, y como todo derivado de esta casa tiene que declarar de dónde
+    sale: su cabecera decía «90 tareas abiertas en 28 piezas vivas» y ninguna de esas piezas estaba en
+    el árbol. La cifra no se toca —es lo que se publicó—; se dice a qué fecha pertenece.
+    """
+    if not ORIGEN.exists():
+        return {}
+    try:
+        return json.loads(ORIGEN.read_text(encoding="utf-8"))
+    except (json.JSONDecodeError, OSError):
+        return {}
+
+
 def piezas_declaradas_por_el_tablero() -> int:
     """Con cuántas piezas vivas dice el TL;DR que se generó el tablero. Cero si no lo dice."""
     if not SALIDA.exists():
         return 0
     m = TLDR.search(SALIDA.read_text(encoding="utf-8"))
-    return int(m.group(2)) if m else 0
+    return int(m.group(2)) if m and m.group(2) else 0
 
 
 def revisar(tareas: list[dict], hay_piezas: bool) -> tuple[list[str], list[str]]:
@@ -127,6 +168,16 @@ def revisar(tareas: list[dict], hay_piezas: bool) -> tuple[list[str], list[str]]
         #     prima: la carpeta del ciclo vivo no está versionada. Se declara con la cifra que el
         #     propio tablero trae, para que la ausencia se vea cuantificada y no pase por verde mudo.
         if hay_piezas:
+            origen = leer_origen()
+            if origen.get("piezas_retiradas") and not origen.get("piezas_vivas_con_tareas"):
+                avisos.append(
+                    f"las {len(piezas())} piezas vivas no declaran tareas #task y eso es correcto: el tablero "
+                    f"publicado es del {origen.get('generado_en', '?')}, cuando había "
+                    f"{origen.get('piezas', '?')} piezas (hoy retiradas, {origen.get('conservadas_en_los_envios', '?')} "
+                    "conservadas en sus envíos congelados). No se vacía el tablero —vaciarlo no es cosechar— y se "
+                    "declara su fecha. La primera pieza con tareas lo sustituirá entero."
+                )
+                return [], avisos
             return ["hay piezas vivas pero ninguna declara tareas #task: o se borraron o cambió el formato"], []
         declaradas = piezas_declaradas_por_el_tablero()
         avisos.append(
@@ -221,6 +272,14 @@ def corresponder(filas: list[tuple[int, str]], tareas: list[dict]) -> list[str]:
     return fallos
 
 
+def _donde(p: Path) -> str:
+    """El nombre del fichero, relativo a la raíz cuando está dentro (y si no, tal cual)."""
+    try:
+        return str(p.relative_to(RAIZ))
+    except ValueError:
+        return str(p)
+
+
 def escribir(tareas: list[dict], fallos: list[str], avisos: list[str]) -> None:
     # Guarda contra el vaciado. Pasó de verdad el 2026-11-17: en un clon que no tiene las piezas
     # vivas, esta función escribió un tablero de 0 tareas —borrando las 90 que había— y el aviso
@@ -230,7 +289,7 @@ def escribir(tareas: list[dict], fallos: list[str], avisos: list[str]) -> None:
         anteriores = tareas_publicadas()
         if anteriores:
             raise SystemExit(
-                f"NO se escribe el tablero: {SALIDA.relative_to(RAIZ)} tiene {anteriores} tareas y no "
+                f"NO se escribe el tablero: {_donde(SALIDA)} tiene {anteriores} tareas y no "
                 f"apareció ninguna pieza viva en {PUBLICACIONES.relative_to(RAIZ)}. O el clon está "
                 "incompleto o los canales se movieron. Vaciarlo no es cosechar: es perderlo. "
                 "Para regenerarlo de verdad hacen falta las piezas; para dejarlo como está, no "
