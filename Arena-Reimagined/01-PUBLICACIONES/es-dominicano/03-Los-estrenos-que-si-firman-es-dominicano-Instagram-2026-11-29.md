@@ -12,13 +12,13 @@ El dato que ordena todo lo demás: la huella no viene con la fama. El más firm�
 
 La otra mitad de la historia es la que casi nadie cuenta: de los 120 repositorios que la búsqueda puso delante, 48 se quedaron fuera por una razón que se puede nombrar: 34 no publican ninguna entrega —hay código, no hay archivo que bajar— y 14 publican una entrega sin un solo adjunto. Un programa que no entrega nada no entra en una lista de programas que se instalan.
 
+*El que mide también se equivoca — y el que no lo escribe, miente dos veces.*
+
 #LaBandita #CodigoAbierto #esdominicano #OpenSource
 
 IMAGEN SUGERIDA (no va en el epígrafe): tarjeta 1080x1350 con el título, la cifra de
 estrellas totales y el conteo con-huella/sin-huella sobre fondo oscuro; epígrafe arriba.
 
-*El que mide también se equivoca — y el que no lo escribe, miente dos veces.*
-
 *💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
 
-*Derivado de 03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md por tools/derivar_plataformas.py el 2026-11-30 · longitud 2109 car. · maestro en banda: OK (17240 car.)*
+*Derivado de 03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md por tools/derivar_plataformas.py el 2026-12-01 · longitud 2188 car. · maestro en banda: OK (17882 car.)*

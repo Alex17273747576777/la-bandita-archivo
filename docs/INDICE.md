@@ -146,7 +146,7 @@
 | [`REPARTO-40-PIEZAS-2026-11-09.md`](REPARTO-40-PIEZAS-2026-11-09.md) | Reparto de las 40 piezas · recursos nuevos (P07) | Los temas **no se inventan**: salen de las secciones reales de fmhy.net (74 secciones en `/mobile`, y las de `/system-tools`, `/file-tools`,… | 68 |
 | [`RESPUESTA-ISSUE-7162-nbats.md`](RESPUESTA-ISSUE-7162-nbats.md) | RESPUESTA ISSUE 7162 nbats | Fair question — I should have been clearer. **Not a new section.** Here's what I'd actually suggest, based on how you already do it: | 82 |
 | [`RETIRADA-ISSUES-2026-11-27.md`](RETIRADA-ISSUES-2026-11-27.md) | Retirada de issues propios sin respuesta · 2026-11-27 | La cuenta tiene **89 issues abiertos** en repositorios de terceros. **76 no han recibido una sola respuesta de nadie.** Algunos llevan más de año y… | 121 |
-| [`TAREAS.md`](TAREAS.md) | TABLERO DE TAREAS | Cada tarea vive en la pieza que la engendra, como una línea `#task NNN · texto`. | 147 |
+| [`TAREAS.md`](TAREAS.md) | TABLERO DE TAREAS | Cada tarea vive en la pieza que la engendra, como una línea `#task NNN · texto`. | 44 |
 | [`VENCIMIENTOS.md`](VENCIMIENTOS.md) | VENCIMIENTOS DEL REGISTRO | — sin primera oración con cuerpo — | 6877 |
 | [`01.md`](almas/01.md) | 01 | TITULO: La huella o el silencio: veinte programas nacidos en los últimos cuatro meses, ocho que firman y doce que te piden fe RESUMEN: De los 87… | 160 |
 | [`02.md`](almas/02.md) | 02 | TITULO: La música que no se cae: veinticuatro programas de audio medidos uno por uno, y solo cuatro dicen qué te están dando RESUMEN: De veinticuatro… | 154 |
@@ -198,12 +198,12 @@
 | [`02-WhatsApp.md`](envios/02-2026-11-29/02-WhatsApp.md) | 02 WhatsApp | Ayer por la tarde me puse a mirar una tienda de aplicaciones de código abierto que no es mía. | 215 |
 | [`COMO-SE-MANDA-02-whatsapp.md`](envios/02-2026-11-29/COMO-SE-MANDA-02-whatsapp.md) | Envío · pieza 02 · WhatsApp · 29 de noviembre de 2026 | Ayer por la tarde me puse a mirar una tienda de aplicaciones de código abierto que no es mía. | 131 |
 | [`LEEME.md`](envios/02-2026-11-29/LEEME.md) | Pieza 02 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
-| [`03-Facebook.md`](envios/03-2026-11-30/03-Facebook.md) | 03 Facebook | Treinta programas abiertos nacidos hace menos de cuatro meses. | 172 |
+| [`03-Facebook.md`](envios/03-2026-11-30/03-Facebook.md) | 03 Facebook | Treinta programas abiertos nacidos hace menos de cuatro meses. | 178 |
 | [`03-Instagram.md`](envios/03-2026-11-30/03-Instagram.md) | 03 Instagram | Treinta programas abiertos nacidos hace menos de cuatro meses. | 25 |
-| [`03-Telegram.md`](envios/03-2026-11-30/03-Telegram.md) | 03 Telegram | Treinta programas abiertos nacidos hace menos de cuatro meses. | 175 |
-| [`03-WhatsApp.md`](envios/03-2026-11-30/03-WhatsApp.md) | 03 WhatsApp | Treinta programas abiertos nacidos hace menos de cuatro meses. | 206 |
+| [`03-Telegram.md`](envios/03-2026-11-30/03-Telegram.md) | 03 Telegram | Treinta programas abiertos nacidos hace menos de cuatro meses. | 181 |
+| [`03-WhatsApp.md`](envios/03-2026-11-30/03-WhatsApp.md) | 03 WhatsApp | Treinta programas abiertos nacidos hace menos de cuatro meses. | 211 |
 | [`COMO-SE-MANDA-03-whatsapp.md`](envios/03-2026-11-30/COMO-SE-MANDA-03-whatsapp.md) | Cómo se manda la pieza 03 (WhatsApp en 6 mensajes) | — sin primera oración con cuerpo — | 14 |
-| [`LEEME.md`](envios/03-2026-11-30/LEEME.md) | Pieza 03 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
+| [`LEEME.md`](envios/03-2026-11-30/LEEME.md) | Pieza 03 · qué se manda y dónde | — sin primera oración con cuerpo — | 9 |
 | [`04-Facebook.md`](envios/04-2026-12-01/04-Facebook.md) | 04 Facebook | Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. | 157 |
 | [`04-Instagram.md`](envios/04-2026-12-01/04-Instagram.md) | 04 Instagram | Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. | 25 |
 | [`04-Telegram.md`](envios/04-2026-12-01/04-Telegram.md) | 04 Telegram | Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. | 162 |
