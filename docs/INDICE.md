@@ -2,7 +2,7 @@
 
 *Generado por `tools/indice_docs.py`. No se edita a mano: se vuelve a correr.*
 
-**TL;DR —** 193 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
+**TL;DR —** 199 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
 
 ## Para qué sirve este índice
 
@@ -203,6 +203,12 @@
 | [`03-WhatsApp.md`](envios/03-2026-11-30/03-WhatsApp.md) | 03 WhatsApp | Treinta programas abiertos nacidos hace menos de cuatro meses. | 206 |
 | [`COMO-SE-MANDA-03-whatsapp.md`](envios/03-2026-11-30/COMO-SE-MANDA-03-whatsapp.md) | Cómo se manda la pieza 03 (WhatsApp en 6 mensajes) | — sin primera oración con cuerpo — | 14 |
 | [`LEEME.md`](envios/03-2026-11-30/LEEME.md) | Pieza 03 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
+| [`04-Facebook.md`](envios/04-2026-12-01/04-Facebook.md) | 04 Facebook | Dieciocho programas abiertos que nacieron este mes. | 157 |
+| [`04-Instagram.md`](envios/04-2026-12-01/04-Instagram.md) | 04 Instagram | Dieciocho programas abiertos que nacieron este mes. | 25 |
+| [`04-Telegram.md`](envios/04-2026-12-01/04-Telegram.md) | 04 Telegram | Dieciocho programas abiertos que nacieron este mes. | 162 |
+| [`04-WhatsApp.md`](envios/04-2026-12-01/04-WhatsApp.md) | 04 WhatsApp | Dieciocho programas abiertos que nacieron este mes. | 179 |
+| [`COMO-SE-MANDA-04-whatsapp.md`](envios/04-2026-12-01/COMO-SE-MANDA-04-whatsapp.md) | Cómo se manda la pieza 04 (WhatsApp en 5 mensajes) | — sin primera oración con cuerpo — | 13 |
+| [`LEEME.md`](envios/04-2026-12-01/LEEME.md) | Pieza 04 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
 | [`COMO-SE-MANDA.md`](envios/COMO-SE-MANDA.md) | CÓMO SE MANDA · reglas y mapa de los envíos | Esto no es un catálogo de archivos: es la decisión de cómo sale el archivo a la calle. | 103 |
 | [`08-La-red-seis-caminos-seis-precios-el-programa-mas-nuevo-del-tema-saca-ochenta-y-los-dos-mas-instalados-no-firman-nada-Facebook-La-Bandita-2026-11-04-dominicano-ES.md`](envios/facebook/08-La-red-seis-caminos-seis-precios-el-programa-mas-nuevo-del-tema-saca-ochenta-y-los-dos-mas-instalados-no-firman-nada-Facebook-La-Bandita-2026-11-04-dominicano-ES.md) | PIEZA 08 · envío para Facebook | La Bandita · pieza 08 · guía del 4-nov-2026 · te la mando hoy en 17 mensajes. | 437 |
 | [`09-Archivos-copias-y-nubes-propias-cuatro-de-diecisiete-dan-la-huella-y-las-dos-herramientas-de-copia-llevan-410-y-185-dias-sin-publicar-Facebook-La-Bandita-2026-11-04-dominicano-ES.md`](envios/facebook/09-Archivos-copias-y-nubes-propias-cuatro-de-diecisiete-dan-la-huella-y-las-dos-herramientas-de-copia-llevan-410-y-185-dias-sin-publicar-Facebook-La-Bandita-2026-11-04-dominicano-ES.md) | PIEZA 09 · envío para Facebook | La Bandita · pieza 09 · guía del 4-nov-2026 · te la mando hoy en 20 mensajes. | 453 |
@@ -304,7 +310,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`cola.py`](../tools/cola.py) | COLA · el trabajo largo se hace en tramos cortos y se reanuda solo. | 202 |
 | [`coteja.py`](../tools/coteja.py) | COTEJO · comprueba que cada cifra de una pieza exista de verdad en su medición. | 287 |
 | [`cuadre.py`](../tools/cuadre.py) | CUADRE · convierte un JSON de medición en prosa con los números escritos por código. | 115 |
-| [`derivar_plataformas.py`](../tools/derivar_plataformas.py) | (sin docstring) | 209 |
+| [`derivar_plataformas.py`](../tools/derivar_plataformas.py) | (sin docstring) | 221 |
 | [`descubrir.py`](../tools/descubrir.py) | DESCUBRIR · extrae repositorios de una fuente y los cruza contra el registro. | 105 |
 | [`diseno.py`](../tools/diseno.py) | DISEÑO · el sistema visual de la casa, en un solo sitio. | 477 |
 | [`doctor.py`](../tools/doctor.py) | DOCTOR · el primer comando que se corre en una máquina nueva, y el último antes de publicar. | 184 |
