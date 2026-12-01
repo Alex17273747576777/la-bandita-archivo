@@ -1,6 +1,6 @@
 # INDICE DE REGLAS — La Bandita
 
-*Corte: sábado 21 de noviembre de 2026 (UTC-4). Este índice **señala** la ley viva;
+*Corte: lunes 1 de diciembre de 2026 (UTC-4). Este índice **señala** la ley viva;
 no la sustituye. En conflicto de reglas manda la precedencia de `CIMIENTOS/01-PRECEDENCIA.md`.
 Ninguna regla se cambia de pasada: primero se mide, luego se escribe aquí y en el fichero que
 toca, con nota fechada.*
@@ -122,6 +122,18 @@ toca, con nota fechada.*
   WhatsApp, `LEEME` sin maestros ausentes y huella del maestro comparada con la de hoy) y **G7** deja
   de mandar a la API las rutas propias. Con eso se escribe la **pieza 03** y su envío congelado
   (`docs/envios/03-2026-11-30/`). 97 pruebas. Ver «NOTA DE REGLA — G9 medía archivos, no mensajes».
+
+
+- **(1-dic-2026 — G11 deja de ser un adorno, y el tablero declara su corte):** `tools/vara.py`
+  reescribe **G11**, que devolvía `pasa = True` y publicaba «5/5 piezas VERDE» mientras
+  `manual_gate --verificar` contaba 10 textos vivos: ahora importa `manual_gate`, evalúa la misma
+  carpeta con el mismo código y no se pone verde sin piezas que evaluar (la ventana es aviso, el rojo
+  fallo). `tools/tareas.py` lee los canales del árbol en vez de una lista a mano que solo conocía las
+  carpetas por red retiradas el 15-nov, y `docs/TAREAS.md` —90 filas del 3-nov, intactas— declara su
+  fecha junto a `docs/TAREAS-ORIGEN.json`. **Regla nueva:** *una compuerta sin prueba se puede vaciar
+  sin que nadie lo note*; las nuevas y las arregladas entran con prueba que muerda (se le quita la
+  firma a la pieza 03 y G11 se pone roja). 110 pruebas. Ver «NOTA DE REGLA — una compuerta sin prueba
+  se puede vaciar sin que nadie lo note» en el CORAZON.
 
 ## Cómo se cambia una regla
 

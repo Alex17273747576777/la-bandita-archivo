@@ -1875,3 +1875,37 @@ ruta pedida a mano que no existe sigue fallando.
 
 **Estado al cierre:** 21 compuertas, `fallos: NINGUNO`, **cero compuertas sin objeto** (antes siete),
 **79 pruebas**.
+
+## NOTA DE REGLA — una compuerta sin prueba se puede vaciar sin que nadie lo note; y un derivado declara su corte
+### lunes 1 de diciembre de 2026, 01:30 UTC (21:30 AST del domingo 30)
+
+La madrugada del 30 al 1 se fue en poner verde la integración continua, que llevaba tres corridas en
+rojo, y en cerrar una deuda que el acta del 9-nov había dejado con nombre: **G11**.
+
+1. **G11 era un adorno y estaba escrito en un acta.** `tools/vara.py` devolvía `pasa = True` y
+   publicaba «5/5 piezas VERDE en el manual v3.0» mientras `manual_gate --verificar` contaba **10
+   textos vivos**. No leía nada. Ahora importa `manual_gate` y evalúa la misma carpeta con el mismo
+   código —no con una copia, para que no envejezca por su lado—, publica textos vivos, VERDE, ROJO y
+   VENTANA contados, y **no se pone verde si no hay nada que evaluar**. La ventana sigue siendo aviso;
+   el rojo, fallo.
+2. **Regla que queda, y es la que más falta hacía:** *una compuerta sin prueba se puede vaciar sin
+   que nadie lo note*. G11 estuvo tres semanas en verde sin mirar nada porque ninguna prueba la
+   sujetaba. Desde hoy las compuertas nuevas entran con su prueba y las que se arreglan también; y la
+   prueba tiene que **morder** —a la pieza 03 se le quita la firma y G11 se pone roja nombrando el
+   fichero, no basta con que diga que sí—. `tests/test_vara_g11.py`, 5 pruebas.
+3. **Un derivado declara su corte, igual que una cifra declara su hora.** `docs/TAREAS.md` decía «90
+   tareas abiertas en 28 piezas vivas» y ninguna de esas 28 piezas existía: eran las series por red,
+   retiradas el 15-nov. El tablero lo generó `tools/tareas.py` el 3-nov y nadie volvió a correrlo.
+   Sus 90 filas no se tocan —son lo publicado—, pero ahora el documento dice de qué fecha es y
+   `docs/TAREAS-ORIGEN.json` guarda qué piezas y qué día lo sostienen. La guarda de vaciado sigue en
+   pie: un generador que no encuentra su materia prima **se niega a escribir un resultado vacío**.
+4. **Una lista escrita a mano envejece en silencio.** La misma herramienta solo conocía las carpetas
+   `Facebook-dominicano-ES` y `WhatsApp-dominicano-ES`; los canales se llaman por idioma desde el
+   14-nov, así que no veía ninguna de las 10 piezas vivas y su guarda se disparaba en cada `make
+   libro`. Ahora los canales **se leen del árbol** y los viejos se conservan por si vuelven.
+5. **El índice de documentos es parte de la compuerta, no un extra.** El primer rojo del CI no era de
+   una compuerta: era el paso 16, que exige que `docs/INDICE.md` esté regenerado. Regenerarlo es
+   parte de publicar un documento, igual que resellar es parte de tocar un fichero sellado.
+
+**Estado al cierre:** 21 compuertas · `fallos: NINGUNO` · G11 «10 textos vivos · VERDE 10 · ROJO 0 ·
+VENTANA 0» · `manual_gate` 10 VERDE / 0 ROJO · **110 pruebas** · CI del 1-dic en verde, 24 pasos.
