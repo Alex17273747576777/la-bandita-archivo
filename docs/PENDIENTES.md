@@ -25,7 +25,7 @@ instrucciones de envío, el LEEME de la pieza y el resumen de lo que cambió en 
 
 ## Las compuertas, hoy
 
-21 en `tools/vara.py` · `fallos: NINGUNO` · **110 pruebas**. Las que se arreglaron entre el 29 de
+21 en `tools/vara.py` · `fallos: NINGUNO` · **119 pruebas**. Las que se arreglaron entre el 29 de
 noviembre y el 1 de diciembre porque aprobaban sin mirar: **G7** (no abría nada: contaba URLs),
 **G9** (`fallos: 0` escrito a mano), **G18** (no veía los cortes ni los nombres sueltos, y medía
 desde la raíz), **G24** (no veía su propio caso) y **G11**, que era la peor: devolvía `pasa=True` y
@@ -169,6 +169,8 @@ No la edité: es una pieza publicada y su corrección es una decisión editorial
 | El tablero decía «90 tareas en 28 piezas vivas» y esas piezas no existían | **hecho** — declara su corte (3-nov) en el documento y en `docs/TAREAS-ORIGEN.json`; sus 90 filas no se tocan | `docs/TAREAS.md` |
 | G11 era un adorno | **hecho** — evalúa `manual_gate` y no se pone verde sin piezas | `tests/test_vara_g11.py` |
 | La deuda del acta del 9-nov (G11 y G13 «pendientes, no verdes») | **cerrada con nombre y fecha** | `docs/DEFECTOS-2026-11-09.md` |
+| CI en rojo otra vez (paso 11, «La vara») | **hecho** — cuatro «error 403»: sin credencial la API da 60 peticiones/hora. G7 separa 403 (sin medir por credencial) de 404 (errata) y el job pasa `GH_TOKEN` | run `3951aefb0`, 24 pasos en verde |
+| La página pública de cada pieza no llevaba la pieza | **hecho** — 2,3 KB con un enlace al `.md` y dos `<body>`; ahora la pieza entera convertida a HTML, texto escapado, 22,8 KB la 03 | `tools/sitio.py`, `tests/test_sitio.py` |
 | Servidor MCP sin autoprueba local (`ModuleNotFoundError: mcp`) | **resuelto aquí, no en la CI**: `pip install "mcp>=2,<3"` y `probar.py` responde «PRUEBA MCP: OK» con las seis herramientas. La CI ya lo instalaba y el paso 19 estaba en verde; lo que faltaba era el paquete en este entorno | run `c8c0c24c4`, paso 19 |
 
 ### Lo que sigue abierto, y esta vez con nombre
