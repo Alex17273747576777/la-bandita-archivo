@@ -1930,3 +1930,28 @@ misma:
 **Regla que queda:** *un «no puedo» no es un «no existe»*, y el flujo de integración tiene que dar a
 la vara con qué medir. Si una compuerta se queda sin credencial, la salida lo dice y nombra al culpable
 correcto, que es el flujo. **113 pruebas.**
+
+## NOTA DE REGLA — el archivo se mide bajándolo, y el meme viaja al cierre
+### lunes 1 de diciembre de 2026, 03:30 UTC (23:30 AST del domingo 30)
+
+La pieza 04 salió de una diferencia de cuatro bytes. Seis repositorios de Windows, creados el 27-nov
+entre las 15:09 y las 15:37 UTC, publicaban zips de 1.980.675 a 1.980.691 bytes. La API decía «1
+adjunto» en los seis y lo decía bien. Lo que no decía es que dentro había **el mismo ejecutable**.
+
+1. **Regla que queda: lo que se puede bajar se baja.** Una ficha hecha solo con la respuesta de la API
+   mide lo que el proyecto *declara*; no mide lo que *entrega*. Desde hoy, cuando una pieza afirme algo
+   sobre el contenido de un adjunto, el adjunto se descarga y se abre, y la huella se calcula aquí
+   —no se copia de una descripción—. Los seis `.exe` dieron el mismo SHA-256, `63d0d02d…`, y el mismo
+   `libvlc.dll` de 2.153.063 B. Eso es un hecho medido; lo que el binario *haga* no se midió y la pieza
+   lo dice con esas palabras.
+2. **Un meme es de la pieza, no del primer párrafo.** `derivar_plataformas.con_meme` lo pegaba en la
+   primera firma, y en Facebook o Telegram la primera firma está en el primer cuarto: el chiste
+   aparecía a mitad de texto. Ahora va al cierre. Y en el epígrafe de Instagram —recortado a 2.000
+   caracteres— se pone antes de las etiquetas, porque si no el recorte se lo comía y M02 lo daba por
+   ausente en el único derivado que se lee sin abrir nada.
+3. **La cifra de una banda se mide con `len()`, no se estima.** `bandas.json` declaraba 14.868 car.
+   para la 04 y el maestro mide 14.974. G8 publica mínimo, mediana y máximo del canal: una cifra de
+   borrador ahí no es un detalle de redacción, es la banda contra la que se juzga la pieza.
+
+**Estado al cierre:** 15 textos vivos · VERDE 15 · ROJO 0 · 21 compuertas · `fallos: NINGUNO` ·
+**125 pruebas** · 3 envíos congelados · 11 novedades en el calendario · CI en verde (`d82869700`).
