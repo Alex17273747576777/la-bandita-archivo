@@ -1950,7 +1950,8 @@ adjunto» en los seis y lo decía bien. Lo que no decía es que dentro había **
    caracteres— se pone antes de las etiquetas, porque si no el recorte se lo comía y M02 lo daba por
    ausente en el único derivado que se lee sin abrir nada.
 3. **La cifra de una banda se mide con `len()`, no se estima.** `bandas.json` declaraba 14.868 car.
-   para la 04 y el maestro mide 14.974. G8 publica mínimo, mediana y máximo del canal: una cifra de
+   para la 04 y el maestro mide 15.088, con la proporción de
+   bifurcaciones recontada contra la API: ocho, no una. G8 publica mínimo, mediana y máximo del canal: una cifra de
    borrador ahí no es un detalle de redacción, es la banda contra la que se juzga la pieza.
 
 **Estado al cierre:** 15 textos vivos · VERDE 15 · ROJO 0 · 21 compuertas · `fallos: NINGUNO` ·
