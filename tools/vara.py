@@ -1198,6 +1198,66 @@ def g24_frontera_de_la_casa(informe: InformeVara) -> None:
                                         vigilados=revisadas))
 
 
+# ── G25 · cotejo de cifras ──────────────────────────────────────────────────────────────────
+_MEDICION_DE_LA_PIEZA = re.compile(r"^MEDICION-PIEZA-(\d{2})-")
+
+
+def _medicion_de_la_pieza(numero: str) -> "Path | None":
+    """El archivo de medición que la propia pieza declara: `docs/MEDICION-PIEZA-NN-*.json`.
+
+    No se adivina: si no hay medición con ese nombre, la pieza no entra en la compuerta y se
+    dice. La compuerta vigila a quien declara fuente, no a quien todavía no la tiene.
+    """
+    candidatos = sorted(DOCS.glob(f"MEDICION-PIEZA-{numero}-*.json"))
+    return candidatos[-1] if candidatos else None
+
+
+def g25_cotejo(informe: InformeVara) -> None:
+    """G25: toda cifra de una pieza está en la medición que la pieza dice usar.
+
+    La regla de la casa es que ninguna cifra se publica sin medirla. Hasta hoy eso se comprobaba
+    a mano, pieza por pieza, con `tools/coteja.py`; y en la 04 se colaron dos cifras que no eran
+    las de su conjunto (una suma de seis bifurcaciones que eran ocho, y una proporción que juntaba
+    dos grupos que no se suman). Una regla que solo se cumple cuando alguien se acuerda no es una
+    regla: es una costumbre. Esta compuerta la ejecuta en cada push.
+    """
+    sys.path.insert(0, str(RAIZ / "tools"))
+    try:
+        import coteja  # noqa: PLC0415
+    except Exception as exc:  # pragma: no cover - si el módulo no importa, la compuerta lo dice
+        informe.compuertas.append(Compuerta("G25", "cotejo de cifras", "puerta", False,
+                                            f"no se pudo importar tools/coteja.py: {exc}", [str(exc)]))
+        return
+
+    fallos: list[str] = []
+    lineas: list[str] = []
+    vigiladas = 0
+    for nombre, contenido in _piezas_texto():
+        m = re.match(r"^(\d{2})-", nombre)
+        if not m or "MAESTRO" not in nombre.upper() and "MASTER" not in nombre.upper():
+            continue
+        med = _medicion_de_la_pieza(m.group(1))
+        if med is None:
+            lineas.append(f"{nombre.split('-')[0]} sin medición declarada")
+            continue
+        datos = json.loads(med.read_text(encoding="utf-8"))
+        universo = coteja.universo(datos)
+        fuera = [(crudo, valor) for crudo, valor in coteja.cifras_de(contenido)
+                 if valor not in universo and valor not in coteja.CONSTANTES and not coteja.es_anio(valor)]
+        vigiladas += 1
+        numero_cifras = len(coteja.cifras_de(contenido))
+        if fuera:
+            for crudo, valor in fuera[:8]:
+                fallos.append(f"{nombre.split('-')[0]}: «{crudo}» = {valor}: no está en {med.name}")
+            if len(fuera) > 8:
+                fallos.append(f"{nombre.split('-')[0]}: y {len(fuera) - 8} cifras más sin respaldo")
+        lineas.append(f"{nombre.split('-')[0]} {numero_cifras} cifras · {len(fuera)} fuera")
+    pasa = not fallos
+    detalle = f"{vigiladas} piezas cotejadas · " + (" · ".join(lineas) if lineas else "ninguna con medición")
+    informe.compuertas.append(Compuerta("G25", "cotejo de cifras", "puerta", pasa, detalle, fallos,
+                                        vigilados=vigiladas))
+
+
 TODAS: list[tuple[str, callable]] = [
     ("G0 piezas", g0_piezas),
     ("G1 esquema", g1_esquema),
@@ -1220,6 +1280,7 @@ TODAS: list[tuple[str, callable]] = [
     ("G18 citas de la ley", g18_citas_de_la_ley),
     ("G19 estado de retiro", g19_estado_de_retiro),
     ("G24 frontera de la casa", g24_frontera_de_la_casa),
+    ("G25 cotejo de cifras", g25_cotejo),
 ]
 
 

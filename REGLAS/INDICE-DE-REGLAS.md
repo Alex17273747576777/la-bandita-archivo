@@ -24,7 +24,7 @@ toca, con nota fechada.*
   borradas; G19 impide que vuelva a declarar piezas inexistentes sin decirlo.
 - **`Makefile`** — ritual, verificar, sellar, push. **El push exige `GHP_A`**; sin él, todo queda
   local y espejado.
-- **`tools/vara.py`** (G0-G19, G24) y **`tools/vara_idiomas.py`** (G20-G23) — las compuertas.
+- **`tools/vara.py`** (G0-G19, G24, G25) y **`tools/vara_idiomas.py`** (G20-G23) — las compuertas.
   **Corte 2026-11-29:** 21 compuertas. Las nuevas son G18 (citas de la ley: ninguna ruta ni cifra
   de la ley apunta a algo que el árbol no sostiene), G19 (estado de retiro: lo retirado está
   retirado del todo o se declara historial) y G24 (frontera de la casa: ninguna herramienta
@@ -151,9 +151,20 @@ toca, con nota fechada.*
   `63d0d02d…`) y mismo `libvlc.dll` en los seis. **Regla nueva:** cuando una pieza afirme algo sobre el
   contenido de un adjunto, el adjunto se descarga y la huella se calcula aquí. `tools/derivar_plataformas.py`
   pega el meme al cierre —no en la primera firma— y en el epígrafe de Instagram antes de las etiquetas,
-  porque el recorte de 2.000 caracteres se lo comía. `docs/bandas.json` declara 15.088 car. medidos con
+  porque el recorte de 2.000 caracteres se lo comía. `docs/bandas.json` declara 15.341 car. medidos con
   `len()`, no 14.868 estimados. 6 pruebas nuevas (125). Ver la «NOTA DE REGLA — el archivo se mide
   bajándolo» del CORAZON.
+
+- **(1-dic-2026, segunda pasada — una regla que solo se cumple a mano no es una regla):** `tools/coteja.py`
+  existía desde el 4-nov para comprobar que cada cifra de una pieza está en su medición, y no corría en
+  ninguna compuerta: se lanzaba cuando alguien se acordaba. Con la 04 se vio el precio —una suma de
+  bifurcaciones de seis repositorios cuando eran ocho, y una proporción que juntaba dos conjuntos que no
+  se suman—. **Regla nueva:** `vara.py` suma **G25**, que coteja cada pieza viva contra el archivo
+  `docs/MEDICION-PIEZA-NN-*.json` que ella misma declara, cifra por cifra, y cierra la puerta si alguna
+  no está. Además, el cotejo aprendió el dialecto de la serie reabierta (`filas`/`estrellas`/`licencia`/
+  `creado`): antes se caía con `KeyError` y el cotejo de la 04 no llegaba a correr. Resultado del día:
+  **04 · 112 cifras · 0 fuera**. Con prueba que muerde (`tests/test_g25_cotejo.py`: una cifra inventada
+  cierra la compuerta y una respaldada la abre) y con el mapa de códigos al día. **131 pruebas.**
 
 ## Cómo se cambia una regla
 

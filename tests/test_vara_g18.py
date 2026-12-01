@@ -160,16 +160,17 @@ class MapaDeCompuertas(unittest.TestCase):
 
     Medido el 2026-11-29: `vara.py` corría 17 compuertas llamadas G0…G17 y numeró las nuevas G18,
     G19 y G24. Pero G20–G23 son de `tools/vara_idiomas.py` (bandas, derivados, formato, misión) y no
-    están en la vara. Con las tres nuevas, la vara cubre G0–G19 y G24, y el hueco G20–G23 lo declara
-    este mapa. Sin esta prueba, el próximo número libre se elige a ojo y la numeración vuelve a
-    mentir sobre lo que existe.
+    están en la vara. Con las tres nuevas, la vara cubrió G0–G19 y G24, y el hueco G20–G23 lo declara
+    este mapa. El 1-dic la vara sumó G25 (cotejo de cada pieza contra su medición), fuera del rango de
+    vara_idiomas, y este mapa lo recoge: la vara cubre G0–G19, G24 y G25. Sin esta prueba, el próximo
+    número libre se elige a ojo y la numeración vuelve a mentir sobre lo que existe.
     """
 
     def test_el_hueco_20_23_es_de_vara_idiomas_y_esta_declarado(self):
         propios = {int(n.split()[0][1:]) for n, _ in vara.TODAS}
         ajenos = set(range(20, 24))
         self.assertEqual(propios & ajenos, set(), "la vara no puede tener compuertas con código de vara_idiomas")
-        self.assertEqual(propios, set(range(0, 20)) | {24}, sorted(propios))
+        self.assertEqual(propios, set(range(0, 20)) | {24, 25}, sorted(propios))
         self.assertFalse(not (RAIZ / "tools" / "vara_idiomas.py").exists(),
                          "vara_idiomas.py tiene que seguir existiendo: es quien mide G20–G23")
 
