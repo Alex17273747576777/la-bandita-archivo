@@ -650,7 +650,7 @@
    },
    "04": {
     "maestro": "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md",
-    "cuerpo": 15088,
+    "cuerpo": 15341,
     "banda": "OK",
     "_nota": "medido con len() sobre el maestro, como exige el CORAZON §14",
     "medicion": "docs/MEDICION-PIEZA-04-2026-12-01.json",

@@ -32,7 +32,7 @@
 | [`ACTA-PIEZA-03-2026-11-30.md`](ACTA-PIEZA-03-2026-11-30.md) | Acta de la pieza 03 y del corte de compuertas del 29-30 de noviembre de 2026 | Después de reabrir la serie con la pieza 02 (acta del 29-nov), el dueño ordenó seguir **sin pausas** hasta terminar lo que quedaba en el archivo:… | 64 |
 | [`ACTA-PIEZA-03-REHECHA-2026-11-03.md`](ACTA-PIEZA-03-REHECHA-2026-11-03.md) | Acta de la pieza 03 rehecha · Facebook · 3 de noviembre de 2026 | La pieza vieja contaba un autenticador muerto. | 65 |
 | [`ACTA-PIEZA-04-2026-11-03.md`](ACTA-PIEZA-04-2026-11-03.md) | Acta de la pieza 04 · Facebook · 3 de noviembre de 2026 | — sin primera oración con cuerpo — | 48 |
-| [`ACTA-PIEZA-04-2026-12-01.md`](ACTA-PIEZA-04-2026-12-01.md) | Acta · pieza 04: los estrenos que se miden a sí mismos | Envío congelado en `docs/envios/04-2026-12-01/`, con la huella del maestro (`450d01b62ebb…`) y el `LEEME.md` que G9 compara contra el maestro de hoy. | 59 |
+| [`ACTA-PIEZA-04-2026-12-01.md`](ACTA-PIEZA-04-2026-12-01.md) | Acta · pieza 04: los estrenos que se miden a sí mismos | Envío congelado en `docs/envios/04-2026-12-01/`, con la huella del maestro (`95b661250ffa…`) y el `LEEME.md` que G9 compara contra el maestro de hoy. | 77 |
 | [`ACTA-PIEZA-04-REHECHA-2026-11-04.md`](ACTA-PIEZA-04-REHECHA-2026-11-04.md) | Acta de la pieza 04 rehecha · Facebook · 4 de noviembre de 2026 | La vieja 04 ordenaba por estrellas y por una lista de enlaces que había llegado por mensajería. | 65 |
 | [`ACTA-PIEZA-04-WA-2026-11-03.md`](ACTA-PIEZA-04-WA-2026-11-03.md) | Acta de la pieza 04 de WhatsApp · 3 de noviembre de 2026 | — sin primera oración con cuerpo — | 30 |
 | [`ACTA-PIEZA-06-2026-11-03.md`](ACTA-PIEZA-06-2026-11-03.md) | Acta de la pieza 06 · Facebook · 3 de noviembre de 2026 | Tres `#task` dentro del texto: el archivo de sumas de comprobación (001), la remedición de los tres linajes el 3 de diciembre (002) y la versión de… | 49 |
@@ -204,10 +204,10 @@
 | [`03-WhatsApp.md`](envios/03-2026-11-30/03-WhatsApp.md) | 03 WhatsApp | Treinta programas abiertos nacidos hace menos de cuatro meses. | 206 |
 | [`COMO-SE-MANDA-03-whatsapp.md`](envios/03-2026-11-30/COMO-SE-MANDA-03-whatsapp.md) | Cómo se manda la pieza 03 (WhatsApp en 6 mensajes) | — sin primera oración con cuerpo — | 14 |
 | [`LEEME.md`](envios/03-2026-11-30/LEEME.md) | Pieza 03 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
-| [`04-Facebook.md`](envios/04-2026-12-01/04-Facebook.md) | 04 Facebook | Dieciocho programas abiertos que nacieron este mes. | 157 |
-| [`04-Instagram.md`](envios/04-2026-12-01/04-Instagram.md) | 04 Instagram | Dieciocho programas abiertos que nacieron este mes. | 25 |
-| [`04-Telegram.md`](envios/04-2026-12-01/04-Telegram.md) | 04 Telegram | Dieciocho programas abiertos que nacieron este mes. | 162 |
-| [`04-WhatsApp.md`](envios/04-2026-12-01/04-WhatsApp.md) | 04 WhatsApp | Dieciocho programas abiertos que nacieron este mes. | 179 |
+| [`04-Facebook.md`](envios/04-2026-12-01/04-Facebook.md) | 04 Facebook | Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. | 157 |
+| [`04-Instagram.md`](envios/04-2026-12-01/04-Instagram.md) | 04 Instagram | Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. | 25 |
+| [`04-Telegram.md`](envios/04-2026-12-01/04-Telegram.md) | 04 Telegram | Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. | 162 |
+| [`04-WhatsApp.md`](envios/04-2026-12-01/04-WhatsApp.md) | 04 WhatsApp | Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. | 179 |
 | [`COMO-SE-MANDA-04-whatsapp.md`](envios/04-2026-12-01/COMO-SE-MANDA-04-whatsapp.md) | Cómo se manda la pieza 04 (WhatsApp en 5 mensajes) | — sin primera oración con cuerpo — | 13 |
 | [`LEEME.md`](envios/04-2026-12-01/LEEME.md) | Pieza 04 · qué se manda y dónde | — sin primera oración con cuerpo — | 8 |
 | [`COMO-SE-MANDA.md`](envios/COMO-SE-MANDA.md) | CÓMO SE MANDA · reglas y mapa de los envíos | Esto no es un catálogo de archivos: es la decisión de cómo sale el archivo a la calle. | 103 |
@@ -309,7 +309,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`censo_medir.py`](../tools/censo_medir.py) | RE-MEDICIÓN DEL REGISTRO · deja de mirar el censo del 15-oct y lo vuelve a medir hoy. | 324 |
 | [`censo_tema.py`](../tools/censo_tema.py) | CENSO DE UN TEMA · contar sin pedir permiso a la memoria (error E12). | 113 |
 | [`cola.py`](../tools/cola.py) | COLA · el trabajo largo se hace en tramos cortos y se reanuda solo. | 202 |
-| [`coteja.py`](../tools/coteja.py) | COTEJO · comprueba que cada cifra de una pieza exista de verdad en su medición. | 287 |
+| [`coteja.py`](../tools/coteja.py) | COTEJO · comprueba que cada cifra de una pieza exista de verdad en su medición. | 379 |
 | [`cuadre.py`](../tools/cuadre.py) | CUADRE · convierte un JSON de medición en prosa con los números escritos por código. | 115 |
 | [`derivar_plataformas.py`](../tools/derivar_plataformas.py) | (sin docstring) | 221 |
 | [`descubrir.py`](../tools/descubrir.py) | DESCUBRIR · extrae repositorios de una fuente y los cruza contra el registro. | 105 |

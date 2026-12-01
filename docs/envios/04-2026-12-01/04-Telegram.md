@@ -1,8 +1,8 @@
-*Los estrenos que se miden a sí mismos: dieciocho programas nacidos en noviembre, seis que publican un archivo idéntico byte a byte y la proporción que delata a los demás*
+*Los estrenos que se miden a sí mismos: dieciocho programas recientes, seis que publican un archivo idéntico byte a byte y la proporción que delata a los demás*
 
 *La Bandita · lunes 1 de diciembre de 2026 · edición es-dominicano · pieza 04 maestra · un texto, cuatro plataformas (Facebook, WhatsApp, Instagram y Telegram)*
 
-⏱️ *Lectura total: unos veinte minutos · dieciocho repositorios nacidos entre el 12 y el 27 de noviembre de 2026, medidos uno por uno contra la API pública de GitHub el 1 de diciembre a las 03:10 UTC · 71.833 estrellas entre todos · 8 que publican su propia huella · 10 que solo tienen la del vecino · seis zips descargados y abiertos, no leídos de una descripción*
+⏱️ *Lectura total: unos veinte minutos · dieciocho repositorios medidos uno por uno —dieciséis nacidos entre el 11 y el 27 de noviembre de 2026 y dos que salieron en la banda de descubrimiento— contra la API pública de GitHub el 1 de diciembre a las 03:10 UTC · 71.833 estrellas entre todos · 8 que publican su propia huella · 10 que solo tienen la del vecino · seis zips descargados y abiertos, no leídos de una descripción*
 
 *🗺️ Mapa de esta pieza*
 
@@ -17,11 +17,11 @@
 
 ## ⚡ En una página
 
-Dieciocho programas abiertos que nacieron este mes. Seis de ellos —todos creados el 27 de noviembre entre las 15:09 y las 15:37 UTC, todos con una utilidad de Windows distinta, todos entre 1.968 y 2.160 estrellas— publican un archivo de casi dos megabytes que contiene **el mismo ejecutable, byte a byte**. No se parece: es el mismo. Su SHA-256 es idéntico en los seis, y el `libvlc.dll` que lo acompaña también.
+Dieciocho programas abiertos; dieciséis nacieron este mes y dos llevan más tiempo sin que nadie los mire. Seis de ellos —todos creados el 27 de noviembre entre las 15:09 y las 15:37 UTC, todos con una utilidad de Windows distinta, todos alrededor de las dos mil estrellas— publican un archivo de casi dos megabytes que contiene **el mismo ejecutable, byte a byte**. No se parece: es el mismo. Su SHA-256 es idéntico en los seis, y el `libvlc.dll` que lo acompaña también.
 
 Eso no se ve leyendo la API. Se ve bajando los seis zips y abriéndolos. La API dice «1.050.048 bytes» y lo dice bien; lo que no dice es que ese 1.050.048 es el mismo número en los seis porque es el mismo archivo.
 
-El resto del lote es lo contrario y conviene decirlo: de los dieciocho, **8 publican su propia suma o firma** y 10 no. Los seis de la familia, juntos, suman **ocho bifurcaciones** entre 12.383 estrellas: una por cada 1.548. Los otros doce suman 1.775 bifurcaciones entre 59.450 estrellas: una por cada 33. La proporción entre bifurcaciones y estrellas separa a los dos mundos mejor que la fama.
+El resto del lote es lo contrario y conviene decirlo: de los dieciocho, **8 publican su propia suma o firma** y 10 no. Las dieciocho fichas suman 71.833 estrellas y 9.047 bifurcaciones: una por cada 7,9. Los seis de la familia no están en esa suma —van aparte, en su propia tabla—: 12.360 estrellas recontadas a las 04:55 y **ocho bifurcaciones**, una por cada 1.545. Una por cada 7,9 contra una por cada 1.545: la misma moneda, dos economías. La proporción entre bifurcaciones y estrellas separa a los dos mundos mejor que la fama.
 
 ## 📇 Las fichas, con lo que se midió de cada una
 
@@ -29,7 +29,7 @@ El resto del lote es lo contrario y conviene decirlo: de los dieciocho, **8 publ
 - **trustno1-coder/VIctory-NVIDIA** · ★10995 · GPL-3.0 · Rust · nació 2026-11-25 · entrega v2026.11.30.03 (2026-11-30) · 1 adjuntos · 3248 bifurcaciones · huella: no — solo el hash que calcula GitHub al servir la descarga
 - **deepseek-ai/chat-demo** · ★5578 · MIT · TypeScript · nació 2026-11-12 · entrega v0.1.4 (2026-11-24) · 1 adjuntos · 1349 bifurcaciones · huella: no — solo el hash que calcula GitHub al servir la descarga
 - **EL4CTEO/fast-anything** · ★5144 · MIT · Rust · nació 2026-11-21 · entrega v0.9.2 (2026-11-30) · 5 adjuntos · 389 bifurcaciones · huella: no — solo el hash que calcula GitHub al servir la descarga
-- **pithings/unkernel** · ★4998 · GPL-2.0 · TypeScript · nació 2026-11-12 · entrega v0.3.0-261130-3ef745b (2026-11-30) · 17 adjuntos · 362 bifurcaciones · huella: no — solo el hash que calcula GitHub al servir la descarga
+- **pithings/unkernel** · ★4998 · GPL-2.0 · TypeScript · nació 2026-11-12 · entrega `v0.3.0-261130-3ef745b` (2026-11-30) · 17 adjuntos · 362 bifurcaciones · huella: no — solo el hash que calcula GitHub al servir la descarga
 - **RMvdesi/obsidian-prism** · ★3579 · GPL-3.0 · JavaScript · nació 2026-11-17 · entrega v1.0.8 (2026-11-28) · 5 adjuntos · 162 bifurcaciones · huella: sí — SHA256SUMS.txt
 - **WhiteBr1ck/agy-powertools** · ★3310 · MIT · JavaScript · nació 2026-11-16 · entrega v2.19.4 (2026-11-30) · 3 adjuntos · 150 bifurcaciones · huella: sí — agy-powertools-v2.19.4.bundle.gz.sha256
 - **Immortal-Protocols/lastbook** · ★3156 · MIT · Python · nació 2026-11-12 · entrega v1.1.22 (2026-12-01) · 4 adjuntos · 400 bifurcaciones · huella: no — solo el hash que calcula GitHub al servir la descarga
@@ -106,7 +106,7 @@ Aquí no hay familia ni binario compartido: hay siete proyectos pequeños, con e
 
 ## 🧭 La cuenta que no cuadra
 
-Seis repositorios, seis utilidades de escritorio distintas, creados el **27 de noviembre entre las 15:09 y las 15:37 UTC**, todos con la primera entrega en el mismo minuto de su creación, todos entre 1.968 y 2.160 estrellas, todos con una o dos bifurcaciones, todos con la última actualización de código el día en que nacieron y ninguno más.
+Seis repositorios, seis utilidades de escritorio distintas, creados el **27 de noviembre entre las 15:09 y las 15:37 UTC**, todos con la primera entrega en el mismo minuto de su creación, todos alrededor de las dos mil estrellas, todos con una o dos bifurcaciones, todos con la última actualización de código el día en que nacieron y ninguno más.
 
 Veintiocho minutos, seis proyectos, un binario. Eso no lo inventa esta pieza: está en la API y en los zips, y cualquiera lo puede repetir bajándolos. Lo que la pieza añade es la única cosa que una descripción no puede dar: **los seis archivos son el mismo**.
 
@@ -158,4 +158,4 @@ Veintiocho minutos, seis proyectos, un binario. Eso no lo inventa esta pieza: es
 
 ✂️ Telegram corta solo en 4.096 caracteres por mensaje: publicar en 2-3 envíos si excede.
 
-*Derivado de 04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md por tools/derivar_plataformas.py el 2026-12-01 · longitud 15179 car. · maestro en banda: OK (15088 car.)*
+*Derivado de 04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md por tools/derivar_plataformas.py el 2026-12-01 · longitud 15432 car. · maestro en banda: OK (15341 car.)*
