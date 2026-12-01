@@ -359,7 +359,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`remedir.py`](../tools/remedir.py) | REMEDIR · la habilidad que nace del error E01–E05 (docs/ERRORES.md). | 282 |
 | [`retirar_issues.py`](../tools/retirar_issues.py) | RETIRADA DE ISSUES · cierra los propios que nadie va a leer, sin escribir en el hilo. | 122 |
 | [`sello_reglas.py`](../tools/sello_reglas.py) | REGLAS DEL SELLO · en un solo sitio, para que la vara y la atestación no se contradigan. | 81 |
-| [`sitio.py`](../tools/sitio.py) | SITIO · genera el sitio estático de La Bandita desde las piezas y el registro. | 324 |
+| [`sitio.py`](../tools/sitio.py) | SITIO · genera el sitio estático de La Bandita desde las piezas y el registro. | 445 |
 | [`skill_framework.py`](../tools/skill_framework.py) | HIPER HABILIDAD · framework de skills ejecutables con estado persistente, contratos, | 1224 |
 | [`swhid.py`](../tools/swhid.py) | SWHID POR REVISIÓN MEDIDA · el código que se midió, citado de forma que no se pueda perder. | 155 |
 | [`sync_fuentes.py`](../tools/sync_fuentes.py) | sync_fuentes.py · pone al día los créditos y las versiones de lo que la biblioteca cita. | 104 |
