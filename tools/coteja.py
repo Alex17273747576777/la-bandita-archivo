@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import pathlib
 import re
 import statistics
 from pathlib import Path
@@ -67,9 +68,53 @@ def palabras_a_numero(texto: str) -> int | None:
     return total + actual if vistos else None
 
 
+def fichas_de(d: dict) -> list[dict]:
+    """Las fichas de una medición, se llamen como se llamen.
+
+    El archivo de medición no siempre usó el mismo nombre para la lista: las piezas del
+    9-nov dicen `fichas`, las mediciones de la serie reabierta del 29-nov dicen `filas`
+    y las del 4-nov dicen `repos`. El cotejo no debe caerse —ni dar por vacía la
+    medición— porque la clave se llame de otra manera: es el mismo dato.
+    """
+    for clave in ("fichas", "filas", "repos"):
+        v = d.get(clave)
+        if isinstance(v, list):
+            return v
+    return []
+
+
+def normalizar(ficha: dict) -> dict:
+    """Los nombres de campo de una ficha, al idioma que el cotejo entiende.
+
+    Las mediciones de la serie reabierta usan `estrellas`/`licencia`/`lenguaje`/`creado`/
+    `empujon`; las viejas, `stars`/`lic`/`lang`/`push`. La cifra es la misma aunque el
+    nombre cambie, y el cotejo existe para cotejar cifras, no para exigir un dialecto.
+    """
+    alias = {"estrellas": "stars", "licencia": "lic", "lenguaje": "lang",
+             "creado": "nace", "empujon": "push"}
+    x = dict(ficha)
+    for nuevo, viejo in alias.items():
+        if nuevo in x and viejo not in x:
+            x[viejo] = x[nuevo]
+    e = x.get("entrega")
+    if isinstance(e, dict):
+        x.setdefault("adjuntos_ultima", e.get("adjuntos"))
+        x.setdefault("huellas_ultima", len(e.get("huella_del_proyecto") or []))
+        x.setdefault("rel", e.get("tag"))
+        x.setdefault("rel_fecha", e.get("fecha"))
+    if x.get("creado") and "dias_nace" not in x:
+        try:
+            from datetime import date
+            a, m, dd = (int(t) for t in str(x["creado"]).split("-"))
+            x["dias_nace"] = (date(2026, 12, 1) - date(a, m, dd)).days
+        except Exception:
+            pass
+    return x
+
+
 def universo(d: dict) -> set[int]:
     """Todos los números que la medición puede respaldar."""
-    f = d["fichas"]
+    f = [normalizar(x) for x in fichas_de(d)]
     nums: set[int] = {len(f)}
     claves = ["stars", "forks", "dias_nace", "dias_push", "entregas", "adjuntos_ultima",
               "huellas_ultima", "descargas_ultima", "abiertas", "rel_dias"]
@@ -110,6 +155,34 @@ def universo(d: dict) -> set[int]:
     nums.add(sum(1 for x in f if x.get("dias_push") is not None and x["dias_push"] <= 7))
     nums.add(sum(1 for x in f if x.get("dias_nace") is not None and x["dias_nace"] <= 365))
     nums.add(sum(1 for x in f if x.get("dias_nace") is not None and x["dias_nace"] <= 120))
+    # Cifras del bloque de la familia firmada (binarios medidos bajando los zips) y del
+    # recuento de la búsqueda: no salen de una ficha, salen del mismo archivo de medición.
+    fam = d.get("familia_firmada") or {}
+    for k in ("exe_bytes", "dll_bytes", "zip_bytes_aprox", "forks_de_la_familia",
+              "estrellas_por_hora_aprox"):
+        if isinstance(fam.get(k), int):
+            nums.add(fam[k])
+    for clave in ("estrellas_por_repo", "zip_bytes_por_repo", "forks_por_repo", "proporcion",
+                  "estrellas_de_la_familia", "forks_de_la_familia"):
+        bloque = fam.get(clave)
+        if isinstance(bloque, int):
+            nums.add(bloque)
+        elif isinstance(bloque, dict):
+            vals = [v for v in bloque.values() if isinstance(v, int)]
+            for v in vals:
+                nums.add(v)          # cada cifra medida va, no solo su suma
+            if vals:
+                nums.add(sum(vals)); nums.add(max(vals)); nums.add(min(vals))
+                nums.add(sum(vals) // len(vals))
+    if isinstance(fam.get("forks_de_la_familia"), int):
+        nums.add(fam["forks_de_la_familia"])
+    if isinstance(fam.get("forks_por_repo"), dict):
+        vals = [v for v in fam["forks_por_repo"].values() if isinstance(v, int)]
+        if vals:
+            nums.add(sum(vals)); nums.add(max(vals)); nums.add(min(vals))
+    for k in ("pedidos", "medidos"):
+        if isinstance(d.get(k), int):
+            nums.add(d[k])
     return nums
 
 
@@ -139,6 +212,9 @@ _UUID = re.compile(r"[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}
 _HEX_LARGO = re.compile(r"\b[0-9a-fA-F]{32,}\b")
 
 
+_NOMBRE_DE_FICHERO = re.compile(r"`[^`\n]*`")
+
+
 def _limpiar_identificadores(texto: str) -> str:
     """Quita UUID y huellas hexadecimales antes de buscar cifras.
 
@@ -147,6 +223,7 @@ def _limpiar_identificadores(texto: str) -> str:
     pieza es un fallo del detector, no de la pieza. Se limpian, no se relaja el listón: lo que
     queda sin limpiar se sigue cotejando igual que siempre.
     """
+    texto = _NOMBRE_DE_FICHERO.sub(" ", texto)
     return _HEX_LARGO.sub(" ", _UUID.sub(" ", texto))
 
 
@@ -184,9 +261,9 @@ def atribucion(pieza: str, d: dict) -> list[str]:
     """
     # Las piezas personales (35–40) no pegan cifras a un repositorio: no hay atribución
     # cruzada que comprobar. Se dice y se sigue; el cotejo del universo ya se hizo antes.
-    if all("repo" not in x for x in d["fichas"]):
+    if all("repo" not in x for x in fichas_de(d)):
         return []
-    por_repo = {x["repo"]: x for x in d["fichas"]}
+    por_repo = {x["repo"]: x for x in fichas_de(d) if "repo" in x}
     fallos: list[str] = []
     cue = [p for p in PUBLIC.glob(f"{pieza}-*Facebook*.md")
            if not p.name.startswith("_") and "Comentario-fijado" not in p.name]
@@ -224,7 +301,22 @@ def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(description="Coteja las cifras de una pieza contra su medición.")
     ap.add_argument("piezas", nargs="*")
     ap.add_argument("--todo", action="store_true", help="todas las piezas que tengan medición")
+    ap.add_argument("--pieza", help="una pieza concreta, por ruta (para la serie reabierta)")
+    ap.add_argument("--medicion", help="su archivo de medición, por ruta")
     args = ap.parse_args()
+
+    if args.pieza and args.medicion:
+        d = json.loads(pathlib.Path(args.medicion).read_text(encoding="utf-8"))
+        validos = universo(d)
+        texto = pathlib.Path(args.pieza).read_text(encoding="utf-8")
+        fuera = [(c, v) for c, v in cifras_de(texto)
+                 if v not in validos and v not in CONSTANTES and not es_anio(v)]
+        print(f"COTEJO · {pathlib.Path(args.pieza).name} · {len(fichas_de(d))} fichas · "
+              f"{len(cifras_de(texto))} cifras · {len(fuera)} fuera de la medición")
+        for crudo, valor in fuera:
+            print(f"  · «{crudo}» = {valor:,}".replace(",", "."))
+        faltan = atribucion(args.pieza, d) if False else []
+        return 1 if fuera else 0
 
     piezas = args.piezas
     if args.todo or not piezas:

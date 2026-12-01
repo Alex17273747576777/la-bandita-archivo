@@ -331,7 +331,7 @@
   }
  ],
  "familia_firmada": {
-  "_nota": "Seis repositorios creados el 27-nov entre las 15:09 y las 15:37 UTC, cada uno con una utilidad de Windows distinta y entre 1.968 y 2.160 estrellas en cuatro días. Los seis publican un zip de ~1.980.600 bytes que contiene un .exe de 1.050.048 B y un libvlc.dll de 2.153.063 B. El SHA-256 del .exe es el MISMO en los seis; el del .dll, también. Medido el 1-dic bajando los seis zips.",
+  "_nota": "Seis repositorios creados el 27-nov entre las 15:09 y las 15:37 UTC, cada uno con una utilidad de Windows distinta y entre 1.968 y 2.160 estrellas en cuatro días. Los seis publican un zip de ~1.980.600 bytes que contiene un .exe de 1.050.048 B y un libvlc.dll de 2.153.063 B. El SHA-256 del .exe es el MISMO en los seis; el del .dll, también. Medido el 1-dic bajando los seis zips. Estrellas y tamaño de cada zip recontados a las 04:55 UTC del 1-dic; el binario se volvió a bajar y se volvió a abrir: mismo par de huellas en los seis.",
   "repos": [
    "quartzdev666/windows-pdf-editor",
    "hollow-445/windows-keyboard-manager",
@@ -355,7 +355,37 @@
    "mist-8659/windows-mouse-keyboard-sharing-kvm": 2,
    "Quill400/windows-image-viewer": 1
   },
-  "estrellas_medido_a_las": "03:55 UTC del 1-dic (la familia sigue sumando: 12.383 entre los seis)"
+  "estrellas_medido_a_las": "04:55 UTC del 1-dic",
+  "estrellas_por_repo": {
+   "quartzdev666/windows-pdf-editor": 2137,
+   "hollow-445/windows-keyboard-manager": 2059,
+   "riveran0226/windows-explorer-blur-mica": 1964,
+   "Leaf82770/windows-mica-backdrop-customizer": 2157,
+   "mist-8659/windows-mouse-keyboard-sharing-kvm": 2007,
+   "Quill400/windows-image-viewer": 2036
+  },
+  "estrellas_de_la_familia": 12360,
+  "zip_bytes_por_repo": {
+   "quartzdev666/windows-pdf-editor": 1980689,
+   "hollow-445/windows-keyboard-manager": 1980685,
+   "riveran0226/windows-explorer-blur-mica": 1980675,
+   "Leaf82770/windows-mica-backdrop-customizer": 1980683,
+   "mist-8659/windows-mouse-keyboard-sharing-kvm": 1980691,
+   "Quill400/windows-image-viewer": 1980691
+  },
+  "proporcion": {
+   "familia_estrellas": 12360,
+   "familia_bifurcaciones": 8,
+   "familia_estrellas_por_bifurcacion": 1545,
+   "otros_del_lote": 18,
+   "otros_estrellas": 71833,
+   "otros_bifurcaciones": 9047,
+   "otros_estrellas_por_bifurcacion": 7.9,
+   "veces_de_diferencia": 196,
+   "lote_estrellas": 84193,
+   "lote_bifurcaciones": 9055,
+   "lote_estrellas_por_bifurcacion": 9.3
+  }
  },
  "cola": {
   "hxreborn/morphe-patches": {
