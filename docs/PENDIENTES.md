@@ -178,7 +178,7 @@ No la edité: es una pieza publicada y su corrección es una decisión editorial
 | Abierto | Por qué | Quién lo cierra |
 |---|---|---|
 | Publicar la pieza 03 | los textos están, el envío está congelado y el manual está en verde; publicar es pulsar el botón | el dueño |
-| La serie `es-dominicano` no declara `#task` | las diez piezas del 29-nov no traen tareas; el tablero seguirá siendo el histórico del 3-nov hasta que la primera pieza las declare | esta casa, al escribir la 04 |
+| La serie `es-dominicano` declaraba `#task` | **cerrado el 1-dic**: la 03 declara tres tareas y el tablero vuelve a salir de piezas vivas (3 tareas · 15 piezas) | hecho |
 | 11 piezas históricas citan `docs/MEDICION-08-noche-2026-11-07.json`, que nunca se commiteó | se arregla al rehacer cada pieza con su medición nueva, no inventando el JSON | esta casa, pieza a pieza |
 | Medir si algún repo de los 30 de la pieza 03 supera las 1.000 estrellas desde el corte | la pieza publica la cifra con hora; la fama se mueve | esta casa, en la próxima medición |
 
@@ -197,4 +197,5 @@ No la edité: es una pieza publicada y su corrección es una decisión editorial
 |---|---|---|
 | Publicar la 03 y la 04 | las dos están en verde, congeladas y con su envío; publicar es pulsar el botón | el dueño |
 | Cinco registros de la familia del 27-nov | se midió el archivo, no su comportamiento: no hay Windows aquí ni se ejecuta código ajeno | nadie de esta casa; queda como dato |
-| La serie `es-dominicano` sigue sin declarar `#task` | el tablero seguirá siendo el histórico del 3-nov hasta que una pieza las declare | esta casa, en la 05 |
+| La 02 y la 04 no declaran `#task` | solo la 03 lo hace; mientras el tablero las coseche de una pieza, las otras dos no aportan tareas | esta casa: la 05 nace con las suyas |
+| El cotejo de atribución no es compuerta | G25 comprueba que la cifra exista en la medición, no que esté atribuida al repositorio correcto; eso sigue en `coteja.py --atribucion` y en el ojo de quien escribe | esta casa, cuando haya una pieza con 30+ fichas |
