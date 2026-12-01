@@ -60,6 +60,106 @@ footer{max-width:1200px;margin:40px auto 0;padding-top:24px;border-top:1px solid
 @media (max-width:640px){body{padding:16px}.grid{grid-template-columns:1fr}}
 """
 
+def markdown_ligero(texto: str) -> str:
+    """Convierte el Markdown de una pieza a HTML, sin dependencias.
+
+    Cubre lo que usan las piezas de esta casa y nada más: títulos (`#`, `##`, `###`), párrafos,
+    negritas, cursivas, código en línea, listas con `-` o `1.`, citas con `>`, tablas de tuberías y
+    líneas de separación. Lo que no reconoce lo deja como párrafo con su texto escapado: preferible
+    un párrafo feo a una etiqueta inventada. No acepta HTML del documento: todo se escapa primero.
+    """
+    lineas = texto.split("\n")
+    salida: list[str] = []
+    en_lista = False
+    en_tabla = False
+    parrafo: list[str] = []
+
+    def cerrar_parrafo() -> None:
+        if parrafo:
+            salida.append("<p>" + _enlinea(" ".join(parrafo)) + "</p>")
+            parrafo.clear()
+
+    def cerrar_lista() -> None:
+        nonlocal en_lista
+        if en_lista:
+            salida.append("</ul>")
+            en_lista = False
+
+    def cerrar_tabla() -> None:
+        nonlocal en_tabla
+        if en_tabla:
+            salida.append("</table>")
+            en_tabla = False
+
+    for linea in lineas:
+        limpia = linea.rstrip()
+        if not limpia.strip():
+            cerrar_parrafo(); cerrar_lista(); cerrar_tabla()
+            continue
+        m = re.match(r"^(#{1,6})\s+(.*)$", limpia)
+        if m:
+            cerrar_parrafo(); cerrar_lista(); cerrar_tabla()
+            n = min(len(m.group(1)) + 1, 6)  # el h1 de la pieza es el del documento
+            salida.append(f"<h{n}>{_enlinea(m.group(2))}</h{n}>")
+            continue
+        if re.match(r"^\s*([-*_])\1\1+\s*$", limpia):
+            cerrar_parrafo(); cerrar_lista(); cerrar_tabla()
+            salida.append("<hr>")
+            continue
+        if limpia.startswith("|"):
+            cerrar_parrafo(); cerrar_lista()
+            celdas = [c.strip() for c in limpia.strip("|").split("|")]
+            if all(re.fullmatch(r":?-{2,}:?", c) for c in celdas if c):
+                continue  # la fila de guiones de la cabecera de la tabla
+            if not en_tabla:
+                salida.append("<table>")
+                en_tabla = True
+            salida.append("<tr>" + "".join(f"<td>{_enlinea(c)}</td>" for c in celdas) + "</tr>")
+            continue
+        cerrar_tabla()
+        m = re.match(r"^(>)\s?(.*)$", limpia)
+        if m:
+            cerrar_parrafo(); cerrar_lista()
+            salida.append(f"<blockquote>{_enlinea(m.group(2))}</blockquote>")
+            continue
+        m = re.match(r"^\s*(?:-|\d+\.)\s+(.*)$", limpia)
+        if m:
+            cerrar_parrafo()
+            if not en_lista:
+                salida.append("<ul>")
+                en_lista = True
+            salida.append(f"<li>{_enlinea(m.group(1))}</li>")
+            continue
+        cerrar_lista()
+        parrafo.append(limpia.strip())
+    cerrar_parrafo(); cerrar_lista(); cerrar_tabla()
+    return "\n".join(salida)
+
+
+def _enlinea(texto: str) -> str:
+    """Negritas, cursivas y código en línea, sobre texto ya escapado."""
+    t = _escapar(texto)
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
+    t = re.sub(r"(?<!\*)\*([^*\n]+)\*(?!\*)", r"<em>\1</em>", t)
+    return t
+
+
+CSS_PIEZA = """
+.pieza{max-width:760px;margin:0 auto;background:var(--tarjeta);border:1px solid var(--borde);border-radius:12px;padding:28px}
+.pieza h2{font-size:1.25rem;margin:24px 0 10px}
+.pieza h3,.pieza h4{font-size:1.05rem;margin:20px 0 8px}
+.pieza p{margin:0 0 14px}
+.pieza ul{margin:0 0 14px 22px}
+.pieza li{margin:0 0 6px}
+.pieza blockquote{border-left:3px solid var(--acento);padding:6px 14px;margin:0 0 14px;color:var(--suave)}
+.pieza table{border-collapse:collapse;width:100%;margin:0 0 16px;font-size:.9rem}
+.pieza td{border:1px solid var(--borde);padding:6px 8px;vertical-align:top}
+.pieza code{background:#eef2f7;border-radius:4px;padding:1px 4px;font-size:.88em}
+.pieza hr{border:0;border-top:1px solid var(--borde);margin:20px 0}
+"""
+
+
 HTML_CABECERA = """<!DOCTYPE html>
 <html lang="es">
 <head>
@@ -282,18 +382,39 @@ def generar_redes() -> None:
 
 
 def generar_fichas(piezas: list[dict]) -> None:
-    """Genera páginas individuales de ficha en site/piezas/ y site/ficha/."""
+    """Una página por pieza, con la pieza entera dentro.
+
+    Antes esta función escribía una tarjeta de cuatro líneas —título, canal, caracteres y hash— y un
+    enlace al Markdown, y metía dos `<body>` en el mismo documento. En la web pública eso es una
+    página que no lleva la pieza: para leerla hay que descargar el `.md`. Lo que se guarda no es lo que
+    se ve, y un archivo que archiva tiene que enseñar lo que archiva.
+
+    Ahora se publica el Markdown entero, convertido a HTML por `markdown_ligero`, y se quita del
+    cuerpo el título (va en la cabecera) para no repetirlo. Todo dentro del mismo archivo: cero CDN,
+    cero llamadas, se abre sin red.
+    """
     PIEZAS_DIR.mkdir(parents=True, exist_ok=True)
     FICHA_DIR.mkdir(parents=True, exist_ok=True)
     for pz in piezas:
+        fuente = PUBLICACIONES / pz["canal"] / pz["archivo"]
+        try:
+            cuerpo_md = fuente.read_text(encoding="utf-8")
+        except OSError:
+            continue
+        # El título ya va en el <title> y en el <h1>.
+        cuerpo_md = re.sub(r"^\s*#\s+.+?\n", "", cuerpo_md, count=1)
+        cuerpo = markdown_ligero(cuerpo_md)
         contenido_pieza = f"""
-        <h2>{pz['titulo']}</h2>
-        <p class="meta"><span class="etiqueta">{pz['canal']}</span> <span class="etiqueta">{pz['fecha']}</span></p>
-        <p>{pz['caracteres']} caracteres · hash {pz['hash']}</p>
-        <p><a href="{pz['ruta']}">Ver pieza original (Markdown)</a></p>
+        <header><div><h1>{pz['titulo']}</h1>
+        <p class="subtitulo"><span class="etiqueta">{pz['canal']}</span>
+        <span class="etiqueta">{pz['fecha']}</span>
+        {pz['caracteres']} caracteres · hash {pz['hash']}</p></div></header>
+        <main class="pieza">{cuerpo}</main>
+        <footer>La Bandita · {_fecha_larga()} · la pieza entera, publicada tal como se escribió</footer>
         """
-        html_pieza = HTML_CABECERA.format(titulo=pz['titulo'], css=CSS)
-        html_pieza += f"<body>{contenido_pieza}<footer>La Bandita · {_fecha_larga()}</footer></body></html>"
+        html_pieza = HTML_CABECERA.format(titulo=pz["titulo"], css=CSS + CSS_PIEZA)
+        # HTML_CABECERA ya abre <body>: no se vuelve a abrir.
+        html_pieza += contenido_pieza + "</body></html>"
         (PIEZAS_DIR / f"{pz['archivo'].replace('.md', '.html')}").write_text(html_pieza, encoding="utf-8")
 
 
