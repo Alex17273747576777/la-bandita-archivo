@@ -135,6 +135,16 @@ toca, con nota fechada.*
   firma a la pieza 03 y G11 se pone roja). 110 pruebas. Ver «NOTA DE REGLA — una compuerta sin prueba
   se puede vaciar sin que nadie lo note» en el CORAZON.
 
+
+- **(1-dic-2026 — G7 distingue un 403 de un 404, y el flujo pasa `GITHUB_TOKEN`):** la CI se puso
+  roja a las 01:24 UTC con cuatro «error 403» de la API —sin credencial son 60 peticiones por hora—.
+  G7 ya no mezcla «el repositorio no existe» (404, errata de la pieza: cierra) con «la API me negó la
+  credencial» (403/429: se declara **SIN MEDIR por credencial** y nombra al flujo como culpable) ni
+  con «no se pudo mirar por la red» (504: sin objeto para ese repo). El job `compuertas` pasa
+  `GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}`, de solo lectura y caducado con el job. **Regla nueva:** un
+  «no puedo» no es un «no existe»; si una compuerta se queda sin credencial, la salida lo dice.
+  3 pruebas nuevas en `tests/test_vara_g7.py` (113 en total).
+
 ## Cómo se cambia una regla
 
 1. Nota fechada en el CORAZON (o addendum a una nota existente).

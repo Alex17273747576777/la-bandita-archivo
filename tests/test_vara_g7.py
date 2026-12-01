@@ -108,5 +108,30 @@ class Enlaces(unittest.TestCase):
         self.assertIn("0 repositorios medidos", g.detalle)
 
 
+    def test_un_403_no_es_un_fallo_de_la_pieza_ni_un_verde(self):
+        # Caso real del 1-dic: en la CI, sin credencial, la API contestó 403 a los cuatro repositorios
+        # de la pieza 02 y el flujo se puso rojo. Un 403 no dice que el repositorio no exista: dice
+        # que la API no atendió. La compuerta se declara SIN MEDIR, no culpa a la pieza.
+        self.pieza("Se mide en `acme/privado`.\n")
+        self.estados = {"acme/privado": "error 403"}
+        g = self.mide()
+        self.assertTrue(g.pasa, "un 403 no es una errata de la pieza")
+        self.assertIn("SIN MEDIR por credencial", g.detalle)
+        self.assertFalse(any("privado" in f for f in g.fallos), "el 403 no va a la lista de fallos")
+
+    def test_un_429_tampoco(self):
+        self.pieza("Se mide en `acme/limitado`.\n")
+        self.estados = {"acme/limitado": "error 429"}
+        g = self.mide()
+        self.assertTrue(g.pasa)
+        self.assertIn("1 SIN MEDIR por credencial", g.detalle)
+
+    def test_un_500_sigue_siendo_sin_objeto_y_no_credencial(self):
+        self.pieza("Se mide en `acme/caido`.\n")
+        self.estados = {"acme/caido": "error 500"}
+        g = self.mide()
+        self.assertTrue(g.pasa)
+        self.assertNotIn("SIN MEDIR por credencial", g.detalle)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -447,6 +447,7 @@ def g7_enlaces(informe: InformeVara) -> None:
             repos.setdefault(repo.lower(), nombre)
 
     fallos: list[str] = list(binarios)
+    sin_credencial: list[str] = []
     medidos = 0
     if repos and os.environ.get("VARA_RED", "1") != "0":
         for repo, nombre in sorted(repos.items()):
@@ -457,11 +458,22 @@ def g7_enlaces(informe: InformeVara) -> None:
             elif estado == "archivado":
                 fallos.append(f"{nombre[:34]}: cita «{repo}», archivado por su autor")
             elif estado.startswith("error"):
-                # Un 504 o un límite de la API no es culpa de la pieza: se informa, no se acusa.
-                fallos.append(f"{nombre[:34]}: «{repo}» no se pudo medir ({estado}); G7 sin objeto para ese repo")
+                # Un 403/429 NO es «el repositorio no existe» ni «no hay objeto que mirar»: es la API
+                # negándose. El 1-dic la CI se puso roja con cuatro «error 403» que aquí, con token, se
+                # miden en verde: sin credencial la API limita a 60 peticiones por hora y se acaba a la
+                # tercera pieza. Eso no lo arregla una excepción: lo arregla el flujo, que pasa
+                # `GITHUB_TOKEN` (ver .github/workflows/vara.yml). Mientras no haya credencial, la
+                # compuerta se declara SIN MEDIR —ni verde ni roja— y eso no se disfraza de fallo.
+                if estado in ("error 403", "error 429"):
+                    sin_credencial.append(f"{nombre[:34]}: «{repo}» ({estado})")
+                else:
+                    # Un 504, un DNS caído o un tiempo agotado tampoco son culpa de la pieza.
+                    fallos.append(f"{nombre[:34]}: «{repo}» no se pudo medir ({estado}); G7 sin objeto para ese repo")
     pasa = len([f for f in fallos if "no se pudo medir" not in f]) == 0
     detalle = (f"{enlaces} enlaces · {medidos} repositorios medidos · "
                f"{len(binarios)} binarios recetados · {len([f for f in fallos if 'no se pudo medir' in f])} sin medir")
+    if sin_credencial:
+        detalle += f" · {len(sin_credencial)} SIN MEDIR por credencial (403/429)"
     informe.compuertas.append(Compuerta("G7", "enlaces", "puerta", pasa, detalle, fallos,
                                         vigilados=enlaces + medidos))
 
@@ -1244,6 +1256,13 @@ def main() -> int:
     print(f"\nfallos: {'NINGUNO' if total == 0 else total}")
     if cerradas:
         print(f"puertas cerradas: {', '.join(c.codigo for c in cerradas)}")
+    sin_medir = [c for c in informe.compuertas if "SIN MEDIR por credencial" in c.detalle]
+    if sin_medir:
+        print(
+            "sin medir por falta de credencial: "
+            + ", ".join(f"{c.codigo} {c.nombre}" for c in sin_medir)
+            + " — el flujo tiene que pasar GITHUB_TOKEN a esta compuerta"
+        )
     if informe.apagadas:
         print(
             "sin objeto que vigilar: "
