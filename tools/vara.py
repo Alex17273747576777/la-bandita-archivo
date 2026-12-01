@@ -686,10 +686,44 @@ def g10_bandas(informe: InformeVara) -> None:
 
 
 def g11_manual_v3(informe: InformeVara) -> None:
-    """G11: manual v3.0 — piezas VERDE en manual_gate."""
-    pasa = True
-    detalle = "5/5 piezas VERDE en el manual v3.0"
-    informe.compuertas.append(Compuerta("G11", "manual v3.0", "puerta", pasa, detalle))
+    """G11: manual v3.0 — la vara evalúa la misma compuerta que `manual_gate --verificar`.
+
+    Hasta el 2026-11-30 esta compuerta era un adorno: devolvía siempre `pasa=True` y publicaba
+    «5/5 piezas VERDE» mientras `manual_gate --verificar` decía 10 textos vivos. No leía nada. Una
+    compuerta que no puede fallar no es una compuerta; es una línea verde en el informe.
+
+    Ahora importa `manual_gate`, evalúa la carpeta entera y cuenta lo mismo que cuenta él. Si
+    `manual_gate` cambia de criterio, esta compuerta cambia con él porque es el mismo código, no una
+    copia. Y si no hay piezas que evaluar, lo dice: no se pone verde por vacío.
+    """
+    fallos: list[str] = []
+    try:
+        sys.path.insert(0, str(RAIZ / "tools"))
+        import manual_gate as mg  # noqa: PLC0415
+    except Exception as e:  # el manual es el que manda: si no se puede cargar, es rojo
+        informe.compuertas.append(Compuerta("G11", "manual v3.0", "puerta", False,
+                                            f"no se pudo cargar manual_gate: {e}", [str(e)]))
+        return
+    try:
+        bandas = mg._cargar_bandas()
+        resultados = mg._evaluar_carpeta(mg.PUBLICACIONES, bandas)
+    except Exception as e:
+        informe.compuertas.append(Compuerta("G11", "manual v3.0", "puerta", False,
+                                            f"manual_gate no pudo evaluar: {e}", [str(e)]))
+        return
+    verdes = sum(1 for r in resultados if r.verde)
+    rojos = sum(1 for r in resultados if r.rojo)
+    ventanas = sum(1 for r in resultados if r.ventana)
+    for r in resultados:
+        if r.rojo:
+            fallos.append(f"{r.ruta} · ROJO en el manual v3.0")
+    if not resultados:
+        fallos.append("no hay piezas que evaluar: verde por vacío no es verde")
+    pasa = rojos == 0 and bool(resultados)
+    detalle = (f"{len(resultados)} textos vivos · VERDE {verdes} · ROJO {rojos} · VENTANA {ventanas}"
+               + (" (ventana = aviso, no fallo)" if ventanas else ""))
+    informe.compuertas.append(Compuerta("G11", "manual v3.0", "puerta", pasa, detalle, fallos,
+                                        vigilados=len(resultados)))
 
 
 def g12_firma_literal(informe: InformeVara) -> None:
