@@ -1,0 +1,196 @@
+{
+  "generado": "2026-12-03",
+  "entorno": {
+    "so": "Debian 13 trixie",
+    "kernel": "6.1.189",
+    "arch": "x86_64",
+    "kvm": false,
+    "ram": "1 GB + 8 GB swap",
+    "vCPU": 2,
+    "disco_total": "25 GB",
+    "disco_libre": "~2.3 GB"
+  },
+  "sdk": {
+    "platforms": [
+      "android-36",
+      "android-37.2"
+    ],
+    "build_tools": [
+      "35.0.0",
+      "36.0.0",
+      "37.0.0"
+    ],
+    "system_images_api_max": 36,
+    "emulador_instalado": false,
+    "avd": []
+  },
+  "cuenta_github": {
+    "login": "Alex17273747576777",
+    "id": 191147158
+  },
+  "repos": {
+    "Alex17273747576777/ShinKu": {
+      "upstream": "Harrys-HQ/ShinKu",
+      "rama": "main",
+      "ahead": 0,
+      "behind": 2,
+      "lic": "Apache-2.0",
+      "clon": "proyectos/shinku"
+    },
+    "Alex17273747576777/AniZen": {
+      "upstream": "salmanbappi/AniZen",
+      "rama": "master",
+      "ahead": 0,
+      "behind": 76,
+      "lic": "Apache-2.0",
+      "clon": "proyectos/anizen"
+    },
+    "Alex17273747576777/Kototoro": {
+      "upstream": "Kototoro-app/Kototoro",
+      "rama": "devel",
+      "ahead": 1,
+      "behind": 47,
+      "lic": "Apache-2.0",
+      "clon": "proyectos/kototoro"
+    },
+    "ProjectNox-org/project-nox-app": {
+      "upstream": null,
+      "rama": null,
+      "lic": "Apache-2.0",
+      "clon": "proyectos/nox",
+      "escritura": "pendiente"
+    },
+    "ifritraen/kisara": {
+      "fork": "Alex17273747576777/kisara",
+      "rama": "main",
+      "lic": "Apache-2.0",
+      "clon": "proyectos/kisara"
+    }
+  },
+  "kisara": {
+    "identidad": {
+      "appId": "com.raen.kisara.dev",
+      "versionName": "0.0.1-dev-1",
+      "versionCode": 12120,
+      "minSdk": 26,
+      "compileSdk": 36,
+      "targetSdk": 36,
+      "activity": "eu.kanade.tachiyomi.ui.main.MainActivity"
+    },
+    "apk_actuales_mb": {
+      "universal": 578.2,
+      "arm64-v8a": 212.0,
+      "armeabi-v7a": 186.7,
+      "x86": 220.6,
+      "x86_64": 229.4
+    },
+    "ramas_preparadas": {
+      "fix/flexible-adapter-dependency": {
+        "commit": "5e0e4cf4",
+        "cambio": "flexible-adapter-core -> eu.davidea:flexible-adapter:5.1.0",
+        "prueba": "BUILD SUCCESSFUL 26m03s"
+      },
+      "ci/emulator-captures": {
+        "commit": "28e0d4c6",
+        "contiene": [
+          "ci/emulator-captures.yml",
+          "scripts/ci/capturar.sh"
+        ]
+      }
+    },
+    "issue_1": {
+      "autor": "Alex17273747576777",
+      "retirado_por_autor": true,
+      "fecha_retirada": "2026-11-11",
+      "respuesta_upstream": "ITS not prepared yet... will release better version"
+    },
+    "apk_mb": {
+      "universal": 578.2,
+      "arm64-v8a": 213.0,
+      "armeabi-v7a": 187.0,
+      "x86": 221.0,
+      "x86_64": 230.0
+    },
+    "versionName": "0.0.1-dev-10699"
+  },
+  "bloqueos": {
+    "token_github": "fine-grained: 403 en issues/pulls de repos ajenos (Resource not accessible by personal access token)",
+    "kvm": "ausente: sin /dev/kvm, sin vmx/svm, modulo kvm no cargado",
+    "api37_runtime": "sin system-image para API 37 en los 4 catalogos de Google",
+    "disco": "2.3 GB libres de 25 GB"
+  },
+  "sincronizacion": {
+    "ShinKu": {
+      "estado": "identical",
+      "adelante": 0,
+      "atras": 0,
+      "commit": "67434a03 Release ShinKu 2.8.6"
+    },
+    "AniZen": {
+      "estado": "identical",
+      "adelante": 0,
+      "atras": 0,
+      "commit": "62cbfd94 chore: bump version to 0.6.2"
+    },
+    "Kototoro": {
+      "estado": "ahead",
+      "adelante": 1,
+      "atras": 0,
+      "commit": "15868614 ci: run the whole unit-test suite"
+    }
+  },
+  "kototoro_cierre": {
+    "prs_fusionados": [
+      794,
+      801
+    ],
+    "issues_cerrados": 35,
+    "issues_abiertos": 0,
+    "tests_ficheros": 1224,
+    "tests_anotaciones": 6254,
+    "workflow_tests": "unit-tests.yml"
+  },
+  "capturas_kisara": {
+    "run": 47140914928,
+    "resultado": "success",
+    "emulador": "API 36 google_apis x86_64 1080x2400",
+    "ficheros": 19,
+    "hallazgo": "primer arranque se queda en el asistente; recorrido corregido y relanzado (run 47144302865)",
+    "runs": [
+      47140914928,
+      47144302865,
+      47147715877
+    ],
+    "todos_en_verde": true,
+    "pantallas_reales_capturadas": [
+      "asistente-tema",
+      "asistente-almacenamiento",
+      "intento-tras-bypass"
+    ],
+    "abierto": "el asistente exige carpeta por SAF; el bypass por run-as falla por comillas anidadas al pasar por adb",
+    "arreglo_identificado": "escribir el script en un fichero, adb push, y ejecutarlo con sh /data/local/tmp/x.sh (sin anidar comillas)"
+  },
+  "renderizado": {
+    "ShinKu": {
+      "coil": "coil3",
+      "memoryCachePercent": 40,
+      "rgb565_baja_ram": true,
+      "baseline_profile_artefacto": false,
+      "defecto": "MangaCoverDialog.kt:173 memoryCachePolicy DISABLED"
+    },
+    "AniZen": {
+      "coil": "coil 5 deps",
+      "reproductor_video": "ninguno detectado",
+      "kotlin": 1306,
+      "defecto": "AnimeCoverDialog.kt:171 memoryCachePolicy DISABLED"
+    }
+  },
+  "habilidades_nuevas": 12,
+  "entorno_reconstruido": {
+    "script": "habilidades/kit/montar_entorno.sh",
+    "tiempo": "1 minuto",
+    "build_verificado": "BUILD SUCCESSFUL in 30m 35s",
+    "tareas": 483,
+    "apk": 5
+  }
+}
