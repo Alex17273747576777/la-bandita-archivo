@@ -38,7 +38,49 @@ Es el nombre de este proyecto: las reglas y el archivo de La Bandita. «La casa 
 
 ## 🔗 Enlaces
 
-Esta primera pieza no cita enlaces externos: todo lo que enseña se comprueba con comandos que ya están en tu teléfono (`sha256sum`, `aapt2`, `apksigner`, `yt-dlp`, `ffmpeg`).
+Todos los recursos citados en esta pieza (verificados en el rastreo del 13-dic):
+
+- https://archive-it.org/
+- https://awesomelists.calvinjeng.io/
+- https://bestofjs.org/
+- https://cloudhiker.net/
+- https://codeberg.org/jonatasbaldin/delightful-libre-hosters
+- https://deletedcity.net/
+- https://disroot.org/en/services
+- https://everythingmoe.com/
+- https://fmhy.net
+- https://forumdirectory.com/
+- https://geocities.restorativland.org/
+- https://git.news/
+- https://github.com/EvanLi/Github-Ranking
+- https://github.com/jnv/lists
+- https://github.com/rarelygoeshere/OldSchoolSitesCatalogue
+- https://github.com/sindresorhus/awesome
+- https://help.riseup.net/en/security/resources/radical-servers
+- https://href.cool/
+- https://indieblog.page/
+- https://justindex.cc/
+- https://kagi.com/smallweb/
+- https://nolog.cz/en/
+- https://ooh.directory/
+- https://opensustain.tech/
+- https://ossinsight.io/
+- https://privateers.wiki/
+- https://sr.ht/
+- https://tchncs.de/
+- https://theindex.fyi/
+- https://theindex.moe
+- https://theuselessweb.com/
+- https://thewiki.moe/
+- https://wiby.me/
+- https://wotaku.wiki/
+- https://www.404pagefound.com/
+- https://www.boredbutton.com/
+- https://www.ibiblio.org/
+- https://www.libhunt.com/
+- https://www.nationalarchives.gov.uk/webarchive/
+- https://www.systemli.org/en/service/
+- https://www.trackawesomelist.com/
 
 ---
 
