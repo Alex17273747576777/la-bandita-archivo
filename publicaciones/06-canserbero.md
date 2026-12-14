@@ -164,12 +164,66 @@ Intro Music, Huno, Adivina, Seamos Honestos, No no, RA works, Buenas noches, Out
 
 Lo que esta sección no dice: no dice qué canción es buena ni qué pista pertenece a qué versión del disco. Se limita a lo que la fuente declara, con su fecha. Dos de los títulos se repiten («Give Me 5» en el álbum de 2014 y en el EP de 2015) porque son dos publicaciones distintas con el mismo nombre: se separan en vez de fundirlas.
 
+## 🏠 Dónde está de verdad (enlaces declarados por la fuente)
+
+MusicBrainz declara estos 15 enlaces del artista. No los he abierto uno a uno hoy: se listan como lo que la fuente declara, no como comprobados.
+
+| Tipo | Enlace |
+|---|---|
+| allmusic | https://www.allmusic.com/artist/mn0003125347 |
+| discogs | https://www.discogs.com/artist/3339525 |
+| free streaming | https://open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX |
+| free streaming | https://www.deezer.com/artist/4813087 |
+| IMDb | https://www.imdb.com/name/nm13384044/ |
+| official homepage | http://elcanserbero.com/ |
+| other databases | https://d-nb.info/gnd/1204104395 |
+| other databases | https://openlibrary.org/authors/OL13654624A |
+| other databases | https://rateyourmusic.com/artist/canserbero |
+| social network | https://twitter.com/ELCANSERBERO |
+| social network | https://www.facebook.com/elcanserbero |
+| social network | https://www.instagram.com/elcanserbero/ |
+| VIAF | http://viaf.org/viaf/310537488 |
+| wikidata | https://www.wikidata.org/wiki/Q18821745 |
+| youtube | https://www.youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw |
+
+Lo que esto aporta: un mapa de dónde vive su obra en las plataformas (15 destinos), con el sello de que la fuente los reconoce. Lo que no aporta: que cada página siga viva. Para eso, la regla de la casa: se abre antes de citarla como viva.
+
+## 🏷️ Las ediciones, tal como la fuente las declara
+
+Primera edición de cada disco largo, consultada hoy. **8 de 9 medidas**: `Apa y Can` no respondió tras tres reintentos (503) y se declara sin medir, no se adivina.
+
+| Disco | Fecha | País | Formato | Sello |
+|---|---|---|---|---|
+| Resurrección | 2015 | VE | sin formato | sin sello |
+| Give Me 5 | 2014-06-03 | VE | sin formato | sin sello |
+| Give Me 5 | 2015-03-01 | VE | sin formato | sin sello |
+| Can + Zoo Índigo | 2016 | sin país | sin formato | sin sello |
+| Can Vive | 2015-08-14 | VE | sin formato | sin sello |
+| Muerte | 2012 | XW | sin formato | sin sello |
+| Vida | 2010 | VE | sin formato | sin sello |
+| Guía para la acción | 2009 | VE | sin formato | sin sello |
+
+Lo que esto enseña: la mayoría declara país `VE` (Venezuela) y **ninguna de estas primeras ediciones declara sello ni formato**. Eso no significa que no lo tuvieran: significa que la base no lo guarda. Un hueco declarado, no un cero.
+
 ## 🔗 Enlaces
 
-- https://www.wikidata.org/wiki/Special:EntityData/Q18821745.json
-- https://musicbrainz.org/ws/2/artist/70a3344d-3f48-4843-ac93-e9e031d86b01?fmt=json&inc=aliases
-- https://musicbrainz.org/ws/2/release-group?artist=70a3344d-3f48-4843-ac93-e9e031d86b01&fmt=json
+Todos los recursos citados en esta pieza:
+
+- http://elcanserbero.com/
+- http://viaf.org/viaf/310537488
+- https://d-nb.info/gnd/1204104395
+- https://open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX
+- https://openlibrary.org/authors/OL13654624A
+- https://rateyourmusic.com/artist/canserbero
+- https://twitter.com/ELCANSERBERO
+- https://www.allmusic.com/artist/mn0003125347
+- https://www.deezer.com/artist/4813087
+- https://www.discogs.com/artist/3339525
+- https://www.facebook.com/elcanserbero
+- https://www.imdb.com/name/nm13384044/
+- https://www.instagram.com/elcanserbero/
 - https://www.wikidata.org/wiki/Q18821745
+- https://www.youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw
 
 ---
 
