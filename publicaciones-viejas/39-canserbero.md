@@ -5,8 +5,8 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🪪 La ficha
-├── 🎵 La obra
+├── 🪪 La ficha y los alias
+├── 📀 La obra completa
 ├── 🕯️ La muerte y sus dos fechas
 ├── 📦 Lo que una base de datos no guarda
 ├── 🎧 Playlist honesta
@@ -15,81 +15,114 @@ La Bandita · 14 de diciembre de 2026
 
 ## ⚡ En una página
 
-**Qué es.** Una pieza sobre Canserbero, rapero venezolano (Maracay, 1988), hecha como manda la casa: cada cifra re-medida hoy, y lo que no se puede comprobar, dicho.
+**Qué es.** Una pieza sobre Canserbero, rapero venezolano, hecha como manda la casa: cada cifra medida hoy contra su fuente abierta, y lo que no se puede comprobar, dicho.
 
-**Qué se verifica aquí.** Los datos abiertos de Wikidata (nacimiento, muerte, país) y de MusicBrainz (su obra declarada), con su identificador y su fecha de consulta. Nada de artículos ni de memoria.
+**Qué se verifica aquí.** Los datos de Wikidata (Q18821745: nacimiento, muerte declarada, país, alias, 39 propiedades, 9 sitelinks) y la obra completa que declara MusicBrainz (25 agrupaciones con sus títulos y fechas). Nada de artículos, nada de memoria.
 
-**Qué se aprende.** A leer una ficha abierta con ojo crítico: dos fechas para el mismo hecho, una obra que sigue creciendo después de la muerte, y la diferencia entre lo que una base guarda (un identificador) y lo que no puede guardar.
+**Qué se aprende.** A leer una ficha abierta con ojo crítico: dos fechas de muerte, una obra que creció después de la muerte, discos que se publicaron en 2015-2016, y la diferencia entre lo que una base guarda (identificadores, fechas, tipos) y lo que no puede guardar.
 
 **A quién le sirve.** A quien escucha su música y quiere saber qué es comprobable, y a quien aprende a auditar datos abiertos con un caso real.
 
-**Qué NO encontrarás.** Biografía inventada, títulos de canciones que no salgan de la fuente, ni una sola cifra sin su enlace.
+**Qué NO encontrarás.** Biografía inventada, títulos que no salgan de la fuente, ni una cifra sin su consulta.
 
-## 🪪 La ficha (medida hoy, 14-dic-2026)
+## 🪪 La ficha y los alias (medido hoy, 14-dic-2026)
 
 | Hecho | Dato | De dónde salió |
 |---|---|---|
 | Identificador Wikidata | Q18821745 | consulta por identificador |
+| Etiqueta / descripción | «Canserbero» · «rapero venezolano» | Wikidata labels/descriptions |
 | Nacimiento | 1988-03-11 | Wikidata P569 |
 | Muerte declarada | **2015-01-19** y **2015-01-20** | Wikidata P570 (dos valores) |
 | País declarado | Venezuela (Q717) | Wikidata P27 |
-| Años cumplidos | 26 | 1988-03-11 → 2015-01-19 |
-| Identificador MusicBrainz | 70a3344d-3f48-4843-ac93-e9e031d86b01 | su artista |
+| Alias declarados | Tirone José González Orama · El Chamo González · Índigo · Can | Wikidata aliases |
+| Propiedades declaradas | 39 · 9 sitelinks | conteo del JSON |
+| Identificador MusicBrainz | 70a3344d-3f48-4843-ac93-e9e031d86b01 | Wikidata P434 (y MusicBrainz) |
 
-Lo que la tabla dice y lo que no: dice identificadores y fechas; no dice quién fue. Eso va aparte, y con cuidado.
+Los alias no son un adorno: el nombre real y los apodos explican que la misma persona aparezca en las fuentes como «Canserbero», «Can» o «Índigo». Sin ellos, se pierden discos al buscar.
 
-## 🎵 La obra
+## 📀 La obra completa, tal como la fuente la declara
 
-Medida hoy contra MusicBrainz (release-groups del artista, límite 100):
+MusicBrainz, release-groups del artista (consulta de hoy, límite 100). **25 entradas**: 8 álbumes, 1 EP, 15 sencillos y 1 sin tipo.
 
-- **25 agrupaciones** publicadas.
-- **8** álbumes · **1** EP · **15** sencillos · **1** sin tipo declarado.
-- Rango de fechas: de **2009** a **2018-06-26**.
-- **7 fechas** posteriores a su muerte: su obra siguió saliendo después.
+| Tipo | Fecha | Título |
+|---|---|---|
+| sin tipo | sin fecha | El Mundito del Rap |
+| Single | sin fecha | Na |
+| Album | 2009 | Guía para la acción |
+| Album | 2010 | Vida |
+| Single | 2010-03-15 | Mi Pobre Gente Pobre |
+| Single | 2010-10-17 | Corre |
+| Single | 2010-12-01 | Quisiera |
+| Single | 2011-04-12 | Tripolar |
+| Single | 2011-09-11 | De la Vida Como Película, Tragedia, Comedia y Ficción |
+| Single | 2011-09-16 | Querer Querernos |
+| Album | 2012 | Muerte |
+| Single | 2012-09-01 | All You Need Is Hate Live |
+| Album | 2013-03 | Apa y Can |
+| Single | 2013-09-07 | Hipócritas |
+| Single | 2013-11-12 | Canción de Rap |
+| Album | 2014-06-03 | Give Me 5 |
+| Single | 2014-07-07 | Las Ánimas |
+| Album | 2015 | Resurrección |
+| EP | 2015-03-01 | Give Me 5 |
+| Single | 2015-08-01 | Siempre |
+| Album | 2015-08-14 | Can Vive |
+| Single | 2015-10-26 | Jamming Sin Fronteras |
+| Album | 2016 | Can + Zoo Índigo |
+| Single | 2016-08-26 | En Directo Desde la Cabina |
+| Single | 2018-06-26 | Sigo Siendo el Rey |
 
-**Una corrección honesta:** en noviembre de 2026 se midió **24** agrupaciones y la más antigua era de **2010**. Hoy la fuente declara **25** y la más antigua es **2009**. O la base cambió, o el lector viejo contaba mal; no podemos saber cuál de las dos desde aquí. Lo que sí sabemos: la cifra de hoy es la de hoy, con su fecha, y por eso las piezas se vuelven a medir.
+Lo que esta tabla enseña sin adorno:
+- **Siete entradas con fecha posterior a enero de 2015**: entre ellas el EP `Give Me 5` (2015-03-01), el álbum `Can Vive` (2015-08-14) y `Can + Zoo Índigo` (2016). El álbum `Resurrección` está fechado solo «2015»: podría ser anterior o posterior y no se afirma, porque la fuente no da el mes.
+- El nombre «Give Me 5» aparece dos veces: como **álbum** (2014) y como **EP** (2015): no es un error de la tabla, es cómo la fuente lo declara.
+- Dos entradas sin fecha (una sin tipo): se declaran como hueco, no se adivinan.
+
+**Una corrección honesta:** en noviembre de 2026 se midió **24** agrupaciones y la más antigua era de **2010**. Hoy la fuente declara **25** y la más antigua es **2009** (`Guía para la acción`). O la base cambió o el lector viejo contaba mal; desde aquí no se puede saber cuál. Se dan las dos cifras con su fecha.
 
 ## 🕯️ La muerte y sus dos fechas
 
-Wikidata declara **dos** fechas para el mismo hecho: el 19 y el 20 de enero de 2015. No es un error de la pieza: es lo que una base abierta guarda cuando las fuentes no coinciden. Esta pieza usa la primera para la edad y dice que hay dos, porque una sola sería más limpia y menos verdadera.
+- Wikidata declara **dos** fechas para el mismo hecho: **2015-01-19** y **2015-01-20**.
+- MusicBrainz, en la ficha del artista, declara `end: 2015-01-20` (la segunda).
+- Esta pieza usa la primera para la edad (26 años cumplidos) y dice que hay dos. Una sola sería más limpia y menos verdadera.
 
-Lo que esta pieza **no** hace: contar el expediente, los rumores ni las teorías. No es nuestro tema y no lo hemos medido.
+Lo que esta pieza **no** hace: contar el expediente, los rumores ni las teorías. No lo hemos medido y no es nuestro tema.
 
 ## 📦 Lo que una base de datos no guarda
 
-Una base guarda el identificador, la fecha y el tipo. No guarda lo que hizo que un muchacho de Maracay se volviera la voz de un continente.
+Una base guarda el identificador, la fecha y el tipo. 39 propiedades, 9 sitelinks, 25 discos… y aun así no guarda lo que hizo que un muchacho de Maracay se volviera la voz de un continente.
 
 Por eso el archivo de la casa escribe lo que mide y declara lo que no: un dato sin fuente es una opinión con números.
 
 ## 🎧 Playlist honesta
 
-No recomendamos canciones con títulos que no hayamos comprobado. Lo que la fuente dice, y podemos repetir: **25 agrupaciones**, de 2009 a 2018, de las que 8 son álbumes y 1 EP.
+Ya no hace falta evitarla: la fuente declara los títulos. Para empezar sin equivocarte: los **8 álbumes** de la tabla (de `Guía para la acción`, 2009, a `Can + Zoo Índigo`, 2016), o el EP `Give Me 5` (2015). Los singles están con fecha en la tabla para quien quiera ir a uno concreto.
 
-La regla de la casa es simple: si no lo medimos, no lo escribimos. Una canción concreta se comprueba en la fuente o no entra.
+Regla de la casa respetada: cada título de la playlist está en la fuente con su fecha.
 
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Dos fechas de muerte?**
-Sí: Wikidata declara las dos. La pieza usa la primera y lo dice.
+Sí: Wikidata declara 19 y 20 de enero de 2015, y MusicBrainz usa el 20. La pieza usa la primera para la edad y declara las dos.
 
-**2 · ¿Por qué no pones las canciones?**
-Porque no puedo comprobar cada título contra la fuente, y esta serie no escribe lo que no puede comprobar.
-
-**3 · ¿Por qué cambia la cifra de 24 a 25?**
+**2 · ¿Por qué cambia la cifra de 24 a 25?**
 Porque la base puede cambiar o el lector puede equivocarse. Re-medir es la única forma de no quedarse con una cifra vieja.
 
+**3 · ¿Por qué aparecen discos de 2015, 2016 y 2018?**
+Porque la obra póstuma existe: se publicó después de su muerte. La fuente lo declara con fechas; no se interpreta más allá.
+
 **4 · ¿Qué significa «sin tipo declarado»?**
-Que una entrada de la obra no tiene `primary-type` en la fuente. Se declara como hueco, no se adivina.
+Que una entrada no tiene `primary-type` en la fuente. Se declara como hueco, no se adivina.
 
 **5 · ¿Es fiable Wikidata?**
-Es útil y abierta, no perfecta: para datos discutidos (una muerte, una fecha) hay que citar sus valores y su conflicto, no elegir uno por conveniencia.
+Es útil y abierta, no perfecta: para datos discutidos hay que citar sus valores y su conflicto, no elegir uno por conveniencia.
 
 **6 · ¿Cómo lo compruebas tú?**
-Con los enlaces de abajo: el JSON de Wikidata y el de MusicBrainz. Cuenta las entradas; deben coincidir con la tabla.
+Con los enlaces de abajo: el JSON de Wikidata y el de MusicBrainz. Cuenta las entradas y compara con la tabla.
 
 ## 🔗 Enlaces
 
 - https://www.wikidata.org/wiki/Special:EntityData/Q18821745.json
+- https://musicbrainz.org/ws/2/artist/70a3344d-3f48-4843-ac93-e9e031d86b01?fmt=json&inc=aliases
 - https://musicbrainz.org/ws/2/release-group?artist=70a3344d-3f48-4843-ac93-e9e031d86b01&fmt=json
 - https://www.wikidata.org/wiki/Q18821745
 
@@ -104,5 +137,5 @@ Remate propio: medir a un artista es respetarlo; inventarle, no.
 
 ---
 
-**Nota del corte (14-dic):** re-hecha con el molde nuevo; los datos de noviembre se re-midieron hoy y se declaran sus cambios (24→25 agrupaciones; 2010→2009).
+**Nota del corte (14-dic):** re-hecha con el molde nuevo y ampliada con la obra completa y los alias, medidos hoy. Se declaran los cambios respecto a noviembre (24→25 agrupaciones; 2010→2009 la más antigua).
 **Nota pendiente (14-dic):** esta pieza no llega al mínimo de longitud de la guía (40.000) porque los hechos medidos no se estiran sin inventar; se dice en vez de rellenarla.
