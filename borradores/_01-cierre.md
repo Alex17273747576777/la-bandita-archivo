@@ -94,4 +94,5 @@ Remate propio: si al terminar sabes comprobar algo que antes creías, la guía h
 ---
 
 **Nota del corte (14-dic):** esta pieza reúne las partes escritas del 12 al 14 de diciembre y sustituye al ensamblado anterior; las partes originales siguen en el taller.
-**Nota de verificación final (14-dic):** los comandos que enseña existen en este entorno y sus cifras se midieron; los enlaces externos se revisan en cada pasada.
+**Nota de revisión para Facebook (14-dic):** de los 44 enlaces de esta pieza, **7** se marcaron de riesgo para Facebook (fmhy.net y seis índices otaku): no se publican como enlace allí, sí en los grupos privados. Los otros 37 son publicables. El informe anotado está en el taller. En la publicación 05 no hay ninguno de riesgo.
+**Nota de verificación final (14-dic):** los comandos que enseña existen en este entorno y sus cifras se midieron; los enlaces externos se revisaron hoy (44/44 responden).
