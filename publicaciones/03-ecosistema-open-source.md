@@ -5,13 +5,8 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🪞 Espejos y copias
+├── 🪞 Espejar contenido
 ├── ⚖️ Ética de copiar
-├── 🏪 Tiendas de apps
-├── 🧩 Extensiones y repositorios
-├── 💾 Respaldos entre apps
-├── 🔗 Rastreadores
-├── 🔒 Privacidad
 ├── ❓ Preguntas frecuentes
 └── 🔗 Enlaces
 
@@ -189,6 +184,776 @@ Piensa en algo que hiciste inspirándote en otra cosa (un dibujo, una app, un te
 
 ---
 
+# La Bandita 25 · Tiendas de apps: Play, F-Droid, Appteka y qué riesgo tiene cada una
+
+*Todas instalan apps. No todas son iguales: cambian quién revisa, quién cobra y qué te piden a cambio.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Una tienda es un mercado: hay mercados con inspector de sanidad y mercados de pulgas. En el de pulgas puedes encontrar una joya, pero inspeccionas tú.
+La tienda no es buena o mala por sí: lo es el control que hace y lo que te pide.
+
+---
+
+## 2 · Las tiendas, comparadas
+
+| Tienda | Quién revisa | Ventajas | Riesgos / lo que pide |
+|---|---|---|---|
+| **Google Play** | Google, automático + manual | apps actualizadas, facturación, fama | cuenta Google, anuncios, rastreadores en muchas apps, puede retirar apps |
+| **F-Droid** | Comunidad, por construcción desde el código | solo open source, reproducible, sin cuenta | catálogo menor, apps a veces viejas |
+| **Appteka** | Curaduría propia (catálogo de apps y juegos) | encuentras lo que no está en Play | verifica cada APK: firma, permisos, versión |
+| **GitHub Releases** | Nadie: el autor directo | la fuente original, sin intermediario | tú eres el inspector: hash, firma, permisos |
+| **APKPure/APKMirror** | Variable | versiones antiguas | pueden estar modificadas: se comparan hashes con el original |
+| **Tiendas de mods** | Nadie | apps «gratis» | riesgo alto: código ajeno, anuncios, cuentas |
+
+---
+
+## 3 · Cómo se elige
+
+- ¿La app está en su repo original? → descárgala de ahí (con hash).
+- ¿Es open source y está en F-Droid? → F-Droid (reproducible).
+- ¿Solo en Play? → Play, y revisa permisos.
+- ¿Solo en una tienda alternativa? → verifica firma y hash antes de instalar.
+
+**La regla que nunca falla:** la fuente original manda; las demás se auditan.
+
+---
+
+## 4 · Las trampas
+
+- **«Gratis» en una tienda de mods**: casi siempre hay algo a cambio (anuncios, datos, cuenta).
+- **Actualizaciones de otra tienda**: si instalaste de una tienda, actualiza de la misma; mezclar firmas da error o dos apps.
+- **APK de Telegram**: sin hash publicado no es una release.
+- **Tiendas con «instalador automático»**: revisa los permisos que piden ellas mismas.
+
+---
+
+## 5 · En esta casa (medido)
+
+El catálogo de Appteka se censa con un procedimiento propio (`01-censar-catalogo-appteka.py`), que distingue categoría vacía de red caída (no dar un cero silencioso). Y el adb/válido del teléfono es el de Termux, porque los binarios oficiales de Google son x86-64 (medido).
+
+---
+
+## 6 · Ejercicio de hoy
+
+Para una app que uses, responde:
+- Tienda de la que la instalaste: ______
+- ¿Su repo original está vivo? ______
+- ¿Firma coincide con la de la tienda? ______ (si instalaste el APK, `apksigner verify`)
+
+Si las tres respuestas son coherentes, tu instalación es sólida.
+
+*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
+
+---
+
+# La Bandita 26 · Extensiones y repositorios: la parte que casi nadie explica
+
+*La app es el motor; las extensiones son el combustible. Sin ellas no hay manga ni anime. Esto explica qué son, cómo se configuran y por qué a veces «desaparecen» los capítulos.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Una extensión es un enchufe: la app tiene la toma, y la extensión conecta con un sitio concreto (una página de manga o anime).
+El repositorio es la caja de enchufes: la dirección de donde la app descarga la lista de extensiones. Si la caja falla, no hay enchufes nuevos aunque el sitio esté vivo.
+
+---
+
+## 2 · Qué es cada cosa
+
+- **Extensión**: un APK pequeño (o un JAR) que sabe leer un sitio. Tiene su nombre, su idioma y su versión.
+- **Repositorio de extensiones**: un `index.min.json` (o `index.pb`) con la lista de extensiones y sus APKs. Es lo que se pega en la app.
+- **Fuente**: ya instalada, aparece en el catálogo de fuentes.
+- **Extensión maliciosa**: existe; por eso se instala solo de repositorios conocidos.
+
+---
+
+## 3 · Cómo se configura (sin romper nada)
+
+1. Copia la dirección del repositorio (su `index.min.json` o la URL base).
+2. En la app: Ajustes → Extensiones → Repositorios → Añadir.
+3. Actualiza la lista.
+4. Instala la extensión que quieras del sitio que uses.
+
+**Si la lista no carga**: ¿la URL responde en un navegador? ¿es `https`? ¿el repo cambió de dominio? El error de la app suele ser el 404 del repo, no de la extensión.
+
+---
+
+## 4 · Por qué «desaparecen» los capítulos
+
+Casi nunca es la app. Es una de estas:
+
+1. El sitio cambió su web → la extensión dejó de leer (hay que actualizar la extensión).
+2. La extensión está vieja → actualizar.
+3. El repo de extensiones se cayó → cambiar la lista.
+4. El sitio bloqueó tu red/país → otra fuente.
+5. La serie se movió de sitio → otra extensión.
+
+**Diagnóstico honesto:** prueba el mismo título en otra extensión; si ahí está, el problema era la extensión, no la app.
+
+---
+
+## 5 · Actualizar en lote sin ahogar el teléfono
+
+- Muchas actualizaciones a la vez descargan y reinstalan: en teléfonos modestos se nota.
+- Actualiza de pocas en pocas si va lento, con la pantalla abierta.
+- Si la app se congela al actualizar todo, es un fallo real de ella (se hace en el hilo principal): se reporta con versión.
+
+---
+
+## 6 · Seguridad de extensiones (lo que sí se puede comprobar)
+
+- ¿De un repositorio conocido? (el oficial del proyecto o uno documentado)
+- ¿La firma del APK es estable entre versiones? (`apksigner verify --print-certs`)
+- ¿Pide permisos raros? Una extensión solo debería necesitar internet.
+- ¿Su código está en un repo público? Muchas lo están.
+
+Una extensión es código de terceros corriendo en tu teléfono: trátala como cualquier app.
+
+---
+
+## 7 · En esta casa (medido)
+
+- Los issues propios #111 y #123 de AniZen tratan exactamente esto: la misma extensión listada dos veces cuando dos repositorios llevan el mismo paquete con firmas distintas, y el catálogo con una fila por paquete como solución medida.
+- ShinKu mantiene congelados los paquetes de la API de extensiones para que las extensiones viejas sigan funcionando: es una decisión de compatibilidad, no un descuido.
+
+---
+
+## 8 · Ejercicio de hoy
+
+Abre la pantalla de extensiones de tu app y responde:
+1. Repositorios configurados: ______
+2. Extensiones instaladas: ______
+3. Alguna sin actualizar: ______
+4. Alguna caída (sin fuente hace días): ______
+
+Con eso sabes si tu problema es la app, la extensión o el sitio.
+
+*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
+
+---
+
+# La Bandita 27 · Respaldos entre apps: formatos y trampas
+
+*Tu biblioteca, tu historial y tus marcadores son TUYOS. Un respaldo es la prueba. Esta parte enseña los formatos, cómo moverlos entre apps y las trampas que borran años de lectura.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un respaldo es una fotocopia de tu biblioteca guardada fuera de la app. Si la app se rompe, se abandona o cambias de teléfono, la fotocopia te devuelve lo vivido.
+La trampa: una fotocopia que nunca probaste a restaurar no es una copia: es una esperanza.
+
+---
+
+## 2 · Los formatos que te encontrarás
+
+| Formato | De dónde sale | Qué lleva |
+|---|---|---|
+| `.tachibk` / protobuf | Mihon, ShinKu, kisari y familia Tachiyomi | biblioteca, historial, marcadores, categorías |
+| `.bk.zip` / JSON | Kototoro, Usagi, Kotatsu (según versión) | similar, con estructura propia |
+| `.json` de extensión | algunos lectores | fuentes y ajustes |
+| `.cb` / carpeta de capítulos | descargas | el contenido descargado, no la biblioteca |
+| JAR | extensiones | **no es respaldo**: es código de terceros |
+
+La regla: **el respaldo es de la app que lo creó**. Que otra lo lea es una compatibilidad a verificar, no un derecho.
+
+---
+
+## 3 · Cómo se hace bien
+
+1. **En la app vieja**: Ajustes → Datos y almacenamiento → Crear respaldo. Guárdalo fuera del teléfono (nube o PC).
+2. **Comprueba el tamaño**: un respaldo de 0 KB no es un respaldo.
+3. **En la app nueva**: importa y **verifica**: ¿cuántas series? ¿cuántos capítulos leídos? ¿los marcadores?
+4. **Solo entonces** borra la vieja (o conserva el APK).
+
+**El paso 3 es el que casi nadie hace, y es el único que prueba algo.**
+
+---
+
+## 4 · Las trampas
+
+- **Confiar en que se puede importar en cualquier app**: el `applicationId` y los modelos cambian; una app puede rechazarlo o leerlo a medias.
+- **Actualizar la app antes del respaldo**: si la actualización migra la base de datos y algo falla, el respaldo viejo es tu red.
+- **Guardar el respaldo en la misma carpeta que la app**: se borra con ella. Fuera.
+- **No versionar**: ten el respaldo de hoy y el de la semana pasada: el de hoy puede estar corrupto.
+- **Respaldar solo al final**: un respaldo por semana vale más que uno por año.
+
+---
+
+## 5 · Migrar entre dos forks
+
+- Los forks a veces comparten formato (todos los de la familia Tachiyomi sí).
+- Otras veces cambian campos: la pérdida se declara antes de importar (qué se importa y qué se pierde).
+- Algunos usan otro `applicationId` para convivir: se pueden tener las dos instaladas y probar.
+
+**Orden seguro:** respaldo en la vieja → instalar la nueva al lado → importar → verificar → solo entonces desinstalar la vieja.
+
+---
+
+## 6 · En esta casa (medido)
+
+- Uno de los issues propios de AniZen (#97) pide exactamente esto a nivel de código: leer el protobuf en streaming y validarlo antes de importar (preflight), porque el respaldo entero en memoria causa OOM en teléfonos de 512 MB de heap.
+- El proyecto documenta que el respaldo grande puede matar la app al validarlo (`ProtobufDecoder.populateCache`): se reporta con stack trace, no con «no funciona».
+
+---
+
+## 7 · Ejercicio de hoy
+
+1. Haz un respaldo de tu lector principal. Tamaño: ______ MB.
+2. Instálalo en una app compatible (o en el mismo teléfono otra vez). ¿Cuántas series aparecieron? ______
+3. ¿Coincide con la app original? Sí / No / Parcial.
+
+Si coincide, duerme tranquilo. Si no, acabas de descubrir por qué se prueba antes de confiar.
+
+*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
+
+---
+
+# La Bandita 28 · Rastreadores (AniList, MAL, Shikimori): qué comparten y qué no
+
+*Los rastreadores sincronizan tu progreso entre apps y dispositivos. Son útiles… y son empresas con sus reglas. Esto enseña qué guardan, qué comparten y qué decides tú.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un rastreador es un cuaderno compartido: tú apuntas «capítulo 12 de Naruto leído» y el cuaderno se lo cuenta a todas tus apps.
+Hay dos cosas que decide el cuaderno, no tú: qué campos guarda y quién puede leerlos. Por eso conviene saber qué le das antes de conectar tu cuenta.
+
+---
+
+## 2 · Los que más se usan
+
+| Rastreador | Fuerte en | Ojo con |
+|---|---|---|
+| **AniList** | anime y manga, comunidad grande | su API cambia; los tokens caducan |
+| **MyAnimeList (MAL)** | el más antiguo, muchos datos | límites de API estrictos |
+| **Shikimori** | comunidad rusa, manga y anime | menos documentación en inglés |
+| **Kitsu** | interfaz amable | menos usuarios |
+| **Trakt** | series y películas | no es de manga |
+| **Simkl, Bangumi, TMDB, Jellyfin** | otros usos | dependiendo de la app |
+
+**Nota**: la app que uses define cuáles soporta: mira su lista real, no la que recuerdas.
+
+---
+
+## 3 · Qué se sincroniza (normalmente)
+
+- Estado de la serie (viendo, completado, en pausa…).
+- Progreso por capítulo/episodio.
+- Puntuación y notas.
+- Fechas de inicio/fin.
+
+Lo que **no** suele sincronizarse: tu biblioteca local, las descargas, tus fuentes o tus marcadores internos. Eso vive en la app (y en su respaldo).
+
+---
+
+## 4 · Lo que decides tú
+
+- **Qué cuenta conectas**: puedes usar la app sin ningún rastreador.
+- **Qué datos públicos**: la mayoría permite hacer tu lista privada.
+- **Revocar el acceso** desde el rastreador o desde la app cuando ya no lo quieras.
+- **Qué apps reciben el token**: cada conexión es un permiso.
+
+---
+
+## 5 · Las trampas
+
+- **Perder la contraseña** del rastreador es perder el progreso de años: 2FA y respaldo del correo, siempre.
+- **Token caducado**: la sincronización falla sin avisar. Si no se actualiza la lista, revisa la conexión.
+- **Dos cuentas**: el progreso se divide. Elige una.
+- **Rastreador caído**: la app debe seguir leyendo local (y lo hace: el rastreador es un extra, no el motor).
+- **Privacidad**: tu lista pública dice lo que te gusta. Si no quieres, ponla privada.
+
+---
+
+## 6 · Sincronizar al cambiar de app
+
+1. Conecta el mismo rastreador en las dos apps.
+2. En la nueva: importa desde el rastreador (no solo desde el respaldo).
+3. Verifica 2–3 series al azar: ¿capítulo correcto?
+4. Las fechas y notas pueden no coincidir: se declara.
+
+El rastreador no sustituye al respaldo: uno guarda tu lista pública, el otro tu biblioteca privada. **Los dos.**
+
+---
+
+## 7 · En esta casa (medido)
+
+- Los issues propios de AniZen y ShinKu sobre rastreadores (por ejemplo `SyncChapterProgressWithTrack` en los cambios de ShinKu 2.8.8) demuestran que incluso en proyectos vivos hay fallos reales de sincronización: se reportan con versión, serie y pasos.
+- La regla de la casa: no se finge un arreglo; se mide con el rastreador real.
+
+---
+
+## 8 · Ejercicio de hoy
+
+- Rastreador que usas: ______
+- ¿Tu lista es pública o privada? ______
+- ¿Tienes 2FA en su cuenta? ______
+- Última sincronización comprobada: ______
+
+Con eso sabes cuánto de tu historial depende de una cuenta y si la cuidas.
+
+---
+
+# La Bandita 29 · Privacidad en apps de lectura: qué datos salen de tu teléfono
+
+*Una app de manga no necesita saber dónde vives. Esta parte enseña qué sale de tu teléfono, cómo verlo y qué hacer con cada permiso.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Tu teléfono es tu casa; cada permiso es una llave que entregas. Hay llaves razonables (la linterna necesita la luz) y llaves absurdas (la linterna pide tus contactos).
+La pregunta útil nunca es «¿es segura esta app?» en abstracto, sino: **¿qué le estoy dejando ver y por qué?**
+
+---
+
+## 2 · Los datos que suelen salir (y por qué)
+
+| Dato | Quién lo pide | ¿Tiene sentido? |
+|---|---|---|
+| Internet | casi todas | sí: carátulas, capítulos |
+| Almacenamiento / medios | lectores | sí: tu biblioteca local |
+| Notificaciones | apps de seguimiento | sí, opcional |
+| Ubicación | casi ninguna en lectura | **no**: desconfía |
+| Contactos / SMS / llamadas | ninguna de lectura | **no**: es bandera roja |
+| Cuenta (Google/rastreador) | si conectas sincronización | opcional: decides tú |
+| Analítica / anuncios | muchas | no es necesario para leer |
+
+---
+
+## 3 · Cómo lo compruebas tú
+
+**En el teléfono:** Ajustes → Apps → [la app] → Permisos. Ahí ves lo que tiene, y puedes quitárselo.
+
+**En el APK antes de instalar:**
+```bash
+aapt dump permissions app.apk
+```
+
+**En el código (si es open source):**
+```bash
+grep -rn "INTERNET\|ACCESS_FINE_LOCATION\|READ_CONTACTS" app/src/main/AndroidManifest.xml
+```
+
+---
+
+## 4 · Qué hacer con cada permiso
+
+- **Internet**: casi obligatorio para leer online. Si la app funciona offline y pide internet, ¿para qué? (puede ser para anuncios).
+- **Ubicación**: niégala en apps de lectura. Si deja de funcionar sin ella, es un mal diseño que merece reporte.
+- **Notificaciones**: opcional, útil para saber capítulos nuevos.
+- **Contactos/SMS**: nunca.
+- **Almacenamiento**: en Android moderno, se da acceso a una carpeta, no a todo.
+
+---
+
+## 5 · Lo que no se ve en el permiso
+
+- **Analítica**: un SDK dentro de la app que manda eventos sin pedir permiso (con internet le basta).
+- **Anuncios**: idem.
+- **Cuenta de rastreo**: si conectas AniList, la app habla con AniList: es un tercero sabido, pero tercero al fin.
+
+Por eso en apps open source se buscó en el código: `grep -rn "firebase\|analytics\|ads"`.
+
+---
+
+## 6 · Las trampas
+
+- **«Tiene muchos permisos, pero es famosa»**: la fama no justifica permisos.
+- **Dar todos los permisos «para que funcione»**: una app bien hecha funciona sin los que no necesita.
+- **Modo incógnito de una app**: solo oculta de la app, no de la red (si la red ve la petición, la app no puede ocultarla).
+- **VPN = privacidad mágica**: cambia quién ve la IP, no lo que mandas.
+
+---
+
+## 7 · En esta casa (medido)
+
+- AniZen: 18 permisos en su manifest, 0 secretos hardcodeados (medido hoy en su clon). 18 es un número alto que merece revisión, no condena: se lee uno a uno.
+- Los tokens de esta casa viven en ficheros `600` y carpetas `700`, y nunca se imprimen: la privacidad empieza por no filtrar lo propio.
+
+---
+
+## 8 · Ejercicio de hoy
+
+Elige tu lector principal:
+1. Permisos que tiene: ______
+2. Permisos que no necesita: ______
+3. Se los quitaste: sí / no
+4. ¿Sigue funcionando? sí / no
+
+Ese último dato es el más valioso: prueba si el permiso era necesario de verdad.
+
+*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
+
+---
+
+# La Bandita 30 · Instalar al lado: applicationId y por qué dos apps no chocan
+
+*Por qué puedes tener dos versiones de la misma app instaladas, cuándo no puedes, y qué pasa con tus datos cuando las tienes.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Cada app lleva un carné único: el `applicationId` (por ejemplo `com.shinku.reader`). Android no deja dos apps con el mismo carné en el mismo teléfono, igual que no hay dos personas con el mismo documento en la misma casa.
+Los forks que quieren convivir cambian el carné (`.dev`, `.fork`, `.beta`): entonces son dos apps distintas, con dos carpetas de datos distintas, y se instalan al lado.
+
+---
+
+## 2 · Los tres casos
+
+| Caso | Carné | Qué pasa |
+|---|---|---|
+| Misma app, actualización | igual | se actualiza encima; conserva datos; exige la **misma firma** |
+| Fork con carné cambiado | distinto | convive al lado; **datos separados** |
+| Fork sin cambiar carné | igual | choca: «app no instalada» o «firma distinta» |
+
+Ese tercer caso es el clásico: alguien repackageó la app sin cambiar el carné → Android te pide desinstalar la original → pierdes datos si no hay respaldo.
+
+---
+
+## 3 · Cómo lo compruebas
+
+```bash
+aapt dump badging app.apk | head -1     # package: name='...'
+apksigner verify --print-certs app.apk  # quién la firmó
+```
+
+- Mismo nombre + misma firma = actualización.
+- Mismo nombre + distinta firma = conflicto (desinstala la otra o no instala).
+- Distinto nombre = conviven.
+
+---
+
+## 4 · Consecuencias de tener las dos
+
+- **Datos separados**: lo que lees en una no aparece en la otra. Se migra con respaldo.
+- **Doble espacio**: dos copias, dos cachés.
+- **Confusión de notificaciones**: dos apps avisando de lo mismo.
+- **Actualizaciones separadas**: cada una por su lado.
+
+Para probar un fork sin perder nada, tener las dos un tiempo es lo más seguro; luego se decide.
+
+---
+
+## 5 · Las trampas
+
+- **Desinstalar la original para instalar el fork sin respaldo** → se pierden biblioteca e historial. Respaldo primero.
+- **Confundir «versionCode igual» con «misma app»**: el carné manda.
+- **Instalar un APK repackageado de un mod**: puede tener el mismo carné y otra firma: conflicto y riesgo.
+- **Ajustes del sistema mezclados**: algunas apps comparten cuentas del sistema; no pasa nada, es normal.
+
+---
+
+## 6 · En esta casa (medido)
+
+- kisara usa `com.raen.kisara` (+ `.dev` en dev): puede convivir con Komikku.
+- AniZen usa `app.anizen`: convive con Anikku oficial.
+- AntiGem usa `ai.antigem` y su versión de desarrollo `ai.antidev`.
+
+Y cuando se cambió un paquete en el kit de diseño, se subió como commit y se leyó de vuelta: los cambios de identidad se documentan.
+
+---
+
+## 7 · Ejercicio de hoy
+
+- App principal: carné ______ firma (primeros 8) ______
+- Fork que quieras probar: carné ______
+- ¿Conviven? ______
+- Respaldo hecho: sí / no
+
+Si el respaldo está hecho, puedes probar sin miedo.
+
+*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
+
+---
+
+# La Bandita 31 · Apps de pago y «gratis»: la diferencia
+
+*«Gratis» no es un precio: es un modelo de negocio. Esta parte enseña a ver quién paga de verdad y con qué.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Cuando algo «es gratis», pregunta: ¿quién paga el servidor, el desarrollo y la comida del desarrollador?
+Hay cuatro respuestas honestas:
+
+1. **Alguien compra**: pago único o suscripción (tú pagas).
+2. **Alguien dona**: donaciones o patreon (la comunidad paga).
+3. **Alguien mira anuncios**: publicidad (tu atención paga).
+4. **Alguien vende datos o servicios**: analítica, cuentas, servicios de pago dentro (tu actividad paga).
+
+Ninguna es «mala» automáticamente: la cuestión es **saber cuál es** y elegir.
+
+---
+
+## 2 · La tabla que lo aclara
+
+| Modelo | Ejemplo típico | Qué das tú | Qué recibes |
+|---|---|---|---|
+| Pago único | app de escritorio | dinero una vez | app completa |
+| Suscripción | nube, streaming | dinero al mes | servicio continuo |
+| Gratis con anuncios | apps de tienda | atención | app gratis |
+| Gratis con analítica | muchas apps | datos de uso | gratis |
+| Freemium | app «pro» | dinero si quieres más | básico gratis |
+| Donaciones | proyectos open source | dinero voluntario | software libre |
+| Open core | empresa con versión libre | a veces soporte | lo básico abierto |
+| Mods «gratis» | canales de APK | riesgo | app ajena modificada |
+
+---
+
+## 3 · Las trampas
+
+- **«Gratis» en una tienda de mods**: hay una razón para que alguien pague el servidor (anuncios, malware, cuentas).
+- **Suscripción que no se cancela**: revisa renovaciones.
+- **«Para siempre» y luego suscripción**: guarda la versión que pagaste.
+- **Anuncios en el lector**: existen; algunos son opcionales con pago único, otros no.
+- **Datos como pago oculto**: si no cuesta dinero, mira los permisos.
+
+---
+
+## 4 · Qué mirar antes de pagar
+
+1. ¿Hay versión gratuita que pruebe? (prueba el flujo que usarás)
+2. ¿Pago único o suscripción? (lee la letra)
+3. ¿Exporta tus datos? (si no, estás atado)
+4. ¿Open source? (si sí, puedes continuar incluso si el proyecto muere)
+5. ¿Los desarrolladores responden? (issues, actualizaciones)
+
+Pagar por algo que exporta tus datos y está vivo es distinto de pagar por algo que te los secuestra.
+
+---
+
+## 5 · En esta casa (medido)
+
+- La-bandita-archivo se guarda en GitHub público (decidido por el dueño): su licencia es MIT y su contenido CC BY-SA.
+- Las herramientas del taller se publican en un repo propio, con licencia declarada.
+- Cuando algo no tiene licencia, se anota «solo consulta»: no se usa sin permiso, ni gratis ni pagando.
+
+---
+
+## 6 · Ejercicio de hoy
+
+Elige una app que tengas:
+- ¿Pagaste, ves anuncios o diste datos? ______
+- ¿Sabías cuál de las tres? ______
+- ¿Sus datos se exportan? ______
+
+Si no sabías la primera respuesta, ya has ganado algo con este ejercicio.
+
+---
+
+# La Bandita 32 · Actualizar sin perder la biblioteca
+
+*Actualizar debería ser aburrido. Cuando deja de serlo (desaparecen series, se cierra la app, cambia tu historial) casi siempre hay una causa concreta y una forma de protegerse.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Actualizar una app es cambiar el motor del coche con el coche en marcha: normalmente va bien, pero si algo falla, quieres tener el coche viejo listo para volver.
+El respaldo es el coche viejo. Sin él, no hay vuelta atrás.
+
+---
+
+## 2 · La regla de oro
+
+> **Respaldo → actualizar → verificar → (si falla) restaurar.**
+
+En ese orden, siempre. El paso que se salta casi todo el mundo es «verificar»: abrir la biblioteca y contar.
+
+---
+
+## 3 · Qué puede salir mal (y por qué)
+
+| Síntoma | Causa típica |
+|---|---|
+| La app se cierra al abrir | bug de la versión nueva o migración de base de datos fallida |
+| Desaparecen series | cambio en el formato de la biblioteca o fusión de duplicados |
+| Historía perdida | migración de campos |
+| Descargas corruptas | se borraron al desinstalar |
+| «Firma distinta» | instalaste de otra tienda/fork |
+
+Ninguna de estas es «mala suerte»: tienen nombre.
+
+---
+
+## 4 · Cómo se actualiza bien
+
+1. Respaldo completo (ver parte 27) y copia del APK actual.
+2. Actualiza desde la **misma** tienda/firma.
+3. Abre la app y **cuenta**: series en biblioteca, capítulos leídos en una serie al azar.
+4. Usa el respaldo si algo no cuadra: desinstalar e instalar el APK viejo + restaurar.
+5. Reporta el fallo con versión vieja → nueva y lo que desapareció.
+
+---
+
+## 5 · Las trampas
+
+- **Actualizar «en automático»** sin respaldo: cómodo hasta que falla.
+- **Actualizar con 0% de batería**: en migraciones largas, riesgo de base a medias.
+- **Mezclar tiendas**: Play + APK de otro sitio = firma distinta.
+- **Borrar el APK viejo**: sin él no puedes volver a la versión que funcionaba.
+- **Actualizar una app en beta sin leer qué cambia**: las notas existen por algo.
+
+---
+
+## 6 · En esta casa (medido)
+
+- los issues propios de AniZen, ShinKu y kisara sobre actualizaciones de extensiones existen porque el problema es real: actualizar cientos a la vez congela la app si no hay límite de concurrencia (#122), y una extensión recién actualizada sigue diciendo «actualizar» (#116).
+- La regla de la casa para reportar: versión, pasos, error literal, captura, y lo que sí y no se pudo verificar.
+
+---
+
+## 7 · Ejercicio de hoy
+
+Antes de tu próxima actualización:
+1. Respaldo hecho: sí / no
+2. APK viejo guardado: sí / no
+3. Series en biblioteca ahora: ______
+4. Tras actualizar, series: ______
+
+Si 3 y 4 coinciden, todo bien. Si no, ya tienes respaldo y número para reportar.
+
+---
+
+# La Bandita 33 · Sistema de comentarios modular: cómo debería ser
+
+*Los comentarios de una app deberían conectarse a muchas comunidades, no a una sola. Esta parte explica qué es un sistema modular y qué pedirle a una app que lo tenga.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un conector es un adaptador de enchufe: si la app tiene un solo adaptador, solo funciona con un enchufe (por ejemplo, AniList); si es modular, cambias el adaptador y funciona con otros (Shikimori, MAL, Discord...).
+Modular no significa «muchos conectores ya», sino «poder añadirlos sin rehacer la app».
+
+---
+
+## 2 · Qué debe tener un sistema modular
+
+- **Una interfaz común**: todos los conectores hablan el mismo idioma (login, leer, publicar).
+- **Conectores separados**: cada comunidad en su pieza; si una cae, las demás siguen.
+- **Configuración por conector**: elegir cuál usar, activar/desactivar.
+- **Errores propios**: «Shikimori no responde» ≠ «no hay internet».
+- **Privacidad**: saber a qué servicio se manda qué.
+- **Pruebas por conector**: un banco que falle si un conector se rompe.
+
+---
+
+## 3 · La tabla de conectores a desear
+
+| Comunidad | Tiene comentarios por serie | API pública | Estado |
+|---|---|---|---|
+| AniList | no (foros aparte) | sí | el único que muchas apps conocen |
+| Shikimori | sí, tema por serie | sí, y publica | primer candidato real |
+| MyAnimeList | foro | API limitada | difícil |
+| MangaUpdates | foro | sin endpoint | no |
+| MangaBaka | no | su API no expone comentarios | no |
+| Discord | canales | bot/API | el más fácil de montar |
+| Mastodon / Nostr | federado | sí | ejemplos de comunidad abierta |
+
+Kototoro ya hace algo así con **Nostr**: relés públicos + índices estáticos, sin servidor propio. Es el modelo a imitar.
+
+---
+
+## 4 · Qué pedirle a una app
+
+1. Que el sistema sea de conectores (no un conector suelto).
+2. Que se pueda añadir uno nuevo sin tocar los demás.
+3. Que los comentarios sean opcionales y privados por defecto.
+4. Que cada conector tenga su prueba.
+
+Eso es exactamente lo que piden los issues propios #129 de AniZen («federar comentarios entre conectores en vez de solo AniList») y #72 de ShinKu («primer conector: Shikimori»).
+
+---
+
+## 5 · Las trampas
+
+- **«Modular» de palabra**: si añadir un conector exige tocar 20 ficheros, no es modular.
+- **Un conector que lo hace todo**: un solo punto de fallo.
+- **Comentarios sin moderación**: cada comunidad tiene sus reglas.
+- **Mandar tu identidad a todos**: cada conector, su cuenta y su permiso.
+
+---
+
+## 6 · En esta casa (medido)
+
+- Kototoro: comunidad descentralizada con Nostr e índices estáticos en GitHub Pages, opt-in, con la privacidad en el dispositivo (leído en su `docs/community.md`).
+- ShinKu #72/#73: conector de Shikimori en capa de datos, con pruebas y sabotajes (abiertos hoy).
+- AniZen #129: federar comentarios entre conectores (abierto hoy).
+
+---
+
+## 7 · Ejercicio de hoy
+
+Piensa en tu lector:
+- ¿A qué comunidad comentas hoy? ______
+- ¿Podría conectarse a otra sin rehacerlo? ______
+- ¿Qué conector pedirías primero? ______
+
+Con eso tienes una respuesta concreta para su repo de sugerencias.
+
+---
+
+# La Bandita 34 · Una app no arranca: qué hacer en 5 minutos
+
+*La app se abre y se cierra, o se queda en blanco. Antes de desinstalar (y perder todo), esto.*
+
+---
+
+## 1 · El orden que funciona
+
+1. **Fuerza la detención** (Ajustes → Apps → Forzar detención) y vuelve a abrir. Muchos cuelgues son de una sola sesión.
+2. **Reinicia el teléfono**. Suena tonto; resuelve más de lo que parece (memoria llena, servicios colgados).
+3. **Comprueba el espacio**: sin almacenamiento, la app no puede escribir su base de datos.
+4. **Mira la versión**: ¿actualizaste justo antes de romperse? (ver parte 32).
+5. **Prueba con otra red**: si solo falla online, es red, no app.
+6. **Respaldo ANTES de nada más**: si la biblioteca vive dentro y aún abre a veces, exporta ya.
+
+---
+
+## 2 · Si sigue sin arrancar
+
+- **Restaurar el APK anterior** (si lo guardaste) y el respaldo.
+- **Instalar al lado** un fork con otro carné para leer tu respaldo (parte 30).
+- **Reportar** con: versión, teléfono, Android, pasos, error literal (o captura), y si la base de datos es grande.
+
+---
+
+## 3 · El error literal importa
+
+- «Se ha detenido» → crash: necesita logcat.
+- Pantalla en blanco → a veces es una carga infinita (red/base).
+- «No se pudo restaurar» → el respaldo o la versión.
+- «Firma no coincide» → otra tienda/fork (parte 30).
+
+Cada mensaje apunta a una causa distinta: no son el mismo problema.
+
+---
+
+## 4 · Las trampas
+
+- **Desinstalar y reinstalar sin respaldo** → biblioteca perdida para siempre.
+- **Probar cinco cosas a la vez** → no sabes qué lo arregló.
+- **Instalar el APK de otra tienda encima** → firma distinta, conflicto.
+- **Dar todos los permisos «por si acaso»** → no arregla un crash y empeora la privacidad.
+
+---
+
+## 5 · En esta casa (medido)
+
+El código 137 (proceso matado por memoria) es el crash más común en teléfonos modestos al restaurar respaldos grandes: la app entera del respaldo se carga en memoria. Se reconoce por el log y se mitiga con respaldos más pequeños o en streaming cuando la app lo soporte.
+
+---
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Puedo copiar un proyecto open source?**
@@ -214,10 +979,18 @@ Se anota, se busca la fuente alternativa (como el enlace de DarshanComputing, su
 - https://github.com/fmhy/FMHYedit (el wiki de referencia de recursos, clonado para consulta)
 - https://f-droid.org (tienda de apps open source)
 
+## 📎 Apéndice · cómo se verifica esta pieza
+
+- **Longitud**: `wc -m` sobre la publicación entera; el rango de la casa es 40.000–62.000 y el tope de WhatsApp 63.000.
+- **Enlaces**: cada URL citada se abre hoy con `curl -o /dev/null -w '%{http_code}'`; una que responda 404 se anota y se busca sustituto, no se borra sin más.
+- **Molde**: `python3 herramientas/validar_publicacion.py publicacion.md` ejecuta las 13 comprobaciones (cabecera, mapa real, firma, notas fechadas…).
+- **Datos de «en esta casa»**: salen de los informes de auditoría del taller (`_informes/`), fechados; si un dato no se midió, no se escribe.
+- **Corrección**: toda errata se corrige de forma visible, con nota fechada, y en la pieza gemela el mismo día.
+
 ---
 
-—¿Y puedo copiar lo que quiera?
-—Puedes aprender lo que quieras; copiar tiene permiso, no memoria.
+—¿Y cuántas palabras tiene que tener una guía??
+—Las que hagan falta para que puedas comprobarla; ni una más.
 
 **La Bandita informa a partir de fuentes fechadas.**
 
@@ -226,3 +999,4 @@ Remate propio: el que conserva el origen de lo que copia no se pierde a sí mism
 ---
 
 **Nota del corte (14-dic):** tercera publicación, abierta con las partes 23 y 24; crece con las próximas partes hasta el rango de la casa.
+**Nota de verificación final (14-dic):** medida con `wc -m` y validada con `validar_publicacion.py` antes de darla por publicada.
