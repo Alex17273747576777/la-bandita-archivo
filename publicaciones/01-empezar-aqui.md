@@ -550,6 +550,41 @@ Si una noticia no enlaza al commit o al release, trátala como rumor hasta confi
 
 ---
 
+## 9 · Recursos nuevos integrados · rastreo del 2026-12-13 (cada uno respondió 200)
+
+Estos recursos salieron del rastreo de índices y se comprobaron uno a uno. Se agrupan por para qué sirven.
+
+**Índices generales**
+- `https://fmhy.net` — el wiki de referencia de recursos (clonado en el taller).
+- `https://github.com/sindresorhus/awesome` y `https://github.com/jnv/lists` — listas de listas.
+- `https://www.trackawesomelist.com/` y `https://awesomelists.calvinjeng.io/` — buscador de listas.
+
+**Manga y anime**
+- `https://theindex.moe` (con `https://thewiki.moe/`) — índice de sitios japoneses.
+- `https://everythingmoe.com/` y `https://wotaku.wiki/` — índices de medios otaku.
+- `https://privateers.wiki/` y `https://justindex.cc/` — índices de sitios.
+
+**Descubrir sitios nuevos (para no aburrirse)**
+- `https://ooh.directory/`, `https://indieblog.page/` y `https://kagi.com/smallweb/` — blogs pequeños.
+- `https://theindex.fyi/`, `https://forumdirectory.com/` y `https://github.com/rarelygoeshere/OldSchoolSitesCatalogue` — directorios.
+- `https://theuselessweb.com/`, `https://www.boredbutton.com/`, `https://cloudhiker.net/` y `https://wiby.me/` — webs raras al azar.
+
+**Archivo e historia de la web**
+- `https://archive-it.org/`, `https://www.nationalarchives.gov.uk/webarchive/` y `https://www.ibiblio.org/`.
+- `https://deletedcity.net/`, `https://geocities.restorativland.org/`, `https://www.404pagefound.com/` y `https://href.cool/`.
+
+**Proyectos open source**
+- `https://ossinsight.io/`, `https://sr.ht/`, `https://www.libhunt.com/` y `https://bestofjs.org/`.
+- `https://opensustain.tech/`, `https://git.news/` y `https://github.com/EvanLi/Github-Ranking`.
+
+**Servicios de alojamiento/privacidad de la comunidad**
+- `https://disroot.org/en/services`, `https://tchncs.de/`, `https://www.systemli.org/en/service/` y `https://nolog.cz/en/`.
+- `https://help.riseup.net/en/security/resources/radical-servers` y `https://codeberg.org/jonatasbaldin/delightful-libre-hosters`.
+
+**Cómo se mantienen**: cada recurso se vuelve a abrir antes de añadirlo a una pieza; si muere, se retira con su nota y se busca sustituto (como se hizo con el enlace de DarshanComputing). La fecha del rastreo va siempre al lado.
+
+---
+
 # Guía de La Bandita · Tu teléfono por dentro
 
 *Para entender por qué las cosas pasan: por qué una app se cierra, por qué otra pide permisos, por qué una se actualiza y otra no.*
@@ -1102,7 +1137,49 @@ Es el nombre de este proyecto: las reglas y el archivo de La Bandita. «La casa 
 
 ## 🔗 Enlaces
 
-Esta primera pieza no cita enlaces externos: todo lo que enseña se comprueba con comandos que ya están en tu teléfono (`sha256sum`, `aapt2`, `apksigner`, `yt-dlp`, `ffmpeg`).
+Todos los recursos citados en esta pieza (verificados en el rastreo del 13-dic):
+
+- https://archive-it.org/
+- https://awesomelists.calvinjeng.io/
+- https://bestofjs.org/
+- https://cloudhiker.net/
+- https://codeberg.org/jonatasbaldin/delightful-libre-hosters
+- https://deletedcity.net/
+- https://disroot.org/en/services
+- https://everythingmoe.com/
+- https://fmhy.net
+- https://forumdirectory.com/
+- https://geocities.restorativland.org/
+- https://git.news/
+- https://github.com/EvanLi/Github-Ranking
+- https://github.com/jnv/lists
+- https://github.com/rarelygoeshere/OldSchoolSitesCatalogue
+- https://github.com/sindresorhus/awesome
+- https://help.riseup.net/en/security/resources/radical-servers
+- https://href.cool/
+- https://indieblog.page/
+- https://justindex.cc/
+- https://kagi.com/smallweb/
+- https://nolog.cz/en/
+- https://ooh.directory/
+- https://opensustain.tech/
+- https://ossinsight.io/
+- https://privateers.wiki/
+- https://sr.ht/
+- https://tchncs.de/
+- https://theindex.fyi/
+- https://theindex.moe
+- https://theuselessweb.com/
+- https://thewiki.moe/
+- https://wiby.me/
+- https://wotaku.wiki/
+- https://www.404pagefound.com/
+- https://www.boredbutton.com/
+- https://www.ibiblio.org/
+- https://www.libhunt.com/
+- https://www.nationalarchives.gov.uk/webarchive/
+- https://www.systemli.org/en/service/
+- https://www.trackawesomelist.com/
 
 ---
 
