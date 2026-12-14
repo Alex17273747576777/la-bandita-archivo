@@ -5,13 +5,8 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🪞 Espejos y copias
+├── 🪞 Espejar contenido
 ├── ⚖️ Ética de copiar
-├── 🏪 Tiendas de apps
-├── 🧩 Extensiones y repositorios
-├── 💾 Respaldos entre apps
-├── 🔗 Rastreadores
-├── 🔒 Privacidad
 ├── ❓ Preguntas frecuentes
 └── 🔗 Enlaces
 

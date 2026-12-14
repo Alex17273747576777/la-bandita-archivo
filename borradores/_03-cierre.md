@@ -23,10 +23,18 @@ Se anota, se busca la fuente alternativa (como el enlace de DarshanComputing, su
 - https://github.com/fmhy/FMHYedit (el wiki de referencia de recursos, clonado para consulta)
 - https://f-droid.org (tienda de apps open source)
 
+## 📎 Apéndice · cómo se verifica esta pieza
+
+- **Longitud**: `wc -m` sobre la publicación entera; el rango de la casa es 40.000–62.000 y el tope de WhatsApp 63.000.
+- **Enlaces**: cada URL citada se abre hoy con `curl -o /dev/null -w '%{http_code}'`; una que responda 404 se anota y se busca sustituto, no se borra sin más.
+- **Molde**: `python3 herramientas/validar_publicacion.py publicacion.md` ejecuta las 13 comprobaciones (cabecera, mapa real, firma, notas fechadas…).
+- **Datos de «en esta casa»**: salen de los informes de auditoría del taller (`_informes/`), fechados; si un dato no se midió, no se escribe.
+- **Corrección**: toda errata se corrige de forma visible, con nota fechada, y en la pieza gemela el mismo día.
+
 ---
 
-—¿Y puedo copiar lo que quiera?
-—Puedes aprender lo que quieras; copiar tiene permiso, no memoria.
+—¿Y cuántas palabras tiene que tener una guía??
+—Las que hagan falta para que puedas comprobarla; ni una más.
 
 **La Bandita informa a partir de fuentes fechadas.**
 
@@ -35,3 +43,4 @@ Remate propio: el que conserva el origen de lo que copia no se pierde a sí mism
 ---
 
 **Nota del corte (14-dic):** tercera publicación, abierta con las partes 23 y 24; crece con las próximas partes hasta el rango de la casa.
+**Nota de verificación final (14-dic):** medida con `wc -m` y validada con `validar_publicacion.py` antes de darla por publicada.
