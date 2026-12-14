@@ -324,6 +324,703 @@ Toma un issue tuyo que esté «needs info» y rellena la plantilla de arriba, au
 
 ---
 
+# La Bandita 39 · Cómo se cierra un issue con evidencia
+
+*Un issue no se cierra porque se cansó de él: se cierra cuando hay una prueba de que el problema terminó (o una razón declarada de que no se arreglará).*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un issue es una deuda: «esto está roto». Cerrarla sin prueba es como decir «ya pagué» sin recibo: nadie te cree, y si no pagaste, vuelve a aparecer.
+La evidencia es el recibo: un commit, un release, una salida de herramienta, una captura.
+
+---
+
+## 2 · Las formas válidas de cerrar
+
+1. **Arreglado con commit**: se enlaza el commit que lo cierra y se dice qué versión lo trae.
+2. **Arreglado por release**: se enlaza la release y se pide al autor que pruebe.
+3. **Duplicado**: se enlaza el issue principal, y se cierra el otro.
+4. **No se arreglará** (won't fix): con el motivo («no es del alcance de la app»).
+5. **No válido** (invalid): con el motivo («no sigue la guía de issues»).
+6. **Sin respuesta**: tras el plazo declarado por el repo (a veces 7 días), con aviso previo.
+
+## 3 · Cómo se cierra BIEN un issue de bug
+
+```
+Arreglado en <commit sha> (versión X.Y.Z).
+Qué cambia: …
+Cómo comprobarlo: pasos …
+Si sigue pasando: comenta aquí con la versión nueva y el log.
+```
+
+- Se nombra **el commit**, no «ya está».
+- Se dice **la versión** que lo trae (el usuario puede tener una vieja).
+- Se dice **cómo comprobar**.
+- Se deja abierto al usuario un tiempo si es de otra persona: se cierra cuando responde o vence.
+
+## 4 · La trampa del «cerrado sin arreglo»
+
+Un issue cerrado no significa arreglado. Antes de celebrar:
+- busca el commit que lo cierra;
+- lee ese commit: ¿toca el código?
+- si no existe, está cerrado pero no arreglado.
+
+Eso pasó de verdad en esta casa: un issue se cerró como arreglado y el arreglo real llegó después en otro commit. El cierre no era prueba; el commit sí.
+
+## 5 · Cuando cierras un issue de otra persona
+
+- Primero pide que confirme si puede.
+- Si su versión no tiene el arreglo, indícale dónde actualizar.
+- Si dice que sigue, **reabre** o abre uno nuevo con el log nuevo (según las reglas del repo).
+
+## 6 · En esta casa (medido)
+
+- los registros de la casa usan `NOCOMPILA`, `SIN DEPENDENCIAS` y «no cazado» como estados distintos: cerrar un issue por «no cazado» cuando era «sin dependencias» es una media verdad.
+- la unidad de cierre de la-bandita-archivo se terminó con acta, sello y push: no se cerró nada sin su prueba, y el push se leyó de vuelta (9/9).
+
+## 7 · Plantilla rápida
+
+```
+Causa: ...
+Arreglo: <commit / release>
+Verificación: <comando o pasos con salida>
+Pendiente: <lo que no se pudo probar>
+```
+
+## 8 · Ejercicio de hoy
+
+Elige un issue tuyo (abierto o cerrado):
+- ¿Tiene commit enlazado? ______
+- ¿Dice la versión? ______
+- ¿Se puede comprobar? ______
+
+Si falta algo, ese issue está «cerrado a medias»: complétalo.
+
+---
+
+# La Bandita 40 · Qué es un PR y cuándo NO enviarlo
+
+*Un PR (pull request) es una propuesta de cambio. Bien usado, es la mejor forma de contribuir; mal usado, es ruido que cansa a los mantenedores.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un PR es como entregar un trabajo: lo revisará alguien antes de aceptarlo. Por eso:
+- pequeño y enfocado (un problema, un cambio);
+- con su explicación (qué, por qué, cómo se probó);
+- con sus pruebas (si el proyecto las tiene);
+- con respeto (el mantenedor decide, no tú).
+
+## 2 · Cuándo NO enviarlo
+
+- **El repo dice que no:** muchos proyectos (AniZen, por ejemplo) piden **no** abrir PR y se integra por ramas. Su regla manda.
+- **No hay issue (y el proyecto lo exige):** muchos piden issue → aprobación → código.
+- **No sabes si funciona:** un PR sin compilar es una promesa. Mejor un issue con la idea y la evidencia.
+- **Es un cambio enorme y sin acordar:** primero se propone.
+- **Es solo formato o renombres sin beneficio medido:** se rechaza casi siempre.
+- **Es para un repo ajeno sin que nadie te lo haya pedido y no aporta:** se analiza y se sugiere, no se impone.
+
+## 3 · Cómo se hace bien
+
+1. Fork (o rama, si eres colaborador).
+2. Rama con nombre claro: `fix/duplicates-rank`.
+3. Cambio mínimo con su prueba.
+4. Ejecuta las pruebas del proyecto **como las pida** (a veces `./gradlew :app:testDebugUnitTest`).
+5. PR con:
+   - título: qué hace, en una frase;
+   - cuerpo: `Closes #N`, qué cambia, cómo se probó (teléfono/versión si aplica), capturas si es pantalla;
+   - lo que no verificaste.
+6. Responde a la revisión; no reabras el mismo debate.
+
+## 4 · Las trampas
+
+- **PR gigante con 20 cambios**: imposible de revisar; se divide.
+- **PR sin issue**: en repos que lo exigen, se cierra sin leer.
+- **PR que reescribe todo el estilo**: se rechaza aunque funcione.
+- **Discutir en el PR**: los debates van al issue.
+- **Abandonar el PR tras comentarios**: 14 días sin respuesta y se cierra.
+
+## 5 · En esta casa (medido)
+
+- Decisión vigente (Q4→B): **no se prepara PR al original** hasta que el mantenedor lo pida. Se publican las mediciones.
+- ShinKu #43: un PR propio (en el fork, del que se es admin) con las funciones implementadas y probadas.
+- El #75 de ShinKu es solo un informe, sin PR: como debe ser.
+
+## 6 · Alternativas al PR que también ayudan
+
+- Un issue con diagnóstico y propuesta.
+- Un comentario con la tabla real del proyecto.
+- Una prueba manual de una release.
+- Una traducción por el sistema oficial (Weblate).
+- Un banco de pruebas en tu clon, ofrecido en el issue.
+
+## 7 · Ejercicio de hoy
+
+¿Tienes un cambio pendiente en algún proyecto?
+1. ¿Respeta sus reglas (PR sí/no)? ______
+2. ¿Tiene issue? ______
+3. ¿Está probado? ______
+
+Si las tres son sí, adelante. Si no, la mejor contribución hoy es el issue.
+
+---
+
+# La Bandita 41 · Enseñar a la comunidad con guías
+
+*Una guía bien hecha enseña a cien personas a la vez. Una mal hecha hace perder tiempo a cien personas a la vez.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Enseñar es como construir un puente: el que aprende cruza del «no sé» al «sé hacerlo yo». El puente tiene que llegar a las dos orillas: si empieza en el «no sé» pero no llega al «lo hago solo», se queda a medias.
+El criterio: al terminar la guía, el lector hace **algo** que antes no podía.
+
+---
+
+## 2 · La estructura que funciona (Feynman en cuatro)
+
+1. **Qué es** (en una frase, sin jerga).
+2. **Por qué importa** (el problema que resuelve).
+3. **Cómo se hace** (pasos, con ejemplo real).
+4. **Cómo se comprueba** (el criterio de «hecho»).
+5. **Dónde está la trampa** (lo que casi siempre falla).
+6. **Ejercicio** (hacerlo uno mismo).
+
+## 3 · Reglas de una buena guía
+
+- Un ejemplo real, no inventado: si dice un comando, que se haya ejecutado.
+- Cifras con fecha y fuente.
+- Lo que no se sabe, se dice.
+- Cada paso con su «cómo sabes que salió bien».
+- Corta mejor que larga: si se puede quitar sin perder, se quita.
+- Imágenes solo si aportan (captura de un error real, no decoración).
+
+## 4 · Las trampas
+
+- **La guía que solo funciona en el equipo del autor** (rutas `/home/user`, versiones viejas).
+- **El paso que falta justo donde se rompe**: el «y ya estaría» que salta el error real.
+- **Copiar sin entender**: guía de segunda mano con errores repetidos.
+- **Jerga sin traducir**: la primera vez que aparece un término, se explica.
+- **Guía sin fecha**: en un año puede ser falsa.
+- **El tono de superioridad**: el lector no es tonto, es nuevo.
+
+## 5 · Cómo publicarla
+
+- En un repo propio (con licencia) o en la wiki del proyecto.
+- Con fecha e índice.
+- Con su estado: borrador / probada / actualizada.
+- Pidiendo correcciones: la guía que nadie corrige se pudre.
+
+## 6 · En esta casa (medido)
+
+- La guía de la bandita: 4 publicaciones, 38 partes, cada una medida con `wc -m` y validada con el molde (`validar_publicacion.py`, 13 comprobaciones).
+- Las reglas de la casa: 24 reglas obligatorias, cada una con el fallo real que la originó.
+- La regla de longitud: 40.000–62.000 por publicación, medido, no estimado.
+
+## 7 · Ejercicio de hoy
+
+Piensa en algo que sabes hacer y otros no:
+1. Lo que sabes: ______
+2. El error típico del que empieza: ______
+3. Un ejemplo real que puedes dar: ______
+
+Con esas tres respuestas ya tienes el esqueleto de una guía útil.
+
+---
+
+# La Bandita 42 · Cómo se documenta un arreglo
+
+*Un arreglo sin documentación se olvida y reaparece. Documentar no es burocracia: es lo que impide que el mismo bug vuelva dos veces.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un arreglo es una vacuna: si no dejas la ficha (qué era, por qué, cómo se probó), nadie sabrá por qué esa línea existe y alguien la borrará «por limpieza»… y el bug vuelve.
+La ficha del arreglo tiene cuatro preguntas: **qué estaba mal, por qué, qué se cambió, cómo se comprueba**.
+
+---
+
+## 2 · El registro mínimo (en el commit y en el issue)
+
+Commit:
+```
+fix(duplicados): comparar por identificador, no por subcadena
+
+Causa: el LIKE '%…%' ofrecía Naruto: Boruto como duplicado de Naruto.
+Cambio: se compara (título normalizado, autor) con umbral medido.
+Prueba: v2/shinku-dup, 11 pruebas, sabotaje que vuelve al LIKE pone 3 en rojo.
+```
+
+Issue (comentario de cierre):
+- versión que lo trae;
+- cómo comprobar;
+- qué no se pudo probar.
+
+## 3 · Qué se documenta y qué no
+
+Sí:
+- la **causa** (no el síntoma);
+- el **antes y el después** medidos;
+- las **pruebas** que muerden;
+- los **efectos colaterales** (lo que se tocó de paso);
+- lo que **no** se arregló.
+
+No:
+- el diario de cada intento;
+- el ruido de los errores de compilación que ya pasaron;
+- «arreglado» sin más.
+
+## 4 · Las trampas
+
+- **Documentar solo el «qué»**: dentro de tres meses, el «por qué» es lo que hace volver.
+- **No enlazar el issue**: el arreglo queda huérfano.
+- **No decir la versión**: el usuario no sabe si su app lo tiene.
+- **Arreglo que arregla el síntoma**: «he quitado el mensaje de error». La causa sigue.
+- **Cambiar varias cosas a la vez**: si algo falla, no sabes qué fue.
+
+## 5 · En esta casa (medido)
+
+- la nota de regla del CORAZON: cada regla lleva la vez que se rompió y cómo se detecta hoy. Es documentación de arreglos, no de intenciones.
+- el 12-dic se documentó un arreglo de la-bandita-archivo con acta, notas en CORAZON, índice y resello (`lote-2026-12-12`), y se empujó con verificación de lectura (9/9).
+- En el taller, el arreglo del candado del sincronizador se documentó y se probó (segundo proceso: bloqueado).
+
+## 6 · Plantilla de comentario de cierre
+
+```
+Arreglado en <sha> (versión X.Y.Z).
+Causa: ...
+Cambio: ...
+Prueba: <comando y salida>
+No verificado: ...
+Si sigues con el problema: comenta con la versión nueva y el log.
+```
+
+## 7 · Ejercicio de hoy
+
+Toma un cambio tuyo reciente (de cualquier cosa):
+1. Qué estaba mal: ______
+2. Por qué: ______
+3. Cómo lo comprobé: ______
+
+Si alguna queda en blanco, ese cambio no está documentado todavía.
+
+---
+
+# La Bandita 43 · El tono correcto con un mantenedor ocupado
+
+*Un mantenedor de un proyecto open source casi siempre es alguien con trabajo, familia y poco tiempo libre. El tono correcto no es cortesía vacía: es respeto por su tiempo con datos.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Imagina que alguien llama a tu puerta un domingo: si trae un problema con todos los datos y una propuesta, le ayudas; si grita «no funciona» desde la calle, cierras la ventana.
+Un mantenedor hace lo mismo con los issues: el que facilita el trabajo recibe respuesta.
+
+---
+
+## 2 · Lo que un mantenedor agradece
+
+- Un issue reproducible (plantilla entera, error literal, versión).
+- Un duplicado evitado (buscaste antes).
+- Una respuesta corta que ahorra preguntas.
+- Un «lo probé y sigue» con versión nueva, no un «ya te dije».
+- Un «gracias» cuando cierra algo, aunque no fuera perfecto.
+
+Lo que le cansa:
+- «funciona en mi teléfono» / «no funciona» sin datos.
+- Reabrir lo mismo cinco veces.
+- Peticiones de función sin caso de uso.
+- Exigir fechas («¿cuándo sale?») sin ofrecer ayuda.
+- Discutir el diseño sin medir.
+
+## 3 · El esquema de un mensaje respetuoso
+
+1. Gracias por su tiempo (una vez, sin adular).
+2. El problema, con datos.
+3. Lo que ya probaste.
+4. Lo que ofreces (prueba, log, ayuda con la doc).
+5. Una pregunta concreta, no cinco.
+
+## 4 · Las trampas
+
+- **La amabilidad excesiva** que envuelve una exigencia («querido mantenedor, sería tan amable de…» + urgencia).
+- **El «solo pregunto»** repetido cada semana.
+- **Culpar**: «esto lleva meses roto» (cierto o no, no acelera nada).
+- **El idioma equivocado**: sigue el idioma del repo (ShinKu y antigem, inglés).
+- **La plantilla ignorada**: se nota, y hace más lento todo.
+
+## 5 · En esta casa (medido)
+
+- #305: respuesta seca del mantenedor → medimos más, reconocimos su acierto y publicamos la corrección. Resultado: el problema quedó diagnosticado.
+- #68: respuesta técnica con ficheros y líneas, sin pedir nada.
+- #70: el propio autor del issue corrigió sus afirmaciones al re-medir. Es el mejor tono que existe: el que se corrige a sí mismo.
+
+## 6 · Plantilla de comentario
+
+```
+Gracias por el trabajo en <proyecto>.
+
+Contexto: <versión, teléfono, pasos>.
+Lo que veo: <error literal>.
+He probado: <qué> y <qué resultado>.
+No he podido verificar: <qué>.
+¿Te sirve <logs/benchmark> si lo adjunto?
+```
+
+## 7 · Ejercicio de hoy
+
+Coge el último mensaje que mandaste a un proyecto:
+- ¿Tenía versión y pasos? ______
+- ¿Buscaste duplicado? ______
+- ¿Preguntabas una cosa concreta? ______
+
+Si marcaste dos de tres, ya estás en el buen tono.
+
+---
+
+# La Bandita 44 · Cuando el mantenedor no responde: qué hacer y qué no
+
+*Silencio no es «no». Pero tampoco es «sí». Esto enseña a distinguir el silencio sano del abandono, y qué hacer en cada caso.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Esperar respuesta es como esperar carta por correo: si el buzón lleva tres días vacío, normal; si lleva tres meses, o el cartero cambió o la dirección está mal.
+Tres días: espera. Tres semanas: investiga. Tres meses: decide por ti.
+
+---
+
+## 2 · La escala del silencio
+
+| Tiempo | Interpretación | Qué hacer |
+|---|---|---|
+| 0–7 días | normal | nada; quizá revisar que tu issue tiene todo |
+| 1–3 semanas | ocupado | un comentario con dato nuevo (no «¿alguien?) |
+| 1–3 meses | proyecto lento | busca si hay fork activo, si hay otro issue igual |
+| 3+ meses | probablemente dormido | asume que no habrá respuesta; busca alternativa |
+
+## 3. Qué hacer con el pendiente
+
+- **Si el problema importa**: busca un fork vivo, o aplica el arreglo en tu clon (y documéntalo).
+- **Si es una idea**: guárdala con su issue enlazado.
+- **Si es una duda**: resuélvela con la documentación o preguntando a la comunidad.
+- **Si es un bug crítico y el proyecto está muerto**: migra (parte 22).
+
+## 4 · Lo que NO se hace
+
+- Comentar cada semana «¿hay novedades?»: no acelera, cansa.
+- Reabrir con el mismo texto.
+- Abrir duplicados en otro repo del mismo autor.
+- Escribir a la persona por varios canales a la vez.
+- «Amenazar» con dejar de usar la app: no aporta ni un dato.
+
+## 5 · El mensaje que sí funciona tras el silencio
+
+```
+Hola: sigo con este issue. Nuevo dato: <versión nueva, log nuevo, prueba>.
+Si no podéis atenderlo, decídmelo y busco alternativa.
+Puedo ayudar con <doc/prueba> si sirve.
+```
+
+- Aporta algo nuevo.
+- Ofrece algo.
+- Da una salida al mantenedor (puede decir «no»).
+
+## 6 · En esta casa (medido)
+
+- #305: hubo respuesta rápida del mantenedor; de ella salió un mejor diagnóstico.
+- #68: el mantenedor avisó de que volvería «la semana que viene»: se respetó su ritmo.
+- Los 87 issues abiertos de la cuenta: casi todos con 0–1 comentarios. Se revisan, no se spamean.
+
+## 7 · Ejercicio de hoy
+
+Elige un issue tuyo sin respuesta:
+1. Días sin respuesta: ______
+2. Dato nuevo que puedes aportar: ______
+3. Alternativa si no la hay: ______
+
+Si no tienes un dato nuevo, la mejor acción hoy es no comentar.
+
+---
+
+# La Bandita 45 · ¿Discord, GitHub o foro? Dónde va cada pregunta
+
+*Preguntar en el sitio equivocado es la forma más rápida de no recibir respuesta. Cada canal tiene su oficio.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Es como en un pueblo: al médico se le pregunta de salud en su consulta, no en la panadería. Cada canal tiene su función, y respetarla hace que te respondan.
+- Chat (Discord/WhatsApp): dudas rápidas, conversación.
+- Issues: defectos reproducibles y peticiones concretas.
+- Foro/wiki: conocimiento que se queda.
+- PR: código propuesto.
+
+---
+
+## 2 · La tabla de canales
+
+| Canal | Para qué | No para |
+|---|---|---|
+| Discord / WhatsApp del proyecto | «¿cómo hago…?», ayuda rápida, dudas | bugs largos con logs (se pierden en el chat) |
+| Issues de GitHub/GitLab | bug reproducible, petición con caso | preguntas de uso general |
+| Discussions (si existe) | ideas, preguntas abiertas | reportes de crash |
+| Wiki / docs | guías que se consultan | conversación |
+| PR | cambio de código propuesto | debate de diseño (va al issue) |
+| Foros de terceros (Reddit, XDA) | experiencia de usuarios | reportar al proyecto |
+| Correo/seguridad | vulnerabilidades | bugs normales |
+
+## 3 · Cómo decidir en 5 segundos
+
+- ¿Es «cómo se hace»? → chat o docs.
+- ¿Es «esto no funciona y puedo reproducirlo»? → issue.
+- ¿Es «esto no funciona pero no sé reproducirlo»? → chat primero; si se confirma, issue.
+- ¿Es «debería añadirse X»? → issue con caso de uso (o discussions).
+- ¿Es «he hecho un cambio»? → PR (si el repo lo acepta).
+
+## 4 · Las trampas
+
+- **Bug crítico en el chat**: se pierde. Va al issue.
+- **«Cómo hago» en issues**: se cierra como no válido.
+- **Preguntar en cinco canales a la vez**: se repite y se cansa.
+- **Pedir ayuda en el PR de otro**: el hilo es del PR.
+- **Seguridad en público**: vulnerabilidad → canal privado del proyecto.
+
+## 5 · En esta casa (medido)
+
+- La guía de issues de antigem manda las preguntas «cómo se hace» a Discord/WhatsApp y exige plantilla para los issues.
+- ShinKu: los issues en inglés, con plantilla del repo; los «feat» con su caso de uso.
+- Nuestra regla: un issue en el repo ORIGINAL, nunca en el clon.
+
+## 6 · Ejercicio de hoy
+
+Tienes tres cosas que preguntar; colócalas en su canal:
+1. «¿Cómo importo mi respaldo?» → ______
+2. «La app se cierra al importar un respaldo de 200 MB (log adjunto)» → ______
+3. «He hecho un cambio en el lector, ¿lo revisan?» → ______
+(Solución: chat/docs · issue · PR si el repo acepta.)
+
+---
+
+# La Bandita 46 · Cómo responder a una revisión de código
+
+*Alguien se tomó su tiempo en leer tu cambio. La revisión no es un ataque: es la revisión gratuita más valiosa que tendrás.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Es como un corrector de un libro: señala dónde se pierde el lector. El autor que discute cada nota tarda más y aprende menos; el que pregunta «¿por qué?», entiende y mejora.
+Regla: la revisión es del código, no de ti.
+
+---
+
+## 2 · Cómo leer una revisión
+
+1. Léela entera sin responder.
+2. Separa:
+   - **correcto**: lo aplicas;
+   - **duda**: preguntas por qué;
+   - **en desacuerdo**: explicas con datos (no con «es mi estilo»).
+3. Responde en el mismo hilo, comentario por comentario.
+4. Aplica en commits pequeños y claros.
+5. Pide re-revisión cuando esté.
+
+## 3 · Las trampas
+
+- **Tomárselo personal**: «esto está mal» habla del código.
+- **Ignorar comentarios**: el PR se cierra por inactividad.
+- **Aceptar todo sin entender**: peor que discutir.
+- **Cambiar 20 cosas a la vez tras la revisión**: nadie puede re-revisar eso.
+- **Reabrir el debate cerrado**: si el mantenedor decidió, se respeta o se propone otra cosa.
+
+## 4 · Cómo responder a cada tipo
+
+| Comentario | Respuesta |
+|---|---|
+| «Esto puede ser null» | «Comprobado: no lo es por X; añado un test que lo cubre» |
+| «¿Por qué así?» | «Porque Y; la alternativa Z rompía…» |
+| «Renombra esto» | aplicado, sin drama |
+| «No me convence el enfoque» | propone alternativa o pide criterio |
+| «Esto rompe los tests» | «Tienes razón, lo reproduzco y lo arreglo» |
+
+## 5 · El valor oculto
+
+Una revisión que señala un fallo **antes** de publicarse vale más que diez issues de usuarios después.
+Aunque el PR no se acepte, la revisión enseña: ese aprendizaje es tuyo.
+
+## 6 · En esta casa (medido)
+
+- ShinKu #43: PR en el fork propio, con funciones probadas y revisadas.
+- El #75 es un informe sin PR: cuando se piden datos, se dan; cuando se pide código, se hace; no antes.
+- La corrección del #305 se hizo tras la respuesta del mantenedor: se aceptó que él tenía razón cuando la medición lo mostró.
+
+## 7 · Ejercicio de hoy
+
+Recupera el último comentario que recibiste en un PR:
+1. Qué decía: ______
+2. Qué hice: ______
+3. Qué debí hacer: ______
+
+La diferencia entre 2 y 3 es la lección.
+
+---
+
+# La Bandita 47 · Aprender de un proyecto ajeno sin copiarlo
+
+*Estudiar el código de otro es legítimo y sano. Lo que no es legítimo es llevárselo sin permiso. Esta parte enseña el estudio con procedencia: aprender todo, copiar nada.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Estudiar un libro de otro y escribir tu resumen con tus palabras: es aprender. Fotocopiar el libro y firmar tu nombre: es copiar.
+El código ajeno se estudia igual: se lee, se entiende, se apunta **de dónde salió**, y se escribe lo tuyo.
+
+---
+
+## 2 · El ciclo del estudio
+
+1. **Lee** el código (y su README, y su issue).
+2. **Entiende**: ¿por qué está así? ¿qué problema resolvía?
+3. **Anota la procedencia**: repo, fichero, línea, commit, fecha.
+4. **Reescribe** con tus palabras/estructura: ¿qué haría yo?
+5. **Aplica** solo si la licencia lo permite (o implementa tu versión).
+6. **Cita** en tu proyecto: «idea tomada de X (MIT)».
+
+## 3 · Qué se puede aprender sin tocar el código
+
+- Patrones de arquitectura (módulos, capas, nombres).
+- Decisiones documentadas (ADRs, `docs/`).
+- Historias de issues: cómo diagnosticaron, cómo probaron.
+- Pruebas: qué casos cubrieron.
+
+## 4 · La tabla de lo permitido
+
+| Idea | Código | Texto | Datos |
+|---|---|---|---|
+| siempre | según licencia | según licencia | públicos sí; privados no |
+| se aprende | se copia con su licencia | se cita | se mide |
+| se implementa | con atribución | con cita | con fuente |
+
+## 5 · Las trampas
+
+- **Copiar de un repo sin licencia**: es violación de copyright, aunque el código esté «a la vista».
+- **Copiar con licencia GPL a un proyecto cerrado**: no se puede.
+- **Copiar sin atribuir**: aunque la licencia lo permita (MIT exige el aviso).
+- **«Lo reescribí» cambiando nombres**: sigue siendo derivado.
+- **Olvidar la procedencia**: dentro de un mes, ya no sabrás qué es tuyo.
+
+## 6 · En esta casa (medido)
+
+- Se estudia el árbol real de cada repo (ShinKu, AniZen, Kototoro, kisara…) y cada propuesta cita ficheros y líneas reales, con licencia respetada.
+- Las copias entre repos llevan su `MANIFIESTO.sha256` con commit de origen.
+- El kit de diseño cita sus referencias (Material Expressive, etc.) y no copia sus recursos.
+
+## 7 · Plantilla de notas de estudio
+
+```
+Proyecto: ...  URL: ...  Licencia: ...
+Commit: ...  Fecha: ...
+Fichero: ...  Líneas: ...
+Qué hace: ...
+Por qué así: ...
+Qué haría yo: ...
+¿Se puede reutilizar? (licencia): sí / con atribución / no
+```
+
+## 8 · Ejercicio de hoy
+
+Elige un proyecto que admire y escribe tres líneas de notas con la plantilla. Al terminar, tendrás una idea tuya con su procedencia, no una copia con suerte.
+
+---
+
+# La Bandita 48 · Construir una reputación técnica sin prisa
+
+*En comunidades de código, la reputación no se declara: se acumula con aportes verificables. Esta parte enseña a construirla sin vender humo.*
+
+---
+
+## 1 · La idea, con Feynman
+
+La reputación es como la confianza de un vecino: se gana con actos pequeños repetidos (devolver la herramienta, cerrar la puerta), no con un discurso una vez.
+En código: issues bien hechos, correcciones honestas, revisiones útiles, repetidos.
+
+---
+
+## 2 · Lo que la construye (en orden de impacto)
+
+1. **Aportes verificados**: un parche que pasa pruebas, un issue reproducido, una traducción.
+2. **Honestidad al fallar**: reconocer y corregir en el mismo hilo.
+3. **Revisión útil**: comentar con datos, no con opinión.
+4. **Documentación**: la guía que otros usan.
+5. **Consistencia**: volver, no desaparecer.
+
+## 3 · Lo que la destruye
+
+- Copiar sin atribuir.
+- Fingir verificación.
+- Insistir sin datos.
+- Atacar a personas en vez de discutir ideas.
+- Abrir 50 issues de golpe.
+
+## 4 · La curva real
+
+- 0–3 meses: aprendes y observas; aportas poco.
+- 3–12 meses: tus primeros aportes, correcciones, respuestas.
+- 1–3 años: empiezas a ser reconocido por áreas concretas.
+- 3+ años: otros citan tu trabajo.
+
+No hay atajo: el atajo es el que más tarda.
+
+## 5 · Cómo medir tu progreso sin mentirte
+
+- Nº de aportes aceptados (no de issues abiertos).
+- Nº de correcciones reconocidas.
+- Nº de personas ayudadas.
+- Calidad: ¿tu último issue fue mejor que el de hace un año?
+
+## 6 · En esta casa (medido)
+
+- los 87 issues propios abiertos y los repos propios con README, licencia y changelog: la reputación se construye con trabajo persistente, no con un día.
+- las correcciones del #305 y del acta: reconocer en público lo que se corrigió.
+
+## 7 · Ejercicio de hoy
+
+Escribe tu «estado de reputación» honesto:
+1. Lo que he aportado de verdad: ______
+2. Lo que me falta: ______
+3. El próximo paso pequeño: ______
+
+El punto 3 es el único que importa hoy.
+
+---
+
+## 8 · La rutina semanal que la construye sin agotarte
+
+Una hora a la semana, repartida así:
+
+- **15 min · leer**: un issue abierto de un proyecto que uses (no responder; entender).
+- **15 min · aportar**: un dato verificado a ese issue, o una prueba manual de una release.
+- **15 min · documentar**: anotar en un cuaderno qué aprendiste y de dónde salió.
+- **15 min · revisar**: tus propios issues sin respuesta; ¿tienen todo lo necesario?
+
+Al mes: 4 aportes, 4 anotaciones, 4 revisiones. Al año: más de 200. Eso es una reputación, hecha de semanas, no de un día.
+
+Y la regla que no se rompe: **ninguna cifra de memoria**. Lo que digas de tu aporte, que salga de una salida de herramienta o del hilo real, no de la sensación de haber trabajado.
+
+La constancia vence al talento cuando el talento no es constante.
+
+---
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Cuánto debo esperar una respuesta a un issue?**
@@ -343,6 +1040,12 @@ No necesariamente: gratis ≠ libre. Se comprueba el código y la licencia.
 
 **6 · ¿Si ayudo sin código cuenta?**
 Sí: un reporte reproducido, una traducción o una prueba manual valen (parte 18).
+
+**7 · ¿Cuándo insistir y cuándo dejar un issue?**
+Insiste solo con un dato nuevo (versión, log, prueba). Sin dato nuevo, dejar descansar es más útil que repetir.
+
+**8 · ¿Qué hago si me equivoco en público?**
+Corrígelo en el mismo hilo, con la medición nueva y un «tenías razón» si la tenía. Nadie recuerda el error; sí la manera de corregirlo.
 
 ## 🔗 Enlaces
 
