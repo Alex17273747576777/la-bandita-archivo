@@ -44,3 +44,17 @@ Remate propio: el que conserva el origen de lo que copia no se pierde a sí mism
 
 **Nota del corte (14-dic):** tercera publicación, abierta con las partes 23 y 24; crece con las próximas partes hasta el rango de la casa.
 **Nota de verificación final (14-dic):** medida con `wc -m` y validada con `validar_publicacion.py` antes de darla por publicada.
+
+## 🧪 Lo que se probó
+- `wc -m`: 40.478 caracteres (por debajo del mínimo nuevo de 50.000).
+- Sus 3 URLs comprobadas el 15-dic: 2 vivas; 1 era un ejemplo de código (`github.com/original/proyecto.git`), sustituido por el marcador `OWNER/REPO`.
+
+## ⚖️ Veredicto
+Afirmable: los casos citados salen de auditorías fechadas. Hipótesis: las prácticas propuestas ayudan. No se sabe: si los proyectos citados cambian sus enlaces.
+
+## 🕳️ Huecos declarados
+- Longitud por debajo del mínimo nuevo.
+- Las políticas de terceros (Meta) pueden cambiar: se re-consultan.
+
+## 🔁 Actualización
+Medida el 14-dic-2026. Vigencia del dato: 30 días.
