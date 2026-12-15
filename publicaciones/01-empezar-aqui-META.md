@@ -1,4 +1,4 @@
-# Publicación 01 · Empieza aquí (versión para Meta)
+# Publicación 01 · Empieza aquí (versión Meta, sin enlaces)
 
 La Bandita · 14 de diciembre de 2026
 
@@ -14,7 +14,7 @@ La Bandita · 14 de diciembre de 2026
 ├── 📜 Qué NO es open source
 ├── 📖 Glosario
 ├── ❓ Preguntas frecuentes
-└── 🔗 Enlaces
+└── 📤 Compartir sin enlaces
 
 ## ⚡ En una página
 
@@ -556,30 +556,30 @@ Estos recursos salieron del rastreo de índices y se comprobaron uno a uno. Se a
 
 **Índices generales**
 - `fmhy.net` — el wiki de referencia de recursos (clonado en el taller).
-- `https://github.com/sindresorhus/awesome` y `https://github.com/jnv/lists` — listas de listas.
-- `https://www.trackawesomelist.com/` y `https://awesomelists.calvinjeng.io/` — buscador de listas.
+- `github.com/sindresorhus/awesome` y `github.com/jnv/lists` — listas de listas.
+- `trackawesomelist.com/` y `awesomelists.calvinjeng.io/` — buscador de listas.
 
 **Manga y anime**
-- `theindex.moe` (con `thewiki.moe`) — índice de sitios japoneses.
-- `everythingmoe.com` y `wotaku.wiki` — índices de medios otaku.
-- `privateers.wiki` y `https://justindex.cc/` — índices de sitios.
+- `theindex.moe` (con `thewiki.moe/`) — índice de sitios japoneses.
+- `everythingmoe.com/` y `wotaku.wiki/` — índices de medios otaku.
+- `privateers.wiki/` y `justindex.cc/` — índices de sitios.
 
 **Descubrir sitios nuevos (para no aburrirse)**
-- `https://ooh.directory/`, `https://indieblog.page/` y `https://kagi.com/smallweb/` — blogs pequeños.
-- `https://theindex.fyi/`, `https://forumdirectory.com/` y `https://github.com/rarelygoeshere/OldSchoolSitesCatalogue` — directorios.
-- `https://theuselessweb.com/`, `https://www.boredbutton.com/`, `https://cloudhiker.net/` y `https://wiby.me/` — webs raras al azar.
+- `ooh.directory/`, `indieblog.page/` y `kagi.com/smallweb/` — blogs pequeños.
+- `theindex.fyi/`, `forumdirectory.com/` y `github.com/rarelygoeshere/OldSchoolSitesCatalogue` — directorios.
+- `theuselessweb.com/`, `boredbutton.com/`, `cloudhiker.net/` y `wiby.me/` — webs raras al azar.
 
 **Archivo e historia de la web**
-- `https://archive-it.org/`, `https://www.nationalarchives.gov.uk/webarchive/` y `https://www.ibiblio.org/`.
-- `https://deletedcity.net/`, `https://geocities.restorativland.org/`, `https://www.404pagefound.com/` y `https://href.cool/`.
+- `archive-it.org/`, `nationalarchives.gov.uk/webarchive/` y `ibiblio.org/`.
+- `deletedcity.net/`, `geocities.restorativland.org/`, `404pagefound.com/` y `href.cool/`.
 
 **Proyectos open source**
-- `https://ossinsight.io/`, `https://sr.ht/`, `https://www.libhunt.com/` y `https://bestofjs.org/`.
-- `https://opensustain.tech/`, `https://git.news/` y `https://github.com/EvanLi/Github-Ranking`.
+- `ossinsight.io/`, `sr.ht/`, `libhunt.com/` y `bestofjs.org/`.
+- `opensustain.tech/`, `git.news/` y `github.com/EvanLi/Github-Ranking`.
 
 **Servicios de alojamiento/privacidad de la comunidad**
-- `https://disroot.org/en/services`, `https://tchncs.de/`, `https://www.systemli.org/en/service/` y `https://nolog.cz/en/`.
-- `https://help.riseup.net/en/security/resources/radical-servers` y `https://codeberg.org/jonatasbaldin/delightful-libre-hosters`.
+- `disroot.org/en/services`, `tchncs.de/`, `systemli.org/en/service/` y `nolog.cz/en/`.
+- `help.riseup.net/en/security/resources/radical-servers` y `codeberg.org/jonatasbaldin/delightful-libre-hosters`.
 
 **Cómo se mantienen**: cada recurso se vuelve a abrir antes de añadirlo a una pieza; si muere, se retira con su nota y se busca sustituto (como se hizo con el enlace de DarshanComputing). La fecha del rastreo va siempre al lado.
 
@@ -1135,52 +1135,14 @@ En el repositorio original del proyecto, con su plantilla, en su idioma y con da
 **12 · ¿Qué significa «la casa»?**
 Es el nombre de este proyecto: las reglas y el archivo de La Bandita. «La casa exige» significa que lo verifica.
 
-## 🔗 Enlaces
+## 📤 Compartir sin enlaces
 
-Todos los recursos citados en esta pieza (verificados en el rastreo del 13-dic):
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
 
-- https://archive-it.org/
-- https://awesomelists.calvinjeng.io/
-- https://bestofjs.org/
-- https://cloudhiker.net/
-- https://codeberg.org/jonatasbaldin/delightful-libre-hosters
-- https://deletedcity.net/
-- https://disroot.org/en/services
-- everythingmoe.com
-- fmhy.net
-- https://forumdirectory.com/
-- https://geocities.restorativland.org/
-- https://git.news/
-- https://github.com/EvanLi/Github-Ranking
-- https://github.com/jnv/lists
-- https://github.com/rarelygoeshere/OldSchoolSitesCatalogue
-- https://github.com/sindresorhus/awesome
-- https://help.riseup.net/en/security/resources/radical-servers
-- https://href.cool/
-- https://indieblog.page/
-- https://justindex.cc/
-- https://kagi.com/smallweb/
-- https://nolog.cz/en/
-- https://ooh.directory/
-- https://opensustain.tech/
-- https://ossinsight.io/
-- privateers.wiki
-- https://sr.ht/
-- https://tchncs.de/
-- https://theindex.fyi/
-- theindex.moe
-- https://theuselessweb.com/
-- thewiki.moe
-- https://wiby.me/
-- wotaku.wiki
-- https://www.404pagefound.com/
-- https://www.boredbutton.com/
-- https://www.ibiblio.org/
-- https://www.libhunt.com/
-- https://www.nationalarchives.gov.uk/webarchive/
-- https://www.systemli.org/en/service/
-- https://www.trackawesomelist.com/
-
+Cómo compartirla y cómo encontrar cada recurso:
+- Cada recurso se cita por su nombre en el texto (por ejemplo: f-droid.org, github.com o wikidata.org). Escribe ese nombre en tu buscador y llegarás a su página oficial.
+- Para pedir la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas (redes y chats), donde sí se permiten.
+- Si un recurso ya no existe, la versión completa lo declara con su fecha; esta versión mantiene el nombre para que siga siendo identificable.
 ---
 
 —¿Y cuál es la guía buena?
@@ -1212,6 +1174,4 @@ Afirmable: los recursos y comandos de esta pieza están vivos y funcionan hoy. H
 Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días.
 
 
----
-
-**Nota de la versión Meta (15-dic):** los dominios de los índices agregadores se citan por su nombre, sin enlace, conforme a la política de propiedad intelectual de Meta (se retira lo que «comparte, promueve o facilita» la infracción). Los enlaces oficiales (GitHub, F-Droid, etc.) permanecen. Ver `00-POLITICA-DE-ENLACES.md`.
+**Nota de la versión Meta (15-dic):** sin enlaces por política de la plataforma; los recursos se citan por nombre. Ver `00-POLITICA-DE-ENLACES.md`.
