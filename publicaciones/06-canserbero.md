@@ -37,6 +37,13 @@ La Bandita · 14 de diciembre de 2026
 | Alias declarados | Tirone José González Orama · El Chamo González · Índigo · Can | Wikidata aliases |
 | Propiedades declaradas | 39 · 9 sitelinks | conteo del JSON |
 | Identificador MusicBrainz | 70a3344d-3f48-4843-ac93-e9e031d86b01 | Wikidata P434 (y MusicBrainz) |
+| Lugar de nacimiento | **Caracas** (Q1533) | Wikidata P19 |
+| Lugar de muerte | **Maracay** (Q333928) | Wikidata P20 |
+| Ocupación declarada | rapero (Q2252262) | Wikidata P106 |
+| Género declarado | hip hop latino (Q3827483) | Wikidata P136 |
+| Instrumento declarado | voz (Q17172850) | Wikidata P1303 |
+| Apellido declarado | González (Q5576697) | Wikidata P734 |
+| Wikipedias que lo tienen | 9: es, en, fr, ar, arz, ast, ca, eu + Commons | sitelinks |
 
 Los alias no son un adorno: el nombre real y los apodos explican que la misma persona aparezca en las fuentes como «Canserbero», «Can» o «Índigo». Sin ellos, se pierden discos al buscar.
 
@@ -89,7 +96,7 @@ Lo que esta pieza **no** hace: contar el expediente, los rumores ni las teorías
 
 ## 📦 Lo que una base de datos no guarda
 
-Una base guarda el identificador, la fecha y el tipo. 39 propiedades, 9 sitelinks, 25 discos… y aun así no guarda lo que hizo que un muchacho de Maracay se volviera la voz de un continente.
+Una base guarda el identificador, la fecha y el tipo. 39 propiedades, 9 sitelinks, 25 discos… y aun así no guarda lo que hizo que un muchacho venezolano se volviera la voz de un continente.
 
 Por eso el archivo de la casa escribe lo que mide y declara lo que no: un dato sin fuente es una opinión con números.
 
