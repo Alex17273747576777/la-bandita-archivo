@@ -29,9 +29,9 @@ La copia no es el problema. El origen perdido, sí.
 1. **Mira la licencia del original.** ¿Permite copiar y redistribuir? Si no hay licencia: solo consultar, no espejar.
 2. **Clona con remoto**, no como foto:
    ```bash
-   git clone --depth 1 https://github.com/original/proyecto.git
+   git clone --depth 1 https://github.com/OWNER/REPO.git
    cd proyecto
-   git remote add upstream https://github.com/original/proyecto.git
+   git remote add upstream https://github.com/OWNER/REPO.git
    ```
 3. **Añade tu README de espejo** (origen, fecha, licencia, proceso).
 4. **Publica en tu forja** (GitHub/GitLab/Codeberg) con el mismo nombre + «-espejo» si quieres claridad.
