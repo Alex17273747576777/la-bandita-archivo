@@ -685,6 +685,751 @@ Y siempre con la fecha del corte al lado.
 
 ---
 
+# La Bandita 178 · Modo avión, ahorro de batería y qué apagan de verdad
+
+*Tres interruptores que casi nadie entiende: qué corta el modo avión, qué hace el ahorro de batería y por qué una descarga «se para» cuando la pantalla se apaga.*
+
+---
+
+## 1 · Modo avión
+
+- Apaga: radio celular (datos móviles), Bluetooth, Wi-Fi (según sistema).
+- No apaga: pantalla, apps en curso, GPS a veces (según app).
+- Uso legítimo: vuelos, para ahorrar, para «desatascar» la red (encender y apagar arregla más de lo que parece).
+
+## 2 · Ahorro de batería
+
+- Retrasa trabajos de fondo, reduce CPU en reposo, limita notificaciones.
+- Efecto medido habitual: las apps que descargan en segundo plano **se pausan** (no es un bug: es el ahorro).
+- Excepción por app: «sin restricciones» (se gasta más, pero termina).
+
+## 3 · Optimización del fabricante
+
+TECNO, Xiaomi, Samsung… cada uno con su capa que «gestiona» apps.
+- Síntoma: la descarga se corta con la pantalla apagada.
+- Arreglo: ajustes de la app → batería → sin restricciones; y quitar la app de la lista de «optimizadas».
+
+## 4 · Qué medir
+
+```bash
+dumpsys deviceidle | head -5      # estado del doze
+dumpsys batterystats | head -20  # consumo
+```
+O Ajustes → Batería → Uso por app (lo que gasta).
+
+## 5 · Las trampas
+
+- «Ahorradores» que matan tus tareas a mitad.
+- Confundir ahorro con avería.
+- Dejar el GPS abierto toda la noche.
+- Confiar en que «se actualizará sola» con ahorro extremo.
+
+## 6 · En esta casa (medido)
+
+- Los procesos largos de este taller se relanzan (idempotentes) porque el entorno los termina; es el mismo principio que el ahorro agresivo.
+- Los builds con pantalla apagada rinden más (no hay pantalla que gaste).
+
+## 7 · Ejercicio de hoy
+
+1. ¿Tienes ahorro de batería activo? ______
+2. ¿Alguna app con «sin restricciones»? ______
+3. ¿Una descarga que se cortó al apagar la pantalla? ______
+Si la 3 tiene nombre de app, ya sabes qué excepción añadir.
+
+---
+
+# La Bandita 179 · Capturas y grabación: formatos, peso y privacidad
+
+*Una captura de pantalla parece inocente: puede contener tu correo, tu nombre, un token. Y pesa más de lo que crees.*
+
+---
+
+## 1 · Formatos
+
+| Formato | Para qué | Peso típico |
+|---|---|---|
+| PNG | capturas (texto nítido) | medio-alto, sin pérdida |
+| JPG | fotos | menor, con pérdida |
+| WebP | capturas modernas | menor que PNG |
+| MP4/H.264 | grabación de pantalla | alto |
+| GIF | clips cortos | muy alto |
+
+Regla: captura → PNG/WebP; grabación → MP4.
+
+## 2 · Lo que puede llevar una captura sin que lo veas
+
+- La barra de estado (hora, batería, notificaciones).
+- Tu nombre de cuenta o correo.
+- Un token en un campo de texto.
+- Metadatos (algunos formatos llevan fecha y dispositivo).
+
+Antes de compartir: recorta la barra y tapa lo sensible.
+
+## 3 · Cómo tapar (sin depender de apps raras)
+
+- Editor de fotos del sistema: recortar y pixelar.
+- En terminal: `magick` (ImageMagick) para recortar; si no, el editor de la galería.
+- Nunca: subrayar con un color transparente (el texto de debajo se puede recuperar).
+
+## 4 · Peso: cómo reducirlo
+
+```bash
+magick captura.png -resize 50% captura-small.png
+ffmpeg -i grabacion.mp4 -crf 28 grabacion-small.mp4
+```
+
+Para una captura de texto, no reduzcas la resolución: corta el área útil.
+
+## 5 · La grabación de pantalla y la batería
+
+Grabar consume CPU y batería: para clips cortos y con la pantalla al mínimo. Un video de 5 min en 1080p puede pesar 200 MB.
+
+## 6 · Las trampas
+
+- Subir una captura con tu correo visible.
+- Grabar con notificaciones privadas saliendo.
+- Guardar capturas de todo (llenan el almacenamiento).
+- Compartir el GIF de 20 MB cuando un MP4 de 2 MB hacía lo mismo.
+
+## 7 · En esta casa (medido)
+
+- Los tokens nunca se imprimen; las capturas de logs se limpian antes de publicarse.
+- Un zip de respaldo de 92 MB se generó y verificó (unzip -t) antes de guardarlo.
+
+## 8 · Ejercicio de hoy
+
+Haz una captura y pásala por tres preguntas:
+1. ¿Se ve algo personal? ______
+2. ¿Pesa más de 1 MB? ______
+3. ¿La compartirías tal cual? ______
+Si la 1 o la 3 son «no sé», recorta antes.
+
+---
+
+# La Bandita 180 · SoC, CPU, GPU, NPU: el hardware en palabras
+
+*Cuando lees «Snapdragon», «Helio», «Tensor»: qué es cada sigla y por qué importa para lo que haces (no para lo que te venden).
+
+---
+
+## 1 · Las piezas
+
+- **SoC** (System on Chip): el cerebro completo en un chip: CPU + GPU + memoria + módem + cámara… Casi todo.
+- **CPU**: los núcleos que ejecutan el código (4, 6, 8…), unos potentes y otros económicos.
+- **GPU**: dibuja la pantalla y procesa imágenes en paralelo.
+- **NPU**: acelerador de IA (si lo tiene).
+- **RAM**: la memoria de trabajo (aparte o dentro del SoC, según).
+- **UFS/eMMC**: el almacenamiento.
+
+## 2 · Lo que se lee en Ajustes
+
+`getprop ro.soc.manufacturer`, `ro.soc.model`, `ro.product.cpu.abi` (`arm64-v8a`), `ro.board.platform`.
+
+Eso dice qué hay de verdad, mejor que la caja del teléfono.
+
+## 3 · Qué importa para ti
+
+- **Compatibilidad**: arm64-v8a (casi todo), x86_64 (emuladores).
+- **Memoria**: el límite del heap por app importa más que los GB totales.
+- **GPU**: para juegos pesados y shaders (Anime4K).
+- **CPU**: para compilar y emular.
+
+## 4 · Las trampas
+
+- Comparar por número de núcleos (no dice la velocidad).
+- GHz como única medida.
+- «IA» en la caja sin NPU real.
+- Creer que más RAM = más rápido si el sistema no la gestiona.
+
+## 5 · En esta casa (medido)
+
+- `uname -m` → aarch64; `getprop ro.product.cpu.abi` → arm64-v8a.
+- Los binarios oficiales del SDK son x86-64 y no ejecutan aquí (medido con `file`).
+
+## 6 · Ejercicio de hoy
+
+```bash
+getprop ro.soc.manufacturer; getprop ro.soc.model; getprop ro.product.cpu.abi; uname -m
+```
+1. SoC: ______ 2. ABI: ______ 3. Arquitectura: ______
+
+---
+
+# La Bandita 181 · Almacenamiento externo: SD y USB OTG
+
+*Cómo guardar fuera del teléfono sin perder nada, con las trampas de cada tipo.*
+
+---
+
+## 1 · Tipos
+
+- **microSD**: interna-externa, fija (algunos teléfonos).
+- **USB OTG**: un pendrive conectado por cable.
+- **Almacenamiento adoptable**: la SD pasa a ser parte del sistema (se cifra y no se saca fácil).
+
+## 2 · Qué usar para qué
+
+| Uso | Mejor |
+|---|---|
+| Copia de seguridad | USB OTG o nube |
+| Fotos y media | microSD |
+| Apps instaladas | interna (no SD) |
+| Archivos gigantes (clones) | SD/OTG |
+
+Regla: las apps y sus bases de datos, en la interna; los archivos, donde quieras.
+
+## 3 · Cómo se monta (Android moderno)
+
+- OTG: conecta → aparece en Ajustes → Almacenamiento → USB (a veces hay que activar OTG en los ajustes).
+- SD: aparece como almacenamiento portátil; las apps acceden con el selector SAF (parte 73).
+
+## 4 · Las trampas
+
+- Sacar la SD sin expulsar: corrupción.
+- Instalar apps en SD: lentitud y fallos.
+- Almacenamiento adoptable: si la SD muere, mueren los datos.
+- Copia en la misma SD que el teléfono: si se pierde el teléfono, se pierde la copia (regla 3-2-1, parte 11).
+
+## 5 · En esta casa (medido)
+
+- El respaldo del archivo (92 MB, 19.289 entradas) está en `$HOME/respaldos`, verificado; una segunda copia en otro soporte sería lo ideal (regla pendiente, declarada).
+- Los clones grandes van a `/var/tmp` y se borran: lo permanente es el catálogo.
+
+## 6 · Ejercicio de hoy
+
+1. ¿Tienes SD? Capacidad: ______
+2. ¿Qué guardas ahí? ______
+3. ¿Tus respaldos están en dos soportes distintos? ______
+Si la 3 es «no», ya sabes la tarea de hoy.
+
+---
+
+# La Bandita 182 · Pantalla: refresco, brillo y por qué a veces parpadea
+
+*La pantalla es lo que más gasta y lo que más se nota. Tres conceptos concretos.*
+
+---
+
+## 1 · Refresco (Hz)
+
+- 60 Hz = 60 imágenes por segundo; 90, 120, 144 más suaves.
+- Más Hz = más batería.
+- Para leer, 60 basta; para desplazarse, se nota.
+
+Comando de estado (si el sistema expone): `dumpsys display | grep -i fps | head -2`.
+
+## 2 · Brillo
+
+- Automático: usa el sensor de luz (lee el entorno).
+- Manual: fijo.
+- Brillo alto = calor y batería.
+
+## 3 · Por qué parpadea
+
+- **PWM**: muchas pantallas ajustan brillo encendiendo/apagando rápido; a brillo bajo, más perceptible para algunas personas.
+- Modo oscuro + brillo bajo: a veces empeora.
+- Solución: subir brillo, modo lectura, o ajustar frecuencia si el sistema lo permite.
+
+## 4 · Calor y quemado (burn-in)
+
+Las OLED pueden retener imágenes fijas mucho tiempo (teclado, barra de estado). Mitigación: menos brillo, más variación de contenido.
+
+## 5 · Las trampas
+
+- Forzar 120 Hz siempre (batería).
+- Modo oscuro extremo con texto gris (contraste bajo: el texto ilegible es un fallo de accesibilidad).
+- Brillo automático que salta en la oscuridad.
+
+## 6 · En esta casa (medido)
+
+- El texto se diseña con contraste AA (4,5:1) porque hay gente que sufre con los grises bajos.
+- Una tabla de 256 MB de memoria está limitada por la pantalla: 1.440×3.120 a RGBA son 18 MB por imagen.
+
+## 7 · Ejercicio de hoy
+
+1. Tus Hz actuales: ______
+2. Brillo automático: sí/no
+3. ¿Te parpadea a brillo bajo? ______
+Si la 3 es sí, prueba subir el brillo un punto: es la prueba barata.
+
+---
+
+# La Bandita 183 · Los sensores: qué mide cada uno y quién los usa
+
+*Tu teléfono percibe el mundo con una docena de sensores. Saber qué mide cada uno explica por qué la pantalla gira, por qué se apaga al llamar, o por qué una app te pide «actividad física».*
+
+---
+
+## 1 · La tabla
+
+| Sensor | Mide | Quién lo usa |
+|---|---|---|
+| Acelerómetro | movimiento | rotación de pantalla, podómetros, juegos |
+| Giroscopio | rotación | juegos, realidad aumentada, estabilización |
+| Magnetómetro | campo magnético | brújula |
+| Luz | luminosidad | brillo automático |
+| Proximidad | algo cerca | apaga la pantalla al llamar |
+| Gravedad | orientación | rotación |
+| Barómetro | presión (altitud) | algunos GPS |
+| Huella | tu dedo | desbloqueo |
+| Ritmo cardíaco | pulso (algunos) | salud |
+| NFC | etiquetas/pagos | pagos, tarjetas |
+| GPS/GNSS | posición | mapas; solo con permiso |
+| Micrófono/cámara | audio/imagen | apps con permiso |
+
+## 2 · Verlos
+
+```bash
+dumpsys sensorservice | head -20
+```
+
+Lista los sensores del teléfono de verdad (no los de la caja).
+
+## 3 · Permisos y sensores
+
+Una app sin cámara no puede usar la cámara; sin ubicación, no el GPS. Los permisos son las llaves de los sensores (parte 173).
+
+## 4 · Las trampas
+
+- Una app de linterna con acelerómetro: sospecha (¿para qué?).
+- Podómetro que pide ubicación: a veces innecesario.
+- Sensor de proximidad sucio: la pantalla queda negra al llamar.
+- Brújula rara por imán cerca (funda).
+
+## 5 · En esta casa (medido)
+
+- La regla: un permiso solo si se entiende para qué.
+- Los sensores del taller: los expone el sistema con `dumpsys`, no la memoria.
+
+## 6 · Ejercicio de hoy
+
+`dumpsys sensorservice | head -20` y anota:
+1. ¿Tienes brújula? ______ 2. ¿Barómetro? ______ 3. ¿Algún sensor raro? ______
+
+---
+
+# La Bandita 184 · Bluetooth y NFC: usos y riesgos
+
+*Dos radios cortas que casi todos llevan encendidas. Qué hacen, qué pueden y cómo usarlas sin sustos.*
+
+---
+
+## 1 · Bluetooth
+
+- Alcance: metros. Para auriculares, mandos, transferencia.
+- Emparejar = confiar: un dispositivo emparejado puede volver.
+- Riesgo real: emparejar algo ajeno sin mirar; dejar el Bluetooth visible siempre.
+
+Buenas costumbres:
+- Apaga el Bluetooth cuando no lo uses.
+- No emparejes en la calle.
+- Olvida dispositivos viejos (Ajustes → Bluetooth → olvidar).
+
+## 2 · NFC
+
+- Alcance: centímetros. Para pagos, tarjetas, etiquetas.
+- Solo actúa al acercar: menos riesgo de lejos.
+- Riesgo real: pagar o abrir un enlace de una etiqueta desconocida (una etiqueta NFC puede abrir una web).
+- Buenas: desactívalo si no pagas; mira qué abre antes de confirmar.
+
+## 3 · Las trampas
+
+- Emparejar audífonos baratos con app que pide permisos raros.
+- NFC activo con etiquetas pegadas en sitios públicos.
+- Confiar en el nombre del dispositivo (se puede falsificar).
+
+## 4 · En esta casa (medido)
+
+- Los permisos de Bluetooth/NFC aparecen en el manifest (AniZen: 18 permisos; se leen uno a uno).
+- La regla de privacidad: no se comparte lo que no se entiende.
+
+## 5 · Ejercicio de hoy
+
+1. ¿Bluetooth encendido ahora? ______ ¿Cuántos dispositivos emparejados? ______
+2. ¿NFC activo? ______ ¿Lo usas hoy? ______
+Apaga lo que no uses: es gratis.
+
+---
+
+# La Bandita 185 · GPS: cómo te encuentra y qué comparte
+
+*La ubicación es el dato más delicado del teléfono. Entender cómo se calcula ayuda a decidir cuándo darla.*
+
+---
+
+## 1 · Cómo se calcula
+
+- **GNSS** (GPS, Galileo, GLONASS, BeiDou): satélites; preciso al aire libre; gasta batería.
+- **Wi-Fi y torres**: por las redes cercanas; rápido; funciona dentro de casa.
+- **Sensores**: acelerómetro/giroscopio para saber hacia dónde vas.
+
+El sistema combina los tres: por eso el «GPS» funciona también sin cielo abierto.
+
+## 2 · Tres permisos, no uno
+
+- Aproximada (ciudad) vs precisa (metros).
+- Solo mientras uso vs siempre (peligro: en segundo plano).
+- Historial de ubicación (Google): se puede borrar.
+
+## 3 · Qué comparte cada app
+
+- Una app de mapas: tu posición para darte indicaciones (mientras la usas).
+- Una app de manga: **no necesita ubicación** (si la pide, sospecha).
+- Una red social: puede guardar historial (evítalo).
+
+## 4 · Cómo revisarlo
+
+Ajustes → Ubicación → permisos de apps; y el icono de GPS cuando alguna app lo usa.
+
+## 5 · Las trampas
+
+- Dar «siempre» para algo que solo se usa a ratos.
+- Dejar la ubicación activa globalmente para una sola app.
+- Publicar capturas con la ubicación visible.
+
+## 6 · En esta casa (medido)
+
+- Regla: un permiso solo si se entiende. Una app de lectura no necesita ubicación.
+- En los APKs se ve con `aapt dump permissions` antes de instalar.
+
+## 7 · Ejercicio de hoy
+
+Ajustes → Ubicación:
+1. ¿Quién tiene ubicación ahora? ______
+2. ¿Alguna app de lectura? ______ (si sí: por qué)
+3. Cambia una a «solo mientras uso»: hecho ______
+
+---
+
+# La Bandita 186 · El kernel: por qué tu teléfono no se toca ahí
+
+*Linux está dentro de Android, pero el kernel de tu teléfono es de tu fabricante. Esta parte explica qué es y por qué «tocar el kernel» es el final del camino, no el principio.*
+
+---
+
+## 1 · Qué es
+
+El kernel es el núcleo: habla con el hardware (memoria, discos, red, batería) y da servicios a las apps. Todo pasa por él.
+
+## 2 · Qué puedes y qué no
+
+- Read-only: `uname -r` (versión), `cat /proc/version`.
+- No: escribir en él sin root y sin conocimientos (un error = no arranca).
+- Con root: módulos (Magisk/KernelSU), kernels personalizados; riesgo alto y garantía fuera.
+
+## 3 · Por qué se evita
+
+- Un kernel mal cargado deja el teléfono inservible (brick) o inestable.
+- Las actualizaciones del fabricante se rompen.
+- Las funciones de seguridad (verificación de arranque) se alteran.
+
+## 4 · Qué hacer en su lugar
+
+- Usar los ajustes que el sistema expone (densidad, animaciones, DNS).
+- Usar Shizuku/ADB para lo que no necesita kernel.
+- Reportar un bug de kernel al fabricante con el log.
+
+## 5 · La tabla rápida
+
+| Quiero… | ¿Necesita kernel? |
+|---|---|
+| cambiar animaciones | no (settings) |
+| congelar apps | no (Shizuku) |
+| leer sensores | no (dumpsys) |
+| overclock | sí (root, kernel) |
+| gobernadores de CPU | a veces (root) |
+
+## 6 · En esta casa (medido)
+
+- `uname -r` en el contenedor Ubuntu: 6.17.0-PRoot-Distro (kernel del host Android, contenedor encima).
+- En Termux: el kernel del teléfono, que no se toca.
+
+## 7 · Ejercicio de hoy
+
+```bash
+uname -r; cat /proc/version | cut -c1-80
+```
+1. Kernel: ______ 2. ¿Qué NO tocarías sin saber?: ______
+
+---
+
+# La Bandita 187 · Android por dentro: las capas que explican los comportamiento
+
+*Cuando algo se cuelga, saber las capas ayuda a saber dónde mirar: ¿el sistema, la app o el hardware?*
+
+---
+
+## 1 · Las capas, de abajo arriba
+
+1. **Hardware**: el teléfono.
+2. **Kernel** (Linux): habla con el hardware.
+3. **HAL** (drivers): piezas que el sistema usa.
+4. **Servicios del sistema** (`system_server`): el gestor que sostiene Android (paquetes, actividad, ventanas, batería).
+5. **Runtime** (ART): ejecuta el código de las apps.
+6. **Apps** (tu lector, tus ajustes).
+
+Cuando una app «se cuelga»: puede ser la app (5→6), el sistema (4) o el hardware (1-2).
+
+## 2 · Cómo distinguirlo
+
+- Se cuelga solo una app → capa 6.
+- Se cuelga el sistema (la pantalla de inicio) → capa 4.
+- Se reinicia el teléfono → capa 1-2 (hardware/kernel).
+
+## 3 · Los nombres que verás en logs
+
+- `ActivityManager`, `PackageManager`, `WindowManager`: servicios del sistema.
+- `zygote`: el que crea los procesos de apps.
+- `ART`: compilador/intérprete.
+- `dmesg`: el kernel.
+
+## 4 · En esta casa (medido)
+
+- El 137: el sistema mató el proceso (capa 4 con kernel) → memoria.
+- El daemon de Gradle que no arranca en el sandbox: una capa de virtualización del entorno, no el proyecto.
+- Flutter «colgado»: contención del candado (procesos), no la app.
+
+## 5 · Las trampas
+
+- Culpar a la app de un fallo del sistema (o al revés).
+- Reinstalar cuando el problema es de memoria.
+- Ignorar `dmesg` en un crash del proceso.
+
+## 6 · Ejercicio de hoy
+
+La próxima vez que algo falle, clasifícalo:
+1. Solo una app / el sistema / se reinicia: ______
+2. Capa probable: ______
+3. Dónde mirarías (logcat, dmesg, Ajustes): ______
+
+---
+
+# La Bandita 188 · APK instalable, módulo y extensión: no son lo mismo
+
+*Tres cosas que se confunden y que se instalan distinto. La tabla lo aclara.*
+
+---
+
+## 1 · La tabla
+
+| Cosa | Qué es | Cómo se instala | Ejemplo |
+|---|---|---|---|
+| App (APK) | programa completo | instalador de Android | tu lector |
+| Extensión (APK/JAR) | fuente extra para una app | dentro de la app | extensiones de manga |
+| Módulo (zip) | parche del sistema | Magisk/KernelSU (root) | un módulo de Magisk |
+| Plugin de la casa | herramienta dentro de otra app | su sistema (MCP) | los conectores |
+
+## 2 · Por qué importa
+
+- Un módulo NO se instala como APK (Magisk lo flashea).
+- Una extensión NO se abre sola: la usa su app.
+- Una app normal tampoco se flashea.
+- Instalar el tipo equivocado puede no hacer nada o romper.
+
+## 3 · Cómo reconocerlos
+
+```bash
+file cosa.zip      # módulo: a menudo zip con META-INF/com/google/android/update-binary
+unzip -l cosa.apk | head  # APK: AndroidManifest.xml y classes.dex
+```
+Un APK es un zip con `AndroidManifest.xml`; un módulo es un zip con scripts de instalación.
+
+## 4 · Las trampas
+
+- Instalar un módulo sin root (no hace nada, o error).
+- Meter un APK en Magisk (falla).
+- Extensiones de otra app (cada app su sistema).
+- Plugins creídos apps.
+
+## 5 · En esta casa (medido)
+
+- Las extensiones de ShinKu y AniZen son APKs que se instalan dentro de la app.
+- Los conectores MCP (los de este entorno) no son APKs: son herramientas de la app.
+- El módulo de la mascota: es un pack de una app, no un APK instalable.
+
+## 6 · Ejercicio de hoy
+
+Mira un archivo que tengas descargado:
+1. Nombre: ______
+2. ¿Qué es (app/extensión/módulo)? ______
+3. Cómo lo reconoces (comando): ______
+
+---
+
+# La Bandita 189 · Notificaciones: por qué a veces no llegan
+
+*«No me avisa» es de las quejas más comunes. Casi siempre es una capa encima de otra (permiso, ahorro, canal, app). Esto las separa.*
+
+---
+
+## 1 · La cadena de una notificación
+
+1. La app quiere avisar.
+2. Necesita permiso (`POST_NOTIFICATIONS` en Android 13+).
+3. El sistema decide si la muestra (canal, prioridad, doze).
+4. El fabricante puede filtrarla (ahorro agresivo).
+5. La ves (o no).
+
+Si falla cualquier eslabón, no llega. Se comprueba de abajo arriba:
+
+## 2 · La lista de comprobación
+
+- [ ] Permiso de notificaciones concedido (Ajustes → Apps → [app] → Notificaciones).
+- [ ] El canal de la app no está silenciado (cada tipo tiene su canal).
+- [ ] La app no está «restringida» por ahorro de batería.
+- [ ] No está en modo «no molestar» o en un perfil de silencio.
+- [ ] La app tiene trabajo en segundo plano permitido (parte 54).
+- [ ] La app tiene la función activada (a veces es un ajuste dentro).
+
+## 3 · Los canales (Android 8+)
+
+Cada app separa sus avisos en canales (descargas, capítulos nuevos, errores). Se puede silenciar uno sin los demás: por eso «unas sí y otras no».
+
+## 4 · En esta casa (medido)
+
+- Los procesos de fondo no sobreviven entre turnos: la notificación de una tarea larga no garantiza el proceso.
+- El workflow diario de GitHub Actions existe justo para funcionar sin que nadie esté delante.
+
+## 5 · Ejercicio de hoy
+
+Ajustes → Apps → tu lector → Notificaciones:
+1. Permiso: ______ 2. Canales y su estado: ______ 3. Restricción de batería: ______
+
+---
+
+# La Bandita 190 · Los comandos del sistema que valen oro
+
+*Cinco familias de comandos que sirven para todo (sin root, desde ADB o Shizuku). Con ellos se diagnostica la mitad de los problemas.*
+
+---
+
+## 1 · `getprop` · lo que el teléfono declara
+
+```bash
+getprop ro.product.model
+getprop ro.build.version.release
+getprop ro.product.cpu.abi
+```
+Cuando una app dice «dispositivo no compatible», aquí se ve la verdad.
+
+## 2 · `dumpsys` · el estado de cada servicio
+
+```bash
+dumpsys meminfo <paquete> | head -12
+dumpsys battery
+dumpsys package <paquete> | grep -i version
+dumpsys deviceidle | head -5
+```
+Es el monitor del sistema: memoria, batería, versión de la app, doze.
+
+## 3 · `pm` · paquetes
+
+```bash
+pm list packages | wc -l
+pm list packages -d          # deshabilitadas
+pm disable-user <paquete>     # congelar (reversible: pm enable)
+pm uninstall -k --user 0 <paquete>   # quitar para tu usuario
+cmd package install-existing <paquete>  # devolverla
+```
+
+## 4 · `am` · actividades
+
+```bash
+am start -n paquete/.Actividad    # abrir
+am force-stop <paquete>          # cerrar de verdad
+```
+
+## 5 · `settings` y `wm` · ajustes
+
+```bash
+settings get global window_animation_scale
+settings put global window_animation_scale 0.5
+wm density        # y wm density reset
+wm size
+```
+
+## 6 · Las trampas
+
+- `pm uninstall` sin saber reinstalar: apunta el comando de vuelta.
+- `settings put` sin anotar el valor original.
+- Usar comandos sin entender qué cambian.
+
+## 7 · En esta casa (medido)
+
+- AniZen: 18 permisos leídos del manifest; ShinKu: 6 issues contrastados con la API.
+- El estado vivo de la cuenta: 13 repos, cabezas y fecha.
+
+## 8 · Ejercicio de hoy
+
+```bash
+getprop ro.product.model; dumpsys battery | head -3; pm list packages | wc -l
+```
+1. Modelo: ______ 2. Batería: ______ 3. Paquetes: ______
+
+---
+
+# La Bandita 191 · Antes y después de un apagón (checklist)
+
+*Los apagones son frecuentes en esta casa. El trabajo no se pierde si se prepara antes y se reanuda después, en tres minutos.*
+
+---
+
+## 1 · Antes (30 segundos)
+
+- Guarda lo abierto (los editores pierden lo no guardado).
+- Los trabajos largos: dejarlos en ficheros, no en memoria (logs, salidas).
+- Si un proceso debe sobrevivir: `setsid nohup ... &` y que escriba en disco.
+
+## 2 · Después (3 minutos)
+
+1. Comprobar carga: `uptime` (¿se reinició?).
+2. Comprobar procesos: `ps -ef | grep ...` (lo que corriendo quedó).
+3. Comprobar temporales: `ls $TMPDIR` y `/var/tmp` (a veces se borran).
+4. `bash herramientas/retomar.sh` (entorno + publicaciones en paralelo + checkpoint).
+5. Relanzar lo pendiente (idempotente: apt, espejo, descargas).
+6. Leer el log del último trabajo: ¿terminó? ¿EXIT?
+
+## 3 · La regla de oro
+
+Si no está en disco, no existe. Todo lo importante: fichero, commit o push.
+
+## 4 · En esta casa (medido)
+
+- La toolchain apt se interrumpió 5 veces sin EXIT; al final, con `setsid`, EXIT=0.
+- `retomar.sh` valida el entorno y las publicaciones en paralelo y deja `~/.taller-checkpoint.json`.
+- Un clon de la-bandita se truncó por timeout y se detectó por tamaño: el apagón de la red también cuenta.
+
+## 5 · Ejercicio de hoy
+
+Escribe tu propio checklist de apagón en tres líneas:
+1. Antes: ______
+2. Al volver: ______
+3. Lo que nunca se hace: ______
+
+## 6 · El apagón largo (horas)
+
+Si vuelves después de horas, el orden cambia un poco:
+
+1. **No relances todo a la vez**: primero el entorno (`retomar.sh`), después una tarea.
+2. **Comprueba la caché**: las descargas a medias se reanudan con `-C -` (curl) o se rehacen (si no lo soportan).
+3. **Lee el log del último trabajo** antes de relanzarlo: puede haber terminado justo antes del corte.
+4. **Borra lo que quedó a medias** si no es reanudable (un zip truncado es peor que ninguno).
+5. **Anota en la bitácora** qué se interrumpió y qué se relanzó: la próxima sesión lo agradecerá.
+
+La regla que resume todo: idempotente siempre que se pueda; y si no se puede, verificar antes de repetir.
+
+## 7 · El apagón de la red (no de la luz)
+
+No es solo la electricidad: la red también se cae. Cuando `git`, `gh` o una descarga fallen con «reset», «timeout» o «busy», aplica lo mismo: no es tu culpa, se reintenta con calma, se declara el intento y se comprueba con una llamada pequeña (`gh api rate_limit`) antes de relanzar lo grande. La paciencia con reintento medido es la que acabó con la toolchain en EXIT=0 tras cinco intentos; la que se rinde al primero no llega nunca.
+
+Y una última: si al volver algo no cuadra y no sabes por qué, no toques nada todavía. Mide primero (parte 172), y el apagón dejará de dar miedo: será solo otra cosa que se comprueba.
+
+Con eso, un apagón se vuelve un trámite: guardar, volver, medir, relanzar.
+
+Ese es el método, y el resto es práctica.
+
+---
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Por qué un APK de PC no corre en el teléfono?**
