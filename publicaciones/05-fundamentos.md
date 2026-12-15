@@ -1174,7 +1174,7 @@ Un último truco honesto: si un dato te importa, guárdalo con su fecha al lado.
 
 JSON se lee como una libreta: cajas `{}` con etiquetas, listas `[]`, comas que separan, comillas para el texto y números sin comillas. Con `jq` se consulta, con la fecha al lado se conserva, y con la primera línea del error se depura. Con eso puedes comprobar cualquier dato de cualquier app sin ser programador: abrir, contar, filtrar y decidir.
 
-Y si un día el dato no cuadra, no lo maquilles: anota la diferencia, busca la causa y publica las dos cifras. Eso es lo que separa un dato de un adorno.
+Y si un día el dato no cuadra, no lo maquilles: anota la diferencia, busca la causa y publica las dos cifras. Eso es lo que separa un dato de un adorno, y lo que hace que se pueda confiar en la siguiente cifra que escribas.
 
 ---
 
