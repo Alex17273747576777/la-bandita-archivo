@@ -14,6 +14,14 @@ Nota: el rango también aplica por plataforma, y cada una tiene su tramo:
 
 Si una pieza pasa del máximo de una plataforma, se parte para esa plataforma; no se recorta el contenido.
 
+## La excepción medida de Meta (15-dic-2026)
+
+Meta no acepta entradas de 50.000 exactos: medido, cortó la publicación 01-META en el carácter **49.166 de 50.148**. Por eso:
+
+- Las versiones **Meta** se recortan a **48.000** (margen de ~1.100) con `herramientas/recortar_meta.py`, que quita partes enteras del cuerpo, conserva el cierre (firma, meme, notas) y declara lo omitido.
+- Se validan con `--minimo 0 --maximo 48000`: en Meta el mínimo de la casa no cabe, y se declara en vez de fingir.
+- Las demás redes (versiones privadas) no tienen ese problema: mantienen el rango de la casa.
+
 Cada publicación (cada parte de la guía, cada pieza) debe quedar **dentro del rango**. Ni corta ni por encima del máximo.
 
 ## Cómo se mide (no se estima)
