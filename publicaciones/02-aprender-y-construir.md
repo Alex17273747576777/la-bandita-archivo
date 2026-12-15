@@ -1153,6 +1153,210 @@ Ese mini-informe te dice más que cualquier reseña de la tienda.
 
 ---
 
+# La Bandita 63 · Formularios y datos: qué hace una app con lo que escribes
+
+*Cuando rellenas un formulario (un issue, una búsqueda, un ajuste), algo guarda lo que escribes. Esta parte explica el viaje de un dato: de tu tecla a la base de datos, y a veces a internet.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Escribir en un formulario es como mandar una carta: la escribes (entrada), la metes en un sobre (validación), la envías (petición) y alguien la archiva (base de datos).
+Si la carta va sin remitente (sin validar), el archivista no sabe qué hacer con ella. Si el buzón está lleno (sin espacio), se pierde.
+
+---
+
+## 2 · El viaje de un dato, paso a paso
+
+1. **Escribes**: cada tecla llega a un campo en memoria.
+2. **Se valida**: ¿número donde va número? ¿texto obligatorio? Aquí se evita el error antes de mandarlo.
+3. **Se guarda o se envía**: a la base local (ajustes) o a un servidor (issue, comentario).
+4. **Se confirma**: la app te dice si salió bien (o el código 200/400).
+5. **Se puede borrar**: si el dato se queda para siempre, debes saberlo.
+
+Ejemplo de un issue: escribes el título y el cuerpo → se valida (no vacío) → se manda a la API → responde con el número #75 → se guarda en GitHub.
+
+## 3 · Validar no es molestar
+
+Un formulario que valida te protege de:
+- mandar algo incompleto (issue sin versión),
+- un error tonto (fecha imposible),
+- perder lo escrito (antes de enviar, avisa).
+
+Un formulario que **no** valida produce issues que nadie puede reproducir (la casa lo vio: se cierra lo que no sigue la guía).
+
+## 4 · Qué pasa con tus datos
+
+- En el teléfono: la app los guarda en su carpeta (privada) o en preferencias.
+- En el servidor: si los envías, quedan allá (público si es un issue).
+- En caché: partes pueden quedarse (borrar caché los quita; borrar datos borra todo).
+
+La regla de oro que ya conoces: nunca pongas tokens, contraseñas ni datos personales en un formulario público.
+
+## 5 · Las trampas
+
+- **Formularios que pierden lo escrito** al girar la pantalla (se tiene que guardar el estado).
+- **Validación que se salta** con campos raros (emoji, espacios, texto pegado).
+- **Doble envío**: pulsar dos veces y crear dos issues (se bloquea el botón).
+- **Campos ocultos** que mandan datos sin que lo sepas.
+- **«Guardado» que no guardó**: el clásico botón que dice hecho sin escribir nada (la casa prefiere un error rojo y honesto).
+
+## 6 · En esta casa (medido)
+
+- La API de GitHub devolvió el issue #75 creado y leído de vuelta: el formulario (título+cuerpo) viajó y se archivó (número, estado, autor, 3.374 caracteres).
+- El acta de la casa se recontó (62 entradas): un documento que se valida a sí mismo.
+- Un formulario sin validar produjo una vez un título de prueba en un issue público: no se puede borrar, se corrigió en el cuerpo (lección anotada).
+
+## 7 · Ejercicio de hoy
+
+Piensa en el último formulario que rellenaste (un issue, una búsqueda, un ajuste):
+1. ¿Validaba mientras escribías? ______
+2. ¿Guardó lo escrito al salir? ______
+3. ¿Dónde quedó el dato? ______
+
+La 3 es la que más importa: si no sabes dónde quedó, no sabes si puedes borrarlo.
+
+---
+
+# La Bandita 64 · El ciclo de vida de una app Android
+
+*Una app no «está abierta» o «cerrada»: pasa por estados (creada, visible, pausada, detenida, destruida). Entenderlos explica los cierres, las descargas que paran y los respaldos que no terminan.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Es como una tienda: abre (onCreate), atiende (onResume), cierra la persiana al salir (onPause/onStop), y algún día la demuelen (onDestroy).
+El dueño (Android) decide cuándo cerrar la persiana si necesita el local (memoria).
+
+---
+
+## 2 · Los estados, en orden
+
+| Estado | Cuándo | Qué debería hacer la app |
+|---|---|---|
+| `onCreate` | se crea | preparar lo mínimo |
+| `onStart` | se ve | mostrar |
+| `onResume` | interactúa | atender |
+| `onPause` | pierde foco (otra app encima) | pausar lo caro |
+| `onStop` | ya no se ve | guardar estado, parar animaciones |
+| `onDestroy` | se destruye | liberar todo |
+
+Y dos casos que se olvidan:
+- **Rotar la pantalla** destruye y recrea (por defecto): si no se guarda el estado, se pierde lo escrito.
+- **El sistema puede matar la app en segundo plano** sin avisar: lo que no está guardado, se fue.
+
+## 3 · Por qué importa para el usuario
+
+- Una descarga que se corta: la app no manejó `onStop` (o el sistema la mató).
+- Un respaldo que no termina: lo mismo.
+- Una actualización que se congela: trabajo pesado en el hilo principal (parte 59).
+- Lo escrito que desaparece al girar: estado sin guardar.
+
+## 4 · Qué debería hacer bien una app (para reconocerla)
+
+- Guardar lo importante en `onStop` (o antes).
+- No hacer trabajo largo en el hilo principal.
+- Usar trabajo en segundo plano programado (WorkManager) para descargas.
+- Recuperar el estado al volver.
+- Cancelar lo que ya no se ve.
+
+## 5 · Las trampas
+
+- **Confiar en `onDestroy`**: casi nunca se llama (el sistema mata sin avisar). Guarda antes, en `onStop`.
+- **Suponer que la app sigue viva**: en segundo plano, no.
+- **Notificaciones eternas**: un servicio en primer plano puede seguir, pero con notificación.
+- **«Se cerró sola»**: casi siempre es el sistema por memoria, no un bug de la app (pero a veces sí: con log se sabe).
+
+## 6 · En esta casa (medido)
+
+- El entorno terminó procesos largos entre turnos: el estado en disco es lo que sobrevive (de ahí `retomar.sh` y los checkpoints).
+- Gradle: el daemon JVM (un proceso aparte) no arranca en este sandbox; el wrapper sí responde (`--version`).
+- Flutter en el contenedor: el «cuelgue» era contención de candado entre procesos, no un ciclo de vida roto.
+
+## 7 · Ejercicio de hoy
+
+Con una app de tu teléfono:
+1. Abre algo, sal (botón inicio), vuelve: ¿queda todo? ______
+2. Rota la pantalla con algo escrito: ¿se conserva? ______
+3. Ponla en segundo plano 10 minutos con una descarga: ¿terminó? ______
+
+Con las tres respuestas ya sabes si su ciclo de vida está bien cuidado.
+
+---
+
+# La Bandita 65 · Cómo se mide una app lenta (sin ser experto)
+
+*«Va lento» es una sensación. Con cuatro comandos se convierte en un número, y un número se puede arreglar.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un médico no diagnostica con «me siento mal»: mide fiebre, pulso, presión. Una app igual: se miden CPU, memoria, disco y red, y el síntoma se vuelve causa.
+La regla de la casa: se mide la causa, no el mensaje.
+
+---
+
+## 2 · Las cuatro medidas, con su comando
+
+Desde el terminal del taller (con adb del propio teléfono o Termux):
+
+```bash
+# memoria de una app
+dumpsys meminfo salmanbappi.anizen | head -12
+
+# CPU/procesos
+top -n 1 -b | head -15
+
+# disco (¿está lleno?)
+df -h "$HOME" | tail -1
+
+# red (¿hay conexión?)
+curl -s -o /dev/null -w '%{http_code} %{time_total}s\n' https://api.github.com
+```
+
+Cada comando responde una pregunta. Si el de red tarda 12 s, ahí está la lentitud, no en la app.
+
+## 3 · La tabla que decide
+
+| Síntoma | Medida | Probable causa |
+|---|---|---|
+| Se congela y vuelve | CPU 100 % de un proceso | trabajo en el hilo principal |
+| Se cierra | meminfo alto / 137 | memoria |
+| Tarda en abrir | tiempo de arranque | demasiado trabajo en `onCreate` |
+| Tarda en cargar listas | disco/lento | consultas sin índice |
+| Todo tarda | red (`time_total`) | servidor o conexión |
+
+## 4 · Qué hacer con los números
+
+- Se anotan antes y después de cualquier cambio (antes/después medido).
+- Un cambio que no se puede medir no se hizo.
+- Se comparan en el mismo aparato y con la misma app abierta: comparar peras con manzanas es la trampa clásica.
+
+## 5 · Las trampas
+
+- **Medir con la app recién instalada** (la primera vez siempre tarda más).
+- **Medir con el sistema cargado** (otras 20 apps abiertas).
+- **Fiarse de un número de una web de benchmarks** que no es tu teléfono.
+- **Confundir lento con roto**: si termina, es lento; si no, es otro problema.
+
+## 6 · En esta casa (medido)
+
+- Gradle daemon: «no arranca» medido como proceso Java vivo con 4:16 de CPU y sin log → era trabajo real, no cuelgue.
+- La toolchain: 5 interrupciones sin EXIT → se comprobó proceso + log + EXIT, no la intuición.
+- Flutter: 2,9 s medidos con `time` cuando se dejó de competir por el candado.
+
+## 7 · Ejercicio de hoy
+
+Mide una app tuya con los cuatro comandos y escribe:
+1. Memoria: ______ MB
+2. Disco libre: ______ GB
+3. Red (tiempo): ______ s
+4. ¿Cuál es el número más sospechoso? ______
+
+---
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Hace falta computadora?**

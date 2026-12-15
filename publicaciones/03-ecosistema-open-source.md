@@ -954,6 +954,229 @@ El código 137 (proceso matado por memoria) es el crash más común en teléfono
 
 ---
 
+# La Bandita 66 · El sistema de comentarios explicado a quien solo quiere leer
+
+*Los comentarios de las apps de manga conectan lectores con comunidades. Esta parte explica qué pasa cuando comentas, qué se comparte y qué no, sin tecnicismos.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Comentar es como pegar una nota en el tablón de la biblioteca: la escribes, cualquiera la puede leer, y queda ahí. La diferencia con un chat privado: el tablón es público.
+Antes de pegar la nota, pregúntate: ¿esto lo puede leer todo el mundo? ¿quiero?
+
+---
+
+## 2 · Qué pasa cuando comentas
+
+1. Escribes el comentario en la app.
+2. La app lo manda a la comunidad (AniList, Shikimori, Nostr… según a qué esté conectada).
+3. El servicio lo guarda con tu identidad.
+4. Otros lectores lo ven en la misma serie.
+5. Puede responderse: un hilo.
+
+Cada paso deja rastro en el servicio: no en tu teléfono.
+
+## 3 · Qué comparte y qué no
+
+Normalmente comparte:
+- El texto del comentario.
+- Tu nombre de usuario en ese servicio.
+- La serie y el capítulo.
+
+Normalmente NO comparte:
+- Tu historial de lectura (aunque algunos servicios lo infieren si conectas la cuenta).
+- Tus descargas.
+- Tu biblioteca local (salvo que la subas al rastreador).
+
+Regla: lee qué pide la app cuando conectas la cuenta. Ese permiso es tu firma.
+
+## 4 · Las comunidades, comparadas
+
+| Comunidad | Lo que verás |
+|---|---|
+| AniList | hilos por serie, foro aparte para manga |
+| Shikimori | tema por serie, comunidad rusa |
+| MAL | foro clásico |
+| Discord | el chat del proyecto, no por serie |
+| Nostr (Kototoro) | federado: relés públicos, sin servidor dueño |
+
+Cada una con sus costumbres y su idioma.
+
+## 5 · Las trampas
+
+- **Comentar con datos personales** (teléfono, ubicación): el tablón es público.
+- **Pensar que es privado** porque está dentro de la app: no lo es.
+- **Contestar a un bot**: algunos comentarios automáticos parecen humanos.
+- **Creer que borrar en la app borra en el servidor**: a veces sí, a veces queda.
+- **Un solo conector**: si la app solo habla con una comunidad, tus comentarios viven solo ahí (por eso se pide un sistema modular).
+
+## 6 · En esta casa (medido)
+
+- Los issues propios de AniZen y ShinKu piden federar comentarios entre conectores en vez de uno solo, y un primer conector de Shikimori con pruebas.
+- La comunidad de Kototoro (Nostr + índices estáticos) es el modelo medido de sistema abierto: opt-in y con la privacidad en el dispositivo.
+- En esta casa, antes de publicar algo en un issue público se quitan tokens y datos: lo medido se comparte, lo privado no.
+
+## 7 · Ejercicio de hoy
+
+Piensa en tu último comentario en una app:
+1. ¿Dónde quedó? ______
+2. ¿Lo puede borrar? ______
+3. ¿Qué datos tuyos llevaba? ______
+
+Con las tres respuestas ya sabes qué firmaste.
+
+---
+
+# La Bandita 67 · Imágenes: formatos y por qué una app se cierra con fotos enormes
+
+*Una página de manga es una imagen. Una ilustración de 8.000 × 8.000 píxeles puede ocupar cientos de MB en memoria. Esto explica los formatos, la memoria y por qué el 137 aparece justo al abrir la imagen.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Una imagen es una cuadrícula de puntos. Cada punto tiene un color (4 bytes en RGBA). Por eso, al descomprimirla:
+- ancho × alto × 4 bytes = memoria.
+- 8.000 × 8.000 × 4 = 256 MB. En un teléfono con heap de 512 MB, una sola imagen es la mitad.
+
+El archivo comprimido (JPG/PNG/WebP) pesa poco; el bitmap en memoria pesa muchísimo. Es la diferencia entre un libro doblado y el libro abierto en la mesa.
+
+---
+
+## 2 · Los formatos, en claro
+
+| Formato | Bueno para | Ojo |
+|---|---|---|
+| PNG | dibujos exactos, transparencia | pesa más que JPG |
+| JPG | fotos, portadas | pierde calidad cada vez que se guarda |
+| WebP | todo, más pequeño | soporte depende de Android |
+| AVIF | fotos pequeñas | decodificación más cara |
+| JXL | futuro, buena calidad | soporte raro |
+| CBZ | carpeta de imágenes comprimida | es un ZIP de páginas |
+
+## 3 · La memoria, con números reales
+
+- Una página de 2.000×3.000: 24 MB en RGBA (2.000 × 3.000 × 4).
+- Diez páginas así: 240 MB.
+- Un teléfono con 512 MB de heap: no caben 20.
+
+Por eso los lectores serios trocean en bandas o submuestrean (decodifican a menos resolución de la que sobra): gastan solo lo que la pantalla dibuja.
+
+## 4 · Qué hace una app bien
+
+- Muestrear a la resolución de la pantalla (no 8K para una pantalla de 1080p).
+- Trocear páginas largas (bandas).
+- Reciclar bitmaps al pasar la página.
+- Usar hardware (GPU) cuando puede.
+- No tener la página entera + todas las bandas a la vez.
+
+## 5 · Las trampas
+
+- **«Tengo 8 GB de RAM, ¿por qué se cierra?»**: el heap por app es aparte.
+- **Convertir a PNG fotos enormes**: peor.
+- **Guardar el doble (original + decodificado)**: doble memoria.
+- **Confundir el tamaño del archivo con el de la memoria**: el .jpg de 2 MB puede ser 200 MB en pantalla.
+
+## 6 · En esta casa (medido)
+
+- ShinKu trocea páginas en bandas de ~4 MB (`STRIP_BYTES`) y tiene `MAX_PAGE_BYTES` de 128 MB, justo para esto (issue #75 abierto con 9 puntos medidos).
+- El OOM al restaurar respaldos: el mismo enemigo (cargar todo antes de procesar).
+- Las muestras de la casa (46 KB con 27 KB útiles): el tamaño del archivo no dice la calidad.
+
+## 7 · Ejercicio de hoy
+
+Abre una imagen tuya con una app de propiedades (o `file imagen.jpg`):
+- Dimensiones: ______ × ______
+- Memoria en pantalla (ancho × alto × 4): ______ MB
+- ¿Tu teléfono podría con 10 a la vez? ______
+
+---
+
+# La Bandita 68 · Metadatos: cómo una app organiza tu biblioteca
+
+*Título, autor, portada, estado, categoría, fecha… todo eso son metadatos: datos sobre tus obras. Entenderlos explica por qué una serie aparece dos veces o por qué no encuentra lo que buscas.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un manga es el libro; sus metadatos son la ficha de la biblioteca: quién lo escribió, cuántos tomos, en qué estante, si lo leíste.
+La app decide con la ficha: si dos fichas son iguales, junta; si difieren, separa.
+
+---
+
+## 2 · Los metadatos que usa una app
+
+- Identidad: título, autor, artista, fuente y su identificador de serie.
+- Estado: siguiendo, leído, pendiente, abandonado.
+- Capítulos: número, fecha, páginas, marcador.
+- Categorías y etiquetas propias.
+- Portada y descripción (de la fuente).
+- Fechas: añadido, actualizado, último leído.
+
+## 3 · Por qué aparecen duplicados
+
+1. La misma serie en dos fuentes (dos extensiones) → dos fichas.
+2. La fuente cambió el título → nueva ficha.
+3. Tú la añadiste dos veces.
+4. La migración de una app a otra creó una nueva.
+
+Por eso la fusión de duplicados existe: junta fichas que son la misma obra. Y por eso una detección por «el título contiene al otro» falla: *Naruto* y *Naruto: Boruto* son distintas.
+
+## 4 · Cómo buscar bien
+
+- Busca por el título original (no el traducido) y por autor.
+- Si no aparece: prueba en el catálogo de otra fuente.
+- Si aparece dos veces: mira la fuente de cada ficha antes de fusionar.
+
+## 5 · Las trampas
+
+- **Fusionar a ciegas**: pierdes capítulos de una obra distinta.
+- **Cambiar de fuente sin respaldo**: la biblioteca se pierde.
+- **Etiquetas enormes**: una categoría con 5.000 entradas va lenta sin índice.
+- **Títulos repetidos**: *Naruto* hay varios (manga, anime, novelas): el autor desempata.
+
+## 6 · En esta casa (medido)
+
+- El issue #74 de ShinKu: la detección por subcadena daba 5 falsos positivos y 1 falso negativo en 8 pares reales.
+- AniZen #111 y #123: la misma extensión listada dos veces si dos repos firmas distintas.
+- El respaldo y migración: se preservan los `@SerialName` heredados para no perder campos al importar.
+
+## 7 · Ejercicio de hoy
+
+Abre tu biblioteca:
+1. Una serie que aparezca dos veces: ______
+2. ¿Por qué crees que se duplicó? ______
+3. ¿Fusionarías sin mirar la fuente? ______
+
+---
+
+## 8 · Cómo se exporta la biblioteca con sus metadatos
+
+Un respaldo no es solo la lista de títulos: lleva estado, capítulos, marcadores, categorías.
+
+Antes de exportar:
+- cuenta tus series (Ajustes o la pantalla de biblioteca),
+- anota categorías y series en curso,
+- elige el formato que la app destino pueda leer.
+
+Después de importar, verifica con la misma cuenta:
+- series: antes ______ / después ______
+- categorías: antes ______ / después ______
+- una serie al azar: ¿el capítulo leído coincide?
+
+Si los números no cuadran, no borres la app vieja: vuelve a exportar e importar. Un respaldo sin verificar es una esperanza, y la verificación son estos tres números.
+
+Y una nota de método: cuando compares, hazlo en el mismo momento. Si verificas a mano en dos sesiones distintas, el «después» puede haber cambiado por una sincronización del rastreador y culparás al respaldo de algo que no hizo. Un número con su hora vale más que dos números sin fecha.
+
+La regla de la casa lo resume: se mide, se fecha y se declara; lo que no se midió, no se escribe.
+
+Y si dudas de un número, vuelve a medirlo: repetir la medición es más barato que discutir sobre ella, y siempre deja una fecha nueva que citar.
+
+
+---
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Puedo copiar un proyecto open source?**
