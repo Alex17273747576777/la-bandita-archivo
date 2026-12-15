@@ -1300,4 +1300,4 @@ Remate propio: el número que no puedes repetir no es un dato, es un rumor bien 
 
 Medida el 2026-12-15. Se amplía parte a parte; cada añadido se mide con `wc -m` y se valida con el molde. Vigencia del dato: 30 días.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 115 · El titular y el número: leer una noticia . El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 115 · El titular y el número: leer una noticia. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
