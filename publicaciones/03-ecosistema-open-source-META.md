@@ -5,10 +5,17 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🪞 Espejar contenido
-├── ⚖️ Ética de copiar
-├── ❓ Preguntas frecuentes
-└── 📤 Compartir sin enlaces
+├── 1 · La idea, con Feynman
+├── 2 · Qué es un espejo (y qué no)
+├── 3 · Cómo se espeja bien (paso a paso)
+├── 4 · Las trampas
+├── 5 · En esta casa (medido)
+├── 6 · Ejercicio de hoy
+├── 1 · La idea, con Feynman
+├── 2 · La tabla de la línea
+├── 3 · Los casos prácticos
+├── 4 · Las trampas del copiar
+└── 5 · Qué hacer si quieres citar
 
 ## ⚡ En una página
 
@@ -1113,11 +1120,11 @@ Se anota, se busca la fuente alternativa (como el enlace de DarshanComputing, su
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Cada recurso se cita por su nombre en el texto. Escribe ese nombre en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: f-droid.org, github.com/<dueno, github.com/OWNER/REPO.git, github.com/fmhy/FMHYedit. Escríbelo en tu buscador y llegarás a su página oficial.
+- Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
-- Si un recurso ya no existe, la versión completa lo declara con su fecha; aquí se conserva el nombre.
 ---
 
 —¿Y cuántas palabras tiene que tener una guía??

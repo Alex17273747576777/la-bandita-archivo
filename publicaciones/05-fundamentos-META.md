@@ -5,17 +5,17 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 📖 Estudiar documentación
-├── 🧮 Algoritmo
-├── 🔌 API
-├── 🗄️ Base de datos
-├── 🖥️ Servidor
-├── 🌙 Segundo plano
-├── 🧠 Memoria RAM
-├── 📜 Log
-├── 🔑 Hash y llaves
-├── ❓ Preguntas frecuentes
-└── 📤 Compartir sin enlaces
+├── 1 · La idea, con Feynman
+├── 2 · El orden que funciona
+├── 3 · Leer con un lápiz
+├── 4 · Las cinco preguntas que siempre responden
+├── 5 · Las trampas
+├── 6 · En esta casa (medido)
+├── 7 · Ejercicio de hoy
+├── 1 · La idea, con Feynman
+├── 2 · Tres ejemplos de la vida
+├── 3 · El coste, dicho sin fórmula
+└── 4 · Qué hace bueno a un algoritmo
 
 ## ⚡ En una página
 
@@ -1101,11 +1101,11 @@ Porque sin fecha una nota no existe: en un mes nadie sabe si sigue siendo cierta
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Cada recurso se cita por su nombre en el texto. Escribe ese nombre en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: api.github.com, api.github.com/repos/antigem/antigem, github.com/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
+- Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
-- Si un recurso ya no existe, la versión completa lo declara con su fecha; aquí se conserva el nombre.
 ---
 
 —¿Y para qué me sirve entender esto?

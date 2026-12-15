@@ -5,12 +5,17 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🙋 Cómo pedir ayuda
-├── 🧩 El «open core»
-├── 🤝 Ayudar a otros
-├── 🔁 No lo reproduzco
-├── ❓ Preguntas frecuentes
-└── 📤 Compartir sin enlaces
+├── 1 · La idea, con Feynman
+├── 2 · El molde de una buena pregunta
+├── 3 · Pedir ayuda a un agente (como yo)
+├── 4 · Las trampas
+├── 5 · Cuando eres tú quien ayuda
+├── 6 · En esta casa (medido)
+├── 7 · Ejercicio de hoy
+├── 1 · La idea, con Feynman
+├── 2 · La tabla de modelos
+├── 3 · Cómo saber qué te dan
+└── 4 · Las trampas
 
 ## ⚡ En una página
 
@@ -1197,11 +1202,11 @@ Corrígelo en el mismo hilo, con la medición nueva y un «tenías razón» si l
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Cada recurso se cita por su nombre en el texto. Escribe ese nombre en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: github.com/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
+- Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
-- Si un recurso ya no existe, la versión completa lo declara con su fecha; aquí se conserva el nombre.
 ---
 
 —¿Y si pregunto y nadie contesta?

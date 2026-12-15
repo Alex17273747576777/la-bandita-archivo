@@ -214,11 +214,11 @@ Lo que esto enseña: la mayoría declara país `VE` (Venezuela) y **ninguna de e
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Cada recurso se cita por su nombre en el texto. Escribe ese nombre en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: allmusic.com/artist/mn0003125347, d-nb.info/gnd/1204104395, deezer.com/artist/4813087, discogs.com/artist/3339525, elcanserbero.com/, facebook.com/elcanserbero, imdb.com/name/nm13384044/, instagram.com/elcanserbero/, open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX, openlibrary.org/authors/OL13654624A, rateyourmusic.com/artist/canserbero, twitter.com/ELCANSERBERO, viaf.org/viaf/310537488, wikidata.org/wiki/Q18821745, youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Escríbelo en tu buscador y llegarás a su página oficial.
+- Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
-- Si un recurso ya no existe, la versión completa lo declara con su fecha; aquí se conserva el nombre.
 ---
 
 —¿Dos fechas para el mismo día?

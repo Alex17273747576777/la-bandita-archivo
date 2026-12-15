@@ -5,13 +5,17 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🧑‍💻 Nivel 2: de cero a aportar
-├── 🔍 Auditar una app de principio a fin
-├── 📜 Licencias
-├── 📚 Leer un repositorio en 10 minutos
-├── 📈 Métricas que engañan
-├── ❓ Preguntas frecuentes
-└── 📤 Compartir sin enlaces
+├── Paso 0 · Lo que necesitas
+├── Paso 1 · Primer contacto con el terminal
+├── Paso 2 · Instalar tus herramientas
+├── Paso 3 · Clonar un proyecto
+├── Paso 4 · Medir antes de opinar
+├── Paso 5 · Abrir un issue que ayude (no un «no funciona»)
+├── Paso 6 · Un cambio de código, con su prueba
+├── Paso 7 · Mandar el cambio
+├── Paso 8 · Verificar y no fingir
+├── Chuleta de comandos
+└── Cierre
 
 ## ⚡ En una página
 
@@ -1256,11 +1260,11 @@ Poder verificar por ti mismo: dejar de depender de que alguien te diga si algo e
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Cada recurso se cita por su nombre en el texto. Escribe ese nombre en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: api.github.com, github.com/antigem/antigem.git. Escríbelo en tu buscador y llegarás a su página oficial.
+- Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
-- Si un recurso ya no existe, la versión completa lo declara con su fecha; aquí se conserva el nombre.
 ---
 
 —¿Cuántos enlaces necesito para aprender?

@@ -265,3 +265,6 @@ Afirmable: las cifras y títulos de la tabla salen de la fuente hoy. Hipótesis:
 
 ## 🔁 Actualización
 Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días.
+
+
+**Nota de la versión privada (15-dic):** 14 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

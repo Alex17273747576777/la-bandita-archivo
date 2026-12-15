@@ -1,20 +1,21 @@
-# Publicación 01 · Empieza aquí (versión Meta, sin enlaces)
+# Publicación 01 · Empieza aquí
 
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🧭 Confirmar tecnología
-├── 🎮 Juegos y emuladores
-├── 🧰 Herramientas
-├── 🖥️ Tu teléfono por dentro
-├── 🔐 Seguridad práctica
-├── 🌊 Tu app de manga por dentro
-├── 📜 Qué NO es open source
-├── 📖 Glosario
-├── ❓ Preguntas frecuentes
-└── 📤 Compartir sin enlaces
+├── Lección 1 · ¿Qué significa que algo sea «open source»?
+├── Lección 2 · Cómo confirmar que algo ES open source (4 pasos)
+├── Lección 3 · ¿Esta descarga es la original? (hash y firma)
+├── Lección 4 · Videojuegos: de dónde bajar sin llevarte un virus
+├── Lección 5 · Entretenimiento: descargar lo tuyo sin romper nada
+├── Lección 6 · No creer medias verdades: busca el commit que cierra
+├── Lección 7 · Tus datos y tu privacidad, en una línea
+├── Cierre de este nivel
+├── 1 · Qué es confirmar (y qué no)
+├── 2 · Las estrellas de GitHub no son calidad
+└── 3 · Confirmar un APK antes de instalarlo
 
 ## ⚡ En una página
 
@@ -1039,12 +1040,11 @@ Es el nombre de este proyecto: las reglas y el archivo de La Bandita. «La casa 
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-Cómo compartirla y cómo encontrar cada recurso:
-- Cada recurso se cita por su nombre en el texto (por ejemplo: f-droid.org, github.com o wikidata.org). Escribe ese nombre en tu buscador y llegarás a su página oficial.
-- Para pedir la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas (redes y chats), donde sí se permiten.
-- Si un recurso ya no existe, la versión completa lo declara con su fecha; esta versión mantiene el nombre para que siga siendo identificable.
+- Los recursos de esta pieza se citan por su nombre: 404pagefound.com/, archive-it.org/, awesomelists.calvinjeng.io/, bestofjs.org/, boredbutton.com/, cloudhiker.net/, codeberg.org/jonatasbaldin/delightful-libre-hosters, deletedcity.net/, disroot.org/en/services, everythingmoe.com/, fmhy.net, forumdirectory.com/, geocities.restorativland.org/, git.news/, github.com/EvanLi/Github-Ranking, github.com/jnv/lists, github.com/rarelygoeshere/OldSchoolSitesCatalogue, github.com/sindresorhus/awesome, help.riseup.net/en/security/resources/radical-servers, href.cool/, ibiblio.org/, indieblog.page/, justindex.cc/, kagi.com/smallweb/, libhunt.com/, nationalarchives.gov.uk/webarchive/, nolog.cz/en/, ooh.directory/, opensustain.tech/, ossinsight.io/, privateers.wiki/, sr.ht/, systemli.org/en/service/, tchncs.de/, theindex.fyi/, theindex.moe, theuselessweb.com/, thewiki.moe/, trackawesomelist.com/, wiby.me/, wotaku.wiki/. Escríbelo en tu buscador y llegarás a su página oficial.
+- Si un nombre no aparece, es que la pieza no lo citaba.
+- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---
 
 —¿Y cuál es la guía buena?
@@ -1074,8 +1074,5 @@ Afirmable: los recursos y comandos de esta pieza están vivos y funcionan hoy. H
 
 ## 🔁 Actualización
 Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días.
-
-
-**Nota de la versión Meta (15-dic):** sin enlaces por política de la plataforma; los recursos se citan por nombre. Ver `00-POLITICA-DE-ENLACES.md`.
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

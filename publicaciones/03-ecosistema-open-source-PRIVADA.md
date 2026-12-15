@@ -1237,3 +1237,6 @@ Afirmable: los casos citados salen de auditorías fechadas. Hipótesis: las prá
 
 ## 🔁 Actualización
 Medida el 14-dic-2026. Vigencia del dato: 30 días.
+
+
+**Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

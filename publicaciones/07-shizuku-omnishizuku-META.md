@@ -5,14 +5,17 @@ La Bandita · 15 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🌱 La semilla: qué es Shizuku
-├── 🌐 La familia, medida hoy
-├── 🏪 La ficha de hoy: OmniShizuku
-├── 🛠️ El tutorial, paso a paso
-├── 📚 La lista del vecino
-├── 🔍 Cómo se verificó
-├── ❓ Preguntas frecuentes
-└── 📤 Compartir sin enlaces
+├── 1 · La idea, con Feynman
+├── 2 · Shizuku, root y Dhizuku: tres llaves distintas
+├── 3 · Cómo se arranca la puerta
+├── 4 · Qué NO hace Shizuku
+├── 5 · En esta casa (medido)
+├── 1 · La familia, hoy
+├── 2 · La ficha de OmniShizuku, medida hoy
+├── 3 · Lo que cambió desde la pieza vieja (declaración de cambios)
+├── 4 · Cómo lo compruebas tú
+├── Paso 1 · Entiende qué estás dando
+└── Paso 2 · Instala Shizuku desde su casa
 
 ## ⚡ En una página
 
@@ -1018,11 +1021,11 @@ Medida el **2026-12-15**. Se vuelve a medir la familia antes de citarla otra vez
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces a recursos externos pueden retirarse.
+Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Cada recurso se cita por su nombre en el texto. Escribe ese nombre en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: github.com/RikkaApps/Shizuku, github.com/iamr0s/Dhizuku, github.com/krishna3163/OmniShizuku, github.com/krishna3163/best_shizuku_apps_for_android_no_root, github.com/thedjchi/Shizuku. Escríbelo en tu buscador y llegarás a su página oficial.
+- Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
-- Si un recurso ya no existe, la versión completa lo declara con su fecha; aquí se conserva el nombre.
 ---
 
 😄 **El meme de la casa**

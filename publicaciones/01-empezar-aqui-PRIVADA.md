@@ -1,4 +1,4 @@
-# Publicación 01 · Empieza aquí (versión privada, enlaces seleccionados)
+# Publicación 01 · Empieza aquí
 
 La Bandita · 14 de diciembre de 2026
 
@@ -1212,4 +1212,4 @@ Afirmable: los recursos y comandos de esta pieza están vivos y funcionan hoy. H
 Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días.
 
 
-**Nota de la versión privada (15-dic):** solo se enlazan las fuentes de confianza (oficiales); los índices agregadores se citan por nombre. La lista completa con todos los enlaces está en la versión pública.
+**Nota de la versión privada (15-dic):** 36 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.
