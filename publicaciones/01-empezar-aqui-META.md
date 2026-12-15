@@ -999,104 +999,6 @@ Con esas tres, ayudarás más que mil comentarios de «no me funciona».
 
 Es la diferencia entre mirar la vitrina de una panadería (ves el pan) y tener la receta (puedes hacerlo tú). Ver el pan en la vitrina no te da la receta.
 
----
-
-## 2 · Los cinco impostores más comunes
-
-### Impostor 1 · «Está en GitHub, luego es libre»
-
-Estar en GitHub es publicar. Sin `LICENSE`, el autor conserva **todos los derechos**: puedes leerlo, no usarlo ni copiarlo.
-
-**Cómo lo detectas:** abre la raíz del repo. ¿Hay `LICENSE`? ¿Qué dice?
-
-### Impostor 2 · «Es gratis, luego es open source»
-
-Gratis (*freeware*) ≠ libre. Una app gratis puede ser cerrada: WhatsApp es gratis y no es open source. La palabra inglesa *free* tiene dos sentidos (gratis / libre) y ahí nace la confusión.
-
-**Cómo lo detectas:** busca el código fuente. Si solo hay el APK, es gratis pero cerrada.
-
-### Impostor 3 · «Su código está disponible para leer»
-
-*Source-available* ≠ open source. Algunas empresas publican el código para mirarlo pero **prohíben** usarlo o cambiarlo (por ejemplo, licencias «non-commercial» o «evaluation only»).
-
-**Cómo lo detectas:** lee la licencia. Si dice «solo para evaluación» o «no comercial», no es open source según la definición de la OSI.
-
-### Impostor 4 · «Es open source el proyecto del que salió, no este»
-
-Un fork puede cambiar la licencia (si la original lo permite) o añadir código cerrado. «Sale de un proyecto libre» no hace libre al fork.
-
-**Cómo lo detectas:** mira la licencia del repo **concreto** que vas a usar, no la del abuelo.
-
-### Impostor 5 · «La página de descarga dice "open source"»
-
-Una web puede decirlo sin que sea cierto: es una afirmación, no una prueba. La prueba es el código y la licencia.
-
-**Cómo lo detectas:** ve al repo original y compruébalo tú.
-
----
-
-## 3 · Las tres preguntas que siempre funcionan
-
-1. **¿Dónde está el código?** (Si no hay código, no es open source.)
-2. **¿Qué dice su licencia?** (Nombre y versión, leída del archivo.)
-3. **¿Puedo cambiarlo y repartirlo?** (Si la licencia lo prohíbe, no lo es.)
-
-Si alguna de las tres es «no sé», todavía no es un sí.
-
----
-
-## 4 · Casos reales que enseñan
-
-- **Un repo sin licencia**: código visible, permiso inexistente → solo consulta.
-- **Una app «gratis»** en una tienda con anuncios: cerrada, aunque no cueste dinero.
-- **Un fork que añade componentes cerrados**: el fork no hereda la libertad del original.
-- **Un proyecto con `NOASSERTION`**: GitHub no reconoce la licencia → ábrela y léela tú.
-
-Cada uno de estos casos se resuelve con el mismo trío: código + licencia + permiso.
-
----
-
-## 5 · Lo que sí es open source (para contrastar)
-
-- F-Droid: cada app con su código y su licencia.
-- Termux, Antigem, ShinKu, AniZen: repos públicos con `LICENSE` (GPL, Apache…).
-- Python, Node, Git, Linux: los gigantes de siempre, también con licencia.
-
-La diferencia no es la fama: es el permiso escrito.
-
----
-
-## 6 · Cuidado con el «open» de marketing
-
-Palabras que suenan a lo mismo pero no lo son:
-
-| Palabra | Qué significa |
-|---|---|
-| Open source | código + licencia que permite usar, estudiar, cambiar y repartir |
-| Open core | lo básico abierto, lo «pro» cerrado |
-| Source-available | código visible, permiso restringido |
-| Freeware | gratis, cerrado |
-| Open standards | especificación abierta (no código) |
-| Open data | datos abiertos (no el programa) |
-
-Un «open» delante no basta: se pregunta *qué* está abierto.
-
----
-
-## 7 · Ejercicio de 5 minutos
-
-Toma una app que use un amigo y responde:
-1. ¿Dónde está su código? ______
-2. ¿Su licencia? ______
-3. ¿Puedo cambiarlo y repartirlo? ______
-4. Veredicto: open source / gratis / source-available / no se sabe
-
-Si dudas, escribe «no se sabe»: es una respuesta honesta y ya es mejor que una suposición.
-
-*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
-
----
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Necesito saber programar para leer esta guía?**
@@ -1175,3 +1077,5 @@ Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con
 
 
 **Nota de la versión Meta (15-dic):** sin enlaces por política de la plataforma; los recursos se citan por nombre. Ver `00-POLITICA-DE-ENLACES.md`.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

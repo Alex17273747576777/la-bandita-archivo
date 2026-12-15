@@ -72,8 +72,8 @@ Ninguna app seria promete eso.
 
 ## 5 · En esta casa (medido)
 
-- Shizuku original github.com/RikkaApps/Shizuku · ★36.726 · Apache-2.0 · último push 2025-06-18 (callado).
-- `thedjchi/Shizuku` (fork) github.com/thedjchi/Shizuku · ★7.417 · Apache-2.0 · push 2026-07-15 (vivo).
+- Shizuku original github.com/RikkaApps/Shizuku · 36.726 estrellas · Apache-2.0 · último push 2025-06-18 (callado).
+- `thedjchi/Shizuku` (fork) github.com/thedjchi/Shizuku · 7.417 estrellas · Apache-2.0 · push 2026-07-15 (vivo).
 - La casa aplica: Shizuku = `adb shell`, no root; el texto de la interfaz no puede decir «root».
 
 ---
@@ -91,14 +91,14 @@ Ninguna app seria promete eso.
 | `RikkaApps/Shizuku` (original) | 36.726 | Apache-2.0 | 2025-06-18 | github.com/RikkaApps/Shizuku · el original, callado desde hace un año |
 | `thedjchi/Shizuku` (fork) | 7.417 | Apache-2.0 | 2026-07-15 | github.com/thedjchi/Shizuku · vivo; la pieza vieja lo citaba como «el original» |
 | `iamr0s/Dhizuku` | 4.983 | GPL-3.0 | 2026-12-15 | github.com/iamr0s/Dhizuku · el apoderado; vivo hoy |
-| `krishna3163/OmniShizuku` | **143** | **GPL-3.0** | 2026-12-15 | github.com/krishna3163/OmniShizuku · **★10 → 143 y Apache-2.0 → GPL-3.0** respecto a la pieza vieja |
+| `krishna3163/OmniShizuku` | **143** | **GPL-3.0** | 2026-12-15 | github.com/krishna3163/OmniShizuku · **10 estrellas → 143 y Apache-2.0 → GPL-3.0** respecto a la pieza vieja |
 | `krishna3163/best_shizuku_apps_for_android_no_root` | 202 | **MIT** | 2026-12-15 | **github.com/krishna3163/best_shizuku_apps_for_android_no_root · la pieza vieja decía «sin archivo; README CC BY-SA»** |
 
 **Los dos cambios se declaran, no se esconden:** las licencias de OmniShizuku y de la lista curada no coinciden con lo medido el 31-oct. O el proyecto las cambió, o la medición vieja leía otra cosa (la propia pieza contaba que su medidor se corrigió por leer un «MIT» de una tabla). Hoy manda la lectura del árbol de hoy.
 
 ## 2 · La ficha de OmniShizuku, medida hoy
 
-- `krishna3163/OmniShizuku` github.com/krishna3163/OmniShizuku · ★143 · GPL-3.0 · creado 2026-10-24 · rama `main`
+- `krishna3163/OmniShizuku` github.com/krishna3163/OmniShizuku · 143 estrellas · GPL-3.0 · creado 2026-10-24 · rama `main`
 - Último push: **2026-12-15** (hoy)
 - Lenguaje: Kotlin · 13 temas declarados: adb, android, android-app, android-tv, device-owner, dhizuku, kotlin, shizuku, shizuku-adb, shizuku-android, shizuku-start, wear-os, wireless-adb
 - Release `latest` publicada el 2026-12-10 con varios APK: `01-omnishizuku-latest-universal-release.apk`, `…arm64-v8a…`, `…armeabi-v…` (entre otros)
@@ -206,7 +206,7 @@ Si la copias sin mirar, estás confiando en la memoria de otro.
 
 ## 2 · La medida de la pieza anterior (declarada con su fecha)
 
-El 31-oct-2026 se midió: **1.273 repositorios citados**, de ellos **42 muertos (404)** y **234 sin licencia declarada**. Hoy (15-dic) la lista curada está viva (github.com/krishna3163/best_shizuku_apps_for_android_no_root · ★202 · MIT · push de hoy), pero **su contenido no se ha re-medido** en esta pasada: esas cifras llevan la fecha del 31-oct y se citan como tales.
+El 31-oct-2026 se midió: **1.273 repositorios citados**, de ellos **42 muertos (404)** y **234 sin licencia declarada**. Hoy (15-dic) la lista curada está viva (github.com/krishna3163/best_shizuku_apps_for_android_no_root · 202 estrellas · MIT · push de hoy), pero **su contenido no se ha re-medido** en esta pasada: esas cifras llevan la fecha del 31-oct y se citan como tales.
 
 Lo que sí sabemos hoy: la lista sigue actualizándose, y una lista que se actualiza puede haber arreglado o roto enlaces desde entonces.
 
@@ -238,7 +238,7 @@ Si alguna es «no», esa app no entra hoy.
 
 ## 6 · En esta casa (medido)
 
-- La lista curada: github.com/krishna3163/best_shizuku_apps_for_android_no_root · ★202 · MIT · push 2026-12-15 (hoy).
+- La lista curada: github.com/krishna3163/best_shizuku_apps_for_android_no_root · 202 estrellas · MIT · push 2026-12-15 (hoy).
 - La regla del archivo: se mide antes de recomendar; la lista es radar, no garantía.
 - Los números del párrafo 2 son del 31-oct y se declaran pendientes de re-medición, no se presentan como de hoy.
 
@@ -954,93 +954,6 @@ Piensa en una tarea que querías resolver con Shizuku:
 3. ¿Necesitas el permiso de verdad? ______
 Si la 2 es sí, has ahorrado el permiso.
 
----
-
-# La Bandita 91 · El futuro de la familia: qué observar en los próximos meses
-
-*Un proyecto vivo cambia. Esta parte dice qué señales mirar para saber si la familia Shizuku sigue sana dentro de tres meses, sin depender de esta pieza.*
-
----
-
-## 1 · La idea, con Feynman
-
-Una foto envejece; una lista de lo que hay que mirar no. Esto es la lista: si vuelves en marzo y miras las cinco señales, sabrás lo que pasó sin repetir todo el trabajo.
-
----
-
-## 2 · Las cinco señales (y dónde se miran)
-
-1. **El original sigue quieto o se movió** → `RikkaApps/Shizuku`, último push. Si lleva dos años quieto, el fork es la vía.
-2. **El fork publica releases** → `thedjchi/Shizuku`, releases. Un fork sin releases es solo código.
-3. **Dhizuku sigue activo** → `iamr0s/Dhizuku`, push. Es la otra llave (Device Owner).
-4. **OmniShizuku sigue vivo** → `krishna3163/OmniShizuku`, push y release. Y su licencia (hoy GPL-3.0).
-5. **La lista curada no muere** → `best_shizuku_apps…`, push y que sus enlaces sigan vivos (su contenido se re-mide, parte 78).
-
-Con las cinco tienes el pulso completo en dos minutos.
-
-## 3 · Las señales de alarma
-
-- Un repo desaparece o se archiva.
-- Cambia de licencia a algo más restrictivo sin aviso.
-- Meses sin push en todos a la vez.
-- Releases sin changelog (¿qué cambió?).
-- El APK cambia de firma entre versiones.
-
-## 4 · Qué haría la casa si pasa
-
-| Si pasa… | La casa… |
-|---|---|
-| el original se archiva | lo declara y sigue con el fork |
-| una licencia se restringe | revisa qué versión usaba y con qué permiso |
-| todo se para | migra a alternativas o mantiene lo que funciona |
-| una app desaparece | la conserva en el archivo con su fecha |
-
-## 5 · Un consejo para ti
-
-No te ates a una app: ata tu método (respaldo, permiso mínimo, libreta del taller) a ti. Las apps cambian; el método se queda.
-
-## 6 · En esta casa (medido el 15-dic)
-
-- Original: quieto desde 2025-06-18.
-- Fork: 2026-07-15.
-- Dhizuku y OmniShizuku: hoy.
-- La familia está viva hoy; la próxima medición dirá si sigue.
-
-## 7 · Ejercicio de hoy
-
-Anota tu próxima revisión (una fecha, no «algún día»): ____
-Y las cinco señales con su valor de hoy para comparar después:
-1. ____ 2. ____ 3. ____ 4. ____ 5. ____
-
----
-
-## 8 · La medición completa en un bloque (cópiala)
-
-```bash
-for r in RikkaApps/Shizuku thedjchi/Shizuku iamr0s/Dhizuku krishna3163/OmniShizuku; do
-  echo "$r: $(gh api repos/$r --jq '.stargazers_count') estrellas · $(gh api repos/$r --jq '.license.spdx_id') · push $(gh api repos/$r --jq '.pushed_at[:10]')"
-done
-```
-
-Ese bloque es todo el pulso: cinco líneas (con la lista curada, cinco repos) y su fecha. Guárdalo con la fecha al lado (`$(date -u +%F)`) y en marzo compara: lo que cambió, cambió con nombre y número, no con sensación.
-
----
-
-## 9 · Qué NO mirar (y por qué)
-
-- Las **estrellas** solas: la popularidad no es salud; un repo famoso puede estar quieto.
-- La **portada del README**: puede describir otra versión (pasó: un fork con el README heredado del original).
-- Los **comentarios de la tienda**: los escribe cualquiera.
-- El **número de forks**: hereda la fama del padre sin decir nada del hijo.
-
-Mira push, licencia y release: los tres datos que no se maquillan fácil.
-
-## 10 · Resumen en una línea
-
-La familia está sana hoy (tres repos con push del 15-dic): el original descansa, un fork empuja, Dhizuku ofrece la otra llave y OmniShizuku reúne las tres. Mide tú mismo con el bloque de arriba y compara en marzo con la fecha al lado, porque lo que no se fecha no se puede auditar.
-
----
-
 ## 🔍 Cómo se verificó
 
 - **Fuente primaria**: API oficial de GitHub, consultada el **2026-12-15**, para cada repo de la familia (estrellas, licencia, último push, temas, release).
@@ -1072,13 +985,13 @@ Puedes. Deberías usar una y entenderla antes de sumar la segunda.
 El proyecto lo declara (temas `android-tv`, `wear-os`). No lo he probado en un televisor ni en un reloj: se declara como declaración, no como hecho verificado.
 
 **8 · ¿Por qué hay dos «Shizuku»?**
-El original es `RikkaApps/Shizuku` (github.com/RikkaApps/Shizuku · ★36.726 · Apache-2.0, quieto desde 2025-06-18); `thedjchi/Shizuku` es un fork vivo (github.com/thedjchi/Shizuku · ★7.417 · Apache-2.0). La pieza vieja citaba el fork como «el original»: hoy se distinguen.
+El original es `RikkaApps/Shizuku` (github.com/RikkaApps/Shizuku · 36.726 estrellas · Apache-2.0, quieto desde 2025-06-18); `thedjchi/Shizuku` es un fork vivo (github.com/thedjchi/Shizuku · 7.417 estrellas · Apache-2.0). La pieza vieja citaba el fork como «el original»: hoy se distinguen.
 
 **9 · ¿Y Dhizuku?**
-Presta permisos de **Device Owner**, otra llave distinta para cosas que Shizuku no alcanza (github.com/iamr0s/Dhizuku · ★4.983 hoy · GPL-3.0 · push 2026-12-15).
+Presta permisos de **Device Owner**, otra llave distinta para cosas que Shizuku no alcanza (github.com/iamr0s/Dhizuku · 4.983 estrellas hoy · GPL-3.0 · push 2026-12-15).
 
 **10 · ¿Cambió algo desde la pieza de octubre?**
-Sí: OmniShizuku github.com/krishna3163/OmniShizuku ★10→143 y Apache-2.0→GPL-3.0 (medido 2026-12-15); la lista curada pasó a MIT; Dhizuku 4.066→4.983; y el «original» era un fork. Todo declarado arriba.
+Sí: OmniShizuku github.com/krishna3163/OmniShizuku 10 estrellas→143 y Apache-2.0→GPL-3.0 (medido 2026-12-15); la lista curada pasó a MIT; Dhizuku 4.066→4.983; y el «original» era un fork. Todo declarado arriba.
 
 ## 🧪 Lo que se probó
 
@@ -1128,3 +1041,5 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 
 **Nota del corte (15-dic):** re-hecha desde la pieza 109 del archivo; todas las cifras de repos re-medidas hoy y los cambios declarados.
 **Nota pendiente (15-dic):** la lista curada se re-mide en la próxima pasada; su contenido no se ha verificado hoy.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 91 · El futuro de la familia: qué observar en l. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
