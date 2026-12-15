@@ -7,7 +7,12 @@
 | Mínimo | **50.000** caracteres |
 | Máximo | **84.000** caracteres |
 
-Nota: los topes por plataforma (WhatsApp ≤63.000, Facebook ≤40.000) siguen vigentes por separado: si una pieza pasa de ellos, se parte para esa plataforma, no se recorta el contenido.
+Nota: el rango también aplica por plataforma, y cada una tiene su tramo:
+- **WhatsApp**: 50.000–84.000
+- **Facebook**: **50.000–65.000** (corregido el 2026-12-15)
+- **Archivo / documento**: 50.000–84.000
+
+Si una pieza pasa del máximo de una plataforma, se parte para esa plataforma; no se recorta el contenido.
 
 Cada publicación (cada parte de la guía, cada pieza) debe quedar **dentro del rango**. Ni corta ni por encima del máximo.
 
