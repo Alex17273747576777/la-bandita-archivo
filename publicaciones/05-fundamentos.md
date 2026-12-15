@@ -942,6 +942,242 @@ Con eso ya sabes leer un `.gz` sin miedo: es el mismo texto, doblado.
 
 ---
 
+# La Bandita 72 · Permisos de Android 13+: qué cambió y qué te piden
+
+*En Android 13 (y 14, 15, 16…) los permisos cambiaron: ya no se da «almacenamiento» entero, sino acceso a fotos, audio o archivos concretos. Entenderlo evita el «no me deja descargar».*
+
+---
+
+## 1 · La idea, con Feynman
+
+Antes, el permiso de almacenamiento era la llave de toda la casa: entrabas a todas las habitaciones. Ahora Android te da la llave de una habitación: fotos, música o documentos, solo eso.
+La app que quiere guardar tu manga descargado necesita la llave correcta; si pide la de fotos, no puede.
+
+---
+
+## 2 · Lo que se pide hoy (Android 13+)
+
+| Permiso | Para qué | Ejemplo |
+|---|---|---|
+| `READ_MEDIA_IMAGES` | leer fotos | galería de portadas |
+| `READ_MEDIA_VIDEO` | leer videos | reproductor |
+| `READ_MEDIA_AUDIO` | leer música | reproductor |
+| `POST_NOTIFICATIONS` | notificaciones | aviso de capítulo nuevo |
+| `READ/WRITE_EXTERNAL_STORAGE` | viejo (Android ≤12) | descargas antiguas |
+| `MANAGE_EXTERNAL_STORAGE` | todos los archivos (peligroso) | gestores de archivos reales |
+| `REQUEST_INSTALL_PACKAGES` | instalar APK | actualizador propio |
+
+**Regla de oro:** la app pide solo lo que necesita; si pide de más, se le niega.
+
+## 3 · El caso de las descargas
+
+Una app puede escribir en:
+1. su carpeta privada → sin permiso, pero no la ves en el gestor;
+2. `Downloads` con MediaStore → con permiso, la ves;
+3. cualquier carpeta con MANAGE_EXTERNAL_STORAGE → permisos amplios (se justifica).
+
+Por eso «descargué pero no la encuentro» casi siempre es el caso 1: la app guardó en su carpeta privada.
+
+## 4 · Las trampas
+
+- Dar todos los permisos «para que funcione».
+- Conceder MANAGE_EXTERNAL_STORAGE a una app de lectura (no se justifica).
+- Notificaciones negadas y luego «no me avisa» (es por eso).
+- Conceder «solo esta vez» y luego cerrar la app: se pierde el acceso.
+- Confundir «denegado» con «no existe».
+
+## 5 · Cómo se revisa (30 segundos)
+
+Ajustes → Apps → [app] → Permisos:
+- ¿cuáles tiene? ______
+- ¿cuáles no necesita? ______
+- quítalos y prueba: si funciona, no eran necesarios.
+
+O desde terminal:
+`aapt dump permissions app.apk`
+
+## 6 · En esta casa (medido)
+
+- AniZen: 18 permisos en el manifest (medido hoy): se revisan uno a uno, no se condena por el número.
+- AntiGem: usó termux-api para compartir archivos con el sistema, en vez de pedir todo el almacenamiento.
+- El script del taller fallaba al escribir en `/tmp` (no existe en Android); se cambió a `TMPDIR`.
+
+## 7 · Ejercicio de hoy
+
+Con tu app de manga:
+1. Permisos que tiene: ______
+2. Permiso que le quitarías: ______
+3. ¿Sigue descargando sin él? sí / no
+
+---
+
+# La Bandita 73 · SAF: por qué una app te pide «elegir una carpeta»
+
+*Cuando instalas o restauras algo y la app te abre el selector de carpetas de Android, está usando SAF (Storage Access Framework): el modo moderno y seguro de acceder a archivos sin pedir acceso total.*
+
+---
+
+## 1 · La idea, con Feynman
+
+SAF es como un conserje: la app no entra a tu casa; el conserje va, toma lo que le señalas y se lo entrega.
+Tú eliges qué carpeta compartir (una sola vez) y la app solo ve esa.
+
+---
+
+## 2 · Cuándo lo verás
+
+- Al restaurar un respaldo («Selecciona el archivo .bk.zip»).
+- Al crear un respaldo («Elige dónde guardar»).
+- Al instalar una extensión desde un archivo.
+- Al descargar contenido a una carpeta tuya.
+
+## 3 · Por qué existe
+
+Antes, las apps pedían acceso a todo el almacenamiento (riesgo enorme). SAF cambia eso:
+- la app pide un documento o una carpeta concreta;
+- tú la concedes;
+- la app pierde acceso al cerrar la sesión (según el permiso).
+
+## 4 · Lo que suele ir mal (y cómo se arregla)
+
+| Problema | Causa | Arreglo |
+|---|---|---|
+| «No puedo escribir aquí» | la carpeta elegida no concede escritura | elige otra, o «permitir modificar» al conceder |
+| «El archivo no se lee» | formato o archivo corrupto | prueba con otro archivo / verifica tamaño |
+| «Se perdió el acceso» | reinicio de la app | vuelve a elegir la carpeta |
+| «Descarga invisible» | guardó en carpeta privada | elige la carpeta con el selector |
+| «No veo mi carpeta» | está en la raíz protegida | usa Download o Documents |
+
+## 5 · Las trampas
+
+- Dar acceso a la carpeta raíz del almacenamiento (expone todo): mejor una subcarpeta.
+- Pensar que elegir la carpeta da permiso permanente (a veces solo «esta vez»).
+- Restaurar un respaldo desde una carpeta que luego se mueve.
+- Confundir el selector de Android con el gestor de archivos de la app.
+
+## 6 · En esta casa (medido)
+
+- Kototoro y AniZen usan SAF para descargas y respaldos: por eso ves el selector del sistema.
+- En el taller, los scripts usan `$HOME` y `$TMPDIR` directamente porque son del propio entorno; las apps, en cambio, no pueden pedir eso: necesitan SAF.
+
+## 7 · Ejercicio de hoy
+
+Cuando la próxima app te abra el selector:
+1. ¿Qué te pide: archivo o carpeta? ______
+2. ¿Qué elegiste? ______
+3. ¿Funcionó a la primera? ______
+
+---
+
+# La Bandita 74 · Leer un JSON sin ser programador
+
+*Casi todos los datos que ves en una app (tu lista, una extensión, un respaldo) viajan en JSON: texto con llaves. Leerlo es más fácil de lo que parece, y sirve para comprobar cualquier dato.*
+
+---
+
+## 1 · La idea, con Feynman
+
+JSON es una manera de escribir una lista ordenada, como una libreta con apartados:
+- `{ }` = una caja (objeto) con etiquetas.
+- `[ ]` = una lista de cosas.
+- `"clave": valor` = una etiqueta y lo que lleva.
+- `,` separa; `:` asigna.
+
+Ejemplo:
+```json
+{
+  "nombre": "ShinKu",
+  "version": "2.8.9",
+  "modulos": ["app", "domain", "data"],
+  "descargas": 5
+}
+```
+Se lee como una ficha: nombre ShinKu, versión 2.8.9, tres módulos, cinco descargas.
+
+---
+
+## 2 · Las cuatro formas que hay dentro
+
+1. Texto (entre comillas): `"app"`.
+2. Número (sin comillas): `5`.
+3. Verdadero/falso: `true` / `false`.
+4. Nulo (vacío): `null`.
+Y las anidadas: listas `[]` y objetos `{}` dentro.
+
+## 3 · Para qué lo usas sin saberlo
+
+- Ver el estado de un espejo (`estado.json`).
+- Leer la respuesta de una API (`gh api`).
+- Comprobar un respaldo (a veces es JSON dentro de un zip).
+- Entender el índice de extensiones (`index.min.json`).
+
+## 4 · Cómo mirar un JSON enorme
+
+- Con `jq` en el terminal:
+```bash
+jq '.repos | length' estado.json        # cuántos repos
+jq '.repos[0]' estado.json              # el primero
+jq '.repos[] | select(.fallos) | .repo' estado.json   # los que fallaron
+```
+- O con un editor de texto: buscar `"clave"` y seguir las comillas.
+
+`jq` es el cuchillo suizo del JSON: filtra, cuenta, transforma. Sin él, se lee a ojo.
+
+## 5 · Las trampas
+
+- **Comillas tipográficas** («» o “”) en vez de rectas: no es JSON válido.
+- **Coma final** antes del cierre: error clásico.
+- **Confiar en el orden**: las claves no tienen orden obligatorio.
+- **Confundir `null` con ausente**: null es «existe y está vacío»; ausente es «no está».
+- **Leer 1.000 líneas a ojo**: usa `jq`.
+
+## 6 · En esta casa (medido)
+
+- `estado.json` del espejo: un objeto con la lista de repos, cada uno con su cabeza, issues, releases y fecha de lectura.
+- El informe de enlaces: `{"fichas": 70, "repos": {...}, "urls": {...}}`, 70 repos todos `vivo`.
+- El error de un lector propio: se leía `release-group` cuando la clave es `release-groups`; con `jq` se habría visto en un segundo.
+
+## 7 · Ejercicio de hoy
+
+```bash
+echo '{"app":"marea","version":1,"modulos":["a","b"],"vivo":true}' > "$TMPDIR/p.json"
+jq '.app, .modulos | length' "$TMPDIR/p.json"
+```
+1. ¿Qué imprime? ______
+2. Y `jq '.vivo'`? ______
+
+---
+
+## 8 · JSON frente a los otros formatos que verás
+
+| Formato | Aspecto | Se usa para |
+|---|---|---|
+| JSON | `{"clave": valor}` | APIs, estado, índices, respaldos |
+| YAML | `clave: valor` con sangría | configuración, workflows de GitHub |
+| CSV | `a,b,c` por líneas | tablas, catálogos |
+| TSV | `a\tb\tc` | datos con texto que lleva comas |
+| XML | `<etiqueta>valor</etiqueta>` | Android (manifest, recursos) |
+| TOML | `clave = valor` | configuración (gradle versions a veces) |
+| Protobuf | binario | respaldos de la familia Tachiyomi |
+
+Sabes leer JSON → sabes leer casi todo: los demás son variantes con el mismo espíritu (clave y valor, o fila y columna).
+
+Dos consejos que valen en todos:
+1. Los espacios y saltos de línea en JSON no importan (menos dentro de las comillas).
+2. Si un fichero se ve binario (`�`), no es texto: usa la herramienta de su formato (`protoc --decode`, `unzip`, `jq` si es JSON comprimido con gzip).
+
+Y el rescate universal: cuando algo no parsea, la primera línea del error suele decir la línea y la columna exacta del fallo. Ve allí antes de buscar en todo el fichero.
+
+Un último truco honesto: si un dato te importa, guárdalo con su fecha al lado. Un JSON sin fecha es una foto sin pie: en un mes no sabrás si sigue siendo cierto. En esta casa cada informe lleva su `fecha` y cada espejo su `leidoEn`, justo por eso.
+
+## 9 · Resumen en una línea
+
+JSON se lee como una libreta: cajas `{}` con etiquetas, listas `[]`, comas que separan, comillas para el texto y números sin comillas. Con `jq` se consulta, con la fecha al lado se conserva, y con la primera línea del error se depura. Con eso puedes comprobar cualquier dato de cualquier app sin ser programador: abrir, contar, filtrar y decidir.
+
+Y si un día el dato no cuadra, no lo maquilles: anota la diferencia, busca la causa y publica las dos cifras. Eso es lo que separa un dato de un adorno.
+
+---
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Necesito saber matemáticas para esto?**
