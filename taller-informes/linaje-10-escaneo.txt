@@ -1,0 +1,57 @@
+  Animetail        2960 ficheros ·  2010 .kt únicos · runBlocking 24 · readBytes() 15 · Bitmap.createBitmap 4 · synchronized 37
+  Animiru          1847 ficheros ·  1115 .kt únicos · runBlocking 9 · readBytes() 4 · Bitmap.createBitmap 1 · synchronized 12
+  Kybio            1667 ficheros ·  1092 .kt únicos · runBlocking 3 · readBytes() 7 · Bitmap.createBitmap 2 · synchronized 18
+  TachiyomiAZ      1775 ficheros ·   753 .kt únicos · runBlocking 9 · readBytes() 2 · Bitmap.createBitmap 0 · synchronized 5
+  TachiyomiSY      2151 ficheros ·  1449 .kt únicos · runBlocking 8 · readBytes() 6 · Bitmap.createBitmap 3 · synchronized 22
+  anikku           2345 ficheros ·  1275 .kt únicos · runBlocking 21 · readBytes() 7 · Bitmap.createBitmap 2 · synchronized 9
+  komikku          2301 ficheros ·  1417 .kt únicos · runBlocking 34 · readBytes() 8 · Bitmap.createBitmap 3 · synchronized 14
+  tachiyomiJ2K     1408 ficheros ·   698 .kt únicos · runBlocking 8 · readBytes() 7 · Bitmap.createBitmap 2 · synchronized 4
+  tsundoku         1870 ficheros ·  1261 .kt únicos · runBlocking 24 · readBytes() 18 · Bitmap.createBitmap 2 · synchronized 46
+  yokai            1783 ficheros ·   883 .kt únicos · runBlocking 24 · readBytes() 3 · Bitmap.createBitmap 5 · synchronized 5
+
+  idénticos byte a byte entre pares (.kt):
+    Animetail      ∩ Animiru        =   193
+    Animetail      ∩ Kybio          =   233
+    Animetail      ∩ TachiyomiAZ    =     3
+    Animetail      ∩ TachiyomiSY    =   221
+    Animetail      ∩ anikku         =   131
+    Animetail      ∩ komikku        =   118
+    Animetail      ∩ tachiyomiJ2K   =     8
+    Animetail      ∩ tsundoku       =   178
+    Animetail      ∩ yokai          =    20
+    Animiru        ∩ Kybio          =   295
+    Animiru        ∩ TachiyomiAZ    =     1
+    Animiru        ∩ TachiyomiSY    =   273
+    Animiru        ∩ anikku         =   122
+    Animiru        ∩ komikku        =   107
+    Animiru        ∩ tachiyomiJ2K   =     4
+    Animiru        ∩ tsundoku       =   233
+    Animiru        ∩ yokai          =     7
+    Kybio          ∩ TachiyomiAZ    =     3
+    Kybio          ∩ TachiyomiSY    =   546
+    Kybio          ∩ anikku         =   111
+    Kybio          ∩ komikku        =   169
+    Kybio          ∩ tachiyomiJ2K   =     8
+    Kybio          ∩ tsundoku       =   424
+    Kybio          ∩ yokai          =    20
+    TachiyomiAZ    ∩ TachiyomiSY    =     3
+    TachiyomiAZ    ∩ anikku         =     9
+    TachiyomiAZ    ∩ komikku        =    13
+    TachiyomiAZ    ∩ tachiyomiJ2K   =     7
+    TachiyomiAZ    ∩ tsundoku       =     4
+    TachiyomiAZ    ∩ yokai          =    10
+    TachiyomiSY    ∩ anikku         =   114
+    TachiyomiSY    ∩ komikku        =   187
+    TachiyomiSY    ∩ tachiyomiJ2K   =     8
+    TachiyomiSY    ∩ tsundoku       =   408
+    TachiyomiSY    ∩ yokai          =    18
+    anikku         ∩ komikku        =   455
+    anikku         ∩ tsundoku       =   114
+    anikku         ∩ yokai          =    14
+    komikku        ∩ tachiyomiJ2K   =     2
+    komikku        ∩ tsundoku       =   175
+    komikku        ∩ yokai          =    31
+    tachiyomiJ2K   ∩ tsundoku       =     8
+    tachiyomiJ2K   ∩ yokai          =    12
+    tsundoku       ∩ yokai          =    20
+  JSON: /data/user/0/ai.antigem/files/home/projects/audit/_informes/linaje-escaneo.json
