@@ -387,6 +387,660 @@ La regla corta: menos apps con permisos, menos superficie. Desconfía de lo que 
 
 ---
 
+# La Bandita 82 · El cajón ordenado: clasificar tus apps de Shizuku por pisos
+
+*Cuando tienes más de tres apps que piden Shizuku, el problema deja de ser instalarlas y pasa a ser saber cuál hace qué. Esto propone un cajón por pisos, de lo inofensivo a lo delicado.*
+
+---
+
+## 1 · La idea, con Feynman
+
+El permiso de Shizuku es una sola llave, pero cada app la usa para una cosa distinta: unas ordenan, otras congelan, otras desinstalan. Si todas están en el mismo cajón, un día coges la del piso peligroso creyendo que era la del piso seguro.
+
+La regla del taller: **un piso, una clase de tarea; lo delicado, arriba y con etiqueta**.
+
+---
+
+## 2 · Los pisos (de menos a más delicado)
+
+### Piso 1 · Leer (inofensivo)
+Apps que solo **miran**: listan paquetes, permisos, versiones, estado del sistema.
+Comandos típicos que pueden usar: `pm list packages`, `dumpsys`, `getprop`.
+Riesgo: casi ninguno (leer no rompe).
+
+### Piso 2 · Ordenar (reversible)
+Apps que **cambian cosas que se deshacen solas** o con un toque: congelar/descongelar una app, limpiar caché, ajustar densidad, activar un permiso puntual.
+Comandos: `pm disable-user`, `pm enable`, `pm trim-caches`, `settings put`.
+Riesgo: bajo si sabes deshacerlo. Apunta lo que cambias.
+
+### Piso 3 · Cambiar el sistema (con cuidado)
+Apps que tocan **ajustes del sistema o de identidad**: propiedades `ro.*` de identidad, escalas de animación, DNS privado.
+Comandos: `setprop`, `settings put global`.
+Riesgo: medio. Las propiedades de identidad se restauran al reiniciar casi siempre; los ajustes persisten.
+
+### Piso 4 · Desinstalar / modificar apps (delicado)
+Apps que **quitan o modifican** otras apps: desinstalar para el usuario, deshabilitar de raíz.
+Comandos: `pm uninstall -k --user 0`, `pm disable`.
+Riesgo: alto para el teléfono si quitas algo del sistema. Antes: respaldo y saber reinstalar (`cmd package install-existing`).
+
+### Piso 5 · Permisos y seguridad (máximo)
+Apps que gestionan **otros permisos o el dispositivo entero**: Device Owner (Dhizuku), gestores de permisos, firewalls.
+Riesgo: máximo. Aquí se lee quién lo hizo antes de instalar.
+
+---
+
+## 3 · La tabla de decisión
+
+| Pregunta | Si sí | Piso |
+|---|---|---|
+| ¿Solo lee? | | 1 |
+| ¿Se deshace fácil? | | 2 |
+| ¿Cambia un ajuste del sistema? | | 3 |
+| ¿Quita o modifica apps? | | 4 |
+| ¿Otorga permisos o gobierna el dispositivo? | | 5 |
+
+## 4 · Las trampas
+
+- Una app puede hacer varias cosas: si es del piso 4, va al piso 4 aunque también liste (el más alto manda).
+- «Solo mirar» puede escribir si el botón está ahí: prueba primero con una app tuya.
+- Actualizar una app puede subirle los permisos: revisa después de cada actualización.
+- Tener dos apps que hacen lo mismo en pisos distintos: elige una.
+
+## 5 · En esta casa (medido)
+
+- Shizuku presta `adb shell`: lo que puede el shell (leer, `pm disable-user`, `settings`) y lo que no (`/system`, kernel) está tabulado con evidencia en el taller.
+- La regla: sin vía = rojo; un botón que dice «aplicado» sin aplicar es el peor fallo posible.
+- Dhizuku (Device Owner) es una llave distinta: su piso es el 5 aunque no sea Shizuku.
+
+## 6 · Ejercicio de hoy
+
+Haz tu índice: escribe tus apps que usan Shizuku y ponle piso a cada una:
+1. ______ → piso ___
+2. ______ → piso ___
+3. ______ → piso ___
+Si alguna está en el piso 4 o 5 y no sabes qué hace exactamente: desinstálala hoy.
+
+---
+
+# La Bandita 83 · Preguntas de la fila
+
+*Las dudas que aparecen cuando ya tienes el taller montado y no sabes qué instalar primero. Respuestas cortas, con criterio.*
+
+---
+
+## 1 · «¿Cuál instalo primero si solo puedo una?»
+
+Del centro del problema, no del catálogo. Pregúntate qué tarea concreta quieres resolver hoy:
+- si quieres quitar una app del sistema → una del piso 4;
+- si quieres congelar una app que gasta batería → una del piso 2;
+- si solo quieres ver qué hay instalado → una del piso 1.
+
+Una sola, la que resuelve tu tarea de hoy. Mañana, otra.
+
+## 2 · «¿Las que son de pago valen la pena?»
+
+A veces: el pago suele ser por funciones avanzadas o por desarrollo. Antes de pagar: prueba la gratis, mira sus permisos (parte 29), revisa quién la mantiene (parte 17). Pagar por una app abandonada no arregla que esté abandonada.
+
+## 3 · «¿Puedo tener dos a la vez?»
+
+Puedes, pero deberías usar una y entenderla antes de sumar la segunda. Dos congeladores a la vez pueden pelearse por el mismo estado.
+
+## 4 · «¿Por qué una app pide el permiso y después no hace nada?»
+
+Tres causas típicas: (a) no diste el permiso a esa app (Shizuku lo concede por app); (b) la puerta se cerró (reinicio sin root); (c) la app es de otro piso y no encuentra lo que busca. Revisa el estado de Shizuku primero («en ejecución»).
+
+## 5 · «¿Se pierde el permiso al reiniciar?»
+
+Sin root, sí: se cierra la puerta. Hay que volver a abrirla por ADB inalámbrico. Con root, arranca sola.
+
+## 6 · «¿Es seguro usar apps del piso 4?»
+
+Es posible, con respaldo y con la reinstalación a mano (`cmd package install-existing <paquete>`). Si no sabes hacer eso, quédate en el piso 2 hasta aprenderlo.
+
+## 7 · «¿Cómo sé que una app de Shizuku es de fiar?»
+
+- Su repo existe y está vivo hoy (parte 17).
+- Su licencia es clara (parte 13).
+- Pide solo lo que usa (parte 29).
+- Tiene releases versionadas (no un APK suelto).
+Ninguna de las cuatro garantiza que sea buena, pero las cuatro juntas descartan lo peor.
+
+## 8 · «¿Y si la app que necesito no existe?»
+
+Escribe la necesidad (no la solución): «quiero ver qué apps del sistema puedo congelar sin romper nada». Con eso, busca en la lista del vecino (parte 78) o pregunta en el Discord del proyecto. Y si sabes programar, ese es un issue para el proyecto: una función pedida con caso de uso.
+
+## 9 · «¿Se puede usar sin PC?»
+
+Sí, si el teléfono permite emparejar depuración inalámbrica consigo mismo (Android 11+). Si no, necesitas un PC una vez para arrancar.
+
+## 10 · «¿Qué hago si dejo el teléfono lento?»
+
+- Revisa qué congela/descongela en bucle (el espejo de procesos: parte 59).
+- Desinstala lo que no uses.
+- Reinicia (se limpian los permisos delegados que no necesitas).
+
+---
+
+La regla de la fila: **una app, una tarea, una semana de uso antes de la siguiente.**
+
+---
+
+# La Bandita 84 · Glosario de la cosecha
+
+*Las palabras que se repiten en estas piezas, dichas una vez y bien.*
+
+---
+
+- **Shizuku**: app que presta permisos de sistema a otras apps sin root, mediante un servidor local.
+- **ADB** (Android Debug Bridge): el puente de depuración del sistema; da un shell con permisos especiales.
+- **ADB inalámbrico**: ADB por Wi-Fi con emparejamiento por código (Android 11+).
+- **Dhizuku**: app que presta permisos de **Device Owner** (otra llave distinta de root y de Shizuku).
+- **Device Owner**: figura administrativa que puede gobernar el dispositivo (gestión de apps, políticas).
+- **Permiso delegado**: permiso que un dueño presta a una app y puede retirar.
+- **UID**: identificador de usuario del sistema (0 = root, 2000 = shell).
+- **Binder**: mecanismo de Android por el que dos procesos se hablan.
+- **Root**: control total del sistema (usuario `su`); no es lo mismo que Shizuku.
+- **Servidor local**: el proceso que Shizuku arranca dentro del teléfono.
+- **SPDX**: identificador estándar de licencia (MIT, Apache-2.0, GPL-3.0…), el que se puede citar sin interpretar.
+- **Ausencia firmada**: declarar que no hay licencia, en vez de inventar una.
+- **Fork**: copia de un proyecto en otra cuenta, que puede seguir por su cuenta.
+- **Release**: versión publicada, con sus APK descargables y su etiqueta.
+- **APK**: el paquete instalable de una app Android.
+- **Piso** (de esta serie): nivel de riesgo de una app según lo que modifica (1 leer … 5 permisos).
+- **Puerta**: metáfora de Shizuku (se abre con ADB o root y se cierra al reiniciar).
+- **Puente**: lo que Shizuku es: no da la llave, presta el paso.
+
+---
+
+## La frase que resume el glosario
+
+**Shizuku presta el paso; root da la llave; Dhizuku administra la casa: tres cosas distintas con tres riesgos distintos.**
+
+---
+
+# La Bandita 85 · La varita: lo que Shizuku puede y no puede (con casos reales)
+
+*La metáfora de la varita: parece magia, pero cada hechizo tiene su lista. Esto es la lista, con casos que se pueden probar.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Shizuku es una varita que presta la mano del sistema (`adb shell`): mueve cosas, pero solo las que esa mano alcanza.
+La varita no abre puertas que la mano no abriría: hace lo mismo que ADB, pero desde dentro del teléfono y sin cable.
+
+---
+
+## 2 · El hechizo completo: lo que sí puede (verificado)
+
+Con permisos de `shell` (Shizuku/ADB):
+
+| Tarea | Comando | Efecto |
+|---|---|---|
+| Leer identidad del telefono | `getprop ro.product.model` | muestra el modelo |
+| Congelar una app | `pm disable-user <paquete>` | desaparece de la lista hasta descongelar |
+| Descongelar | `pm enable <paquete>` | vuelve |
+| Ver permisos de una app | `dumpsys package <paquete>` | lista permisos y estado |
+| Limpiar caché | `pm trim-caches` | libera espacio de cachés |
+| Escala de animación | `settings put global window_animation_scale 0.5` | más fluida (o más rápida) |
+| Densidad / tamaño | `wm density` / `wm size` | ajusta pantalla |
+| DNS privado | `settings put global private_dns_mode` | configura |
+| Leer apps instaladas | `pm list packages` | lista completa |
+| Escribir propiedades de identidad | `setprop ro.*` | cambia lo declarado |
+
+## 3 · Lo que NO puede (sin root)
+
+- Escribir en `/system` o montar particiones.
+- Tocar el kernel o SELinux.
+- Sustituir el driver de OpenGL ES.
+- Forzar Vulkan real en una app.
+- Falsificar IMEI, número de serie, MAC o Android ID (además de prohibido por principio).
+
+Una app que promete eso sin root está mintiendo o pide root de verdad.
+
+## 4 · Tres casos reales, contados
+
+**Caso A · Desbloat suave.** Congelar una app preinstalada que no usas (`pm disable-user`). Reversible con `pm enable`. Piso 2.
+
+**Caso B · Ajustar la pantalla.** Cambiar densidad para ver más contenido (`wm density`). El sistema lo restaura con un reinicio o `wm density reset`. Piso 2–3.
+
+**Caso C · Desinstalar para el usuario.** `pm uninstall -k --user 0 <paquete>`: la app desaparece para tu usuario y se puede reinstalar (`cmd package install-existing`). Piso 4: si no sabes volver, no lo hagas.
+
+## 5 · Las trampas
+
+- Congelar algo que el sistema necesita (la UI, el teléfono): se congela y no hay vuelta fácil. Respuesta: respaldo y saber lo que haces.
+- Cambiar densidad a valores raros: la pantalla queda rara (se arregla con `wm density reset`).
+- Dar el permiso a una app del piso 5 sin mirar: poder real.
+- Creer que la varita hace magia: hace lo del shell, nada más.
+
+## 6 · En esta casa (medido)
+
+- La tabla de la sección 2 sale de las capacidades verificadas del shell en Android 13 (API 33).
+- El principio de honestidad: «una casilla gris explicada es mejor que una casilla que miente»; lo que necesita root se muestra en gris con su motivo.
+
+## 7 · Ejercicio de hoy
+
+Abre el terminal y prueba (con Shizuku activo): `pm list packages | wc -l`.
+1. Apps instaladas: ______
+2. Una que congelarías: ______
+3. Sabes descongelarla: sí/no
+
+Si la 3 es «no», no hagas la 2 todavía.
+
+---
+
+# La Bandita 86 · Los herederos: la familia Shizuku explicada
+
+*Hay muchas apps alrededor de Shizuku. Esta parte ordena quién es quién, con lo medido hoy (15-dic-2026).*
+
+---
+
+## 1 · La familia, en un mapa
+
+```
+                    RikkaApps/Shizuku (36.726 estrellas, Apache-2.0, quieto 2025-06-18)
+                              │  el original: presta adb shell
+              ┌───────────────┼───────────────────┐
+     thedjchi/Shizuku     iamr0s/Dhizuku      krishna3163/OmniShizuku
+     (7.417 estrellas,    (4.983 estrellas,    (143 estrellas,
+      fork vivo)           GPL-3.0)              GPL-3.0)
+     el mismo Shizuku     otra llave:          la caja de herramientas
+     con cambios          Device Owner        (Shizuku + ADB + Dhizuku)
+```
+
+## 2 · Qué es cada uno
+
+- **RikkaApps/Shizuku**: el original. Presta `adb shell`. Su último push fue 2025-06-18: está quieto (no muerto: quieto).
+- **thedjchi/Shizuku**: un fork del mismo proyecto que sigue publicando (push 2026-07-15). Un fork no hereda la fama del original: se mide por su propio árbol.
+- **iamr0s/Dhizuku**: no es Shizuku. Presta permisos de **Device Owner**, otra figura del sistema para gestionar el dispositivo. Es compatible en espíritu (pueden convivir), no equivalente.
+- **krishna3163/OmniShizuku**: una utilidad que reúne flujos de Shizuku, ADB y Dhizuku en un solo sitio; declara soporte para teléfono, Android TV y Wear OS. Su licencia hoy es GPL-3.0 (la pieza vieja midió Apache-2.0: se declara el cambio).
+
+## 3 · Fork, heredero, original: la regla
+
+Un heredero es un fork que **mantiene vivo** el propósito del original. Para saber si lo es, se miran:
+1. Su licencia (¿respeta la del original?).
+2. Su actividad (¿push reciente?).
+3. Sus cambios (¿aporta o solo rebrandea?).
+4. Su relación declarada (¿dice de dónde sale?).
+
+Sin las cuatro, es una copia; con las cuatro, un heredero.
+
+## 4 · Las trampas
+
+- Creer que el fork es el original (el original sigue ahí, quizá quieto).
+- Instalar dos que compiten por lo mismo.
+- Confundir Dhizuku con Shizuku (otra llave).
+- Fiarse del nombre: «Shizuku» en el nombre no da permisos.
+
+## 5 · En esta casa (medido el 15-dic)
+
+| Repo | ★ | Licencia | Push |
+|---|---:|---|---|
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.726 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.417 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 4.983 | GPL-3.0 | 2026-12-15 |
+| [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
+
+Cada uno con su URL en la parte 76.
+
+## 6 · ¿Cuál elijo?
+
+- Si quieres el puente clásico: el original o su fork vivo, según quien tenga releases recientes.
+- Si necesitas Device Owner (gestionar el teléfono de otro): Dhizuku.
+- Si quieres una caja que reúna todo: OmniShizuku (y recuerda: no se ha auditado su código).
+
+## 7 · Ejercicio de hoy
+
+Mira la tabla y responde:
+1. ¿Cuál tiene más estrellas? ______
+2. ¿Cuál se movió hoy? ______
+3. ¿Cuál elegirías para congelar apps? ______
+4. ¿Cuál para Device Owner? ______
+(La 1 no decide: la 2 y las necesidades sí.)
+
+---
+
+# La Bandita 87 · El pulso: cómo se mide la familia Shizuku
+
+*La casa mide antes de recomendar. Esta parte enseña el pulso exacto que se le tomó a la familia el 15-dic-2026, para que cualquiera lo repita con sus propios números.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Medir un proyecto es como pesarse: el número solo sirve si dices la báscula, la hora y si llevas abrigo.
+Aquí: la herramienta (API de GitHub), la hora (15-dic) y el qué (estrellas, licencia, último push).
+
+---
+
+## 2 · Los seis datos que se toman
+
+1. **Estrellas** (`stargazers_count`): popularidad, no calidad.
+2. **Licencia** (`license.spdx_id`): el permiso.
+3. **Último push** (`pushed_at`): la señal de vida.
+4. **Temas** (`topics`): qué declara ser.
+5. **Última release** (`releases/latest`): qué publica.
+6. **Creado** (`created_at`): su edad.
+
+Con los seis se puede escribir una ficha completa (parte 76 la aplica).
+
+## 3 · El comando exacto
+
+```bash
+gh api repos/krishna3163/OmniShizuku \
+  --jq '.stargazers_count, .license.spdx_id, .pushed_at, .created_at, (.topics|join(","))'
+gh api repos/krishna3163/OmniShizuku/releases/latest --jq '.tag_name, .published_at'
+```
+
+Repítelo para cada repo de la familia y tendrás la tabla de hoy.
+
+## 4 · Cómo se lee el pulso
+
+- Si el push es de esta semana → vivo.
+- Si es de hace meses → lento (no muerto).
+- Si es de hace años → abandonado, salvo proyecto terminado.
+- Si la licencia no aparece → no hay permiso claro.
+- Si la release es vieja pero el push es nuevo → publica poco.
+- Si el push es nuevo y no hay release → cambios sin publicar.
+
+## 5 · Las trampas del pulso
+
+- Medir una vez y citar para siempre: las estrellas y el push caducan en semanas.
+- Comparar números de días distintos sin decirlo.
+- Confundir fork con original (el fork hereda estrellas de su cuenta, no de su padre).
+- Creer que `pushed_at` dice que hay release: son campos distintos.
+
+## 6 · El pulso de hoy (15-dic-2026)
+
+| Repo | ★ | Licencia | Push |
+|---|---:|---|---|
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.726 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.417 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 4.983 | GPL-3.0 | 2026-12-15 |
+| [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
+| [krishna3163/best_shizuku_apps_for_android_no_root](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root) | 202 | MIT | 2026-12-15 |
+
+Veredicto del pulso: la familia está viva (tres con push de hoy), con el original quieto y dos proyectos que cambiaron de licencia respecto a lo medido en octubre.
+
+## 7 · Ejercicio de hoy
+
+Corre el comando de la sección 3 para un repo que te guste y anota:
+1. Repo: ______
+2. ★: ______ 3. Licencia: ______ 4. Push: ______
+¿Coincide con lo que tu memoria decía? Casi nunca coincide del todo.
+
+---
+
+# La Bandita 88 · El taller: montar tus herramientas sin caos
+
+*Una vez que decides usar Shizuku, el siguiente problema es práctico: dónde poner las apps, cómo recordar lo que cambiaste y cómo deshacerlo.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un taller ordenado es una mesa con cajones etiquetados: no buscas el destornillador, lo tomas.
+Sin orden: el permito mágico se convierte en un caos de apps que no recuerdas para qué instalaste.
+
+---
+
+## 2 · El método del cajón (20 minutos, por pisos)
+
+**Piso 1 · una bandeja para leer** (1–2 apps): las que solo muestran datos.
+**Piso 2 · una bandeja para ordenar** (1–2): congelar/descongelar, ajustes reversibles.
+**Piso 3 · un cajón cerrado** (1): cambios del sistema.
+**Piso 4 · un cajón con llave** (solo si de verdad lo necesitas): desinstaladores.
+**Piso 5 · una caja fuerte** (nada, salvo proyecto de confianza): permisos/Device Owner.
+
+Regla: **nunca dos apps en el mismo piso haciendo lo mismo**.
+
+## 3 · La libreta del taller
+
+Una nota (o un fichero) con una línea por cambio:
+```
+2026-12-15 · congelé com.ejemplo.app con X · para descongelar: pm enable com.ejemplo.app
+```
+Sin libreta, el caos vuelve en tres días. Con libreta, cada cambio es reversible.
+
+## 4 · Deshacer (lo que casi nadie prepara)
+
+- Congelar → `pm enable <paquete>`.
+- Densidad → `wm density reset`.
+- Ajuste global → devolver el valor original (usual: `settings delete global <clave>`).
+- Desinstalado para usuario → `cmd package install-existing <paquete>`.
+Antes de tocar: **escribe el comando de vuelta**. Es el criterio de un cambio reversible (parte 82).
+
+## 5 · Las trampas
+
+- Instalar por piso sin revisar qué hace.
+- Congelar apps del sistema que el teléfono necesita.
+- No anotar los cambios.
+- Confundir lo que hace una app con lo que promete su nombre.
+
+## 6 · En esta casa (medido)
+
+- El taller tiene su propio método: una herramienta por tarea, pruebas por herramienta y registro de lo que se hace (este archivo es prueba).
+- Los candados evitan que dos procesos escriban a la vez: también es orden del taller.
+
+## 7 · Ejercicio de hoy
+
+Monta tu cajón de verdad:
+1. Apps que usan Shizuku: ______
+2. Piso de cada una: ______
+3. La primera que desinstalarás (repetida o insegura): ______
+
+---
+
+# La Bandita 89 · Seguridad: cómo evaluar una app que pide Shizuku
+
+*Dar el permiso es entregar poder. Esta parte es la lista de comprobación antes de entregarlo, sin alarmismo y sin ingenuidad.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Es como dejar entrar a un técnico: miras su identificación (quién es), qué herramientas trae (qué pide) y si tienes forma de echarlo (cómo se revoca).
+Con las tres respuestas, decides.
+
+---
+
+## 2 · Las siete preguntas antes de instalar
+
+1. **¿Quién la hace?** Repo público, autor identificable, historial.
+2. **¿Está viva?** Último push, releases (parte 87).
+3. **¿Qué licencia?** Sin licencia clara → solo consulta (parte 13).
+4. **¿Qué pide al sistema?** Su manifest: ¿solo lo que necesita?
+5. **¿Qué hace con el permiso?** README + código si es abierto.
+6. **¿Cómo la revoco?** El permiso de Shizuku se quita por app; ¿sé hacerlo?
+7. **¿Qué pasa si falla?** ¿Puedo deshacer el cambio?
+
+Si alguna respuesta es «no sé», no instales todavía.
+
+## 3 · Las banderas rojas
+
+- APK suelto, sin repo ni release versionada.
+- Firma distinta entre versiones (parte 21).
+- Pide permisos sin relación con lo que hace.
+- Promete lo imposible sin root: saltar verificación de Google, falsificar IMEI.
+- Pide dinero por una función que en el repo es gratis.
+- «Actualízate por este enlace de Telegram».
+
+## 4 · Las banderas verdes
+
+- Repo con licencia, releases firmadas y changelog.
+- Código legible y pequeño.
+- Issues atendidos.
+- Permiso mínimo (solo lo que usa).
+- Documentación honesta sobre lo que no puede hacer.
+
+## 5 · Cómo se revoca (lo que casi nadie prepara)
+
+1. Abre Shizuku → apps autorizadas.
+2. Retira el permiso de la app que ya no uses.
+3. Desinstálala si no la necesitas.
+4. Reinicia si algo quedó raro (sin root, la puerta se cierra y se limpia).
+
+## 6 · En esta casa (medido)
+
+- Ninguna ficha de esta casa audita binarios: se declara la ausencia antes de que alguien instale.
+- La regla de honestidad: un botón que dice «aplicado» sin aplicar es el peor fallo posible.
+- La familia se mide hoy: tres repos con push de hoy, uno quieto, dos licencias cambiadas (se declaran).
+
+## 7 · Ejercicio de hoy
+
+Coge una app que uses y pasa las 7 preguntas:
+1. Quién: ______ 2. Viva: ______ 3. Licencia: ______ 4. Permisos: ______
+5. Qué hace: ______ 6. Revocar: ______ 7. Deshacer: ______
+¿Cuántas sabes? Si son menos de 7, ya sabes qué investigar antes de conceder nada.
+
+---
+
+# La Bandita 90 · Cuándo NO usar Shizuku (y qué usar en su lugar)
+
+*La herramienta menos peligrosa es la que no hace falta. Esta parte cierra el tema diciendo cuándo el puente sobra.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Un taller de mecánica no sirve para colgar un cuadro: usa el martillo. Shizuku es un martillo grande; la mitad de las tareas no lo necesitan.
+
+---
+
+## 2 · Las situaciones en que sobra
+
+| Quieres… | No necesitas Shizuku: basta con |
+|---|---|
+| desinstalar una app normal | Ajustes → Apps → Desinstalar |
+| limpiar datos de una app | Ajustes → Apps → Almacenamiento → Borrar datos |
+| activar 2FA | su app de autenticación |
+| cambiar tu launcher | instalar otro launcher |
+| quitar anuncios de una app con pago | la versión de pago |
+| ver qué apps tienes | Ajustes → Apps |
+| cambiar de app de manga | respaldo y restaurar |
+
+## 3 · Cuándo sí vale la pena
+
+- Deshabilitar apps preinstaladas que no se pueden desinstalar (piso 2–4).
+- Ajustes que Android no expone (densidad exacta, tasa de refresco).
+- Tareas repetidas sobre muchas apps (con un script que entiendas).
+- Leer estado del sistema que Ajustes no muestra.
+
+## 4 · Cuándo NO vale la pena
+
+- Para una sola tarea que Ajustes ya hace.
+- Si no sabes deshacerlo.
+- Si el permiso acaba en una app que no conoces.
+- Si lo haces por moda: el permiso no es el oficio (el meme de la parte 76).
+
+## 5 · El árbol de decisión
+
+1. ¿Ajustes ya lo hace? → Úsalo y ya.
+2. ¿Hay una app oficial para eso? → Úsala.
+3. ¿Se puede hacer sin permiso delegado? → Hazlo así.
+4. ¿Es reversible y entiendes qué hace? → Shizuku, piso 2.
+5. ¿No es reversible? → Respaldo + saber reinstalar, o no lo hagas.
+
+## 6 · En esta casa (medido)
+
+- El principio de honestidad: preferimos un error rojo y honesto a un app que miente con un «aplicado».
+- La regla de permisos: nunca se usa `sudo`/`su` por cuenta propia; solo cuando el dueño lo pide.
+
+## 7 · Ejercicio de hoy
+
+Piensa en una tarea que querías resolver con Shizuku:
+1. Tarea: ______
+2. ¿Ajustes ya la hace? ______
+3. ¿Necesitas el permiso de verdad? ______
+Si la 2 es sí, has ahorrado el permiso.
+
+---
+
+# La Bandita 91 · El futuro de la familia: qué observar en los próximos meses
+
+*Un proyecto vivo cambia. Esta parte dice qué señales mirar para saber si la familia Shizuku sigue sana dentro de tres meses, sin depender de esta pieza.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Una foto envejece; una lista de lo que hay que mirar no. Esto es la lista: si vuelves en marzo y miras las cinco señales, sabrás lo que pasó sin repetir todo el trabajo.
+
+---
+
+## 2 · Las cinco señales (y dónde se miran)
+
+1. **El original sigue quieto o se movió** → `RikkaApps/Shizuku`, último push. Si lleva dos años quieto, el fork es la vía.
+2. **El fork publica releases** → `thedjchi/Shizuku`, releases. Un fork sin releases es solo código.
+3. **Dhizuku sigue activo** → `iamr0s/Dhizuku`, push. Es la otra llave (Device Owner).
+4. **OmniShizuku sigue vivo** → `krishna3163/OmniShizuku`, push y release. Y su licencia (hoy GPL-3.0).
+5. **La lista curada no muere** → `best_shizuku_apps…`, push y que sus enlaces sigan vivos (su contenido se re-mide, parte 78).
+
+Con las cinco tienes el pulso completo en dos minutos.
+
+## 3 · Las señales de alarma
+
+- Un repo desaparece o se archiva.
+- Cambia de licencia a algo más restrictivo sin aviso.
+- Meses sin push en todos a la vez.
+- Releases sin changelog (¿qué cambió?).
+- El APK cambia de firma entre versiones.
+
+## 4 · Qué haría la casa si pasa
+
+| Si pasa… | La casa… |
+|---|---|
+| el original se archiva | lo declara y sigue con el fork |
+| una licencia se restringe | revisa qué versión usaba y con qué permiso |
+| todo se para | migra a alternativas o mantiene lo que funciona |
+| una app desaparece | la conserva en el archivo con su fecha |
+
+## 5 · Un consejo para ti
+
+No te ates a una app: ata tu método (respaldo, permiso mínimo, libreta del taller) a ti. Las apps cambian; el método se queda.
+
+## 6 · En esta casa (medido el 15-dic)
+
+- Original: quieto desde 2025-06-18.
+- Fork: 2026-07-15.
+- Dhizuku y OmniShizuku: hoy.
+- La familia está viva hoy; la próxima medición dirá si sigue.
+
+## 7 · Ejercicio de hoy
+
+Anota tu próxima revisión (una fecha, no «algún día»): ____
+Y las cinco señales con su valor de hoy para comparar después:
+1. ____ 2. ____ 3. ____ 4. ____ 5. ____
+
+---
+
+## 8 · La medición completa en un bloque (cópiala)
+
+```bash
+for r in RikkaApps/Shizuku thedjchi/Shizuku iamr0s/Dhizuku krishna3163/OmniShizuku; do
+  echo "$r: $(gh api repos/$r --jq '.stargazers_count') estrellas · $(gh api repos/$r --jq '.license.spdx_id') · push $(gh api repos/$r --jq '.pushed_at[:10]')"
+done
+```
+
+Ese bloque es todo el pulso: cinco líneas (con la lista curada, cinco repos) y su fecha. Guárdalo con la fecha al lado (`$(date -u +%F)`) y en marzo compara: lo que cambió, cambió con nombre y número, no con sensación.
+
+---
+
+## 9 · Qué NO mirar (y por qué)
+
+- Las **estrellas** solas: la popularidad no es salud; un repo famoso puede estar quieto.
+- La **portada del README**: puede describir otra versión (pasó: un fork con el README heredado del original).
+- Los **comentarios de la tienda**: los escribe cualquiera.
+- El **número de forks**: hereda la fama del padre sin decir nada del hijo.
+
+Mira push, licencia y release: los tres datos que no se maquillan fácil.
+
+## 10 · Resumen en una línea
+
+La familia está sana hoy (tres repos con push del 15-dic): el original descansa, un fork empuja, Dhizuku ofrece la otra llave y OmniShizuku reúne las tres. Mide tú mismo con el bloque de arriba y compara en marzo con la fecha al lado, porque lo que no se fecha no se puede auditar.
+
+---
+
 ## 🔍 Cómo se verificó
 
 - **Fuente primaria**: API oficial de GitHub, consultada el **2026-12-15**, para cada repo de la familia (estrellas, licencia, último push, temas, release).
