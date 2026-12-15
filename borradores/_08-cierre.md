@@ -40,3 +40,18 @@ Remate propio: el número que no puedes repetir no es un dato, es un rumor bien 
 ---
 
 **Nota del corte (15-dic):** octava publicación, abierta con la parte 92; crece por partes hasta el rango de la casa.
+
+## ⚖️ Veredicto
+
+- **Afirmable**: las reglas de la parte 92 y los ejemplos citados salen de mediciones fechadas de la casa.
+- **Hipótesis**: que un lector nuevo pueda aplicarlas sin más contexto.
+- **No se sabe**: si el resto de la serie llega al mínimo con hechos verificados; se medirá parte a parte.
+
+## 🕳️ Huecos declarados
+
+- La pieza está iniciada: faltan las partes de tablas, fechas y estadística.
+- No se ha probado con lectores reales.
+
+## 🔁 Actualización
+
+Medida el 2026-12-15. Se amplía parte a parte; cada añadido se mide con `wc -m` y se valida con el molde. Vigencia del dato: 30 días.
