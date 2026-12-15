@@ -266,5 +266,31 @@ Afirmable: las cifras y títulos de la tabla salen de la fuente hoy. Hipótesis:
 ## 🔁 Actualización
 Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- 🪪 **identidad o ficha** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- 📀 **discos u obra** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- 🕯️ **homenaje o memoria** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- 📦 **paquete** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- 🎧 **playlist** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 06 · Canserbero: la ficha dice esto, l
+- 💽 **disco o datos** · 1 vez/veces · primera vez en: 💽 Los discos largos, pista a pista (medido)
+- 🏠 **inicio o casa** · 1 vez/veces · primera vez en: 🏠 Dónde está de verdad (enlaces declarados por la 
+- 🏷 **etiqueta** · 1 vez/veces · primera vez en: 🏷️ Las ediciones, tal como la fuente las declara
+- 🎙️ **grabación o audio** · 1 vez/veces · primera vez en: 🎙️ Grabaciones declaradas (medido hoy, 15-dic)
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 
 **Nota de la versión privada (15-dic):** 14 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

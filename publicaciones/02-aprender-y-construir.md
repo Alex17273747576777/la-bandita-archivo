@@ -1428,3 +1428,28 @@ Afirmable: los comandos y enlaces funcionan. Hipótesis: la ruta de aprendizaje 
 
 ## 🔁 Actualización
 Medida el 14-dic-2026; se ampliará con partes nuevas. Vigencia del dato: 30 días.
+
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 🧑 **persona** · 1 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 💻 **ordenador** · 1 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 🔍 **verificación** · 1 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 📜 **regla o licencia** · 1 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 📚 **bibliografía o guía** · 1 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 📈 **métrica o tendencia** · 1 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 02 · Aprender y construir
+- 💓 **firma de la casa** · 10 vez/veces · primera vez en: Cierre
+- ✗ **fallo o no** · 4 vez/veces · primera vez en: Paso 2 · Los permisos: qué llaves pide
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.

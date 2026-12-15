@@ -896,67 +896,6 @@ Coge una app que uses y pasa las 7 preguntas:
 5. Qué hace: ______ 6. Revocar: ______ 7. Deshacer: ______
 ¿Cuántas sabes? Si son menos de 7, ya sabes qué investigar antes de conceder nada.
 
----
-
-# La Bandita 90 · Cuándo NO usar Shizuku (y qué usar en su lugar)
-
-*La herramienta menos peligrosa es la que no hace falta. Esta parte cierra el tema diciendo cuándo el puente sobra.*
-
----
-
-## 1 · La idea, con Feynman
-
-Un taller de mecánica no sirve para colgar un cuadro: usa el martillo. Shizuku es un martillo grande; la mitad de las tareas no lo necesitan.
-
----
-
-## 2 · Las situaciones en que sobra
-
-| Quieres… | No necesitas Shizuku: basta con |
-|---|---|
-| desinstalar una app normal | Ajustes → Apps → Desinstalar |
-| limpiar datos de una app | Ajustes → Apps → Almacenamiento → Borrar datos |
-| activar 2FA | su app de autenticación |
-| cambiar tu launcher | instalar otro launcher |
-| quitar anuncios de una app con pago | la versión de pago |
-| ver qué apps tienes | Ajustes → Apps |
-| cambiar de app de manga | respaldo y restaurar |
-
-## 3 · Cuándo sí vale la pena
-
-- Deshabilitar apps preinstaladas que no se pueden desinstalar (piso 2–4).
-- Ajustes que Android no expone (densidad exacta, tasa de refresco).
-- Tareas repetidas sobre muchas apps (con un script que entiendas).
-- Leer estado del sistema que Ajustes no muestra.
-
-## 4 · Cuándo NO vale la pena
-
-- Para una sola tarea que Ajustes ya hace.
-- Si no sabes deshacerlo.
-- Si el permiso acaba en una app que no conoces.
-- Si lo haces por moda: el permiso no es el oficio (el meme de la parte 76).
-
-## 5 · El árbol de decisión
-
-1. ¿Ajustes ya lo hace? → Úsalo y ya.
-2. ¿Hay una app oficial para eso? → Úsala.
-3. ¿Se puede hacer sin permiso delegado? → Hazlo así.
-4. ¿Es reversible y entiendes qué hace? → Shizuku, piso 2.
-5. ¿No es reversible? → Respaldo + saber reinstalar, o no lo hagas.
-
-## 6 · En esta casa (medido)
-
-- El principio de honestidad: preferimos un error rojo y honesto a un app que miente con un «aplicado».
-- La regla de permisos: nunca se usa `sudo`/`su` por cuenta propia; solo cuando el dueño lo pide.
-
-## 7 · Ejercicio de hoy
-
-Piensa en una tarea que querías resolver con Shizuku:
-1. Tarea: ______
-2. ¿Ajustes ya la hace? ______
-3. ¿Necesitas el permiso de verdad? ______
-Si la 2 es sí, has ahorrado el permiso.
-
 ## 🔍 Cómo se verificó
 
 - **Fuente primaria**: API oficial de GitHub, consultada el **2026-12-15**, para cada repo de la familia (estrellas, licencia, último push, temas, release).
@@ -1045,4 +984,29 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 **Nota del corte (15-dic):** re-hecha desde la pieza 109 del archivo; todas las cifras de repos re-medidas hoy y los cambios declarados.
 **Nota pendiente (15-dic):** la lista curada se re-mide en la próxima pasada; su contenido no se ha verificado hoy.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 91 · El futuro de la familia: qué observar en l. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🌱 **origen o semilla** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🌐 **red o internet** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🏪 **tienda** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🛠️ **herramienta** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 📚 **bibliografía o guía** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🔍 **verificación** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- ★ **estrella o valoración** · 13 vez/veces · primera vez en: 5 · En esta casa (medido)
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+- 😄 **humor o meme** · 1 vez/veces · primera vez en: 🔗 Enlaces
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 91 · El futuro de la familia: qué observar en l · # La Bandita 90 · Cuándo NO usar Shizuku (y qué usar en su l. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

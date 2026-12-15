@@ -1489,5 +1489,28 @@ Remate propio: entender el sistema es dejar de culpar al teléfono.
 
 **Nota del corte (15-dic):** undécima publicación, abierta; crece hasta el rango de la casa.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🧬 **arquitectura o genealogía** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 💽 **disco o datos** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🧠 **memoria o razonamiento** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🔋 **batería** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🌐 **red o internet** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🕵️ **diagnóstico o investigación** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🧾 **constancia o recibo** · 1 vez/veces · primera vez en: 🧾 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 
 **Nota de la versión privada (15-dic):** 1 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

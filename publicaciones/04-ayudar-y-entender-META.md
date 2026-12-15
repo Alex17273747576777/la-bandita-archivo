@@ -1234,4 +1234,24 @@ Afirmable: los consejos vienen de casos de este ecosistema. Hipótesis: sirven e
 ## 🔁 Actualización
 Medida el 14-dic-2026. Vigencia del dato: 30 días.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- 🙋 **pregunta o ayuda** · 1 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- 🧩 **módulo o pieza** · 1 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- 🤝 **acuerdo o ayuda** · 1 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- 🔁 **actualización o repetición** · 2 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 04 · Ayudar y entender lo que usas
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 71 · Documentar un proyecto para que otro lo en. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

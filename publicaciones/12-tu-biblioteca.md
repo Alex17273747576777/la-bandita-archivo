@@ -1420,3 +1420,22 @@ Remate propio: lo que no tiene copia no está guardado: está prestado.
 ---
 
 **Nota del corte (15-dic):** duodécima publicación, abierta; crece hasta el rango de la casa.
+
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- 💾 **almacenamiento** · 1 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- ✅ **comprobado o hecho** · 1 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- 🧾 **constancia o recibo** · 1 vez/veces · primera vez en: 🧾 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.

@@ -1298,77 +1298,6 @@ Cada app separa sus avisos en canales (descargas, capítulos nuevos, errores). S
 Ajustes → Apps → tu lector → Notificaciones:
 1. Permiso: ______ 2. Canales y su estado: ______ 3. Restricción de batería: ______
 
----
-
-# La Bandita 190 · Los comandos del sistema que valen oro
-
-*Cinco familias de comandos que sirven para todo (sin root, desde ADB o Shizuku). Con ellos se diagnostica la mitad de los problemas.*
-
----
-
-## 1 · `getprop` · lo que el teléfono declara
-
-```bash
-getprop ro.product.model
-getprop ro.build.version.release
-getprop ro.product.cpu.abi
-```
-Cuando una app dice «dispositivo no compatible», aquí se ve la verdad.
-
-## 2 · `dumpsys` · el estado de cada servicio
-
-```bash
-dumpsys meminfo <paquete> | head -12
-dumpsys battery
-dumpsys package <paquete> | grep -i version
-dumpsys deviceidle | head -5
-```
-Es el monitor del sistema: memoria, batería, versión de la app, doze.
-
-## 3 · `pm` · paquetes
-
-```bash
-pm list packages | wc -l
-pm list packages -d          # deshabilitadas
-pm disable-user <paquete>     # congelar (reversible: pm enable)
-pm uninstall -k --user 0 <paquete>   # quitar para tu usuario
-cmd package install-existing <paquete>  # devolverla
-```
-
-## 4 · `am` · actividades
-
-```bash
-am start -n paquete/.Actividad    # abrir
-am force-stop <paquete>          # cerrar de verdad
-```
-
-## 5 · `settings` y `wm` · ajustes
-
-```bash
-settings get global window_animation_scale
-settings put global window_animation_scale 0.5
-wm density        # y wm density reset
-wm size
-```
-
-## 6 · Las trampas
-
-- `pm uninstall` sin saber reinstalar: apunta el comando de vuelta.
-- `settings put` sin anotar el valor original.
-- Usar comandos sin entender qué cambian.
-
-## 7 · En esta casa (medido)
-
-- AniZen: 18 permisos leídos del manifest; ShinKu: 6 issues contrastados con la API.
-- El estado vivo de la cuenta: 13 repos, cabezas y fecha.
-
-## 8 · Ejercicio de hoy
-
-```bash
-getprop ro.product.model; dumpsys battery | head -3; pm list packages | wc -l
-```
-1. Modelo: ______ 2. Batería: ______ 3. Paquetes: ______
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Por qué un APK de PC no corre en el teléfono?**
@@ -1430,4 +1359,27 @@ Remate propio: entender el sistema es dejar de culpar al teléfono.
 
 **Nota del corte (15-dic):** undécima publicación, abierta; crece hasta el rango de la casa.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 191 · Antes y después de un apagón (checklist). El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🧬 **arquitectura o genealogía** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 💽 **disco o datos** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🧠 **memoria o razonamiento** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🔋 **batería** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🌐 **red o internet** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🕵️ **diagnóstico o investigación** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
+- 🧾 **constancia o recibo** · 1 vez/veces · primera vez en: 🧾 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 191 · Antes y después de un apagón (checklist) · # La Bandita 190 · Los comandos del sistema que valen oro. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

@@ -1210,3 +1210,29 @@ Afirmable: los recursos y comandos de esta pieza están vivos y funcionan hoy. H
 
 ## 🔁 Actualización
 Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días.
+
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🧭 **brújula u orientación** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🎮 **juego** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🧰 **caja de herramientas** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🖥️ **servidor** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🔐 **llaves o seguridad** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🌊 **marea o lector** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 📜 **regla o licencia** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 📖 **lectura** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 💓 **firma de la casa** · 6 vez/veces · primera vez en: 8 · Resumen
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.

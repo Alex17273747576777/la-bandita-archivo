@@ -1540,3 +1540,26 @@ Remate propio: el primer programa no enseña a programar; el primer error entend
 ---
 
 **Nota del corte (15-dic):** novena publicación, abierta con las primeras partes; crece hasta el rango de la casa.
+
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 🐍 **Python** · 1 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 🧠 **memoria o razonamiento** · 1 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 📖 **lectura** · 1 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 🌿 **naturaleza o rama** · 1 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 🐞 **error o bicho** · 1 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 09 · Aprender a programar de verdad
+- 🧾 **constancia o recibo** · 1 vez/veces · primera vez en: 🧾 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.

@@ -1242,3 +1242,29 @@ Afirmable: los fundamentos explicados están medidos o citados de la casa. Hipó
 
 ## 🔁 Actualización
 Medida el 14-dic-2026. Vigencia del dato: 30 días.
+
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 📖 **lectura** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🧮 **algoritmo o cuenta** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🔌 **API o conector** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🗄️ **base de datos** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🖥️ **servidor** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🌙 **segundo plano o nocturno** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🧠 **memoria o razonamiento** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 📜 **regla o licencia** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🔑 **llave o clave** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.

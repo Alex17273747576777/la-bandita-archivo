@@ -1153,4 +1153,24 @@ Afirmable: los casos citados salen de auditorías fechadas. Hipótesis: las prá
 ## 🔁 Actualización
 Medida el 14-dic-2026. Vigencia del dato: 30 días.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- 🪞 **espejo o copia** · 1 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- ⚖️ **veredicto** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- 💓 **firma de la casa** · 7 vez/veces · primera vez en: 6 · Ejercicio de hoy
+- 📎 **adjunto** · 1 vez/veces · primera vez en: 📎 Apéndice · cómo se verifica esta pieza
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 68 · Metadatos: cómo una app organiza tu biblio. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

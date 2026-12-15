@@ -1366,3 +1366,21 @@ Remate propio: el número que no puedes repetir no es un dato, es un rumor bien 
 ## 🔁 Actualización
 
 Medida el 2026-12-15. Se amplía parte a parte; cada añadido se mide con `wc -m` y se valida con el molde. Vigencia del dato: 30 días.
+
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 08 · Datos y verdad: cómo no dejarse e
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 08 · Datos y verdad: cómo no dejarse e
+- 🔢 **cifra** · 1 vez/veces · primera vez en: Publicación 08 · Datos y verdad: cómo no dejarse e
+- 🧾 **constancia o recibo** · 2 vez/veces · primera vez en: Publicación 08 · Datos y verdad: cómo no dejarse e
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 08 · Datos y verdad: cómo no dejarse e
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 08 · Datos y verdad: cómo no dejarse e
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.

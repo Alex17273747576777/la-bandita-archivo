@@ -1130,5 +1130,30 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 **Nota del corte (15-dic):** re-hecha desde la pieza 109 del archivo; todas las cifras de repos re-medidas hoy y los cambios declarados.
 **Nota pendiente (15-dic):** la lista curada se re-mide en la próxima pasada; su contenido no se ha verificado hoy.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🌱 **origen o semilla** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🌐 **red o internet** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🏪 **tienda** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🛠️ **herramienta** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 📚 **bibliografía o guía** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🔍 **verificación** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
+- ★ **estrella o valoración** · 13 vez/veces · primera vez en: 5 · En esta casa (medido)
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+- 😄 **humor o meme** · 1 vez/veces · primera vez en: 🔗 Enlaces
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 
 **Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

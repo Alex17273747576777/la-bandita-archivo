@@ -1238,5 +1238,25 @@ Afirmable: los casos citados salen de auditorías fechadas. Hipótesis: las prá
 ## 🔁 Actualización
 Medida el 14-dic-2026. Vigencia del dato: 30 días.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- 🪞 **espejo o copia** · 1 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- ⚖️ **veredicto** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 03 · El ecosistema open source
+- 💓 **firma de la casa** · 7 vez/veces · primera vez en: 6 · Ejercicio de hoy
+- 📎 **adjunto** · 1 vez/veces · primera vez en: 📎 Apéndice · cómo se verifica esta pieza
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 
 **Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

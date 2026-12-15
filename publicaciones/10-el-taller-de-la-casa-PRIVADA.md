@@ -1386,5 +1386,26 @@ Remate propio: un espejo que no miente vale más que un informe que promete.
 
 **Nota del corte (15-dic):** décima publicación, abierta con la parte 138; crece hasta el rango de la casa.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- 🪞 **espejo o copia** · 1 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- 🧾 **constancia o recibo** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- ★ **estrella o valoración** · 1 vez/veces · primera vez en: 2 · Sus 13 comprobaciones (C1–C13 + las nuevas)
+- 📤 **compartir** · 1 vez/veces · primera vez en: 3 · Cómo se generan (medido)
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 1 · El hecho medido
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 
 **Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

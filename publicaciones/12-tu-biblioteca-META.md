@@ -1310,4 +1310,23 @@ Remate propio: lo que no tiene copia no está guardado: está prestado.
 
 **Nota del corte (15-dic):** duodécima publicación, abierta; crece hasta el rango de la casa.
 
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- 💾 **almacenamiento** · 1 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- ✅ **comprobado o hecho** · 1 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 12 · Tu biblioteca, para siempre
+- 🧾 **constancia o recibo** · 1 vez/veces · primera vez en: 🧾 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 217 · Emergencia: «mi biblioteca desapareció» · # La Bandita 216 · Elegir lector: los criterios finales. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

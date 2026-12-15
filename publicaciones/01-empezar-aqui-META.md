@@ -908,98 +908,6 @@ Casi siempre una de estas cuatro, en este orden de frecuencia:
 reabrir. **Qué se reporta (nosotros):** con captura, versión de la app y extensión, el sitio y
 lo que dijiste ver. Sin eso, el mantenedor no puede reproducirlo.
 
----
-
-## 3 · Tu biblioteca es tuya: respaldo antes de cambiar de app
-
-Tu biblioteca, historial y marcadores viven en el teléfono. Si desinstalas sin copia, se van.
-
-- **Antes de cambiar de app** (o de un fork a otro): busca Ajustes → Datos y almacenamiento →
-  **Crear respaldo** y guárdalo en un sitio que puedas encontrar después.
-- **El respaldo de una app no siempre sirve en otra**: si el paquete (`applicationId`) cambia,
-  puede que la otra app no lo lea. Se prueban antes en la app destino.
-- **Los dos formatos más comunes**: `.tachibk`/protobuf (Mihon y familia) y `.json`/zip de
-  Kototoro/Usagi. Muchas apps leen los dos; otras solo el suyo.
-
-**Regla de oro:** no borres la app vieja hasta que la nueva te muestre la biblioteca restaurada.
-
----
-
-## 4 · «Ocultar en biblioteca» y los duplicados
-
-- **Ocultar en biblioteca**: no borra nada; solo esconde entradas del catálogo que ya tienes.
-  A veces se aplica en una pantalla y no en otra: es un fallo conocido y se reporta.
-- **Duplicados**: la misma obra puede aparecer dos veces si tu fuente lista dos entradas
-  (misma serie con nombre distinto, o dos extensiones con el mismo nombre).
-- **Fusionar duplicados**: junta las dos entradas en una sola, sin perder capítulos ni
-  marcadores. Hazlo con calma y mira antes qué se va a fusionar: una fusión equivocada
-  junta dos obras distintas.
-- **La detección automática a veces se equivoca**: por ejemplo, si compara por «el título
-  contiene al otro», confunde *Naruto* con *Naruto: Boruto*. Es mejor que la app te pregunte
-  antes de fusionar.
-
----
-
-## 5 · Actualizar sin que el teléfono se ahogue
-
-- Actualiza pocas extensiones a la vez si tu teléfono es modesto: cada actualización descarga, verifica y
-  reinstala.
-- Si la pantalla se congela al actualizar todo, es un fallo real de la app (se hace en el hilo
-  principal): se reporta con la versión.
-- Los teléfonos con poca memoria cierran la app en segundo plano: hazlo con la pantalla abierta.
-
----
-
-## 6 · Cuando cambias de una app a un fork
-
-Un *fork* es una copia mejorada de una app por otros desarrolladores.
-
-- Puede tener otro nombre y otro icono (para no confundir).
-- Puede usar **otro `applicationId`** para poder instalarse al lado de la original.
-- Tus datos **no se comparten automáticamente**: cada app tiene su carpeta.
-- El fork puede quedarse atrás: mira si tiene commits recientes antes de mudarte.
-
-**Cómo lo compruebas:** en Ajustes → Acerca de, mira el número de versión y el nombre del paquete.
-
----
-
-## 7 · Qué significa «inestable» (y por qué no es lo mismo que «mala»)
-
-Una app puede ser inestable por una causa concreta que se mide, no por gusto:
-
-- **Minificación agresiva** (R8/proguard) que rompe la carga de extensiones o la parte nativa.
-- **Poca memoria** del teléfono cuando la app pide más de lo que hay.
-- **Extensiones viejas**.
-- **Una función nueva a medio hacer**.
-
-**Ejemplo medido:** un fork documentó que en su versión Alpha todo funcionaba, y en Beta/Estable se rompía la carga de extensiones por R8. No era «mala app»: era una causa con nombre. Se reporta con esa causa, no con «no funciona».
-
----
-
-## 8 · Las tres cosas que siempre puedes hacer tú
-
-1. **Respaldo antes de tocar nada.**
-2. **Una cosa a la vez** (una actualización, un cambio, y probar).
-3. **Reportar con datos**: versión, pasos, error literal, captura.
-
-Con esas tres, ayudarás más que mil comentarios de «no me funciona».
-
-*💓 La Bandita informa. Lo que no se midió, aquí no se escribe.*
-
----
-
-# La Bandita 14 · Qué NO es open source (y cómo no engañarte)
-
-*Muchas cosas parecen open source y no lo son. Esta parte enseña a distinguirlas con tres preguntas y ejemplos reales.*
-
----
-
-## 1 · La idea, con Feynman
-
-«Open source» no significa «puedo verlo». Significa «puedo usarlo, estudiarlo, cambiarlo y repartirlo, y el autor me ha dado permiso por escrito».
-
-Es la diferencia entre mirar la vitrina de una panadería (ves el pan) y tener la receta (puedes hacerlo tú). Ver el pan en la vitrina no te da la receta.
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Necesito saber programar para leer esta guía?**
@@ -1075,4 +983,30 @@ Afirmable: los recursos y comandos de esta pieza están vivos y funcionan hoy. H
 ## 🔁 Actualización
 Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🧭 **brújula u orientación** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🎮 **juego** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🧰 **caja de herramientas** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🖥️ **servidor** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🔐 **llaves o seguridad** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🌊 **marea o lector** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 📜 **regla o licencia** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 📖 **lectura** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
+- 💓 **firma de la casa** · 6 vez/veces · primera vez en: 8 · Resumen
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes · ## 1 · La idea, con Feynman · ## 8 · Las tres cosas que siempre puedes hacer tú · ## 7 · Qué significa «inestable» (y por qué no es lo mismo q · ## 6 · Cuando cambias de una app a un fork · ## 5 · Actualizar sin que el teléfono se ahogue · ## 4 · «Ocultar en biblioteca» y los duplicados · ## 3 · Tu biblioteca es tuya: respaldo antes de cambiar de a. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

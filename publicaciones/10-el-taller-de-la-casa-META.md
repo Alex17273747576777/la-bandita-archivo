@@ -1208,54 +1208,6 @@ Plan de hoy (fecha: ______)
 Bloqueado: ______ (razón: ______)
 ```
 
----
-
-# La Bandita 164 · La bitácora del taller: memoria entre sesiones
-
-*Vigésima quinta herramienta. Lo que no está escrito se pierde entre sesiones. La bitácora es una línea por sesión: qué se hizo, qué falló y qué quedó a medias.*
-
----
-
-## 1 · La forma
-
-```
-2026-12-15 · sesión 12 · se cerró la 08 (50.025) y la 09 (50.083); la 10 en 43.434
-   falló: el patrón de ensamblado dejó fuera dos partes (corregido)
-   queda: la 10 a 6.566 del mínimo; la 11 por empezar
-```
-
-## 2 · Por qué una línea por sesión
-
-- Barato: 1 minuto.
-- Recuperable: al volver, lees la última línea y sabes dónde estás.
-- Honesto: el fallo queda escrito (el de hoy, el patrón mal, se anotó).
-
-## 3 · Regla
-
-- Se escribe al cerrar, no al recordar.
-- Con fecha.
-- Con el fallo, si lo hubo (no solo el éxito).
-
-## 4 · Las trampas
-
-- Bitácora que solo apunta éxitos (entonces miente).
-- Sin fecha (no sirve para comparar).
-- Al final del proyecto (ya no hay memoria).
-
-## 5 · En esta casa (medido)
-
-`espejos/cambios.jsonl`: una línea por cambio de estado, con hora, repo y campo. Y `PROGRAMA-2026-12-13.md`: el programa con sus fases y estados.
-
-## 6 · Ejercicio de hoy
-
-Escribe la bitácora de hoy (una entrada, con un fallo real si lo hubo):
-```
-______ · ______
-  hice: ______
-  falló: ______
-  queda: ______
-```
-
 ## 🧾 Lo que se probó
 
 - Esta pieza se inicia el 2026-12-15 con la parte 138, medida con `wc -m`.
@@ -1317,4 +1269,25 @@ Remate propio: un espejo que no miente vale más que un informe que promete.
 
 **Nota del corte (15-dic):** décima publicación, abierta con la parte 138; crece hasta el rango de la casa.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 165 · El mapa del taller completo (25 herramien. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- 🪞 **espejo o copia** · 1 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- 🧾 **constancia o recibo** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 10 · El taller de la casa: herramienta
+- ★ **estrella o valoración** · 1 vez/veces · primera vez en: 2 · Sus 13 comprobaciones (C1–C13 + las nuevas)
+- 📤 **compartir** · 1 vez/veces · primera vez en: 3 · Cómo se generan (medido)
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 1 · El hecho medido
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 165 · El mapa del taller completo (25 herramien · # La Bandita 164 · La bitácora del taller: memoria entre ses. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

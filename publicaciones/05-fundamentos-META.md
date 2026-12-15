@@ -1009,64 +1009,6 @@ Con tu app de manga:
 2. Permiso que le quitarías: ______
 3. ¿Sigue descargando sin él? sí / no
 
----
-
-# La Bandita 73 · SAF: por qué una app te pide «elegir una carpeta»
-
-*Cuando instalas o restauras algo y la app te abre el selector de carpetas de Android, está usando SAF (Storage Access Framework): el modo moderno y seguro de acceder a archivos sin pedir acceso total.*
-
----
-
-## 1 · La idea, con Feynman
-
-SAF es como un conserje: la app no entra a tu casa; el conserje va, toma lo que le señalas y se lo entrega.
-Tú eliges qué carpeta compartir (una sola vez) y la app solo ve esa.
-
----
-
-## 2 · Cuándo lo verás
-
-- Al restaurar un respaldo («Selecciona el archivo .bk.zip»).
-- Al crear un respaldo («Elige dónde guardar»).
-- Al instalar una extensión desde un archivo.
-- Al descargar contenido a una carpeta tuya.
-
-## 3 · Por qué existe
-
-Antes, las apps pedían acceso a todo el almacenamiento (riesgo enorme). SAF cambia eso:
-- la app pide un documento o una carpeta concreta;
-- tú la concedes;
-- la app pierde acceso al cerrar la sesión (según el permiso).
-
-## 4 · Lo que suele ir mal (y cómo se arregla)
-
-| Problema | Causa | Arreglo |
-|---|---|---|
-| «No puedo escribir aquí» | la carpeta elegida no concede escritura | elige otra, o «permitir modificar» al conceder |
-| «El archivo no se lee» | formato o archivo corrupto | prueba con otro archivo / verifica tamaño |
-| «Se perdió el acceso» | reinicio de la app | vuelve a elegir la carpeta |
-| «Descarga invisible» | guardó en carpeta privada | elige la carpeta con el selector |
-| «No veo mi carpeta» | está en la raíz protegida | usa Download o Documents |
-
-## 5 · Las trampas
-
-- Dar acceso a la carpeta raíz del almacenamiento (expone todo): mejor una subcarpeta.
-- Pensar que elegir la carpeta da permiso permanente (a veces solo «esta vez»).
-- Restaurar un respaldo desde una carpeta que luego se mueve.
-- Confundir el selector de Android con el gestor de archivos de la app.
-
-## 6 · En esta casa (medido)
-
-- Kototoro y AniZen usan SAF para descargas y respaldos: por eso ves el selector del sistema.
-- En el taller, los scripts usan `$HOME` y `$TMPDIR` directamente porque son del propio entorno; las apps, en cambio, no pueden pedir eso: necesitan SAF.
-
-## 7 · Ejercicio de hoy
-
-Cuando la próxima app te abra el selector:
-1. ¿Qué te pide: archivo o carpeta? ______
-2. ¿Qué elegiste? ______
-3. ¿Funcionó a la primera? ______
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Necesito saber matemáticas para esto?**
@@ -1134,4 +1076,30 @@ Afirmable: los fundamentos explicados están medidos o citados de la casa. Hipó
 ## 🔁 Actualización
 Medida el 14-dic-2026. Vigencia del dato: 30 días.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 74 · Leer un JSON sin ser programador. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+---
+
+## 📇 Índice de emojis
+
+Los emojis de esta pieza, en orden de aparición:
+
+- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 📖 **lectura** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🧮 **algoritmo o cuenta** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🔌 **API o conector** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🗄️ **base de datos** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🖥️ **servidor** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🌙 **segundo plano o nocturno** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🧠 **memoria o razonamiento** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 📜 **regla o licencia** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🔑 **llave o clave** · 1 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 05 · Los fundamentos, explicados
+- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
+- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
+- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
+- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
+
+Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 74 · Leer un JSON sin ser programador · # La Bandita 73 · SAF: por qué una app te pide «elegir una c. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
