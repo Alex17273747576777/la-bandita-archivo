@@ -1,14 +1,15 @@
 # Regla de longitud de las publicaciones
 
-**Fijada el 2026-12-13 por el dueño. Es obligatoria.**
+**Fijada el 2026-12-13 por el dueño. Ampliada el 2026-12-15: mínimo 50.000, máximo 84.000.**
 
 | Límite | Valor |
 |---|---|
-| Mínimo | **45.000** caracteres |
-| Máximo operativo | **62.000** caracteres |
-| Tope duro | **65.000** caracteres |
+| Mínimo | **50.000** caracteres |
+| Máximo | **84.000** caracteres |
 
-Cada publicación (cada parte de la guía, cada pieza) debe quedar **dentro del rango**. Ni corta ni por encima del tope.
+Nota: los topes por plataforma (WhatsApp ≤63.000, Facebook ≤40.000) siguen vigentes por separado: si una pieza pasa de ellos, se parte para esa plataforma, no se recorta el contenido.
+
+Cada publicación (cada parte de la guía, cada pieza) debe quedar **dentro del rango**. Ni corta ni por encima del máximo.
 
 ## Cómo se mide (no se estima)
 

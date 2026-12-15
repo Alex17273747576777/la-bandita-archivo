@@ -14,7 +14,7 @@ con claridad, no se publica.
 
 | Plataforma | Tope | Rango obligatorio de la casa |
 |---|---:|---|
-| WhatsApp | ≤63.000 | 45.000–62.000 (tope duro 65.000) |
+| WhatsApp | ≤63.000 | **50.000–84.000** (máximo de la casa) |
 | Facebook | ≤40.000 | se recorta con criterio, nunca se rellena |
 
 Una lista = la publicación entera, no cada parte. Cada parte se mide al añadirse.
@@ -103,9 +103,7 @@ Toda corrección es **visible**: se edita, se anota con fecha y se corrige la ge
 | Promesas de vigilancia | Prohibidas sin mecanismo real declarado |
 | Cifras de memoria | Cada cifra con archivo y fecha |
 
-## 6 · Lo que el Manual v3.1 exige y no puede faltar (ampliación del molde)
-
-**Los tres daños que una pieza previene** (si no previene ninguno, no sirve):
+## 6 · Lo que el Manual v3.1 exige y no puede faltar (ampliación del molde)**Los tres daños que una pieza previene** (si no previene ninguno, no sirve):
 1. *Complicación*: texto que cobra al lector un impuesto por leer → se simplifica.
 2. *Dato mal verificado*: se prefiere una ficha incompleta declarada a una completa inventada.
 3. *Promesa incumplida*: nada de «te avisaré» sin mecanismo real.
@@ -129,3 +127,19 @@ Toda corrección es **visible**: se edita, se anota con fecha y se corrige la ge
 **Ritual de apertura antes de escribir:** barrido de URLs (código HTTP, título, versión visible, fecha) → registro fechado → declaración del corte. Sin barrido, la pieza no lleva la fecha del día: lleva el corte del último barrido verificado, con su nota al pie.
 
 **Prueba de la pieza sospechosa:** la que no ha sido corregida al menos una vez probablemente nadie la miró con atención.
+
+## 7 · Las secciones nuevas obligatorias (2026-12-15)
+
+Además de las que ya tiene el molde, toda publicación debe incluir:
+
+### 🧪 Lo que se probó
+Qué se ejecutó de verdad para sostener la pieza: comandos, pruebas, con su resultado. Si algo no se pudo probar, se dice aquí, no se omite.
+
+### ⚖️ Veredicto
+La conclusión en tres líneas: qué se puede afirmar, qué queda como hipótesis y qué no se sabe. Un lector debe poder decidir con esto.
+
+### 🕳️ Huecos declarados
+Lo que la pieza no cubre y por qué (falta de datos, de acceso, de tiempo). Nunca se rellena; se nombra.
+
+### 🔁 Actualización y vigencia
+Cuándo se midió, cuándo caduca el dato y qué se vuelve a medir. Una pieza sin fecha de vigencia es una pieza que envejece sin aviso.
