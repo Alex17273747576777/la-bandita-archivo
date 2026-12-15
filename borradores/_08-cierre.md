@@ -27,6 +27,7 @@ Se anotan las dos, con su fecha, y se dice cuál no se pudo resolver. Como las d
 ## 🔗 Enlaces
 
 - https://github.com/antigem/antigem (proyecto de referencia de la casa)
+- https://musicbrainz.org/ws/2/release-group?artist=70a3344d-3f48-4843-ac93-e9e031d86b01&fmt=json (ejemplo de cita de API en la parte 108)
 
 ---
 
