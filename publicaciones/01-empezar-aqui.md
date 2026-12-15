@@ -1195,3 +1195,18 @@ Remate propio: si al terminar sabes comprobar algo que antes creías, la guía h
 **Nota del corte (14-dic):** esta pieza reúne las partes escritas del 12 al 14 de diciembre y sustituye al ensamblado anterior; las partes originales siguen en el taller.
 **Nota de revisión para Facebook (14-dic):** de los 44 enlaces de esta pieza, **7** se marcaron de riesgo para Facebook (fmhy.net y seis índices otaku): no se publican como enlace allí, sí en los grupos privados. Los otros 37 son publicables. El informe anotado está en el taller. En la publicación 05 no hay ninguno de riesgo.
 **Nota de verificación final (14-dic):** los comandos que enseña existen en este entorno y sus cifras se midieron; los enlaces externos se revisaron hoy (44/44 responden).
+
+## 🧪 Lo que se probó
+- `wc -m`: la publicación entera medida; el 14-dic dio 50.160 caracteres (rango 50.000–84.000).
+- 41 enlaces del cuerpo comprobados en paralelo el 14-dic (xargs -P 10): 41 respondieron 200.
+- Comandos citados comprobados en este entorno: `sha256sum`, `aapt2`, `apksigner`, `yt-dlp`, `ffmpeg`.
+
+## ⚖️ Veredicto
+Afirmable: los recursos y comandos de esta pieza están vivos y funcionan hoy. Hipótesis: su utilidad para cada lector. No se sabe: cuántos la leen ni su efecto.
+
+## 🕳️ Huecos declarados
+- No se ha ejecutado en un teléfono de gama baja real: solo se comprobaron los comandos.
+- Los recursos de terceros pueden cambiar mañana: por eso se re-verifican cada sesión.
+
+## 🔁 Actualización
+Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días.

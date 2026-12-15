@@ -992,3 +992,17 @@ Remate propio: el que entiende el mecanismo deja de culpar a la suerte.
 
 **Nota del corte (14-dic):** quinta publicación con las partes 49–58; se ampliará si el tema lo pide.
 **Nota de verificación final (14-dic):** los ejemplos numéricos citan mediciones reales de la casa y los comandos son los que existen en este entorno.
+
+## 🧪 Lo que se probó
+- `wc -m`: 40.032 caracteres (por debajo del mínimo nuevo de 50.000).
+- Sus 3 URLs comprobadas el 14-dic: 3 respondieron 200.
+
+## ⚖️ Veredicto
+Afirmable: los fundamentos explicados están medidos o citados de la casa. Hipótesis: la explicación es suficiente para un lector nuevo. No se sabe: si sustituye a practicar (declarado que no).
+
+## 🕳️ Huecos declarados
+- Longitud por debajo del mínimo nuevo.
+- No hay ejercicio ejecutado por un lector real todavía.
+
+## 🔁 Actualización
+Medida el 14-dic-2026. Vigencia del dato: 30 días.

@@ -238,3 +238,17 @@ Remate propio: medir a un artista es respetarlo; inventarle, no.
 
 **Nota del corte (14-dic):** re-hecha con el molde nuevo y ampliada con la obra completa y los alias, medidos hoy. Se declaran los cambios respecto a noviembre (24→25 agrupaciones; 2010→2009 la más antigua).
 **Nota pendiente (14-dic):** esta pieza no llega al mínimo de longitud de la guía (40.000) porque los hechos medidos no se estiran sin inventar; se dice en vez de rellenarla.
+
+## 🧪 Lo que se probó
+- `wc -m`: 13.440 caracteres (por debajo del mínimo nuevo de 50.000).
+- Wikidata y MusicBrainz consultados el 14-dic (JSON guardado): P569, P570 (dos valores), P27, 39 propiedades; 25 release-groups con títulos y fechas.
+
+## ⚖️ Veredicto
+Afirmable: las cifras y títulos de la tabla salen de la fuente hoy. Hipótesis: la obra póstuma es la explicada. No se sabe: por qué difieren las dos fechas de muerte (no se especula).
+
+## 🕳️ Huecos declarados
+- Longitud por debajo del mínimo nuevo.
+- No se ha consultado la ficha de su muerte (decisión de la pieza).
+
+## 🔁 Actualización
+Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días.

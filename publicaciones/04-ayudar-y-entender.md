@@ -1063,3 +1063,17 @@ Remate propio: pedir bien es la mitad de recibir.
 ---
 
 **Nota del corte (14-dic):** cuarta publicación, abierta con las partes 35 y 36; crece hasta el rango de la casa.
+
+## 🧪 Lo que se probó
+- `wc -m`: 40.010 caracteres (por debajo del mínimo nuevo de 50.000).
+- Su URL comprobada el 14-dic: 200.
+
+## ⚖️ Veredicto
+Afirmable: los consejos vienen de casos de este ecosistema. Hipótesis: sirven en otras comunidades. No se sabe: si cada lector los aplica.
+
+## 🕳️ Huecos declarados
+- Longitud por debajo del mínimo nuevo.
+- No se han probado los consejos en un proyecto ajeno nuevo.
+
+## 🔁 Actualización
+Medida el 14-dic-2026. Vigencia del dato: 30 días.

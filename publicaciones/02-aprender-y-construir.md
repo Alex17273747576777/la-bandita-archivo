@@ -1209,3 +1209,18 @@ Remate propio: el que sabe comprobar deja de necesitar que le crean.
 ---
 
 **Nota del corte (14-dic):** la pieza reúne las partes de aprendizaje escritas del 12 al 14 de diciembre y alcanza el rango de la casa (40.000–62.000), medido con `wc -m`.
+
+## 🧪 Lo que se probó
+- `wc -m`: 41.912 caracteres (declarado: por debajo del mínimo nuevo de 50.000).
+- La única URL del cuerpo respondió 200 el 14-dic.
+- Los comandos que enseña (`git`, `sha256sum`, `aapt`, `apksigner`, `pytest`) existen en el entorno.
+
+## ⚖️ Veredicto
+Afirmable: los comandos y enlaces funcionan. Hipótesis: la ruta de aprendizaje sirve. No se sabe: cuánto tarda cada lector.
+
+## 🕳️ Huecos declarados
+- Longitud por debajo del mínimo: falta contenido verificado (no se rellena).
+- No se ha seguido la ruta completa en un dispositivo real.
+
+## 🔁 Actualización
+Medida el 14-dic-2026; se ampliará con partes nuevas. Vigencia del dato: 30 días.
