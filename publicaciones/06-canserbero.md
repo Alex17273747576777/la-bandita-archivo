@@ -246,6 +246,12 @@ Remate propio: medir a un artista es respetarlo; inventarle, no.
 **Nota del corte (14-dic):** re-hecha con el molde nuevo y ampliada con la obra completa y los alias, medidos hoy. Se declaran los cambios respecto a noviembre (24→25 agrupaciones; 2010→2009 la más antigua).
 **Nota pendiente (14-dic):** esta pieza no llega al mínimo de longitud de la guía (40.000) porque los hechos medidos no se estiran sin inventar; se dice en vez de rellenarla.
 
+## 🎙️ Grabaciones declaradas (medido hoy, 15-dic)
+
+MusicBrainz declara **149 grabaciones** del artista en la ficha de su obra. Una grabación es una versión concreta de una canción (la de estudio, la de directo, un remix); una agrupación (release-group) es el disco donde salieron. Contar grabaciones mide la obra canción a canción; contar agrupaciones, la obra como discos. Son dos cifras distintas de lo mismo y ninguna es «la buena»: la 149 y la 25 se citan con su nombre.
+
+Lo que no se hace aquí: no se listan los 149 títulos como si se hubieran revisado uno a uno. La cifra se declara como lo que es: el recuento de la fuente en la consulta de hoy.
+
 ## 🧪 Lo que se probó
 - `wc -m`: 13.440 caracteres (por debajo del mínimo nuevo de 50.000).
 - Wikidata y MusicBrainz consultados el 14-dic (JSON guardado): P569, P570 (dos valores), P27, 39 propiedades; 25 release-groups con títulos y fechas.

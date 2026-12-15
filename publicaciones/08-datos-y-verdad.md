@@ -79,6 +79,113 @@ Veredicto: dato / adorno.
 
 ---
 
+# La Bandita 93 · Tablas que mienten (y cómo pillarlas)
+
+*Una tabla parece la forma más honesta de dar datos. Puede mentir sin una sola cifra falsa: basta con cambiar el denominador, el orden o lo que se compara.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Una tabla es una balanza: el número es el peso y la columna es el platillo donde se pone. Si cambias el platillo, cambia el veredicto aunque el número sea el mismo.
+
+## 2 · Las cinco trampas
+
+1. **Denominador escondido.** «3 de 5 fallan» no es lo mismo que «3 de 5.000». Se pregunta siempre: ¿de cuántos?
+2. **Promedio sin distribución.** «Media de 2 segundos» puede ser 2 s en todos o 0,01 s en 999 y 2.000 s en uno.
+3. **Comparar peras con manzanas.** Dos apps «más rápidas» medidas en teléfonos distintos.
+4. **Sumar porcentajes.** 50 % + 30 % no es 80 % si los grupos son distintos.
+5. **Eje cortado.** Un gráfico que empieza en 98 hace parecer enorme una diferencia de 1.
+
+## 3 · La tabla que pasó en esta casa
+
+| Qué | Qué decía | Qué era |
+|---|---|---|
+| Herramientas | 31 (un documento) · 33 (otro) | 84 ficheros, 81 programas + 3 módulos (medido con el comando) |
+| Volumen | «+26 llamadas» | 74 al contarlas |
+| Memoria | «4 GB de swap» | real, pero no resolvió: el techo era otro |
+| Piezas | «5 discos después de su muerte» | 3 con fecha comprobable; uno solo dice «2015» (no se afirma) |
+
+## 4 · Cómo leer una tabla
+
+1. Lee el título: ¿qué se compara exactamente?
+2. Busca el total y el denominador.
+3. Mira el orden: ¿está ordenada a favor de una conclusión?
+4. Comprueba una fila: ¿de dónde sale?
+5. Repite: ¿sale lo mismo con otra fuente?
+
+## 5 · Las trampas al hacer tú una tabla
+
+- Elegir columnas que favorecen tu tesis.
+- Ocultar las filas que no encajan.
+- Mezclar fechas distintas sin decirlo.
+- Redondear siempre hacia arriba.
+
+## 6 · En esta casa (medido)
+
+El contador de herramientas se hizo porque tres documentos decían tres cifras distintas. La regla nueva: **toda cifra publicada sale de un archivo o comando**, y las tablas dicen su corte.
+
+## 7 · Ejercicio de hoy
+
+Coge una tabla de una noticia:
+1. ¿Qué compara? ______
+2. ¿Cuál es el total o denominador? ______
+3. Una fila que comprobarías: ______
+4. ¿La ordenan a favor de algo? ______
+
+---
+
+# La Bandita 94 · Fechas y zonas horarias (y por qué se pierde la medianoche)
+
+*Toda cifra tiene fecha y toda fecha tiene hora. Sin hora y sin zona, «hoy» es un dato que se rompe a medianoche.*
+
+---
+
+## 1 · La idea, con Feynman
+
+Una fecha es una dirección: día, mes, año… y dónde estabas cuando lo dijiste. «El 15 a las 23:00» en Santo Domingo es «el 16 a las 04:00» en Madrid: el mismo momento, dos días distintos.
+
+## 2 · Los tres formatos que se confunden
+
+- **2026-12-15** (ISO): año-mes-día. Sin ambigüedad: el mejor.
+- **15/12/2026** (día/mes): en EE. UU. sería 12/15/2026: misma cosa escrita al revés.
+- **15-dic** (corto): sin año, sirve en notas recientes.
+
+Regla: en un documento serio, ISO o fecha larga («15 de diciembre de 2026»). Nunca «12/15» a secas.
+
+## 3 · Las zonas horarias
+
+- UTC: referencia mundial.
+- AST (Santo Domingo): UTC-4.
+- Un commit a las 23:30 AST es del día siguiente en UTC (03:30Z).
+
+Por eso los logs y los commits usan UTC, y las notas humanas usan la hora local con su nombre.
+
+## 4 · Las trampas reales
+
+- Un sello de archivo que dice «13-dic» cuando el trabajo se hizo el «14-dic» porque se guardó en UTC.
+- Un reporte «de hoy» que es de ayer en otra zona.
+- Un deadline «el 15» sin hora: ¿antes de cenar de quién?
+- Un commit a medianoche que cae en otro día.
+
+## 5 · En esta casa (medido)
+
+- El archivo usa `fecha_casa` (Santo Domingo) para fechar sus documentos, y UTC para los logs de procesos.
+- La verificación de hoy: `date -u` dio 2026-12-15T10:30Z (martes 15, 06:30 en Santo Domingo) cuando el dueño escribió «ya amaneció»: la diferencia de 4 horas es exactamente la zona.
+- Un dato con dos fechas de muerte (la 06): se declaran las dos, no se elige una.
+
+## 6 · Regla de la casa
+
+Toda nota lleva fecha: `(14-dic)` o `2026-12-15`. Toda medición lleva hora si la fecha puede cambiar a medianoche: `2026-12-15T10:30Z`.
+
+## 7 · Ejercicio de hoy
+
+1. La hora de tu teléfono ahora: ______
+2. En UTC: ______ (resta 4 si es AST)
+3. Si un commit dice 2026-12-16T02:00Z, ¿qué día fue en tu casa? ______
+
+---
+
 ## 🧾 Lo que se probó
 
 - Esta pieza se inició el 2026-12-15 con la parte 92 («una cifra verificable»), medida con `wc -m`.
