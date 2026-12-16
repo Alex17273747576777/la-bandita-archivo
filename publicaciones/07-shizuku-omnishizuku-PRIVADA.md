@@ -72,10 +72,12 @@ Ninguna app seria promete eso.
 
 ## 5 · En esta casa (medido)
 
-- Shizuku original https://github.com/RikkaApps/Shizuku · ★36.726 · Apache-2.0 · último push 2025-06-18 (callado).
-- `thedjchi/Shizuku` (fork) https://github.com/thedjchi/Shizuku · ★7.417 · Apache-2.0 · push 2026-07-15 (vivo).
+- Shizuku original https://github.com/RikkaApps/Shizuku · ★36.801 · Apache-2.0 · último push 2025-06-18 (callado).
+- `thedjchi/Shizuku` (fork) https://github.com/thedjchi/Shizuku · ★7.430 · Apache-2.0 · push 2026-07-15 (vivo).
 - La casa aplica: Shizuku = `adb shell`, no root; el texto de la interfaz no puede decir «root».
 
+
+*(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*
 ---
 
 # La Bandita 76 · La familia y la ficha de hoy, medidas el 15-dic-2026
@@ -88,9 +90,9 @@ Ninguna app seria promete eso.
 
 | Repo | Estrellas hoy | Licencia (del árbol) | Último push | Nota |
 |---|---:|---|---|---|
-| `RikkaApps/Shizuku` (original) | 36.726 | Apache-2.0 | 2025-06-18 | https://github.com/RikkaApps/Shizuku · el original, callado desde hace un año |
-| `thedjchi/Shizuku` (fork) | 7.417 | Apache-2.0 | 2026-07-15 | https://github.com/thedjchi/Shizuku · vivo; la pieza vieja lo citaba como «el original» |
-| `iamr0s/Dhizuku` | 4.983 | GPL-3.0 | 2026-12-15 | https://github.com/iamr0s/Dhizuku · el apoderado; vivo hoy |
+| `RikkaApps/Shizuku` (original) | 36.801 | Apache-2.0 | 2025-06-18 | https://github.com/RikkaApps/Shizuku · el original, callado desde hace un año |
+| `thedjchi/Shizuku` (fork) | 7.430 | Apache-2.0 | 2026-07-15 | https://github.com/thedjchi/Shizuku · vivo; la pieza vieja lo citaba como «el original» |
+| `iamr0s/Dhizuku` | 5.026 | GPL-3.0 | 2026-12-15 | https://github.com/iamr0s/Dhizuku · el apoderado; vivo hoy |
 | `krishna3163/OmniShizuku` | **143** | **GPL-3.0** | 2026-12-15 | https://github.com/krishna3163/OmniShizuku · **★10 → 143 y Apache-2.0 → GPL-3.0** respecto a la pieza vieja |
 | `krishna3163/best_shizuku_apps_for_android_no_root` | 202 | **MIT** | 2026-12-15 | **https://github.com/krishna3163/best_shizuku_apps_for_android_no_root · la pieza vieja decía «sin archivo; README CC BY-SA»** |
 
@@ -98,7 +100,7 @@ Ninguna app seria promete eso.
 
 ## 2 · La ficha de OmniShizuku, medida hoy
 
-- `krishna3163/OmniShizuku` https://github.com/krishna3163/OmniShizuku · ★143 · GPL-3.0 · creado 2026-10-24 · rama `main`
+- `krishna3163/OmniShizuku` https://github.com/krishna3163/OmniShizuku · ★150 · GPL-3.0 · creado 2026-10-24 · rama `main`
 - Último push: **2026-12-15** (hoy)
 - Lenguaje: Kotlin · 13 temas declarados: adb, android, android-app, android-tv, device-owner, dhizuku, kotlin, shizuku, shizuku-adb, shizuku-android, shizuku-start, wear-os, wireless-adb
 - Release `latest` publicada el 2026-12-10 con varios APK: `01-omnishizuku-latest-universal-release.apk`, `…arm64-v8a…`, `…armeabi-v…` (entre otros)
@@ -112,8 +114,8 @@ Lo que **no** se ha auditado: su código. No se sabe qué hace exactamente con c
 |---|---|---|
 | OmniShizuku (estrellas) | 10 | **143** |
 | OmniShizuku licencia | Apache-2.0 | **GPL-3.0** |
-| Shizuku «original» citado | `thedjchi` 6.642 | el original real es `RikkaApps` 36.726; `thedjchi` es el fork 7.417 (URLs en la tabla de arriba) |
-| Dhizuku (estrellas) | 4.066 | 4.983 |
+| Shizuku «original» citado | `thedjchi` 6.642 | el original real es `RikkaApps` 36.801; `thedjchi` es el fork 7.430 (URLs en la tabla de arriba) |
+| Dhizuku (estrellas) | 4.066 | 5.026 |
 | Lista curada (estrellas) | 158 | 202 |
 | Lista curada licencia | «sin archivo; README CC BY-SA» | **MIT** |
 
@@ -128,6 +130,8 @@ gh api repos/RikkaApps/Shizuku --jq '.stargazers_count, .pushed_at'
 
 Si tus números no coinciden con los de la tabla, la tabla está vieja y se corrige: es la regla.
 
+
+*(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*
 ---
 
 # La Bandita 77 · El tutorial: el taller paso a paso
@@ -638,11 +642,11 @@ Si la 3 es «no», no hagas la 2 todavía.
 ## 1 · La familia, en un mapa
 
 ```
-                    RikkaApps/Shizuku (36.726 estrellas, Apache-2.0, quieto 2025-06-18)
+                    RikkaApps/Shizuku (36.801 estrellas, Apache-2.0, quieto 2025-06-18)
                               │  el original: presta adb shell
               ┌───────────────┼───────────────────┐
      thedjchi/Shizuku     iamr0s/Dhizuku      krishna3163/OmniShizuku
-     (7.417 estrellas,    (4.983 estrellas,    (143 estrellas,
+     (7.430 estrellas,    (5.026 estrellas,    (150 estrellas,
       fork vivo)           GPL-3.0)              GPL-3.0)
      el mismo Shizuku     otra llave:          la caja de herramientas
      con cambios          Device Owner        (Shizuku + ADB + Dhizuku)
@@ -676,9 +680,9 @@ Sin las cuatro, es una copia; con las cuatro, un heredero.
 
 | Repo | ★ | Licencia | Push |
 |---|---:|---|---|
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.726 | Apache-2.0 | 2025-06-18 |
-| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.417 | Apache-2.0 | 2026-07-15 |
-| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 4.983 | GPL-3.0 | 2026-12-15 |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.801 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.430 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.026 | GPL-3.0 | 2026-12-15 |
 | [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
 
 Cada uno con su URL en la parte 76.
@@ -698,6 +702,8 @@ Mira la tabla y responde:
 4. ¿Cuál para Device Owner? ______
 (La 1 no decide: la 2 y las necesidades sí.)
 
+
+*(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*
 ---
 
 # La Bandita 87 · El pulso: cómo se mide la familia Shizuku
@@ -754,9 +760,9 @@ Repítelo para cada repo de la familia y tendrás la tabla de hoy.
 
 | Repo | ★ | Licencia | Push |
 |---|---:|---|---|
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.726 | Apache-2.0 | 2025-06-18 |
-| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.417 | Apache-2.0 | 2026-07-15 |
-| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 4.983 | GPL-3.0 | 2026-12-15 |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.801 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.430 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.026 | GPL-3.0 | 2026-12-15 |
 | [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
 | [krishna3163/best_shizuku_apps_for_android_no_root](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root) | 202 | MIT | 2026-12-15 |
 
@@ -769,6 +775,8 @@ Corre el comando de la sección 3 para un repo que te guste y anota:
 2. ★: ______ 3. Licencia: ______ 4. Push: ______
 ¿Coincide con lo que tu memoria decía? Casi nunca coincide del todo.
 
+
+*(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*
 ---
 
 # La Bandita 88 · El taller: montar tus herramientas sin caos
@@ -1129,31 +1137,6 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 
 **Nota del corte (15-dic):** re-hecha desde la pieza 109 del archivo; todas las cifras de repos re-medidas hoy y los cambios declarados.
 **Nota pendiente (15-dic):** la lista curada se re-mide en la próxima pasada; su contenido no se ha verificado hoy.
-
----
-
-## 📇 Índice de emojis
-
-Los emojis de esta pieza, en orden de aparición:
-
-- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- 🌱 **origen o semilla** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- 🌐 **red o internet** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- 🏪 **tienda** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- 🛠️ **herramienta** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- 📚 **bibliografía o guía** · 1 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- 🔍 **verificación** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 07 · Shizuku y OmniShizuku: el puente 
-- ★ **estrella o valoración** · 13 vez/veces · primera vez en: 5 · En esta casa (medido)
-- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
-- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
-- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
-- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
-- 😄 **humor o meme** · 1 vez/veces · primera vez en: 🔗 Enlaces
-
-Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
 
 **Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

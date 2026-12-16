@@ -292,5 +292,65 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+## 🧭 Dónde más está declarado (identificadores externos, medidos hoy)
+
+Una ficha no es solo Wikidata: su entidad declara identificadores en otras bases, y cada uno es una forma de encontrarlo. Estos son los declarados hoy:
+
+| Identificador | Valor | Qué es |
+|---|---|---|
+| VIAF | 310537488 | fichero internacional de autores |
+| GND | 1204104395 | fichero de autoridad alemán |
+| BNE | XX5402778 | biblioteca nacional de España |
+| IMDb | nm13384044 | fiche de cine/TV |
+| Discogs | 3339525 | base de discos |
+| Deezer | 4813087 | plataforma de música |
+| AllMusic | 52826 | base musical |
+| Genius | c/canserbero | letras |
+| Letras | canserbero-lyrics.html | letras |
+| RateYourMusic | canserbero | base musical |
+| Open Library | OL13654624A | biblioteca de libros |
+| Freebase | /m/0nhqs5r | base antigua (histórica) |
+| MusicBrainz | 70a3344d-3f48-4843-ac93-e9e031d86b01 | base musical (la de la obra) |
+| Twitter/X · Instagram · Facebook | elcanserbero · elcanserbero · elcanserbero | sus cuentas declaradas |
+| Imagen Commons | Canserbero.jpg | su foto libre |
+
+Cada identificador es comprobable en la fuente de esa base; aquí se citan como declarados por Wikidata, no como revisados uno a uno en cada sitio.
+
+## 🌍 Las nueve wikis que lo tienen
+
+es · en · fr · ar · arz · ast · ca · eu · Commons. Son las que Wikidata declara hoy; no se afirma nada de su contenido (que otras wikis no lo tengan no significa que no exista: es lo que esta fuente declara).
+
+## 📅 La obra por año
+
+Contadas las 25 agrupaciones de MusicBrainz por año de primera publicación:
+
+| Año | Discos | Año | Discos |
+|---|---:|---|---:|
+| 2009 | 1 | 2014 | 2 |
+| 2010 | 4 | 2015 | 5 |
+| 2011 | 3 | 2016 | 2 |
+| 2012 | 2 | 2018 | 1 |
+| 2013 | 3 | sin fecha | 2 |
+
+Total: 25. Se observa lo que la tabla dice y nada más: 2015 (el año de su muerte) concentra cinco entradas, y hay publicaciones hasta 2018.
+
+## 💿 Los discos largos, con su identificador permanente
+
+Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque cambie el título. Los 8 álbumes y el EP, tal como la fuente los declara hoy:
+
+| Disco | Año | MBID |
+|---|---|---|
+| Guía para la acción | 2009 | `ec31869c-91c1-499f-97d9-08b5f5e15324` |
+| Vida | 2010 | `de41e35a-09e6-40c2-b5e2-b07c75021698` |
+| Muerte | 2012 | `ccf82a57-a05e-4bf2-99cb-284b6af39277` |
+| Apa y Can | 2013 | `06cc57ef-89e9-40e7-a2cb-09c5c1d687d4` |
+| Give Me 5 | 2014 | `b06e1d73-0ebe-4be9-98db-a37e869c3b4f` |
+| Resurrección | 2015 | `258e874c-a021-4717-9a8e-bdbbf5b074a2` |
+| Give Me 5 | 2015 | `bb9a8638-1cdb-47ff-8240-29566298d5e9` |
+| Can Vive | 2015 | `c4a9792a-431c-420c-b917-d8ed058b8d8e` |
+| Can + Zoo Índigo | 2016 | `bd8f1b7f-37b7-4bc1-8cf9-e4cd87212dd0` |
+
+Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato sin fiarse de esta tabla.
+
 
 **Nota de la versión privada (15-dic):** 14 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.
