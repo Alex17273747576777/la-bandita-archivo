@@ -7,11 +7,11 @@
 ## 1 · La familia, en un mapa
 
 ```
-                    RikkaApps/Shizuku (36.726 estrellas, Apache-2.0, quieto 2025-06-18)
+                    RikkaApps/Shizuku (36.801 estrellas, Apache-2.0, quieto 2025-06-18)
                               │  el original: presta adb shell
               ┌───────────────┼───────────────────┐
      thedjchi/Shizuku     iamr0s/Dhizuku      krishna3163/OmniShizuku
-     (7.417 estrellas,    (4.983 estrellas,    (143 estrellas,
+     (7.430 estrellas,    (5.026 estrellas,    (150 estrellas,
       fork vivo)           GPL-3.0)              GPL-3.0)
      el mismo Shizuku     otra llave:          la caja de herramientas
      con cambios          Device Owner        (Shizuku + ADB + Dhizuku)
@@ -45,9 +45,9 @@ Sin las cuatro, es una copia; con las cuatro, un heredero.
 
 | Repo | ★ | Licencia | Push |
 |---|---:|---|---|
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.726 | Apache-2.0 | 2025-06-18 |
-| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.417 | Apache-2.0 | 2026-07-15 |
-| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 4.983 | GPL-3.0 | 2026-12-15 |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.801 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.430 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.026 | GPL-3.0 | 2026-12-15 |
 | [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
 
 Cada uno con su URL en la parte 76.
@@ -66,3 +66,6 @@ Mira la tabla y responde:
 3. ¿Cuál elegirías para congelar apps? ______
 4. ¿Cuál para Device Owner? ______
 (La 1 no decide: la 2 y las necesidades sí.)
+
+
+*(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*

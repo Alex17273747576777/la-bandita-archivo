@@ -84,7 +84,7 @@ es la arquitectura. Se busca la versión para tu teléfono.
 Clonar es copiar un proyecto entero de GitHub a tu máquina, con su historia.
 
 ```bash
-git clone github.com/antigem/antigem.git
+git clone GitHub/antigem/antigem.git
 cd antigem
 git log --oneline -5    # los últimos cambios
 ```
@@ -217,12 +217,12 @@ aapt dump badging app.apk | head -5
 Verás algo así:
 
 ```
-package: name='com.ejemplo.app' versionCode='42' versionName='1.42'
+package: name='Com' versionCode='42' versionName='1.42'
 ...
 application-label:'Ejemplo'
 ```
 
-- **El paquete** es su carné (`com.ejemplo.app`). Si el de la web oficial no coincide, no es la misma app.
+- **El paquete** es su carné (`Com`). Si el de la web oficial no coincide, no es la misma app.
 - **La versión** debe coincidir con la publicada.
 
 ```bash
@@ -1197,7 +1197,7 @@ Poder verificar por ti mismo: dejar de depender de que alguien te diga si algo e
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: api.github.com, github.com/antigem/antigem.git. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: la API de GitHub, GitHub/antigem/antigem.git. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---

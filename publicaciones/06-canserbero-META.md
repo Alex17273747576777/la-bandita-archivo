@@ -177,21 +177,21 @@ MusicBrainz declara estos 15 enlaces del artista. No los he abierto uno a uno ho
 
 | Tipo | Enlace |
 |---|---|
-| allmusic | allmusic.com/artist/mn0003125347 |
-| discogs | discogs.com/artist/3339525 |
-| free streaming | open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX |
-| free streaming | deezer.com/artist/4813087 |
-| IMDb | imdb.com/name/nm13384044/ |
-| official homepage | elcanserbero.com/ |
+| allmusic | Allmusic/artist/mn0003125347 |
+| discogs | Discogs/artist/3339525 |
+| free streaming | Open/artist/1wGIhYkKWSq4yACtTkCkSX |
+| free streaming | Deezer/artist/4813087 |
+| IMDb | Imdb/name/nm13384044/ |
+| official homepage | Elcanserbero/ |
 | other databases | d-nb.info/gnd/1204104395 |
-| other databases | openlibrary.org/authors/OL13654624A |
-| other databases | rateyourmusic.com/artist/canserbero |
-| social network | twitter.com/ELCANSERBERO |
-| social network | facebook.com/elcanserbero |
-| social network | instagram.com/elcanserbero/ |
-| VIAF | viaf.org/viaf/310537488 |
-| wikidata | wikidata.org/wiki/Q18821745 |
-| youtube | youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw |
+| other databases | Openlibrary/authors/OL13654624A |
+| other databases | Rateyourmusic/artist/canserbero |
+| social network | Twitter/ELCANSERBERO |
+| social network | Facebook/elcanserbero |
+| social network | Instagram/elcanserbero/ |
+| VIAF | Viaf/viaf/310537488 |
+| wikidata | Wikidata/wiki/Q18821745 |
+| youtube | YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw |
 
 Lo que esto aporta: un mapa de dónde vive su obra en las plataformas (15 destinos), con el sello de que la fuente los reconoce. Lo que no aporta: que cada página siga viva. Para eso, la regla de la casa: se abre antes de citarla como viva.
 
@@ -216,7 +216,7 @@ Lo que esto enseña: la mayoría declara país `VE` (Venezuela) y **ninguna de e
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: allmusic.com/artist/mn0003125347, d-nb.info/gnd/1204104395, deezer.com/artist/4813087, discogs.com/artist/3339525, elcanserbero.com/, facebook.com/elcanserbero, imdb.com/name/nm13384044/, instagram.com/elcanserbero/, open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX, openlibrary.org/authors/OL13654624A, rateyourmusic.com/artist/canserbero, twitter.com/ELCANSERBERO, viaf.org/viaf/310537488, wikidata.org/wiki/Q18821745, youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---

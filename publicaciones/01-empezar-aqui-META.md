@@ -109,7 +109,7 @@ bondad.
 
 ## Lección 4 · Videojuegos: de dónde bajar sin llevarte un virus
 
-- **Tiendas oficiales:** Google Play, Steam, itch.io, GOG, F-Droid (esta última, solo apps open
+- **Tiendas oficiales:** Google Play, Steam, Itch, GOG, F-Droid (esta última, solo apps open
   source).
 - **Emuladores:** son programas que imitan consolas (RetroArch, PPSSPP…). Suelen ser open
   source y legítimos. Otra cosa son los *juegos* (las ROMs): descárgate solo los que ya tengas
@@ -168,7 +168,7 @@ elegir fuentes de juegos y descargas, y no creer un «arreglado» sin commit.
 
 > **Verificado el 2026-12-13 desde 0 %:** los comandos que enseña esta parte existen en el
 > entorno (`sha256sum`, `aapt2`, `apksigner`, `yt-dlp`, `ffmpeg`) y sus fuentes citadas
-> responden hoy (f-droid.org, github.com, itch.io → HTTP 200).
+> responden hoy (f-Droid, GitHub, Itch → HTTP 200).
 
 **Lo que viene en la siguiente parte de la guía:** el nivel 2, para quienes quieren adentrarse
 en programación e ingeniería de sistemas, con el mismo respeto y la misma claridad: instalar
@@ -311,9 +311,9 @@ Con eso ya no crees: confirmas.
 | Consola | Emulador | Dónde |
 |---|---|---|
 | Varias (retro) | RetroArch | su web oficial / F-Droid |
-| PSP | PPSSPP | ppsspp.org / Play |
+| PSP | PPSSPP | Ppsspp / Play |
 | DS | melonDS | su web oficial |
-| GameCube/Wii | Dolphin | dolphin-emu.org |
+| GameCube/Wii | Dolphin | dolphin-Emu |
 
 Todos son open source y llevan años mantenidos. Instálalos de su web, no de un APK «modificado» de Telegram.
 
@@ -326,7 +326,7 @@ Todos son open source y llevan años mantenidos. Instálalos de su web, no de un
 Los juegos comerciales siguen teniendo dueño. Descargar la ROM de un juego que no compraste no se puede distribuir y en muchos países no se puede usar.
 
 **Lo que sí es libre:**
-- **Homebrew y juegos libres**: juegos hechos por la comunidad, gratis y legalmente distribuibles (itch.io tiene miles).
+- **Homebrew y juegos libres**: juegos hechos por la comunidad, gratis y legalmente distribuibles (Itch tiene miles).
 - **Tus propios volcados**: si tienes el juego físico y el cartucho, la copia personal depende del país; en algunos es legal, en otros no.
 - **Juegos de código abierto**: muchos clásicos tienen remake libre (por ejemplo, clones de Doom/Quake con motores libres).
 
@@ -337,7 +337,7 @@ Los juegos comerciales siguen teniendo dueño. Descargar la ROM de un juego que 
 ## 4 · Juegos gratis sin virus, en orden de seguridad
 
 1. **F-Droid** (solo open source).
-2. **itch.io** (muchos gratis, sin anuncios).
+2. **Itch** (muchos gratis, sin anuncios).
 3. **Play Store / Steam / GOG** (oficiales).
 4. **Epic / Amazon Prime Gaming** (regalos oficiales cada semana).
 
@@ -398,13 +398,13 @@ Si el paquete no coincide con el oficial, o la firma es de otro autor, no es el 
 
 | Herramienta | Para qué | Confirmación |
 |---|---|---|
-| **F-Droid** | Tienda de apps open source de Android | f-droid.org, app de código abierto |
-| **Termux** | Terminal Linux en Android | github.com/termux, GPL |
-| **AntiGem** | Este entorno: agentes, terminal, editor, navegador | github.com/antigem/antigem, GPL-3.0 |
-| **Syncthing** | Sincronizar tus archivos entre tus aparatos, sin nube | syncthing.net, MPL-2.0 |
-| **KeePassDX** | Guardar contraseñas cifradas, sin depender de un servidor | keepassdx.com, GPL |
-| **Aegis** | Autenticación en dos pasos (códigos 2FA) | getaegis.app, GPL |
-| **NewPipe** | Ver YouTube sin anuncios ni cuenta | newpipe.net, GPL |
+| **F-Droid** | Tienda de apps open source de Android | f-Droid, app de código abierto |
+| **Termux** | Terminal Linux en Android | GitHub/termux, GPL |
+| **AntiGem** | Este entorno: agentes, terminal, editor, navegador | GitHub/antigem/antigem, GPL-3.0 |
+| **Syncthing** | Sincronizar tus archivos entre tus aparatos, sin nube | Syncthing, MPL-2.0 |
+| **KeePassDX** | Guardar contraseñas cifradas, sin depender de un servidor | Keepassdx, GPL |
+| **Aegis** | Autenticación en dos pasos (códigos 2FA) | Getaegis, GPL |
+| **NewPipe** | Ver YouTube sin anuncios ni cuenta | Newpipe, GPL |
 | **RetroArch / PPSSPP** | Emuladores (ver la guía de juegos) | sus webs oficiales, GPL |
 
 **Cómo lo confirmas tú:** abre la ficha en F-Droid o el repo de GitHub → lee `LICENSE` → comprueba que hay código real.
@@ -463,11 +463,11 @@ Una herramienta open source no es automáticamente buena, pero **es auditable**:
 
 | Recurso | Qué es | Cómo lo confirmas |
 |---|---|---|
-| **F-Droid** (f-droid.org) | Tienda de apps libres para Android | la app es open source y cada ficha muestra licencia y código |
-| **GitHub** (github.com) | Donde viven casi todos los proyectos | lee `LICENSE` y el último release |
-| **Codeberg** (codeberg.org) | Alojamiento libre europeo | igual: licencia + actividad |
-| **GitLab** (gitlab.com) | Otra forja, muchos proyectos | igual |
-| **Awesome lists** (github.com/sindresorhus/awesome) | Listas curadas por tema | desconfía: verifica cada enlace |
+| **F-Droid** (f-Droid) | Tienda de apps libres para Android | la app es open source y cada ficha muestra licencia y código |
+| **GitHub** (GitHub) | Donde viven casi todos los proyectos | lee `LICENSE` y el último release |
+| **Codeberg** (Codeberg) | Alojamiento libre europeo | igual: licencia + actividad |
+| **GitLab** (GitLab) | Otra forja, muchos proyectos | igual |
+| **Awesome lists** (GitHub/sindresorhus/awesome) | Listas curadas por tema | desconfía: verifica cada enlace |
 
 **Trampa clásica:** ver una app en una lista «top 10» no significa que sea open source. Se confirma en su repo.
 
@@ -477,11 +477,11 @@ Una herramienta open source no es automáticamente buena, pero **es auditable**:
 
 | Recurso | Por qué | Confirmación |
 |---|---|---|
-| **Python.org** (documentación oficial) | La referencia de Python | es oficial |
-| **MDN Web Docs** (developer.mozilla.org) | La referencia de la web (HTML, CSS, JS) | comunidad + fundación |
-| **The Odin Project** (theodinproject.com) | Curso completo gratuito de web | repos abiertos |
+| **Python** (documentación oficial) | La referencia de Python | es oficial |
+| **MDN Web Docs** (MDN) | La referencia de la web (HTML, CSS, JS) | comunidad + fundación |
+| **The Odin Project** (Theodinproject) | Curso completo gratuito de web | repos abiertos |
 | **CS50** (cs50.harvard.edu) | Curso de introducción a CS de Harvard, gratis | abierto |
-| **Ejercicios en Exercism** (exercism.org) | Practicar con corrección | gratuito |
+| **Ejercicios en Exercism** (Exercism) | Practicar con corrección | gratuito |
 | **Ruta de esta casa** (ruta-programacion-sistemas) | Ruta en seis etapas | su README |
 
 **La regla del aprendizaje:** un curso sin proyecto es lectura. Un proyecto sin medición es costumbre. Curso + proyecto + medir lo que haces.
@@ -492,7 +492,7 @@ Una herramienta open source no es automáticamente buena, pero **es auditable**:
 
 | Recurso | Qué es | Ojo |
 |---|---|---|
-| **itch.io** | Miles de juegos indie, muchos gratis | mira licencia del juego |
+| **Itch** | Miles de juegos indie, muchos gratis | mira licencia del juego |
 | **Steam / GOG / Play** | Tiendas oficiales | pago o gratis oficial |
 | **F-Droid** | Juegos libres para Android | solo open source |
 | **RetroArch / PPSSPP / melonDS / Dolphin** | Emuladores de su web oficial | las ROMs: solo libres o tuyas |
@@ -556,31 +556,31 @@ Si una noticia no enlaza al commit o al release, trátala como rumor hasta confi
 Estos recursos salieron del rastreo de índices y se comprobaron uno a uno. Se agrupan por para qué sirven.
 
 **Índices generales**
-- `fmhy.net` — el wiki de referencia de recursos (clonado en el taller).
-- `github.com/sindresorhus/awesome` y `github.com/jnv/lists` — listas de listas.
-- `trackawesomelist.com/` y `awesomelists.calvinjeng.io/` — buscador de listas.
+- `FMHY` — el wiki de referencia de recursos (clonado en el taller).
+- `GitHub/sindresorhus/awesome` y `GitHub/jnv/lists` — listas de listas.
+- `Trackawesomelist/` y `Awesomelists/` — buscador de listas.
 
 **Manga y anime**
-- `theindex.moe` (con `thewiki.moe/`) — índice de sitios japoneses.
-- `everythingmoe.com/` y `wotaku.wiki/` — índices de medios otaku.
-- `privateers.wiki/` y `justindex.cc/` — índices de sitios.
+- `The Index` (con `The Wiki/`) — índice de sitios japoneses.
+- `EverythingMoe/` y `Wotaku/` — índices de medios otaku.
+- `Privateers/` y `justindex.cc/` — índices de sitios.
 
 **Descubrir sitios nuevos (para no aburrirse)**
-- `ooh.directory/`, `indieblog.page/` y `kagi.com/smallweb/` — blogs pequeños.
-- `theindex.fyi/`, `forumdirectory.com/` y `github.com/rarelygoeshere/OldSchoolSitesCatalogue` — directorios.
-- `theuselessweb.com/`, `boredbutton.com/`, `cloudhiker.net/` y `wiby.me/` — webs raras al azar.
+- `ooh.directory/`, `indieblog.page/` y `Kagi/smallweb/` — blogs pequeños.
+- `theindex.fyi/`, `Forum Directory/` y `GitHub/rarelygoeshere/OldSchoolSitesCatalogue` — directorios.
+- `Theuselessweb/`, `Boredbutton/`, `Cloudhiker/` y `Wiby/` — webs raras al azar.
 
 **Archivo e historia de la web**
-- `archive-it.org/`, `nationalarchives.gov.uk/webarchive/` y `ibiblio.org/`.
-- `deletedcity.net/`, `geocities.restorativland.org/`, `404pagefound.com/` y `href.cool/`.
+- `archive-It/`, `nationalarchives.gov.uk/webarchive/` y `ibiblio/`.
+- `Deleted City/`, `Geocities/`, `404pagefound/` y `href.cool/`.
 
 **Proyectos open source**
-- `ossinsight.io/`, `sr.ht/`, `libhunt.com/` y `bestofjs.org/`.
-- `opensustain.tech/`, `git.news/` y `github.com/EvanLi/Github-Ranking`.
+- `OSS Insight/`, `sr.ht/`, `LibHunt/` y `Best of JS/`.
+- `opensustain.tech/`, `git.news/` y `GitHub/EvanLi/Github-Ranking`.
 
 **Servicios de alojamiento/privacidad de la comunidad**
-- `disroot.org/en/services`, `tchncs.de/`, `systemli.org/en/service/` y `nolog.cz/en/`.
-- `help.riseup.net/en/security/resources/radical-servers` y `codeberg.org/jonatasbaldin/delightful-libre-hosters`.
+- `Disroot/en/services`, `tchncs.de/`, `Systemli/en/service/` y `nolog.cz/en/`.
+- `Help/en/security/resources/radical-servers` y `Codeberg/jonatasbaldin/delightful-libre-hosters`.
 
 **Cómo se mantienen**: cada recurso se vuelve a abrir antes de añadirlo a una pieza; si muere, se retira con su nota y se busca sustituto (como se hizo con el enlace de DarshanComputing). La fecha del rastreo va siempre al lado.
 
@@ -908,6 +908,59 @@ Casi siempre una de estas cuatro, en este orden de frecuencia:
 reabrir. **Qué se reporta (nosotros):** con captura, versión de la app y extensión, el sitio y
 lo que dijiste ver. Sin eso, el mantenedor no puede reproducirlo.
 
+---
+
+## 3 · Tu biblioteca es tuya: respaldo antes de cambiar de app
+
+Tu biblioteca, historial y marcadores viven en el teléfono. Si desinstalas sin copia, se van.
+
+- **Antes de cambiar de app** (o de un fork a otro): busca Ajustes → Datos y almacenamiento →
+  **Crear respaldo** y guárdalo en un sitio que puedas encontrar después.
+- **El respaldo de una app no siempre sirve en otra**: si el paquete (`applicationId`) cambia,
+  puede que la otra app no lo lea. Se prueban antes en la app destino.
+- **Los dos formatos más comunes**: `.tachibk`/protobuf (Mihon y familia) y `.json`/zip de
+  Kototoro/Usagi. Muchas apps leen los dos; otras solo el suyo.
+
+**Regla de oro:** no borres la app vieja hasta que la nueva te muestre la biblioteca restaurada.
+
+---
+
+## 4 · «Ocultar en biblioteca» y los duplicados
+
+- **Ocultar en biblioteca**: no borra nada; solo esconde entradas del catálogo que ya tienes.
+  A veces se aplica en una pantalla y no en otra: es un fallo conocido y se reporta.
+- **Duplicados**: la misma obra puede aparecer dos veces si tu fuente lista dos entradas
+  (misma serie con nombre distinto, o dos extensiones con el mismo nombre).
+- **Fusionar duplicados**: junta las dos entradas en una sola, sin perder capítulos ni
+  marcadores. Hazlo con calma y mira antes qué se va a fusionar: una fusión equivocada
+  junta dos obras distintas.
+- **La detección automática a veces se equivoca**: por ejemplo, si compara por «el título
+  contiene al otro», confunde *Naruto* con *Naruto: Boruto*. Es mejor que la app te pregunte
+  antes de fusionar.
+
+---
+
+## 5 · Actualizar sin que el teléfono se ahogue
+
+- Actualiza pocas extensiones a la vez si tu teléfono es modesto: cada actualización descarga, verifica y
+  reinstala.
+- Si la pantalla se congela al actualizar todo, es un fallo real de la app (se hace en el hilo
+  principal): se reporta con la versión.
+- Los teléfonos con poca memoria cierran la app en segundo plano: hazlo con la pantalla abierta.
+
+---
+
+## 6 · Cuando cambias de una app a un fork
+
+Un *fork* es una copia mejorada de una app por otros desarrolladores.
+
+- Puede tener otro nombre y otro icono (para no confundir).
+- Puede usar **otro `applicationId`** para poder instalarse al lado de la original.
+- Tus datos **no se comparten automáticamente**: cada app tiene su carpeta.
+- El fork puede quedarse atrás: mira si tiene commits recientes antes de mudarte.
+
+**Cómo lo compruebas:** en Ajustes → Acerca de, mira el número de versión y el nombre del paquete.
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Necesito saber programar para leer esta guía?**
@@ -950,7 +1003,7 @@ Es el nombre de este proyecto: las reglas y el archivo de La Bandita. «La casa 
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: 404pagefound.com/, archive-it.org/, awesomelists.calvinjeng.io/, bestofjs.org/, boredbutton.com/, cloudhiker.net/, codeberg.org/jonatasbaldin/delightful-libre-hosters, deletedcity.net/, disroot.org/en/services, everythingmoe.com/, fmhy.net, forumdirectory.com/, geocities.restorativland.org/, git.news/, github.com/EvanLi/Github-Ranking, github.com/jnv/lists, github.com/rarelygoeshere/OldSchoolSitesCatalogue, github.com/sindresorhus/awesome, help.riseup.net/en/security/resources/radical-servers, href.cool/, ibiblio.org/, indieblog.page/, justindex.cc/, kagi.com/smallweb/, libhunt.com/, nationalarchives.gov.uk/webarchive/, nolog.cz/en/, ooh.directory/, opensustain.tech/, ossinsight.io/, privateers.wiki/, sr.ht/, systemli.org/en/service/, tchncs.de/, theindex.fyi/, theindex.moe, theuselessweb.com/, thewiki.moe/, trackawesomelist.com/, wiby.me/, wotaku.wiki/. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: 404pagefound/, archive-It/, Awesomelists/, Best of JS/, Boredbutton/, Cloudhiker/, Codeberg/jonatasbaldin/delightful-libre-hosters, Deleted City/, Disroot/en/services, EverythingMoe/, FMHY, Forum Directory/, Geocities/, git.news/, GitHub/EvanLi/Github-Ranking, GitHub/jnv/lists, GitHub/rarelygoeshere/OldSchoolSitesCatalogue, GitHub/sindresorhus/awesome, Help/en/security/resources/radical-servers, href.cool/, ibiblio/, indieblog.page/, justindex.cc/, Kagi/smallweb/, LibHunt/, nationalarchives.gov.uk/webarchive/, nolog.cz/en/, ooh.directory/, opensustain.tech/, OSS Insight/, Privateers/, sr.ht/, Systemli/en/service/, tchncs.de/, theindex.fyi/, The Index, Theuselessweb/, The Wiki/, Trackawesomelist/, Wiby/, Wotaku/. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---
@@ -965,7 +1018,7 @@ Remate propio: si al terminar sabes comprobar algo que antes creías, la guía h
 ---
 
 **Nota del corte (14-dic):** esta pieza reúne las partes escritas del 12 al 14 de diciembre y sustituye al ensamblado anterior; las partes originales siguen en el taller.
-**Nota de revisión para Facebook (14-dic):** de los 44 enlaces de esta pieza, **7** se marcaron de riesgo para Facebook (fmhy.net y seis índices otaku): no se publican como enlace allí, sí en los grupos privados. Los otros 37 son publicables. El informe anotado está en el taller. En la publicación 05 no hay ninguno de riesgo.
+**Nota de revisión para Facebook (14-dic):** de los 44 enlaces de esta pieza, **7** se marcaron de riesgo para Facebook (FMHY y seis índices otaku): no se publican como enlace allí, sí en los grupos privados. Los otros 37 son publicables. El informe anotado está en el taller. En la publicación 05 no hay ninguno de riesgo.
 **Nota de verificación final (14-dic):** los comandos que enseña existen en este entorno y sus cifras se midieron; los enlaces externos se revisaron hoy (44/44 responden).
 
 ## 🧪 Lo que se probó
@@ -1009,4 +1062,4 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes · ## 1 · La idea, con Feynman · ## 8 · Las tres cosas que siempre puedes hacer tú · ## 7 · Qué significa «inestable» (y por qué no es lo mismo q · ## 6 · Cuando cambias de una app a un fork · ## 5 · Actualizar sin que el teléfono se ahogue · ## 4 · «Ocultar en biblioteca» y los duplicados · ## 3 · Tu biblioteca es tuya: respaldo antes de cambiar de a. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes · ## 1 · La idea, con Feynman · ## 8 · Las tres cosas que siempre puedes hacer tú · ## 7 · Qué significa «inestable» (y por qué no es lo mismo q. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

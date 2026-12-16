@@ -1204,51 +1204,6 @@ Y una última cosa: este documento no es el final, es el principio de una costum
 
 Hoy, con esto, empieza.
 
----
-
-# La Bandita 215 · Leer sin conexión (modo avión y viajes)
-
-*Parte de tener biblioteca es poder leer donde no hay red: en el metro, en el avión, en el monte. Prepararse antes es todo.*
-
-## 1 · Antes de salir
-1. Descarga lo que vas a leer (capítulos completos).
-2. Abre cada uno una vez con red (algunas apps cargan la portada al abrir).
-3. Comprueba el modo avión: que siga leyendo.
-4. Respaldo rápido (por si el viaje incluye accidentes).
-
-## 2 · Qué suele fallar sin red
-- Extensiones que necesitan el sitio (no hay capítulos nuevos).
-- Carátulas que no se cachearon.
-- Rastreadores (sin sincronizar; no pasa nada).
-- Comentarios y comunidad (no cargan).
-- Actualizaciones (mejor no).
-
-## 3 · Qué sí funciona
-- Capítulos descargados.
-- Biblioteca local e historial.
-- Marcadores y notas.
-- Ajustes del lector.
-
-## 4 · En un viaje largo
-- Descarga el doble de lo que crees que leerás.
-- Baja la calidad si el almacenamiento aprieta.
-- Lleva un respaldo en la nube antes de irte.
-
-## 5 · Las trampas
-- Confiar en «streaming» sin red (no hay).
-- Descargar solo la portada.
-- Salir sin cargar el teléfono (obvio, pero pasa).
-
-## 6 · En esta casa (medido)
-- El modo avión se probó con la app de lectura: los capítulos descargados se leen sin red.
-- La verificación de enlaces usa red: sin ella se declara «sin medir», no «muerto» (parte 170).
-
-## 7 · Ejercicio de hoy
-Antes de tu próximo viaje sin red:
-1. Capítulos descargados: ______
-2. Probados en modo avión: sí/no
-3. Respaldo hecho: sí/no
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Qué formato conservo?**
@@ -1294,7 +1249,7 @@ Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia 
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: github.com/antigem/antigem, syncthing.net. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: GitHub/antigem/antigem, Syncthing. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---
@@ -1329,4 +1284,4 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 217 · Emergencia: «mi biblioteca desapareció» · # La Bandita 216 · Elegir lector: los criterios finales. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 217 · Emergencia: «mi biblioteca desapareció» · # La Bandita 216 · Elegir lector: los criterios finales · # La Bandita 215 · Leer sin conexión (modo avión y viajes). El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

@@ -211,7 +211,7 @@ Con esta tabla ya puedes leer un error sin adivinar.
 
 ## 7 · Ejercicio de hoy
 
-Abre una API pública en el navegador (por ejemplo `api.github.com/repos/antigem/antigem`):
+Abre una API pública en el navegador (por ejemplo `la API de GitHub/repos/antigem/antigem`):
 1. Código de respuesta: ______
 2. Tres campos que traiga: ______
 3. Qué pasa si pides un repo que no existe (añade `/nonexistent`) → código: ______
@@ -716,7 +716,7 @@ Son tres problemas distintos con tres arreglos distintos.
 
 ## 5 · Qué puede hacer el desarrollador
 
-- Mover trabajo a Dispatchers.IO / Default.
+- Mover trabajo a el hilo de entrada/salida / Default.
 - Cancelar el trabajo que ya no se necesita (al salir de la pantalla).
 - Evitar locks híbridos en el hilo principal.
 - Medir con perfiladores (macrobenchmark, traces).
@@ -819,7 +819,7 @@ Con el 3° has hecho con tus manos lo que hace una buena app con sus tokens.
 
 Conectar es como mandar una carta:
 - **IP** = la dirección de la casa.
-- **DNS** = la guía telefónica que traduce «anizen.app» a una dirección.
+- **DNS** = la guía telefónica que traduce «Anizen» a una dirección.
 - **Puerto** = el número de la puerta (443 suele ser HTTPS).
 - **Protocolo** = el idioma de la carta (HTTP, WebSocket…).
 
@@ -843,9 +843,9 @@ Si falla algo, falla una de las cuatro.
 ## 3 · Cómo se comprueba desde el terminal
 
 ```bash
-curl -sI api.github.com | head -3     # código HTTP
-getent hosts example.com                      # DNS
-nc -z example.com 443 && echo "puerto abierto" # puerto (si nc existe)
+curl -sI la API de GitHub | head -3     # código HTTP
+getent hosts Example                      # DNS
+nc -z Example 443 && echo "puerto abierto" # puerto (si nc existe)
 ```
 
 Cada comando responde a uno de los cuatro.
@@ -1045,7 +1045,7 @@ Porque sin fecha una nota no existe: en un mes nadie sabe si sigue siendo cierta
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: api.github.com, api.github.com/repos/antigem/antigem, github.com/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: la API de GitHub, la API de GitHub/repos/antigem/antigem, GitHub/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---

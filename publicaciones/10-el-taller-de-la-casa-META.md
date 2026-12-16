@@ -1253,7 +1253,7 @@ Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia 
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: github.com/Alex17273747576777/entorno-de-herramientas-de-trabajo, github.com/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: GitHub/Alex17273747576777/entorno-de-herramientas-de-trabajo, GitHub/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---

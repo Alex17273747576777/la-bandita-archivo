@@ -62,9 +62,9 @@ La copia no es el problema. El origen perdido, sí.
 1. **Mira la licencia del original.** ¿Permite copiar y redistribuir? Si no hay licencia: solo consultar, no espejar.
 2. **Clona con remoto**, no como foto:
    ```bash
-   git clone --depth 1 github.com/<dueno>/<repo>.git
+   git clone --depth 1 GitHub/<dueno>/<repo>.git
    cd proyecto
-   git remote add upstream github.com/OWNER/REPO.git
+   git remote add upstream GitHub/OWNER/REPO.git
    ```
 3. **Añade tu README de espejo** (origen, fecha, licencia, proceso).
 4. **Publica en tu forja** (GitHub/GitLab/Codeberg) con el mismo nombre + «-espejo» si quieres claridad.
@@ -1033,71 +1033,6 @@ Piensa en tu último comentario en una app:
 
 Con las tres respuestas ya sabes qué firmaste.
 
----
-
-# La Bandita 67 · Imágenes: formatos y por qué una app se cierra con fotos enormes
-
-*Una página de manga es una imagen. Una ilustración de 8.000 × 8.000 píxeles puede ocupar cientos de MB en memoria. Esto explica los formatos, la memoria y por qué el 137 aparece justo al abrir la imagen.*
-
----
-
-## 1 · La idea, con Feynman
-
-Una imagen es una cuadrícula de puntos. Cada punto tiene un color (4 bytes en RGBA). Por eso, al descomprimirla:
-- ancho × alto × 4 bytes = memoria.
-- 8.000 × 8.000 × 4 = 256 MB. En un teléfono con heap de 512 MB, una sola imagen es la mitad.
-
-El archivo comprimido (JPG/PNG/WebP) pesa poco; el bitmap en memoria pesa muchísimo. Es la diferencia entre un libro doblado y el libro abierto en la mesa.
-
----
-
-## 2 · Los formatos, en claro
-
-| Formato | Bueno para | Ojo |
-|---|---|---|
-| PNG | dibujos exactos, transparencia | pesa más que JPG |
-| JPG | fotos, portadas | pierde calidad cada vez que se guarda |
-| WebP | todo, más pequeño | soporte depende de Android |
-| AVIF | fotos pequeñas | decodificación más cara |
-| JXL | futuro, buena calidad | soporte raro |
-| CBZ | carpeta de imágenes comprimida | es un ZIP de páginas |
-
-## 3 · La memoria, con números reales
-
-- Una página de 2.000×3.000: 24 MB en RGBA (2.000 × 3.000 × 4).
-- Diez páginas así: 240 MB.
-- Un teléfono con 512 MB de heap: no caben 20.
-
-Por eso los lectores serios trocean en bandas o submuestrean (decodifican a menos resolución de la que sobra): gastan solo lo que la pantalla dibuja.
-
-## 4 · Qué hace una app bien
-
-- Muestrear a la resolución de la pantalla (no 8K para una pantalla de 1080p).
-- Trocear páginas largas (bandas).
-- Reciclar bitmaps al pasar la página.
-- Usar hardware (GPU) cuando puede.
-- No tener la página entera + todas las bandas a la vez.
-
-## 5 · Las trampas
-
-- **«Tengo 8 GB de RAM, ¿por qué se cierra?»**: el heap por app es aparte.
-- **Convertir a PNG fotos enormes**: peor.
-- **Guardar el doble (original + decodificado)**: doble memoria.
-- **Confundir el tamaño del archivo con el de la memoria**: el .jpg de 2 MB puede ser 200 MB en pantalla.
-
-## 6 · En esta casa (medido)
-
-- ShinKu trocea páginas en bandas de ~4 MB (`STRIP_BYTES`) y tiene `MAX_PAGE_BYTES` de 128 MB, justo para esto (issue #75 abierto con 9 puntos medidos).
-- El OOM al restaurar respaldos: el mismo enemigo (cargar todo antes de procesar).
-- Las muestras de la casa (46 KB con 27 KB útiles): el tamaño del archivo no dice la calidad.
-
-## 7 · Ejercicio de hoy
-
-Abre una imagen tuya con una app de propiedades (o `file imagen.jpg`):
-- Dimensiones: ______ × ______
-- Memoria en pantalla (ancho × alto × 4): ______ MB
-- ¿Tu teléfono podría con 10 a la vez? ______
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Puedo copiar un proyecto open source?**
@@ -1122,7 +1057,7 @@ Se anota, se busca la fuente alternativa (como el enlace de DarshanComputing, su
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: f-droid.org, github.com/<dueno, github.com/OWNER/REPO.git, github.com/fmhy/FMHYedit. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: f-Droid, GitHub/<dueno, GitHub/OWNER/REPO.git, GitHub/fmhy/FMHYedit. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---
@@ -1141,7 +1076,7 @@ Remate propio: el que conserva el origen de lo que copia no se pierde a sí mism
 
 ## 🧪 Lo que se probó
 - `wc -m`: 40.478 caracteres (por debajo del mínimo nuevo de 50.000).
-- Sus 3 URLs comprobadas el 15-dic: 2 vivas; 1 era un ejemplo de código (`github.com/original/proyecto.git`), sustituido por el marcador `OWNER/REPO`.
+- Sus 3 URLs comprobadas el 15-dic: 2 vivas; 1 era un ejemplo de código (`GitHub/original/proyecto.git`), sustituido por el marcador `OWNER/REPO`.
 
 ## ⚖️ Veredicto
 Afirmable: los casos citados salen de auditorías fechadas. Hipótesis: las prácticas propuestas ayudan. No se sabe: si los proyectos citados cambian sus enlaces.
@@ -1173,4 +1108,4 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 68 · Metadatos: cómo una app organiza tu biblio. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 68 · Metadatos: cómo una app organiza tu biblio · # La Bandita 67 · Imágenes: formatos y por qué una app se ci. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

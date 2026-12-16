@@ -198,7 +198,7 @@ git diff                      # qué hay distinto
 ## 3 · Con remoto (GitHub/GitLab)
 
 ```bash
-git remote add origin github.com/OWNER/REPO.git
+git remote add origin GitHub/OWNER/REPO.git
 git push -u origin main
 git clone <url>              # otra persona lo copia
 git pull                     # traer lo nuevo
@@ -909,7 +909,7 @@ Elige una función larga y haz UN cambio: extrae un bloque con nombre. Ejecuta p
 ```python
 import json, urllib.request
 
-url = "api.github.com/repos/antigem/antigem"
+url = "la API de GitHub/repos/antigem/antigem"
 with urllib.request.urlopen(url, timeout=30) as r:
     datos = json.load(r)
 print(datos["full_name"], "·", datos["stargazers_count"], "estrellas")
@@ -922,7 +922,7 @@ print(datos["full_name"], "·", datos["stargazers_count"], "estrellas")
 ## 2 · Leer una lista
 
 ```python
-with urllib.request.urlopen("api.github.com/users/Alex17273747576777/repos?per_page=100") as r:
+with urllib.request.urlopen("la API de GitHub/users/Alex17273747576777/repos?per_page=100") as r:
     repos = json.load(r)
 for x in repos[:5]:
     print(x["name"], x["pushed_at"][:10])
@@ -967,7 +967,7 @@ Se comprueban con `r.status` antes de leer.
 
 ```python
 import json, urllib.request
-with urllib.request.urlopen("api.github.com/repos/krishna3163/OmniShizuku") as r:
+with urllib.request.urlopen("la API de GitHub/repos/krishna3163/OmniShizuku") as r:
     d = json.load(r)
 print(d["stargazers_count"], d["license"]["spdx_id"], d["pushed_at"][:10])
 ```
@@ -1301,65 +1301,6 @@ Para cada uno: prueba con el caso normal, con el vacío, con el borde. Si tu sol
 
 Haz los 10 (o los 5 que puedas), con sus pruebas. El 8 y el 10 valen doble.
 
----
-
-# La Bandita 135 · Cómo seguir aprendiendo (sin perderse en el camino)
-
-*Ya sabes lo mínimo: programas algo, lo pruebas, lo guardas. Lo que sigue es cómo crecer sin acumular cursos que no abres.*
-
----
-
-## 1 · La regla del proyecto
-
-No se aprende un lenguaje: se termina un proyecto con él. Uno por etapa, y cada etapa enseña lo que el anterior no necesitó.
-
-## 2 · La rutina de 1 hora
-
-- 10 min: leer (documentación del día).
-- 40 min: escribir (proyecto real).
-- 10 min: anotar (qué aprendí, qué falló, qué sigue).
-
-Tres líneas de anotación valen más que tres horas sin registro.
-
-## 3 · Qué estudiar después (en orden)
-
-1. Estructuras de datos (listas, mapas, colas) y cuándo usar cada una.
-2. Bases de datos (SQL) y persistencia.
-3. Redes (HTTP, JSON, API) - ya empezado.
-4. Concurrencia (dos cosas a la vez) y por qué es difícil.
-5. Sistemas (procesos, memoria, permisos) - parte 59.
-6. Pruebas y CI (que el trabajo se valide solo).
-
-## 4 · De dónde sacar proyectos
-
-- Un problema tuyo (una agenda, un descargador, un buscador de duplicados).
-- Uno pequeño de un juego (adivinar número, piedra papel tijera).
-- Arreglar un bug pequeño de un proyecto que uses (con su guía).
-- Documentar algo que entendiste (enseñar es la mejor prueba).
-
-## 5 · Las trampas del aprendizaje
-
-- Ver 20 tutoriales y no ejecutar ninguno.
-- Empezar 5 cursos y acabar 0.
-- Copiar sin entender (funciona hoy, falla mañana).
-- Compararte con quien lleva 10 años.
-- Aburrirte del proyecto y culpar al lenguaje.
-
-## 6 · En esta casa (medido)
-
-- La ruta de aprendizaje de la casa está en `ruta-programacion-sistemas`, con laboratorios ejecutables y sus pruebas (13 en verde).
-- Las guías de normas-de-diseno enseñan el oficio con errores reales, no con teoría.
-
-## 7 · Ejercicio de hoy
-
-Escribe tu plan de 7 días:
-```
-Día 1: proyecto ______
-Día 2: proyecto ______
-...
-```
-Siete días con un proyecto pequeño cada uno te enseña más que siete tutoriales.
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Necesito una computadora?**
@@ -1411,7 +1352,7 @@ Medida el 2026-12-15. Se amplía parte a parte; cada añadido con `wc -m` y el m
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: api.github.com/repos/antigem/antigem, api.github.com/repos/krishna3163/OmniShizuku, api.github.com/users/Alex17273747576777/repos?per_page=100, git-scm.com, github.com/OWNER/REPO.git, python.org. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: la API de GitHub/repos/antigem/antigem, la API de GitHub/repos/krishna3163/OmniShizuku, la API de GitHub/users/Alex17273747576777/repos?per_page=100, git-Scm, GitHub/OWNER/REPO.git, Python. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---
@@ -1450,4 +1391,4 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 137 · Los diez mensajes de error más comunes (y · # La Bandita 136 · Leer código ajeno sin miedo. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 137 · Los diez mensajes de error más comunes (y · # La Bandita 136 · Leer código ajeno sin miedo · # La Bandita 135 · Cómo seguir aprendiendo (sin perderse en. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

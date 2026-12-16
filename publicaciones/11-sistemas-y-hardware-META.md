@@ -252,9 +252,9 @@ Si la carretera está cortada: nada. Si la guía está mal: «no se encuentra».
 
 ```bash
 ping -c 1 1.1.1.1          # ¿hay carretera? (IP directa)
-getent hosts example.com   # ¿funciona la guía? (DNS)
-curl -sI example.com | head -1  # ¿responde el servidor?
-curl -s -o /dev/null -w '%{time_total}\n' example.com  # ¿cuánto tarda?
+getent hosts Example   # ¿funciona la guía? (DNS)
+curl -sI Example | head -1  # ¿responde el servidor?
+curl -s -o /dev/null -w '%{time_total}\n' Example  # ¿cuánto tarda?
 ```
 
 | Falla… | Entonces… |
@@ -319,8 +319,8 @@ El certificado es el sello del destinatario: si no cuadra, el navegador desconf�
 
 ```bash
 echo "$HTTP_PROXY" "$HTTPS_PROXY" "$NO_PROXY"
-curl -I --max-time 20 example.com   # con proxy
-curl -I --noproxy '*' --max-time 20 example.com   # sin proxy
+curl -I --max-time 20 Example   # con proxy
+curl -I --noproxy '*' --max-time 20 Example   # sin proxy
 ```
 Compara: si sin proxy funciona y con proxy no, el proxy es el culpable.
 
@@ -340,7 +340,7 @@ Compara: si sin proxy funciona y con proxy no, el proxy es el culpable.
 
 ```bash
 echo "$HTTPS_PROXY"
-curl -sI --max-time 15 github.com | head -1
+curl -sI --max-time 15 GitHub | head -1
 ```
 1. Proxy configurado: ______ 2. Código sin proxy: ______ 3. Conclusión: ______
 
@@ -562,7 +562,7 @@ Si la 2 es sí, no desbloquees.
 free -m | head -2                  # memoria
 df -h "$HOME" | tail -1            # disco
 top -n 1 -b | head -12             # CPU
-curl -s -o /dev/null -w '%{time_total}\n' example.com   # red
+curl -s -o /dev/null -w '%{time_total}\n' Example   # red
 ```
 
 | Si falla… | Causa probable | Arreglo |
@@ -1257,47 +1257,6 @@ Mira un archivo que tengas descargado:
 2. ¿Qué es (app/extensión/módulo)? ______
 3. Cómo lo reconoces (comando): ______
 
----
-
-# La Bandita 189 · Notificaciones: por qué a veces no llegan
-
-*«No me avisa» es de las quejas más comunes. Casi siempre es una capa encima de otra (permiso, ahorro, canal, app). Esto las separa.*
-
----
-
-## 1 · La cadena de una notificación
-
-1. La app quiere avisar.
-2. Necesita permiso (`POST_NOTIFICATIONS` en Android 13+).
-3. El sistema decide si la muestra (canal, prioridad, doze).
-4. El fabricante puede filtrarla (ahorro agresivo).
-5. La ves (o no).
-
-Si falla cualquier eslabón, no llega. Se comprueba de abajo arriba:
-
-## 2 · La lista de comprobación
-
-- [ ] Permiso de notificaciones concedido (Ajustes → Apps → [app] → Notificaciones).
-- [ ] El canal de la app no está silenciado (cada tipo tiene su canal).
-- [ ] La app no está «restringida» por ahorro de batería.
-- [ ] No está en modo «no molestar» o en un perfil de silencio.
-- [ ] La app tiene trabajo en segundo plano permitido (parte 54).
-- [ ] La app tiene la función activada (a veces es un ajuste dentro).
-
-## 3 · Los canales (Android 8+)
-
-Cada app separa sus avisos en canales (descargas, capítulos nuevos, errores). Se puede silenciar uno sin los demás: por eso «unas sí y otras no».
-
-## 4 · En esta casa (medido)
-
-- Los procesos de fondo no sobreviven entre turnos: la notificación de una tarea larga no garantiza el proceso.
-- El workflow diario de GitHub Actions existe justo para funcionar sin que nadie esté delante.
-
-## 5 · Ejercicio de hoy
-
-Ajustes → Apps → tu lector → Notificaciones:
-1. Permiso: ______ 2. Canales y su estado: ______ 3. Restricción de batería: ______
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Por qué un APK de PC no corre en el teléfono?**
@@ -1343,7 +1302,7 @@ Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia 
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: developer.android.com, example.com, github.com, github.com/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: Developer, Example, GitHub, GitHub/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---
@@ -1382,4 +1341,4 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 191 · Antes y después de un apagón (checklist) · # La Bandita 190 · Los comandos del sistema que valen oro. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 191 · Antes y después de un apagón (checklist) · # La Bandita 190 · Los comandos del sistema que valen oro · # La Bandita 189 · Notificaciones: por qué a veces no llegan. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

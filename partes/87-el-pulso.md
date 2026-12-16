@@ -52,9 +52,9 @@ Repítelo para cada repo de la familia y tendrás la tabla de hoy.
 
 | Repo | ★ | Licencia | Push |
 |---|---:|---|---|
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.726 | Apache-2.0 | 2025-06-18 |
-| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.417 | Apache-2.0 | 2026-07-15 |
-| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 4.983 | GPL-3.0 | 2026-12-15 |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.801 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.430 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.026 | GPL-3.0 | 2026-12-15 |
 | [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
 | [krishna3163/best_shizuku_apps_for_android_no_root](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root) | 202 | MIT | 2026-12-15 |
 
@@ -66,3 +66,6 @@ Corre el comando de la sección 3 para un repo que te guste y anota:
 1. Repo: ______
 2. ★: ______ 3. Licencia: ______ 4. Push: ______
 ¿Coincide con lo que tu memoria decía? Casi nunca coincide del todo.
+
+
+*(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*

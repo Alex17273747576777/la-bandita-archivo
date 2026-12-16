@@ -42,6 +42,9 @@ Ninguna app seria promete eso.
 
 ## 5 · En esta casa (medido)
 
-- Shizuku original https://github.com/RikkaApps/Shizuku · ★36.726 · Apache-2.0 · último push 2025-06-18 (callado).
-- `thedjchi/Shizuku` (fork) https://github.com/thedjchi/Shizuku · ★7.417 · Apache-2.0 · push 2026-07-15 (vivo).
+- Shizuku original https://github.com/RikkaApps/Shizuku · ★36.801 · Apache-2.0 · último push 2025-06-18 (callado).
+- `thedjchi/Shizuku` (fork) https://github.com/thedjchi/Shizuku · ★7.430 · Apache-2.0 · push 2026-07-15 (vivo).
 - La casa aplica: Shizuku = `adb shell`, no root; el texto de la interfaz no puede decir «root».
+
+
+*(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*

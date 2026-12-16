@@ -916,7 +916,7 @@ Autor o proyecto. «Título». URL completa. Consultado el AAAA-MM-DD.
 ```
 
 Ejemplo:
-`MusicBrainz. «Canserbero · release-groups». musicbrainz.org/ws/2/release-group?artist=70a3344d-3f48-4843-ac93-e9e031d86b01&fmt=json Consultado el 2026-12-15.`
+`MusicBrainz. «Canserbero · release-groups». MusicBrainz/ws/2/release-group?artist=70a3344d-3f48-4843-ac93-e9e031d86b01&fmt=json Consultado el 2026-12-15.`
 
 ## 3 · Para diferentes fuentes
 
@@ -1211,7 +1211,7 @@ Se anotan las dos, con su fecha, y se dice cuál no se pudo resolver. Como las d
 
 Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
 
-- Los recursos de esta pieza se citan por su nombre: github.com/antigem/antigem, musicbrainz.org/ws/2/release-group?artist=70a3344d-3f48-4843-ac93-e9e031d86b01&fmt=json. Escríbelo en tu buscador y llegarás a su página oficial.
+- Los recursos de esta pieza se citan por su nombre: GitHub/antigem/antigem, MusicBrainz/ws/2/release-group?artist=70a3344d-3f48-4843-ac93-e9e031d86b01&fmt=json. Escríbelo en tu buscador y llegarás a su página oficial.
 - Si un nombre no aparece, es que la pieza no lo citaba.
 - Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
 ---
