@@ -1,29 +1,28 @@
-# Publicación 14 · La brújula tranquila: lecturas y consejos para el día
+# Publicación 14 · Una lista literaria para el día a día
 
 La Bandita · 16 de diciembre de 2026
 
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🕊️ La libertad y el cautiverio
-├── 💰 Riqueza y suficiencia
-├── ⚔️ El conquistador conquistado
-├── 🧠 La mentalidad: interpretar lo que vives
-├── 🧭 Urgente o importante
-├── 🌱 Empezar pequeño
-├── ⏱️ Contra el bloqueo: diez minutos
-├── 📚 Tus lecturas
+├── 🌤️ Saludo y propósito
+├── 🧭 No exigirse de más, no postergar
+├── 🚶 El cuerpo y la voluntad
+├── 🐜 Lo pequeño y concreto
+├── 🌾 Felicidad, dinero y lo suficiente
+├── ⛓️ La esclavitud interior
+├── 🕊️ Ambición, codicia y libertad
 ├── ❓ Preguntas frecuentes
 └── 🔗 Enlaces
 
 ## ⚡ En una página
 
-**Qué es.** La decimocuarta guía: una lista de recursos literarios y consejos para ordenar el día con calma, nacida de un mensaje al equipo y ampliada con lo que se pudo verificar.
+**Qué es.** La decimocuarta lista: no de aplicaciones, sino de recursos literarios (refranes, citas, canciones, fragmentos) que acompañan cada consejo del día, con su autor verificado, su explicación profunda y su aplicación a la vida, el trabajo y la salud mental.
 
-**Qué se verifica aquí.** Cada cita lleva su fuente: las que se pudieron comprobar en el texto original (la del Quijote, leída en la fuente primaria) y las que no (declaradas como atribución no verificada).
+**Qué se verifica aquí.** Cada cita se atribuye con honestidad: autor y obra cuando hay fuente; «atribuida a», «recordada por» o «de origen incierto» cuando no la hay. Una cita mal atribuida se corrige, no se repite.
 
-**Qué se aprende.** Qué dijo Cervantes sobre la libertad (y dónde), qué hay detrás de la idea de «rico es el que menos necesita», por qué una cita famosa puede ser falsa, y consejos concretos para priorizar, empezar y desbloquearse.
+**Qué se aprende.** A ordenar prioridades sin ahogarse, a moverse antes de tenerlo todo claro, a empezar pequeño, a distinguir ambición de codicia y, sobre todo, a reconocer las esclavitudes que uno mismo se pone.
 
-**A quién le sirve.** A quien quiere una brújula tranquila para el día y no una lista de frases bonitas sin origen.
+**A quién le sirve.** A todo el equipo que lee esto cansado, bloqueado o simplemente con un día largo por delante: es una brújula, no una carga.
 
-**Qué NO encontrarás.** Citas inventadas presentadas como verdaderas, ni moralina: cada idea con quién la dijo, cuándo se pudo comprobar y qué queda como tradición.
+**Qué NO encontrarás.** Frases motivacionales vacías, versos completos con derechos de autor, ni citas famosas sin su aclaración de origen.

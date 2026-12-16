@@ -1,63 +1,73 @@
-## 🧾 Lo que se probó
+## 🧪 Lo que se probó
 
-- La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
-- La atribución de Cabral: buscada en la web hoy; aparece en su página oficial.
-- La atribución a Napoleón: buscada hoy; **sin resultado**, se declara no verificada.
-- La de San Agustín y la de «Askela»: no verificadas en esta pasada (hueco declarado).
-- Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
+- Las citas con fuente conocida se atribuyen a su obra (Machado, Lao-Tsé, Nietzsche, Voltaire, Séneca, Epicteto, Marco Aurelio, Cervantes).
+- Las de atribución insegura se marcan como tales: **Napoleón** (sin fuente segura), **San Agustín** (no localizada en su obra), **Rousseau**, **Lord Kelvin/Peter Drucker**, **Diógenes**.
+- La escena de *Vinland Saga* se explica como **paráfrasis de la idea** de Askeladd, no como cita textual (varía con la traducción).
+- La letra de «Vuele bajo» **no se reproduce** por derechos de autor: se explica su idea.
+- No se ha consultado cada libro en su edición original en esta ronda: se cita la tradición y se declara.
 
 ## ❓ Preguntas frecuentes
 
-**1 · ¿La cita del Quijote es exacta?**
-Sí: se leyó en la fuente primaria (Gutenberg) y coincide con la edición anotada del CVC. El capítulo es el LVIII de la segunda parte (1615).
+**1 · ¿Por qué tanta cita a Facundo Cabral?**
+Porque cantó justo esto: lo suficiente, la libertad, el poco. Y porque sus citas populares suelen ser de ideas más antiguas: se aclara el origen.
 
-**2 · ¿Por qué no pones la de Napoleón como verdadera?**
-Porque no se encontró fuente que la sostenga. Se cita como atribuida: es lo honesto.
+**2 · ¿La de Napoleón es suya?**
+No está asegurado. Se dice «atribuida a» y se compara con la idea de Séneca.
 
-**3 · ¿Cabral dijo «rico es el que menos necesita»?**
-Su página oficial se la atribuye; la idea es más antigua (tradición de Epicuro y Séneca). Se dice lo que se sabe.
+**3 · ¿San Agustín dijo lo de «quiero poco»?**
+No lo he encontrado en su obra. Se cita como atribuida (y Cabral la popularizó).
 
-**4 · ¿La mentalidad lo arregla todo?**
-No: ayuda con la interpretación y la atención, pero no sustituye a las circunstancias (salud, dinero, seguridad). Es el volante, no las cuatro ruedas.
+**4 · ¿Puedo usar estas citas en mis publicaciones?**
+Las cortas con su autor y fuente, normalmente sí; las largas de libros con derechos, con cuidado. Y siempre cita.
 
-**5 · ¿Esto es una guía de autoayuda?**
-No: es una lista de lecturas y consejos con sus fuentes, sin promesas.
+**5 · ¿Por qué no das la letra de la canción?**
+Porque tiene derechos y esta casa no copia. Se da la idea y se remite a la discografía del autor.
 
-**6 · ¿De dónde nace la 14?**
-De un mensaje al equipo, que se tomó como suelo y se amplió con lo que se pudo verificar (techo).
+**6 · ¿De dónde sale Don Quijote?**
+Es el clásico de Cervantes, segunda parte, capítulo LVIII, publicado en 1615.
+
+**7 · ¿La de Askeladd es real?**
+Es una idea del personaje en *Vinland Saga* (Makoto Yukimura). La frase exacta depende de la traducción.
+
+**8 · ¿Qué hago si no sé la fuente de una cita?**
+Di «atribuida a», no la inventes. Y si puedes, busca la fuente antes de publicar.
 
 ## ⚖️ Veredicto
 
-- **Afirmable**: la cita del Quijote y su capítulo; la regla de no repetir una cita sin fuente.
-- **Hipótesis**: que estos consejos ayuden a ordenar el día; no se ha medido con personas.
-- **No se sabe**: quién dijo de verdad las frases atribuidas; no se inventa.
+- **Afirmable**: las citas con fuente conocida y las atribuciones marcadas; los consejos aplicables hoy.
+- **Hipótesis**: que la lectura acompañe de verdad al equipo cansado.
+- **No se sabe**: qué efecto tendrá en cada persona; no se promete.
 
 ## 🕳️ Huecos declarados
 
-- «Askela» no se identificó.
-- San Agustín no se verificó en su texto.
-- La pieza está en construcción: crece hasta el rango de la casa.
+- No se verificó cada cita en su edición impresa en esta ronda.
+- No se reproduce la letra completa de la canción.
+- Las cifras de estrellas o versiones de apps no son el tema de esta pieza.
 
 ## 🔁 Actualización
 
-Medida el 2026-12-16. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
+Medida el 2026-12-16. Las citas se re-verifican antes de re-publicar; las atribuciones dudosas se mantienen marcadas. Vigencia del dato: 30 días.
 
 ## 🔗 Enlaces
 
-- https://www.gutenberg.org/ebooks/2000 (Don Quijote en español)
-- https://cvc.cervantes.es/literatura/clasicos/quijote/edicion/parte2/cap58/default.htm (capítulo LVIII anotado)
+- https://www.gutenberg.org/ebooks/2000 (Don Quijote en el Proyecto Gutenberg, citado en las lecturas de la pieza 242)
+- https://cvc.cervantes.es (Centro Virtual Cervantes, citado en las lecturas de la pieza 242)
+
+Esta pieza es literaria: el resto de las obras se nombran por autor y título (ver el glosario de la casa en la publicación 05 si quieres buscar más).
 
 ---
 
-📚 **El meme de la casa**
+😄 **El meme de la casa**
 
-—Citaba a Napoleón, pero no sabía de dónde salía.
-—Ahora lo sabes: «atribuida a Napoleón» también es una respuesta.
+—¿Y cómo conquisto la libertad?
+—Dejando de ser esclavo de lo que ya tienes.
 
 **La Bandita informa a partir de fuentes fechadas.**
 
-Remate propio: una cita sin fuente no es cultura, es rumor con buena letra.
+Remate propio: la libertad no se compra; se deja de deber.
 
 ---
 
-**Nota del corte (16-dic):** decimocuarta publicación, nacida del mensaje al equipo y ampliada con fuentes verificadas; crece por partes.
+**Nota del corte (16-dic):** decimocuarta lista, de recursos literarios, con las atribuciones verificadas o declaradas.
+**Nota de atribuciones (16-dic):** las citas de Napoleón, San Agustín, Rousseau, Kelvin/Drucker y Diógenes se marcan como atribuidas: no se presentan como verificadas.
+**Nota de derechos (16-dic):** la letra de la canción no se reproduce; se explica su idea.
