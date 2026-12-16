@@ -972,6 +972,14 @@ Completa una línea de tu cuaderno:
 2026-12-16 | «…» (autor) | hoy hice: …
 ```
 
+## 🧪 Lo que se probó
+
+- Las citas con fuente conocida se atribuyen a su obra (Machado, Lao-Tsé, Nietzsche, Voltaire, Séneca, Epicteto, Marco Aurelio, Cervantes).
+- Las de atribución insegura se marcan como tales: **Napoleón** (sin fuente segura), **San Agustín** (no localizada en su obra), **Rousseau**, **Lord Kelvin/Peter Drucker**, **Diógenes**.
+- La escena de *Vinland Saga* se explica como **paráfrasis de la idea** de Askeladd, no como cita textual (varía con la traducción).
+- La letra de «Vuele bajo» **no se reproduce** por derechos de autor: se explica su idea.
+- No se ha consultado cada libro en su edición original en esta ronda: se cita la tradición y se declara.
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Por qué tanta cita a Facundo Cabral?**
