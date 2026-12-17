@@ -2,7 +2,7 @@
 
 La Bandita · 17 de diciembre de 2026
 
-⏱️ Tiempo estimado de lectura atenta: 55–60 minutos
+⏱️ Tiempo estimado de lectura atenta: 19–22 minutos
 
 🗺️ Mapa de esta guía
 
