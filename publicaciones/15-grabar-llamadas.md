@@ -1,7 +1,5 @@
 # Publicación 15 · Grabar llamadas sin root: la app y la vara del consentimiento
 
-⏱️ Tiempo estimado de lectura atenta: 27–30 minutos
-
 La Bandita · 16 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -760,105 +758,78 @@ ffprobe -v error -show_entries format=format_name,duration -of default=nw=1 audi
 
 ---
 
-# La Bandita 276 · Espacio y batería: cuánto cuesta grabar
+# La Bandita 275 · El proceso técnico que produce esta pieza (y cómo se prueba)
 
-*Una grabación no es gratis: ocupa y gasta. Con números para que no te sorprenda.*
+*Por dentro: de la pieza vieja del archivo a la publicación validada. Con el diagrama, los comandos y lo que cada prueba comprueba.*
 
 ---
 
-## 1 · Cuánto ocupa (cálculo real)
+## 1 · El diagrama del flujo
 
-Una grabación comprimida (AAC, 64–128 kbps) ocupa:
-- 64 kbps ≈ 28 MB por hora
-- 128 kbps ≈ 56 MB por hora
-Sin comprimir (WAV 44,1 kHz estéreo 16 bits) ≈ **600 MB por hora**.
-
-**Con Feynman**: 28 MB/hora es una foto grande por hora; 600 MB es un álbum de fotos por hora. El formato decide.
-
-## 2 · Cómo comprobarlo tú
-```bash
-du -h grabaciones/* | tail -5
 ```
-Y calcula: tamaño / duración = tamaño por minuto.
+archivo viejo (HTML)
+   │  extraer texto
+   ▼
+_trabajo/vieja-NN.txt  ──►  partes/NNN-tema.md  ──►  ensamblar (cabecera + partes + cierre)
+   │  re-verificar datos hoy                           │  wc -m
+   │  (API de GitHub, MusicBrainz…)                    ▼
+   │                                       publicaciones/NN-tema.md
+   │                                                  │  validar_publicacion.py (13 comprobaciones)
+   │                                                  │  revisar_contenido.py (ortografía, tonos, emojis, puntos)
+   │                                                  ▼
+   │                                       variantes: META (0 enlaces) · PRIVADA (confianza)
+   ▼                                                  │
+datos fechados en la pieza            ◄────────────────┘  comparar.py --sincronizar subir (lectura de vuelta)
+```
 
-## 3 · La batería
+## 2 · Los comandos, uno por uno
 
-- Grabar una llamada gasta poco más que la llamada (micrófono + almacenamiento).
-- Lo que más gasta: la pantalla encendida y el procesado de audio en tiempo real.
-- En llamadas largas con filtros de la app: más gasto.
+```bash
+# 1. validar el molde (13 comprobaciones + rango)
+python3 herramientas/validar_publicacion.py publicaciones/15-grabar-llamadas.md
 
-## 4 · La regla de la casa
+# 2. comprobar el contenido (ortografía es, tonos, emojis, puntos)
+python3 herramientas/revisar_contenido.py publicaciones/15-grabar-llamadas.md
 
-Guardar lo necesario, borrar el resto. Un mes de grabaciones puede ser un gigabyte de voces ajenas que nunca volverás a escuchar.
+# 3. clasificar los enlaces por riesgo
+python3 herramientas/clasificar_enlaces_meta.py publicaciones/15-grabar-llamadas.md
 
-## 5 · La tabla de limpieza
+# 4. generar las tres variantes
+python3 herramientas/generar_variantes.py publicaciones/15-grabar-llamadas.md
 
-| Cada | Qué |
-|---|---|
-| semanal | borrar las de prueba |
-| mensual | las que no usaste |
-| al cambiar de teléfono | exportar lo importante, borrar el resto |
+# 5. subir y leer de vuelta
+python3 herramientas/comparar.py --repo Alex17273747576777/guia-bandita --carpeta ~/projects/guia-bandita --sincronizar subir
+```
 
-## 6 · En esta casa (medido)
+## 3 · Qué comprueba cada prueba (resumen)
 
-- El espacio libre se mide antes de descargar (`df -h`): 93 GB hoy.
-- Un workspace pasó de 483 MB a 19 MB con limpieza: lo que no se mide, no se limpia.
+| Prueba | Comprueba | Puede fallar |
+|---|---|---|
+| molde | cabecera, mapa real, firma, meme, remate, fichas, enlaces, longitud, secciones nuevas | sí (se probó con sabotajes) |
+| contenido | ortografía con aspell-es, 6 tonos, emojis declarados, puntos que no forman enlaces | sí (10 pruebas) |
+| enlaces | SEGURO / REVISAR / ALTO RIESGO por dominio | sí (casos en la tabla) |
+| variantes | Meta 0 enlaces y sin dominios; privada solo confianza | sí (C22) |
+
+## 4 · Lo que este proceso NO garantiza
+
+- No garantiza que el contenido sea *útil*: eso lo decide el lector.
+- No audita los binarios de las apps que cita.
+- No mide leyes ni países concretos: orienta y avisa.
+
+## 5 · Por qué el proceso importa
+
+Una pieza sin proceso es una opinión con buen formato. Con proceso: cada cifra tiene comando, cada afirmación una prueba, y cada hueco su declaración. Es la diferencia entre creer y poder comprobar.
+
+## 6 · En esta casa (medido el 17-dic)
+
+- El clasificador de enlaces se reescribió en Rust: **82 ms frente a 732 ms** en Python sobre 2,2 MB, salida idéntica.
+- Las herramientas del taller: 26 ficheros subidos y leídos de vuelta.
+- La guía: 15 publicaciones, 12 en rango, 1 corta por hechos, 2 en curso.
 
 ## 7 · Ejercicio de hoy
 
-1. Espacio libre ahora: ______
-2. Tamaño de tus grabaciones: ______
-3. Cuántos meses de grabación te caben (estimado): ______
-
----
-
-# La Bandita 277 · Cómo se escucha una grabación (con oído y con criterio)
-
-*Escuchar una grabación no es solo oírla: es juzgar si sirve para lo que la necesitas. Esto da el criterio.*
-
----
-
-## 1 · Los cuatro criterios
-
-1. **¿Se entienden las dos voces?** (si una no, sirve para lo tuyo?)
-2. **¿Hay ruido que tape palabras?** (viento, calle, ventilador)
-3. **¿Se corta?** (saltos, silencios raros)
-4. **¿La duración cuadra?** (llamada de 5 min, fichero de 5 min)
-
-## 2 · Cómo se escucha bien
-
-- Con auriculares (a veces el altavoz engaña).
-- Toda la grabación, no solo el principio (los cortes suelen ser al final).
-- Subiendo el volumen para oír las partes bajas (sin dañar el oído).
-- Anotando los minutos donde algo no se entiende (útil al reportar).
-
-## 3 · El veredicto
-
-| Síntoma | Veredicto | Acción |
-|---|---|---|
-| se entienden las dos | buena | usar |
-| una voz baja | regular | subir volumen o acercarse al micro |
-| cortes | mala | reportar |
-| silencio | vacía | revisar canal (parte 275) |
-
-## 4 · Las trampas
-
-- Juzgar por el primer segundo.
-- Comparar con una grabación profesional de estudio.
-- Oír en el altavoz del móvil en la calle.
-- No escucharla y fiarse del tamaño.
-
-## 5 · En esta casa (medido)
-
-La regla: si no lo escuchaste, no digas que se oye. Es la misma regla que con los enlaces: si no lo abriste, no lo cites.
-
-## 6 · Ejercicio de hoy
-
-Escucha una grabación corta entera y anota:
-1. Dos voces legibles: sí/no
-2. Ruido: /5
-3. Cortes: sí/no
-4. Veredicto: ______
+Elige una afirmación de esta pieza y sigue su rastro: ¿de qué comando o tabla sale? Escríbelo:
+Afirmación: ______ → Fuente: ______
 
 ---
 
