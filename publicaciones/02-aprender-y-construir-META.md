@@ -1,5 +1,7 @@
 # Publicación 02 · Aprender y construir
 
+⏱️ Tiempo estimado de lectura atenta: 44–47 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -1195,11 +1197,7 @@ Poder verificar por ti mismo: dejar de depender de que alguien te diga si algo e
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: la API de GitHub, GitHub/antigem/antigem.git. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: la API de GitHub, GitHub/antigem/antigem.git. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Cuántos enlaces necesito para aprender?
@@ -1252,5 +1250,7 @@ Los emojis de esta pieza, en orden de aparición:
 - 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+#LaBandita #SoftwareLibre #publicacion #aprender #construir
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 65 · Cómo se mide una app lenta (sin ser expert · # La Bandita 64 · El ciclo de vida de una app Android · # La Bandita 63 · Formularios y datos: qué hace una app con. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

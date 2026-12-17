@@ -1,5 +1,7 @@
 # Publicación 07 · Shizuku y OmniShizuku: el puente sin root, medido hoy
 
+⏱️ Tiempo estimado de lectura atenta: 42–45 minutos
+
 La Bandita · 15 de diciembre de 2026
 
 🗺️ Mapa de esta guía

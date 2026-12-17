@@ -1,5 +1,7 @@
 # Publicación 04 · Ayudar y entender lo que usas
 
+⏱️ Tiempo estimado de lectura atenta: 43–46 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía

@@ -1,5 +1,7 @@
 # Publicación 10 · El taller de la casa: herramientas que piensan
 
+⏱️ Tiempo estimado de lectura atenta: 43–46 minutos
+
 La Bandita · 15 de diciembre de 2026
 
 🗺️ Mapa de esta guía

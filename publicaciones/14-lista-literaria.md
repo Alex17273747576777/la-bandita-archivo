@@ -1,5 +1,7 @@
 # Publicación 14 · Una lista literaria para el día a día
 
+⏱️ Tiempo estimado de lectura atenta: 42–45 minutos
+
 La Bandita · 16 de diciembre de 2026
 
 🗺️ Mapa de esta guía

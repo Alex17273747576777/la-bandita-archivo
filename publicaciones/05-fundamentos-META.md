@@ -1,5 +1,7 @@
 # Publicación 05 · Los fundamentos, explicados
 
+⏱️ Tiempo estimado de lectura atenta: 43–46 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -1043,11 +1045,7 @@ Porque sin fecha una nota no existe: en un mes nadie sabe si sigue siendo cierta
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: la API de GitHub, la API de GitHub/repos/antigem/antigem, GitHub/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: la API de GitHub, la API de GitHub/repos/antigem/antigem, GitHub/antigem/antigem. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Y para qué me sirve entender esto?
@@ -1101,5 +1099,7 @@ Los emojis de esta pieza, en orden de aparición:
 - 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+#LaBandita #SoftwareLibre #publicacion #fundamentos #explicados
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 74 · Leer un JSON sin ser programador · # La Bandita 73 · SAF: por qué una app te pide «elegir una c. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

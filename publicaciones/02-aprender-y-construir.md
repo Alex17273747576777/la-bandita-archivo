@@ -1,5 +1,7 @@
 # Publicación 02 · Aprender y construir
 
+⏱️ Tiempo estimado de lectura atenta: 44–47 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía

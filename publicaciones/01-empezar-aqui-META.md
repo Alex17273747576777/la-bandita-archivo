@@ -1,5 +1,7 @@
 # Publicación 01 · Empieza aquí
 
+⏱️ Tiempo estimado de lectura atenta: 44–47 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -961,6 +963,17 @@ Un *fork* es una copia mejorada de una app por otros desarrolladores.
 
 **Cómo lo compruebas:** en Ajustes → Acerca de, mira el número de versión y el nombre del paquete.
 
+---
+
+## 7 · Qué significa «inestable» (y por qué no es lo mismo que «mala»)
+
+Una app puede ser inestable por una causa concreta que se mide, no por gusto:
+
+- **Minificación agresiva** (R8/proguard) que rompe la carga de extensiones o la parte nativa.
+- **Poca memoria** del teléfono cuando la app pide más de lo que hay.
+- **Extensiones viejas**.
+- **Una función nueva a medio hacer**.
+
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Necesito saber programar para leer esta guía?**
@@ -1001,11 +1014,7 @@ Es el nombre de este proyecto: las reglas y el archivo de La Bandita. «La casa 
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: 404pagefound/, archive-It/, Awesomelists/, Best of JS/, Boredbutton/, Cloudhiker/, Codeberg/jonatasbaldin/delightful-libre-hosters, Deleted City/, Disroot/en/services, EverythingMoe/, FMHY, Forum Directory/, Geocities/, git.news/, GitHub/EvanLi/Github-Ranking, GitHub/jnv/lists, GitHub/rarelygoeshere/OldSchoolSitesCatalogue, GitHub/sindresorhus/awesome, Help/en/security/resources/radical-servers, href.cool/, ibiblio/, indieblog.page/, justindex.cc/, Kagi/smallweb/, LibHunt/, nationalarchives.gov.uk/webarchive/, nolog.cz/en/, ooh.directory/, opensustain.tech/, OSS Insight/, Privateers/, sr.ht/, Systemli/en/service/, tchncs.de/, theindex.fyi/, The Index, Theuselessweb/, The Wiki/, Trackawesomelist/, Wiby/, Wotaku/. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: 404pagefound/, archive-It/, Awesomelists/, Best of JS/, Boredbutton/, Cloudhiker/, Codeberg/jonatasbaldin/delightful-libre-hosters, Deleted City/, Disroot/en/services, EverythingMoe/, FMHY, Forum Directory/, Geocities/, git.news/, GitHub/EvanLi/Github-Ranking, GitHub/jnv/lists, GitHub/rarelygoeshere/OldSchoolSitesCatalogue, GitHub/sindresorhus/awesome, Help/en/security/resources/radical-servers, href.cool/, ibiblio/, indieblog.page/, justindex.cc/, Kagi/smallweb/, LibHunt/, nationalarchives.gov.uk/webarchive/, nolog.cz/en/, ooh.directory/, opensustain.tech/, OSS Insight/, Privateers/, sr.ht/, Systemli/en/service/, tchncs.de/, theindex.fyi/, The Index, Theuselessweb/, The Wiki/, Trackawesomelist/, Wiby/, Wotaku/. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Y cuál es la guía buena?
@@ -1062,4 +1071,6 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes · ## 1 · La idea, con Feynman · ## 8 · Las tres cosas que siempre puedes hacer tú · ## 7 · Qué significa «inestable» (y por qué no es lo mismo q. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+#LaBandita #SoftwareLibre #publicacion #empieza
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 7 · Ejercicio de 5 minutos · ## 6 · Cuidado con el «open» de marketing · ## 5 · Lo que sí es open source (para contrastar) · ## 4 · Casos reales que enseñan · ## 3 · Las tres preguntas que siempre funcionan · ## 2 · Los cinco impostores más comunes · …**Ejemplo medido:** un fork documentó que en su ve. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

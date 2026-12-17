@@ -1,5 +1,7 @@
 # Publicación 06 · Canserbero: la ficha dice esto, la música dice más
 
+⏱️ Tiempo estimado de lectura atenta: 17–20 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -214,11 +216,7 @@ Lo que esto enseña: la mayoría declara país `VE` (Venezuela) y **ninguna de e
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Dos fechas para el mismo día?
@@ -338,3 +336,5 @@ Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque 
 | Can + Zoo Índigo | 2016 | `bd8f1b7f-37b7-4bc1-8cf9-e4cd87212dd0` |
 
 Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato sin fiarse de esta tabla.
+
+#LaBandita #SoftwareLibre #publicacion #canserbero #ficha #musica

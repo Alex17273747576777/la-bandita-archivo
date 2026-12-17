@@ -1,5 +1,7 @@
 # Publicación 04 · Ayudar y entender lo que usas
 
+⏱️ Tiempo estimado de lectura atenta: 43–46 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -1119,11 +1121,7 @@ Corrígelo en el mismo hilo, con la medición nueva y un «tenías razón» si l
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: GitHub/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: GitHub/antigem/antigem. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Y si pregunto y nadie contesta?
@@ -1170,5 +1168,7 @@ Los emojis de esta pieza, en orden de aparición:
 - 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+#LaBandita #SoftwareLibre #publicacion #ayudar #entender
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 71 · Documentar un proyecto para que otro lo en · # La Bandita 70 · El issue perfecto, desmontado. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

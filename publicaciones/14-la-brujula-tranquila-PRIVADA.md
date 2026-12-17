@@ -1,0 +1,478 @@
+# Publicación 14 · La brújula tranquila: lecturas y consejos para el día
+
+⏱️ Tiempo estimado de lectura atenta: 16–19 minutos
+
+La Bandita · 16 de diciembre de 2026
+
+🗺️ Mapa de esta guía
+
+├── ⚡ En una página
+├── 🕊️ La libertad y el cautiverio
+├── 💰 Riqueza y suficiencia
+├── ⚔️ El conquistador conquistado
+├── 🧠 La mentalidad: interpretar lo que vives
+├── 🧭 Urgente o importante
+├── 🌱 Empezar pequeño
+├── ⏱️ Contra el bloqueo: diez minutos
+├── 📚 Tus lecturas
+├── ❓ Preguntas frecuentes
+└── 🔗 Enlaces
+
+## ⚡ En una página
+
+**Qué es.** La decimocuarta guía: una lista de recursos literarios y consejos para ordenar el día con calma, nacida de un mensaje al equipo y ampliada con lo que se pudo verificar.
+
+**Qué se verifica aquí.** Cada cita lleva su fuente: las que se pudieron comprobar en el texto original (la del Quijote, leída en la fuente primaria) y las que no (declaradas como atribución no verificada).
+
+**Qué se aprende.** Qué dijo Cervantes sobre la libertad (y dónde), qué hay detrás de la idea de «rico es el que menos necesita», por qué una cita famosa puede ser falsa, y consejos concretos para priorizar, empezar y desbloquearse.
+
+**A quién le sirve.** A quien quiere una brújula tranquila para el día y no una lista de frases bonitas sin origen.
+
+**Qué NO encontrarás.** Citas inventadas presentadas como verdaderas, ni moralina: cada idea con quién la dijo, cuándo se pudo comprobar y qué queda como tradición.
+
+---
+
+# La Bandita 235 · La libertad y el cautiverio (Don Quijote, II, LVIII)
+
+*La cita que el mensaje recordaba. Verificada en su fuente: sale del capítulo LVIII de la segunda parte, publicada en 1615.*
+
+---
+
+## 1. La cita exacta
+
+> «La libertad, Sancho, es uno de los más preciosos dones que a los hombres dieron los cielos; con ella no pueden igualarse los tesoros que encierra la tierra ni el mar encubre; por la libertad, así como por la honra, se puede y debe aventurar la vida.»
+
+— Miguel de Cervantes, *Don Quijote de la Mancha*, segunda parte, capítulo LVIII.
+
+**Cómo se verificó:** se buscó la frase en el texto completo del Quijote de Project Gutenberg (ebook 2000) y aparece literal en ese capítulo; además, el Centro Virtual Cervantes (cvc.cervantes.es) la muestra en la edición anotada del capítulo LVIII de la segunda parte. Dos fuentes que coinciden con el texto original.
+
+## 2. Qué significa, con Feynman
+
+Don Quijote va a ser enjaulado (lo llevan engañado de vuelta a casa). Al ver la jaula y los grillos, dice esto a Sancho: que hay un don (la libertad) tan precioso que merece arriesgar la vida, y que el cautiverio es el mayor mal.
+
+**La analogía**: es la diferencia entre un pájaro en su jaula con comida segura y uno libre que puede pasar hambre. El segundo es más pobre y más rico a la vez.
+
+## 3. Por qué importa hoy
+
+- La libertad no es «hacer lo que quiera»: es poder elegir, incluso el trabajo.
+- El cautiverio no es solo una jaula física: un adorno, una adicción, una cuenta que no dejas, también atan.
+- Y la honra, en el texto, va con la libertad: lo que no vale la pena perder por miedo.
+
+## 4. Los detalles medidos del libro
+
+- Segunda parte: 1615 (la primera: 1605).
+- Capítulo LVIII: «Que trata de cómo menudearon sobre don Quijote aventuras tantas, que no se daban vagar unas a otras» (el título real del capítulo, leído en la fuente).
+- La frase la dice Don Quijote a Sancho, «volviéndose a Sancho».
+
+## 5. Lo que la cita NO dice
+
+- No dice que la libertad sea gratis: dice que se puede **aventurar la vida** por ella.
+- No es un consejo de viaje: es una reflexión dentro de una desventura cómica.
+- No la dijo Cervantes en persona: la dice su personaje (Sancho la oye, no la dice).
+
+## 6. Ejercicio de hoy
+
+Lee el capítulo LVIII completo (está en Gutenberg y en el CVC) y responde:
+1. ¿Por qué iba Don Quijote enjaulado? ______
+2. ¿Qué le respondió Sancho? ______
+3. ¿Qué libertad pequeña te falta a ti hoy? ______
+
+---
+
+# La Bandita 236 · Riqueza y suficiencia: «rico no es el que más tiene»
+
+*La frase del mensaje, con su origen separado: lo que sí se sabe, lo que se atribuye y lo que es tradición.*
+
+---
+
+## 1. La frase
+
+> «Rico no es el que más tiene, sino el que menos necesita.»
+
+## 2. Lo que se verificó
+
+- La frase aparece publicada en la página oficial de **Facundo Cabral** (Facebook) atribuida a él: esa es su atribución moderna más extendida.
+- **No se ha verificado** que Cabral la inventara: la idea es muchísimo más antigua. En la tradición se atribuye a Epicuro y a Séneca («no es más rico el que más tiene sino el que menos necesita»). No he podido comprobar aquí el texto griego o latino original, así que se declara como **tradición**, no como cita verificada.
+- Lo que sí es un dato: la misma idea está en el Quijote con otra forma (parte 235): la libertad como lo más precioso.
+
+## 3. Qué significa, con Feynman
+
+Riqueza = lo que tienes − lo que necesitas. Si necesitas poco, con poco eres rico; si necesitas mucho, con mucho eres pobre.
+
+Piensa en la maleta: el que viaja con lo justo va ligero; el que carga todo lo que «podría necesitar» va agotado. La segunda persona tiene más y es más pobre en energía.
+
+## 4. El matiz honesto
+
+Esto no significa «no te esfuerces» ni «la pobreza es buena». El propio mensaje lo aclara: la idea de que «el pobre es pobre porque quiere» es superficial, porque ignora circunstancias (salud, país, trabajo, azar). La suficiencia es una actitud ante lo que tienes, no un juicio sobre quien no tiene.
+
+## 5. Las tres preguntas de la suficiencia
+
+1. ¿Esto lo necesito o lo deseo? (las dos respuestas pueden ser válidas)
+2. ¿Si lo consigo, qué necesitaré después? (la escalera que no acaba)
+3. ¿Qué tendría que soltar para que esto quepa? (tiempo, dinero, atención)
+
+## 6. En esta casa (medido)
+
+- La regla de priorizar el uso sobre el número: una herramienta buena vale más que diez instaladas.
+- Un teléfono con 93 GB libres y 3,8 GB de RAM: el cuello no es el disco (lo que se «tiene»), sino la memoria (lo que se «necesita» a la vez).
+
+## 7. Ejercicio de hoy
+
+Haz tu lista de la semana pasada:
+1. Lo que compraste: ______
+2. Lo que de verdad usaste: ______
+3. La diferencia: ______ (esa es la lección, sin sermón)
+
+---
+
+# La Bandita 237 · El conquistador conquistado (una cita sin verificar)
+
+*El mensaje cita a Napoleón: «El conquistador termina siendo esclavo de lo que conquista». La idea es buena; la atribución, dudosa. Se separan.*
+
+---
+
+## 1. La cita y su problema
+
+> «El conquistador termina siendo esclavo de lo que conquista.»
+
+- **Búsqueda hecha hoy:** no se encontró fuente primaria ni ficha de atribución fiable para esta frase como de Napoleón. Las citas de Napoleón son famosas por atribuirse mal (como las de Einstein o Gandhi).
+- **Lo que no se hará:** decir «lo dijo Napoleón» como si fuera un hecho. Se dirá: «atribuida a Napoleón, sin verificar».
+
+## 2. La idea, que sí vale
+
+Quien conquista algo queda atado a cuidarlo:
+
+- el que compra una casa grande, atado a su hipoteca y su mantenimiento;
+- el que colecciona 500 apps, atado a actualizarlas;
+- el que gana un puesto, atado a las obligaciones del puesto.
+
+**La analogía**: el pescador que atrapa un pez grande queda atado a cargarlo.
+
+## 3. Dónde sí está verificada la idea (vecinos)
+
+- El Quijote y la libertad (parte 235): el cautiverio como el mayor mal.
+- Séneca y la suficiencia (parte 236, tradición).
+- El budismo y el apego: la tradición del desapego (también tradición, no se verifica aquí).
+
+La idea es vieja y de muchos; atribuirla a uno es lo que se hace mal.
+
+## 4. La lección de método
+
+Antes de repetir una cita:
+1. busca el texto original,
+2. busca la obra y el capítulo,
+3. si no aparece, di «atribuida a X, sin verificar».
+
+Es la misma regla que todo en esta casa: la cita se lee, no se recuerda.
+
+## 5. En esta casa (medido)
+
+- La del Quijote: verificada en dos fuentes con el capítulo exacto.
+- La de Cabral: atribuida por su página oficial; la idea, tradición.
+- La de Napoleón: no verificada hoy → declarada.
+
+## 6. Ejercicio de hoy
+
+Piensa en una frase célebre que repitas y búscala hoy:
+1. Frase: ______ 2. Atribuida a: ______ 3. ¿La encontraste en su obra? ______
+Si no, ya tienes la versión honesta: «atribuida a…».
+
+---
+
+# La Bandita 238 · La mentalidad: interpretar lo que vives
+
+*El mensaje decía que la felicidad se reduce a la mentalidad y a cómo interpretamos lo que vivimos. La parte psicológica, explicada sin promesas.*
+
+---
+
+## 1. La idea, con Feynman
+
+No vemos el mundo: vemos nuestra interpretación de él. Un mismo hecho (perder el bus) puede ser «qué mala suerte» o «descanso dos minutos». El hecho es igual; la interpretación es tuya.
+
+Pero cuidado con exagerar: la mentalidad ayuda, **no sustituye** a las circunstancias (salud, dinero, seguridad). Pensar en positivo no arregla una pierna rota. La mentalidad es el volante, no las cuatro ruedas.
+
+## 2 · Lo que sí se puede cambiar
+
+- La interpretación: «¿qué otra lectura tiene esto?»
+- La atención: en qué te fijas crece.
+- Las preguntas: «¿qué puedo hacer con esto?» en vez de «¿por qué me pasa?».
+- La distancia: ¿esto importará en un año?
+
+## 3 · Lo que no se cambia con mentalidad
+
+- La falta de recursos (hace falta dinero/ayuda).
+- La enfermedad (hace falta médico).
+- La injusticia (hace falta acción, no actitud).
+
+## 4 · El error de dividir en buenos y malos
+
+El mensaje lo decía: etiquetar a la gente en buenos y malos simplifica. Lo que importa es lo justo o lo correcto. Es una regla práctica: juzgar acciones, no personas, y admitir matices.
+
+## 5 · En esta casa (medido)
+
+- La honestidad como criterio: se reconoce el error y se corrige (el #305 es un ejemplo: se admitió que el mantenedor tenía razón).
+- Un dato negativo no se maquilla: se publica con su causa.
+- Lo que no se midió, no se escribe: también es mentalidad.
+
+## 6 · Ejercicio de hoy
+
+Un hecho que hoy te moleste: ______
+1. La interpretación que le pusiste: ______
+2. Otra interpretación posible: ______
+3. Qué harías distinto con la segunda: ______
+
+---
+
+# La Bandita 239 · Urgente o importante (la matriz de Eisenhower)
+
+*El consejo más útil del mensaje: distinguir lo urgente de lo importante. La herramienta clásica para hacerlo, sin sermones.*
+
+---
+
+## 1 · La idea, con Feynman
+
+- **Urgente**: pide atención ahora (la llamada, el mensaje, el ruido).
+- **Importante**: acerca a lo que de verdad quieres (estudiar, cuidar, construir).
+
+Lo urgente grita; lo importante susurra. Si solo atiendes a lo que grita, lo importante se queda sin hacer.
+
+## 2 · La matriz (4 cuadrantes)
+
+| | Urgente | No urgente |
+|---|---|---|
+| **Importante** | 1 · Hazlo ya (crisis, plazo, salud) | 2 · Planifícalo (estudio, ejercicio, familia, proyecto) |
+| **No importante** | 3 · Delégalo o reduzlo (mensajes ajenos, interrupciones) | 4 · Elimínalo (scroll infinito, chismes) |
+
+La mayoría vive en el 1 y el 3. El 2 es donde está el crecimiento.
+
+## 3 · Cómo se usa en 5 minutos
+
+1. Escribe lo que tienes.
+2. Ponle 1/2/3/4.
+3. Haz una cosa del 2 hoy.
+4. Quita del tiempo una del 4.
+
+## 4 · Las trampas
+
+- Llamar «urgente» a todo.
+- Vivir apagando incendios (el 1) y no construir (el 2).
+- Confundir el ruido de las notificaciones con importancia.
+- Llenar el día de 3 y llegar cansado sin haber hecho lo del 2.
+
+## 5 · En esta casa (medido)
+
+- Los pendientes se ordenan por dependencia (el mapa de fases): no se hace el producto antes de cerrar el molde.
+- El trabajo en 2 (test, documentación, herramientas) es el que más ha rendido: la herramienta que se prueba sola.
+
+## 6 · Ejercicio de hoy
+
+Tus cinco cosas de hoy:
+```
+1. ______ → cuadrante _
+2. ______ → cuadrante _
+3. ______ → cuadrante _
+4. ______ → cuadrante _
+5. ______ → cuadrante _
+```
+Y marca la del 2 que harás de verdad.
+
+---
+
+# La Bandita 240 · Empezar pequeño (y por qué funciona)
+
+*El consejo: empieza por algo pequeño y concreto, aunque sea caminar diez minutos. No es motivación: es mecánica.*
+
+---
+
+## 1 · La idea, con Feynman
+
+La voluntad es un combustible que se acaba; el hábito es un motor que se enciende con una chispa pequeña.
+Una acción mínima (2 minutos, 10 minutos) vence a la inercia; una grande da pereza antes de empezar.
+
+**La analogía**: empujar un coche parado cuesta mucho; una vez rueda, cuesta menos mantenerlo. Lo pequeño es el primer empujón.
+
+## 2 · La regla de los 2 minutos
+
+Si algo tarda menos de dos minutos en empezarse, hazlo ya: abrir el fichero, ponerse los zapatos, escribir la primera línea. Lo difícil no es la tarea: es empezarla.
+
+## 3 · Encadenar
+
+- Elige una acción mínima: «10 minutos de caminata», «una página», «un comando».
+- Hazla a la misma hora (la rutina reduce la decisión).
+- Sube el listón solo cuando la mínima sea costumbre.
+
+## 4 · Las trampas
+
+- Esperar «las ganas» (las ganas llegan después de empezar, a menudo).
+- Fijar metas enormes el día 1.
+- Castigarte por un día fallado (la cadena se retoma, no se rompe).
+- Compararte con quien lleva años.
+
+## 5 · En esta casa (medido)
+
+- Un build que pedía 4 GB se quedó en 768 MB: reducir el tamaño hace posible lo que el grande no.
+- Las publicaciones crecieron de 300 en 300 caracteres hasta 50.000: ninguna se hizo de golpe.
+- La toolchain necesitó 6 intentos; el último, con el proceso desacoplado: persistir pequeño.
+
+## 6 · Ejercicio de hoy
+
+Tu acción mínima de mañana: ______ (algo que dure 10 minutos o menos y puedas hacer sí o sí).
+Y la hora: ______.
+
+---
+
+# La Bandita 241 · Contra el bloqueo: diez minutos
+
+*Cuando no puedes empezar, la regla de los diez minutos es la herramienta más simple: te comprometes a diez, y luego decides.*
+
+---
+
+## 1 · La idea, con Feynman
+
+El bloqueo no se rompe pensando en la tarea entera (que agobia): se rompe tocándola diez minutos con permiso para parar después.
+El truco es que el permiso de parar quita el miedo: «solo diez minutos» es alcanzable, y empezar es lo que cuesta.
+
+## 2 · Cómo se hace
+
+1. Elige la tarea y un trozo pequeño (un párrafo, un comando, una fila).
+2. Pon 10 minutos.
+3. Hazlo sin juzgarte.
+4. A los 10: decide. Casi siempre seguirás; si no, mañana otros 10.
+
+## 3 · Por qué funciona
+
+- Baja el coste de entrada.
+- Evita la perfección antes de tiempo.
+- Genera impulso: lo empezado pide terminarse.
+- Te da datos: a los 10 minutos sabes si es tan difícil como temías.
+
+## 4 · Las trampas
+
+- «Diez minutos» convertidos en una hora sin querer y sin descanso.
+- Elegir el trozo más difícil primero.
+- Juzgar el resultado de los diez minutos como si fuera el final.
+- No dejar anotado dónde vas a seguir (la pérdida de contexto es la que mata).
+
+## 5 · En esta casa (medido)
+
+- Un proceso «colgado» que era contención de candado: al separar las causas, los 2,9 s medidos resolvieron lo que horas de espera no.
+- Un apagón entre sesiones interrumpe, y el checkpoint (retomar.sh) permite seguir donde estaba: los diez minutos del siguiente turno empiezan sin buscar dónde quedó.
+
+## 6 · Ejercicio de hoy
+
+Ahora mismo: elige lo que llevas evitando: ______
+Pon 10 minutos, hazlo, y escribe al final:
+- ¿Seguiste? ______ - ¿Qué te faltaba en realidad? ______
+
+---
+
+# La Bandita 242 · Tus lecturas: la estantería de la brújula
+
+*Los recursos literarios de esta serie, con su estado de verificación. Lo que no está comprobado, se declara.*
+
+---
+
+## 1 · Verificados hoy (fuente primaria)
+
+- **Cervantes**, *Don Quijote de la Mancha*, segunda parte, cap. LVIII (1615): «La libertad, Sancho…». Leído en el texto de Gutenberg (ebook 2000) y en la edición del CVC.
+- **La Bibliografía del Quijote**: dos ediciones online accesibles hoy (Gutenberg y Centro Virtual Cervantes).
+
+## 2 · Atribuidos, sin verificar la fuente original
+
+- «Rico no es el que más tiene…» a **Facundo Cabral** (su página oficial lo publica); la idea se remonta a la tradición de **Epicuro y Séneca** (declarada como tradición, no verificada aquí).
+- «El conquistador termina siendo esclavo…» a **Napoleón**: NO verificada hoy; se cita como atribuida.
+
+## 3 · De la tradición (sin fuente primaria aquí)
+
+- **San Agustín**: la inquietud del corazón (se menciona como tradición; no se ha abierto su texto hoy).
+- **Askela**: el mensaje lo cita; no se ha identificado la referencia. Hueco declarado.
+
+## 4 · Para seguir leyendo (verificables)
+
+- *Don Quijote*, parte II (Gutenberg: gutenberg.org/ebooks/2000 CVC: cvc.cervantes.es).
+- Las *Confesiones* de San Agustín (dominio público: se buscan en Gutenberg o Wikisource).
+- *Cuentos* de Facundo Cabral (su página y bibliotecas).
+- Cualquier libro: primero su fuente, después su cita.
+
+## 5 · La regla de la estantería
+
+Un libro en esta lista entra con autor y obra comprobados; una frase entra con su capítulo; una atribución dudosa entra declarada como dudosa. Eso es lo que la hace fiable.
+
+## 6 · En esta casa (medido)
+
+- El Quijote: la frase aparece literal en el ebook 2000 de Gutenberg (búsqueda de «preciosos dones»).
+- Cabral: la frase se publicó en su página oficial de Facebook (búsqueda de hoy).
+- Napoleón: sin resultado en la búsqueda → no verificada.
+
+## 7 · Ejercicio de hoy
+
+Tu próxima lectura: ______ · autor: ______ · ¿verificable en una biblioteca o dominio público? ______
+
+---
+
+## 🧾 Lo que se probó
+
+- La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
+- La atribución de Cabral: buscada en la web hoy; aparece en su página oficial.
+- La atribución a Napoleón: buscada hoy; **sin resultado**, se declara no verificada.
+- La de San Agustín y la de «Askela»: no verificadas en esta pasada (hueco declarado).
+- Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
+
+## ❓ Preguntas frecuentes
+
+**1 · ¿La cita del Quijote es exacta?**
+Sí: se leyó en la fuente primaria (Gutenberg) y coincide con la edición anotada del CVC. El capítulo es el LVIII de la segunda parte (1615).
+
+**2 · ¿Por qué no pones la de Napoleón como verdadera?**
+Porque no se encontró fuente que la sostenga. Se cita como atribuida: es lo honesto.
+
+**3 · ¿Cabral dijo «rico es el que menos necesita»?**
+Su página oficial se la atribuye; la idea es más antigua (tradición de Epicuro y Séneca). Se dice lo que se sabe.
+
+**4 · ¿La mentalidad lo arregla todo?**
+No: ayuda con la interpretación y la atención, pero no sustituye a las circunstancias (salud, dinero, seguridad). Es el volante, no las cuatro ruedas.
+
+**5 · ¿Esto es una guía de autoayuda?**
+No: es una lista de lecturas y consejos con sus fuentes, sin promesas.
+
+**6 · ¿De dónde nace la 14?**
+De un mensaje al equipo, que se tomó como suelo y se amplió con lo que se pudo verificar (techo).
+
+## ⚖️ Veredicto
+
+- **Afirmable**: la cita del Quijote y su capítulo; la regla de no repetir una cita sin fuente.
+- **Hipótesis**: que estos consejos ayuden a ordenar el día; no se ha medido con personas.
+- **No se sabe**: quién dijo de verdad las frases atribuidas; no se inventa.
+
+## 🕳️ Huecos declarados
+
+- «Askela» no se identificó.
+- San Agustín no se verificó en su texto.
+- La pieza está en construcción: crece hasta el rango de la casa.
+
+## 🔁 Actualización
+
+Medida el 2026-12-16. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
+
+## 🔗 Enlaces
+
+- gutenberg.org/ebooks/2000 (Don Quijote en español)
+- cvc.cervantes.es/literatura/clasicos/quijote/edicion/parte2/cap58/default.htm (capítulo LVIII anotado)
+
+---
+
+📚 **El meme de la casa**
+
+—Citaba a Napoleón, pero no sabía de dónde salía.
+—Ahora lo sabes: «atribuida a Napoleón» también es una respuesta.
+
+**La Bandita informa a partir de fuentes fechadas.**
+
+Remate propio: una cita sin fuente no es cultura, es rumor con buena letra.
+
+---
+
+**Nota del corte (16-dic):** decimocuarta publicación, nacida del mensaje al equipo y ampliada con fuentes verificadas; crece por partes.
+
+
+**Nota de la versión privada (15-dic):** 3 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

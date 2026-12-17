@@ -1,5 +1,7 @@
 # Publicación 15 · Grabar llamadas sin root: la app y la vara del consentimiento
 
+⏱️ Tiempo estimado de lectura atenta: 27–30 minutos
+
 La Bandita · 16 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -698,6 +700,165 @@ La regla: se elige la vía con menos riesgo que resuelve el problema; y las apps
 ## 7 · Ejercicio de hoy
 
 ¿Tu teléfono ya graba llamadas? sí/no/no sé → si es sí, ¿ya lo probaste? ______
+
+---
+
+# La Bandita 275 · Códecs de audio: por qué una grabación se oye o no
+
+*El fichero existe, pero no se oye. Casi siempre es el códec o el canal, no la app. Esto enseña a distinguirlos.*
+
+---
+
+## 1 · Qué es un códec, con Feynman
+
+Un códec es el «idioma» en que se guarda el sonido. El reproductor tiene que hablar el mismo idioma.
+- AAC/M4A: el más común en Android.
+- MP3: el viejo conocido.
+- WAV: el crudo (pesa mucho).
+- Opus/OGG: moderno y eficiente.
+- AMR: el de las grabadoras de llamada de antaño (calidad baja).
+
+Si la app graba en AMR y tu reproductor solo lee MP3… silencio.
+
+## 2 · Los dos problemas distintos
+
+1. **No se oye nada** → canal vacío (se grabó el silencio) o códec no soportado.
+2. **Se oye bajo** → canal de micrófono en vez de la llamada.
+
+Cómo distinguir: abre el fichero en una app de audio (VLC, el reproductor del teléfono). Si también falla ahí, es el fichero. Si solo falla en un sitio, es el reproductor.
+
+```bash
+ffprobe -v error -show_entries format=format_name,duration -of default=nw=1 grabacion.m4a
+```
+(Con `ffmpeg` instalado: dice formato y duración sin reproducir.)
+
+## 3 · Qué hacer
+
+- Convertir con `ffmpeg -i in.amr out.m4a` (si el original tiene sonido).
+- Elegir en la app el formato más compatible si lo permite.
+- Si el canal está vacío: no es convertible, no hay sonido que convertir.
+
+## 4 · Las trampas
+
+- Culpar a la app de un códec que no soporta tu reproductor.
+- Convertir un fichero sin sonido (sigue sin sonido).
+- Confundir «pesa poco» con «está vacío».
+- Borrar el original antes de comprobar la conversión.
+
+## 5 · En esta casa (medido)
+
+- `ffmpeg` existe en el taller (medido) y `ffprobe` también.
+- Los ficheros grandes midieron 5 MB de JSON: el tamaño no es la calidad.
+
+## 6 · Ejercicio de hoy
+
+Con una grabación tuya (o un audio cualquiera):
+```bash
+ffprobe -v error -show_entries format=format_name,duration -of default=nw=1 audio.m4a
+```
+1. Formato: ______ 2. Duración: ______ 3. ¿Se oye al abrirlo? ______
+
+---
+
+# La Bandita 276 · Espacio y batería: cuánto cuesta grabar
+
+*Una grabación no es gratis: ocupa y gasta. Con números para que no te sorprenda.*
+
+---
+
+## 1 · Cuánto ocupa (cálculo real)
+
+Una grabación comprimida (AAC, 64–128 kbps) ocupa:
+- 64 kbps ≈ 28 MB por hora
+- 128 kbps ≈ 56 MB por hora
+Sin comprimir (WAV 44,1 kHz estéreo 16 bits) ≈ **600 MB por hora**.
+
+**Con Feynman**: 28 MB/hora es una foto grande por hora; 600 MB es un álbum de fotos por hora. El formato decide.
+
+## 2 · Cómo comprobarlo tú
+```bash
+du -h grabaciones/* | tail -5
+```
+Y calcula: tamaño / duración = tamaño por minuto.
+
+## 3 · La batería
+
+- Grabar una llamada gasta poco más que la llamada (micrófono + almacenamiento).
+- Lo que más gasta: la pantalla encendida y el procesado de audio en tiempo real.
+- En llamadas largas con filtros de la app: más gasto.
+
+## 4 · La regla de la casa
+
+Guardar lo necesario, borrar el resto. Un mes de grabaciones puede ser un gigabyte de voces ajenas que nunca volverás a escuchar.
+
+## 5 · La tabla de limpieza
+
+| Cada | Qué |
+|---|---|
+| semanal | borrar las de prueba |
+| mensual | las que no usaste |
+| al cambiar de teléfono | exportar lo importante, borrar el resto |
+
+## 6 · En esta casa (medido)
+
+- El espacio libre se mide antes de descargar (`df -h`): 93 GB hoy.
+- Un workspace pasó de 483 MB a 19 MB con limpieza: lo que no se mide, no se limpia.
+
+## 7 · Ejercicio de hoy
+
+1. Espacio libre ahora: ______
+2. Tamaño de tus grabaciones: ______
+3. Cuántos meses de grabación te caben (estimado): ______
+
+---
+
+# La Bandita 277 · Cómo se escucha una grabación (con oído y con criterio)
+
+*Escuchar una grabación no es solo oírla: es juzgar si sirve para lo que la necesitas. Esto da el criterio.*
+
+---
+
+## 1 · Los cuatro criterios
+
+1. **¿Se entienden las dos voces?** (si una no, sirve para lo tuyo?)
+2. **¿Hay ruido que tape palabras?** (viento, calle, ventilador)
+3. **¿Se corta?** (saltos, silencios raros)
+4. **¿La duración cuadra?** (llamada de 5 min, fichero de 5 min)
+
+## 2 · Cómo se escucha bien
+
+- Con auriculares (a veces el altavoz engaña).
+- Toda la grabación, no solo el principio (los cortes suelen ser al final).
+- Subiendo el volumen para oír las partes bajas (sin dañar el oído).
+- Anotando los minutos donde algo no se entiende (útil al reportar).
+
+## 3 · El veredicto
+
+| Síntoma | Veredicto | Acción |
+|---|---|---|
+| se entienden las dos | buena | usar |
+| una voz baja | regular | subir volumen o acercarse al micro |
+| cortes | mala | reportar |
+| silencio | vacía | revisar canal (parte 275) |
+
+## 4 · Las trampas
+
+- Juzgar por el primer segundo.
+- Comparar con una grabación profesional de estudio.
+- Oír en el altavoz del móvil en la calle.
+- No escucharla y fiarse del tamaño.
+
+## 5 · En esta casa (medido)
+
+La regla: si no lo escuchaste, no digas que se oye. Es la misma regla que con los enlaces: si no lo abriste, no lo cites.
+
+## 6 · Ejercicio de hoy
+
+Escucha una grabación corta entera y anota:
+1. Dos voces legibles: sí/no
+2. Ruido: /5
+3. Cortes: sí/no
+4. Veredicto: ______
 
 ---
 

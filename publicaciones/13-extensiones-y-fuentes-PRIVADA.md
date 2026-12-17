@@ -1,5 +1,7 @@
 # Publicación 13 · Extensiones y fuentes: el motor del contenido
 
+⏱️ Tiempo estimado de lectura atenta: 42–45 minutos
+
 La Bandita · 16 de diciembre de 2026
 
 🗺️ Mapa de esta guía

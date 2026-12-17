@@ -1,5 +1,7 @@
 # Publicación 08 · Datos y verdad: cómo no dejarse engañar por un número
 
+⏱️ Tiempo estimado de lectura atenta: 43–46 minutos
+
 La Bandita · 15 de diciembre de 2026
 
 🗺️ Mapa de esta guía

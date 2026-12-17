@@ -1,5 +1,7 @@
 # Publicación 10 · El taller de la casa: herramientas que piensan
 
+⏱️ Tiempo estimado de lectura atenta: 43–46 minutos
+
 La Bandita · 15 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -1251,11 +1253,7 @@ Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia 
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: GitHub/Alex17273747576777/entorno-de-herramientas-de-trabajo, GitHub/antigem/antigem. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: GitHub/Alex17273747576777/entorno-de-herramientas-de-trabajo, GitHub/antigem/antigem. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Y si el espejo se equivoca?
@@ -1289,5 +1287,7 @@ Los emojis de esta pieza, en orden de aparición:
 - 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+#LaBandita #SoftwareLibre #publicacion #taller #herramientas #piensan
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 165 · El mapa del taller completo (25 herramien · # La Bandita 164 · La bitácora del taller: memoria entre ses. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

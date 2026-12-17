@@ -1,5 +1,7 @@
 # Publicación 13 · Extensiones y fuentes: el motor del contenido
 
+⏱️ Tiempo estimado de lectura atenta: 42–45 minutos
+
 La Bandita · 16 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -1325,11 +1327,7 @@ Medida el 2026-12-16. Se amplía parte a parte; cada añadido con `wc -m` y el m
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: GitHub/aniyomiorg/aniyomi, GitHub/komikku-app/anikku, Raw/ProjectNox-org/manga-extensoes/repo/index.pb, sitio.example, sitio.example/serie/1. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: GitHub/aniyomiorg/aniyomi, GitHub/komikku-app/anikku, Raw/ProjectNox-org/manga-extensoes/repo/index.pb, sitio.example, sitio.example/serie/1. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Y por qué se rompió mi fuente?
@@ -1342,5 +1340,7 @@ Remate propio: entender la extensión es dejar de culpar a la app.
 ---
 
 **Nota del corte (16-dic):** decimotercera publicación, abierta; crece por partes hasta el rango de la casa.
+
+#LaBandita #SoftwareLibre #publicacion #extensiones #fuentes #motor #contenido
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 234 · Glosario de las extensiones. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

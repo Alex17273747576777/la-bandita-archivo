@@ -1,5 +1,7 @@
 # Publicación 07 · Shizuku y OmniShizuku: el puente sin root, medido hoy
 
+⏱️ Tiempo estimado de lectura atenta: 42–45 minutos
+
 La Bandita · 15 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -968,11 +970,7 @@ Medida el **2026-12-15**. Se vuelve a medir la familia antes de citarla otra vez
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
-
-- Los recursos de esta pieza se citan por su nombre: GitHub/RikkaApps/Shizuku, GitHub/iamr0s/Dhizuku, GitHub/krishna3163/OmniShizuku, GitHub/krishna3163/best_shizuku_apps_for_android_no_root, GitHub/thedjchi/Shizuku. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+Versión sin enlaces para Meta. Recursos por nombre: GitHub/RikkaApps/Shizuku, GitHub/iamr0s/Dhizuku, GitHub/krishna3163/OmniShizuku, GitHub/krishna3163/best_shizuku_apps_for_android_no_root, GitHub/thedjchi/Shizuku. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 😄 **El meme de la casa**
@@ -991,5 +989,7 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 
 **Nota del corte (15-dic):** re-hecha desde la pieza 109 del archivo; todas las cifras de repos re-medidas hoy y los cambios declarados.
 **Nota pendiente (15-dic):** la lista curada se re-mide en la próxima pasada; su contenido no se ha verificado hoy.
+
+#LaBandita #SoftwareLibre #publicacion #shizuku #omnishizuku #puente #medido
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 91 · El futuro de la familia: qué observar en l · # La Bandita 90 · Cuándo NO usar Shizuku (y qué usar en su l. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

@@ -1,5 +1,7 @@
 # Publicación 06 · Canserbero: la ficha dice esto, la música dice más
 
+⏱️ Tiempo estimado de lectura atenta: 17–20 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía

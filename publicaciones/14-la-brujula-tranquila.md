@@ -1,5 +1,7 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
+⏱️ Tiempo estimado de lectura atenta: 16–19 minutos
+
 La Bandita · 16 de diciembre de 2026
 
 🗺️ Mapa de esta guía

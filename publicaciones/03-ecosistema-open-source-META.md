@@ -1,5 +1,7 @@
 # Publicación 03 · El ecosistema open source
 
+⏱️ Tiempo estimado de lectura atenta: 43–46 minutos
+
 La Bandita · 14 de diciembre de 2026
 
 🗺️ Mapa de esta guía
@@ -1055,11 +1057,14 @@ Se anota, se busca la fuente alternativa (como el enlace de DarshanComputing, su
 
 ## 📤 Compartir sin enlaces
 
-Esta versión no lleva ningún enlace: es la que se publica en Meta (Facebook / Instagram), donde los enlaces externos pueden retirarse.
+Versión sin enlaces para Meta. Recursos por nombre: f-Droid, GitHub/<dueno, GitHub/OWNER/REPO.git, GitHub/fmhy/FMHYedit. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.## 📎 Apéndice · cómo se verifica esta pieza
 
-- Los recursos de esta pieza se citan por su nombre: f-Droid, GitHub/<dueno, GitHub/OWNER/REPO.git, GitHub/fmhy/FMHYedit. Escríbelo en tu buscador y llegarás a su página oficial.
-- Si un nombre no aparece, es que la pieza no lo citaba.
-- Para la lista completa con enlaces, pídela en el grupo: se comparte en las versiones privadas.
+- **Longitud**: `wc -m` sobre la publicación entera; el rango de la casa es 40.000–62.000 y el tope de WhatsApp 63.000.
+- **Enlaces**: cada URL citada se abre hoy con `curl -o /dev/null -w '%{http_code}'`; una que responda 404 se anota y se busca sustituto, no se borra sin más.
+- **Molde**: `python3 herramientas/validar_publicacion.py publicacion.md` ejecuta las 13 comprobaciones (cabecera, mapa real, firma, notas fechadas…).
+- **Datos de «en esta casa»**: salen de los informes de auditoría del taller (`_informes/`), fechados; si un dato no se midió, no se escribe.
+- **Corrección**: toda errata se corrige de forma visible, con nota fechada, y en la pieza gemela el mismo día.
+
 ---
 
 —¿Y cuántas palabras tiene que tener una guía??
@@ -1107,5 +1112,7 @@ Los emojis de esta pieza, en orden de aparición:
 - 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
+
+#LaBandita #SoftwareLibre #publicacion #ecosistema #source
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 68 · Metadatos: cómo una app organiza tu biblio · # La Bandita 67 · Imágenes: formatos y por qué una app se ci. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
