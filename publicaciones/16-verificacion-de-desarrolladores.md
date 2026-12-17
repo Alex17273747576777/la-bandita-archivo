@@ -2,7 +2,7 @@
 
 La Bandita · 17 de diciembre de 2026
 
-⏱️ Tiempo estimado de lectura atenta: 19–22 minutos
+⏱️ Tiempo estimado de lectura atenta: 55–60 minutos
 
 🗺️ Mapa de esta guía
 
@@ -473,6 +473,736 @@ Esta tabla se arma con la fuente oficial del 2026-12-17; el borrador tenía la m
 ## 6 · En esta casa (medido)
 
 No se toma partido en esta parte: se cita a cada lado con su origen y su fecha.
+
+---
+
+# La Bandita 295 · Registrarse como open source (la guía oficial)
+
+*Si tu app es libre, Google tiene una guía específica de registro. Esto es lo que dice y cómo se aplica sin perder el anonimato que quieras.*
+
+---
+
+## 1 · Qué existe
+
+La página oficial de verificación tiene una guía: «Register an app on open-source registry». Es el camino para proyectos open source que quieran que sus apps se instalen sin fricción en dispositivos certificados.
+
+## 2 · Los caminos, en dos
+
+1. **Distribución completa** (25 USD): identidad verificada, apps registradas, instalación normal en cualquier dispositivo.
+2. **Distribución limitada** (gratis, sin ID): hasta 50 dispositivos, para pruebas y uso personal.
+
+Y el usuario que sideloadea siempre puede usar el flujo avanzado o ADB.
+
+## 3 · El dilema del anónimo
+
+- Muchos mantenedores no quieren dar su nombre legal.
+- La cuenta limitada (50 dispositivos) cubre pruebas y amigos.
+- El flujo avanzado cubre a los usuarios que se molesten.
+- La verificación completa cubre a todos, pero con identidad y 25 USD.
+
+No hay una opción que sea gratis, anónima e ilimitada: la tabla lo dice tal cual.
+
+## 4 · Lo práctico para un proyecto open source
+
+1. Publica tus APKs firmados.
+2. Decide: ¿limitada o completa?
+3. Registra los paquetes (API o consola).
+4. Documenta tu decisión en el README (para que los usuarios sepan qué esperar).
+5. Guarda tu clave de firma como oro (sin ella no hay registro).
+
+## 5 · Las trampas
+
+- Perder la clave de firma (no se puede registrar el paquete).
+- Suponer que ser open source exime (no: hay una guía, no una exención).
+- Registrar el paquete equivocado.
+
+## 6 · En esta casa (medido)
+
+La guía oficial existe (enlazada desde la página de verificación el 17-dic). Su contenido no se ha copiado aquí: se cita su existencia y sus caminos tal como la página los describe.
+
+---
+
+# La Bandita 296 · Las APIs de CI/CD para registrar apps (sin tocar la consola)
+
+*La FAQ oficial confirma dos APIs. Esto es lo que cada una hace y por qué un proyecto con integración continua gana.*
+
+---
+
+## 1. Las dos APIs (según la FAQ, hoy)
+
+| API | Qué hace |
+|---|---|
+| Android Developer ID Status API | consulta si un nombre de paquete es elegible y en qué estado de registro está |
+| Android Developer Console API | registra nombres de paquete y gestiona claves |
+
+Una consulta; la otra actúa.
+
+## 2 · Por qué importa
+
+- Un proyecto con CI puede registrar sus apps en cada release, sin entrar a mano.
+- Se puede comprobar el estado antes de publicar (la Status API).
+- Menos errores humanos: el paquete que se registra es el que se compiló.
+
+## 3 · El flujo típico
+
+```
+build → firma → comprobar estado (Status API) → registrar (Console API) → publicar
+```
+
+Si el estado ya es «registrado», no se registra otra vez (idempotente).
+
+## 4 · Lo que la API no resuelve
+
+- La identidad (se verifica una vez en la cuenta).
+- El coste de la cuenta completa.
+- Las instalaciones de usuarios con flujo avanzado.
+
+## 5 · Las trampas
+
+- Shell scripting sin manejar el rate limit (no abusar).
+- Guardar credenciales de la API en el repo (nunca).
+- Registrar un paquete sin su clave correcta.
+- Suponer que la API está disponible sin credenciales.
+
+## 6 · En esta casa (medido)
+
+La existencia de ambas APIs y su descripción salen de la FAQ oficial consultada el 2026-12-17. No se han probado aquí (requieren cuenta y credenciales).
+
+---
+
+# La Bandita 297 · El impacto en las apps de manga y sus extensiones
+
+*Lo general aplicado a nuestro mundo: lectores, extensiones, repos y respaldos. Qué cambia y qué no.*
+
+---
+
+## 1 · Los lectores (apps)
+
+- Si vienen de Play: se registran automáticamente en su mayoría.
+- Si vienen de un APK de su repo (Mihon, ShinKu, AniZen, Kototoro…): su desarrollador decide entre completa o limitada.
+- Mientras tanto: flujo avanzado o ADB para instalarlas.
+
+## 2 · Las extensiones
+
+Son APKs que se cargan dentro del lector. Las que vienen de repos oficiales de extensiones son distribuidas por sus mantenedores; el impacto depende de si el repo está en una tienda participante o es descarga directa.
+
+## 3 · Lo que NO cambia en nuestro mundo
+
+- Leer manga en una ROM sin GMS: no corre el verificador.
+- Instalar por ADB: sin espera.
+- Las apps ya instaladas: siguen.
+
+## 4 · Lo que sí puede cambiar
+
+- Instalar un lector nuevo desde su GitHub: si su desarrollador no está registrado, más pasos.
+- Actualizar extensiones: el mecanismo de la app no cambia (su repo interno), pero los APKs externos sí dependen.
+- Los respaldos: nada; son ficheros.
+
+## 5 · Qué pueden hacer los usuarios
+
+1. Configurar el flujo avanzado una vez (si sideloadean).
+2. Usar ADB si tienen PC.
+3. Preferir APKs de desarrolladores registrados.
+4. Seguir los avisos de los mantenedores de sus apps.
+
+## 6 · Qué pueden hacer los mantenedores
+
+1. Decidir y documentar (limitada o completa).
+2. Registrar los paquetes.
+3. Mantener la clave de firma segura.
+
+## 7 · En esta casa (medido)
+
+Esta parte conecta los hechos oficiales del 17-dic con el ecosistema que ya hemos medido (lectores del linaje y sus extensiones); no afirma nada que la fuente no diga.
+
+---
+
+# La Bandita 298 · La instalación, paso a paso (todo lo que puede pasar)
+
+*El recorrido completo de instalar un APK un día normal, y con la verificación, en un dispositivo donde ya rige la política.*
+
+---
+
+## 1 · Caso A: app registrada (lo más común)
+
+1. Descargas el APK.
+2. Toca «instalar».
+3. El verificador comprueba: desarrollador verificado y paquete registrado.
+4. Instala.
+5. Fin (sin pasos extra).
+
+## 2 · Caso B: app no registrada, usuario con flujo avanzado
+
+1. Descargas.
+2. Toca «instalar».
+3. El sistema avisa: «desarrollador no verificado».
+4. Tocas «instalar de todas formas».
+5. Instala… si el flujo avanzado está activo.
+6. Si no está activo: te manda a configurarlo (24 h).
+
+## 3 · Caso C: app no registrada, sin flujo avanzado
+
+1. Descargas.
+2. El sistema bloquea.
+3. Opciones: activar el flujo (24 h) o usar ADB.
+4. Mientras: no se instala.
+
+## 4 · Caso D: ADB
+
+```bash
+adb install app.apk
+```
+Instala sin verificación ni espera (para desarrollo y pruebas).
+
+## 5 · La tabla de decisión
+
+| Situación | Qué ves | Qué haces |
+|---|---|---|
+| Registrada | instala | nada |
+| No registrada + flujo activo | aviso | «instalar de todas formas» |
+| No registrada sin flujo | bloqueo | flujo (24 h) o ADB |
+| Sin GMS | instala | nada |
+
+## 6 · Las trampas
+
+- Creer que el aviso desaparece al instalar: sigue.
+- Confundir «no verificado» con «malware»: es un aviso, no una condena.
+- Activar el flujo y desactivarlo: las apps no registradas necesitan el flujo activo para actualizar.
+
+## 7 · En esta casa (medido)
+
+Este recorrido se construye con la FAQ del 2026-12-17; el flujo avanzado no se ha probado en un dispositivo desde aquí.
+
+---
+
+# La Bandita 299 · Preguntas del equipo (sobre la verificación)
+
+*Las dudas que surgen al leer la serie, respondidas en corto y con la fuente del 17-dic.*
+
+---
+
+**1 · ¿Esto cierra Android?**
+No: Google dice que sigue abierto y multiplica canales. Añade una capa de verificación al camino normal.
+
+**2 · ¿Puedo seguir usando mi APK de siempre?**
+Si ya lo tienes instalado, sí. Para instalarlo de nuevo, depende de su registro, tu región y tus opciones (flujo/ADB).
+
+**3 · ¿Y si mi teléfono no tiene servicios de Google?**
+No aplica: no corre el verificador.
+
+**4 · ¿Cuánto cuesta al año?**
+Nada: el pago de 25 USD es único (la FAQ lo compara con el de Play).
+
+**5 · ¿La versión limitada caduca?**
+La FAQ no dice que caduque; limita a 50 dispositivos. Se cita lo que dice y no más.
+
+**6 · ¿Puedo migrar de limitada a completa?**
+Sí (la FAQ: de limitada a completa, no al revés).
+
+**7 · ¿Los APK de las tiendas de extensiones?**
+Dependen de su distribución; el mecanismo interno de la app no cambia.
+
+**8 · ¿Qué pasa en 2027?**
+Se expande globalmente. No hay fecha exacta publicada.
+
+**9 · ¿Esto es asesoría legal?**
+No: es información de la fuente con fecha. Para tu caso, consulta.
+
+**10 · ¿Dónde lo verifico yo?**
+En la página oficial y su FAQ (enlaces en el cierre), con la fecha al lado.
+
+---
+
+# La Bandita 300 · Glosario de la verificación
+
+*Las palabras de esta serie, en claro.*
+
+- **Verificación de desarrolladores**: acreditar la identidad de quien publica apps.
+- **Android Developer Verifier**: servicio del sistema que comprueba si una app viene de un desarrollador verificado.
+- **Dispositivo certificado**: con servicios de Google y Play Protect.
+- **Tienda participante**: tienda que se suma al programa de verificación.
+- **Distribución completa**: cuenta verificada (25 USD), sin límite de dispositivos.
+- **Distribución limitada**: cuenta gratis, sin ID, hasta 50 dispositivos.
+- **Flujo avanzado**: configuración de una vez (24 h de espera) para instalar apps de desarrolladores no verificados.
+- **Sideloading**: instalar apps fuera de la tienda (por APK).
+- **ADB**: Android Debug Bridge; instala sin verificación.
+- **D-U-N-S**: identificador de empresa (para organizaciones).
+- **Play App Signing**: firma gestionada por Google (auto-registra).
+- **Clave de firma**: la clave que identifica tu app; sin ella no hay registro.
+- **API de estado**: consulta si un paquete es elegible/registrado.
+- **API de consola**: registra paquetes y gestiona claves.
+- **EMM/DPC**: gestión de dispositivos empresariales (exenta en dispositivos gestionados).
+- **ROM personalizada**: sistema propio, a veces sin servicios de Google (no corre el verificador).
+
+## Cómo se usa
+Busca la palabra que te encontraste y su definición aquí; si falta, es un hueco que se añade con su fecha.
+
+---
+
+# La Bandita 301 · Tres decisiones del desarrollador antes de registrarse
+
+*Si mantienes una app, esto te ahorra una tarde de dudas: las tres decisiones que hay que tomar, con sus consecuencias.*
+
+---
+
+## 1 · Decisión 1: ¿completa o limitada?
+
+| | Completa | Limitada |
+|---|---|---|
+| Coste | 25 USD único | gratis |
+| ID | sí | no |
+| Dispositivos | ilimitados | 50 |
+| Público | todos | pruebas y cerca
+
+Se elige por el uso: si distribuyes a desconocidos, completa; si pruebas con amigos, limitada.
+
+## 2 · Decisión 2: ¿desde dónde se registra?
+
+- Play Console (si ya publicas en Play: un solo sitio para todo).
+- Android Developer Console (si distribuyes fuera de Play).
+- API (CI/CD, automatizado).
+
+## 3 · Decisión 3: ¿cómo se documenta?
+
+- En el README: qué camino tomaste y qué espera el usuario.
+- En el release: el paquete registrado.
+- En la clave de firma: respaldo seguro (sin ella no hay registro).
+
+## 4 · El árbol
+
+```
+¿Distribuyes a desconocidos? ──sí──► completa (25 USD)
+        │no                               │
+        ▼                                  ▼
+   limitada (50)                  registrar en Play/ADC
+        │                                  │
+        ▼                                  ▼
+   pruebas y amigos              documentarlo en el README
+```
+
+## 5 · Las trampas
+
+- Elegir completa sin querer gastar: se puede empezar limitada y migrar (sí se puede de limitada a completa).
+- Perder la clave.
+- No documentar: los usuarios no sabrán por qué su instalación pide pasos.
+
+## 6 · En esta casa (medido)
+
+La tabla sale de la FAQ oficial del 2026-12-17: los 25 USD, los 50 dispositivos, la migración de limitada a completa y la (no) inversa.
+
+---
+
+# La Bandita 302 · El futuro: 2027 y lo que no se sabe
+
+*Lo anunciado, lo no anunciado y cómo leerlo sin alarmas.*
+
+---
+
+## 1 · Lo anunciado
+
+- Expansión global de la verificación en 2027 (para apps en dispositivos certificados).
+- Las tiendas participantes fuera de los cuatro países, cuando toque.
+
+## 2 · Lo no anunciado
+
+- Fechas exactas por región.
+- Si cambiará el precio o los límites.
+- Cómo evolucionarán las herramientas (APIs, flujo).
+
+## 3 · Cómo prepararse
+
+| Si eres… | Haz… |
+|---|---|
+| Desarrollador | registra tus paquetes antes de 2027 |
+| Usuario que sideloadea | aprende el flujo avanzado (una vez) |
+| Empresa | revisa tu EMM antes de sep-2027 |
+| Rom personalizada | nada: no aplica |
+
+## 4 · Lo que se mide
+
+La política cambia por versiones: se cita la FAQ con su fecha (hoy 17-dic). Lo que era verdad hoy puede cambiar; el enlace oficial es la fuente.
+
+## 5 · Las trampas
+
+- Leer un titular de 2025 como si fuera hoy.
+- Planificar con una fecha que no existe.
+- Ignorar la expansión hasta 2027 y que llegue.
+
+## 6 · En esta casa (medido)
+
+No se afirma nada sobre 2027 más allá de lo publicado: la expansión global está anunciada, sin fecha exacta.
+
+---
+
+# La Bandita 303 · Resumen de la verificación (una página)
+
+*Lo esencial de la 16, condensado para releer.*
+
+---
+
+## 1 · Los hechos
+
+- Rige desde el 30-sep-2026 en Brasil, Indonesia, Singapur y Tailandia; global en 2027.
+- Cuenta completa: 25 USD. Limitada: gratis, 50 dispositivos.
+- Aplica a Android 8+ en dispositivos certificados, tiendas participantes.
+- ADB y ROMs sin GMS: no afectados.
+- El flujo avanzado: una vez, 24 h, biometría.
+
+## 2 · Los matices
+
+- El sideloading no desaparece: se añaden pasos.
+- Las empresas gestionadas están exentas.
+- La identidad es el requisito para la distribución completa.
+
+## 3 · El debate, en dos líneas
+
+- Google: seguridad y responsabilidad (malware de sideloading más prevalente).
+- Críticos (F-Droid, EFF, Keep Android Open): exclusión del software libre, posible censura, fricción.
+- Lo que nadie ha demostrado aún: el impacto final.
+
+## 4 · Tu acción, según quién seas
+
+- Usuario de tiendas: nada.
+- Usuario que sideloadea: flujo avanzado una vez o ADB.
+- Desarrollador: registra.
+- Empresa: usa el canal gestionado.
+- ROM personalizada: nada.
+
+## 5 · En esta casa (medido)
+
+Los datos de esta pieza son de la fuente oficial del 2026-12-17; los del debate, del borrador del 28-jul, y se marcan.
+
+---
+
+# La 304 · Detalles técnicos: verificador, servicios de Google y dispositivos
+
+*Cómo encaja la pieza en el sistema, sin ser ingeniero de Android.*
+
+---
+
+## 1 · Las piezas
+
+- **Android Developer Verifier**: servicio que llega vía Google Play services y comprueba las instalaciones.
+- **Play services**: el paquete que Google actualiza en dispositivos certificados.
+- **La tienda**: la que entrega la app (Play u otras participantes).
+- **El APK**: el paquete firmado del desarrollador.
+
+## 2 · El flujo técnico (simplificado)
+
+1. El usuario descarga un APK.
+2. El paquete se comprueba: firma + registro del desarrollador.
+3. Si está registrado: instala.
+4. Si no: bloqueo o flujo avanzado.
+5. El aviso de «no verificado» sigue visible aunque se instale.
+
+## 3 · Qué NO se comprueba
+
+- El contenido de la app.
+- Su calidad.
+- Su seguridad real.
+
+Solo quién la firma y si el paquete está registrado. Eso no dice si es malware: dice si es de alguien identificado.
+
+## 4 · Por qué «dispositivo certificado»
+
+- Tiene servicios de Google (el verificador vive ahí).
+- Una ROM sin GMS no lo tiene: no aplica.
+- Un dispositivo certificado se puede quedar sin actualizar y seguir siendo certificado.
+
+## 5 · El detalle del formulario
+
+- En la fase inicial: móviles y tablets en las regiones seleccionadas.
+- Otras formas (TV, reloj, coche): recomendado registrar, pero la aplicación inicial es móvil/tablet en esas regiones.
+
+## 6 · En esta casa (medido)
+
+Todo lo de esta parte sale de la FAQ oficial del 2026-12-17 (entradas fechadas de 2025 y 2026).
+
+---
+
+# La 305 · Caso práctico: instalar un lector open source en un teléfono certificado
+
+*El ejemplo completo, con decisiones: ShinKu (open source) en un teléfono con servicios de Google, en una región sin la política activa (o con ella).*
+
+---
+
+## 1 · El caso
+
+Quiero instalar ShinKu desde su GitHub en mi teléfono certificado.
+- Región con la política: depende del registro.
+- Región sin la política (hasta 2027): instala normal.
+- Con ADB: instala normal.
+
+## 2 · Los pasos
+
+1. Descarga el APK del release oficial (`arm64-v8a` suele ser el tuyo).
+2. Verifica (parte 101): paquete, firma, hash.
+3. Toca instalar.
+4. Si aparece el aviso de no verificado: decide.
+   - Flujo avanzado (una vez, 24 h): «instalar de todas formas».
+   - ADB: `adb install`.
+5. Abre la app y comprueba la versión.
+
+## 3 · Las decisiones
+
+| Situación | Decisión |
+|---|---|
+| Solo leo en el teléfono | flujo avanzado una vez |
+| Tengo PC | ADB |
+| Mi región no tiene la política aún | nada (por ahora) |
+| No quiero el aviso | no existe: siempre avisa |
+
+## 4 · Las trampas
+
+- Bajar el APK de un canal raro.
+- Instalar el x86_64 en un ARM (`Exec format error`).
+- Saltarse la verificación de firma.
+- Desactivar el flujo después y que las actualizaciones fallen.
+
+## 5 · En esta casa (medido)
+
+ShinKu es open source (Apache-2.0 en su repo oficial), su release se publica con APKs por arquitectura, y su memoria pide verificar builds antes de declararlos. La parte de verificación aplica como a cualquier app.
+
+## 6 · Ejercicio de hoy
+
+Haz el caso con una app tuya:
+1. APK: ______ 2. Firma: ______ 3. Resultado: ______
+
+---
+
+# La 306 · Tu decisión, en tres preguntas
+
+*Un cuestionario corto para terminar: qué hacer con esto, según tu caso.*
+
+---
+
+## 1 · Las tres preguntas
+
+1. ¿Sideloadeas apps (instalas APKs fuera de tiendas)?
+   - No → **no hagas nada**. La política no te toca.
+   - Sí → sigue.
+2. ¿Tienes o puedes usar un PC con ADB?
+   - Sí → **ADB** es la vía más simple para instalar.
+   - No → sigue.
+3. ¿Te vale configurar una vez el flujo avanzado (24 h)?
+   - Sí → **flujo avanzado**.
+   - No → instala solo desde tiendas.
+
+## 2 · Si eres desarrollador
+
+1. ¿Distribuyes a desconocidos? → completa (25 USD) o limitada (50 dispositivos).
+2. ¿Tienes cuenta de Play? → registra desde ahí.
+3. ¿Tienes CI? → automatiza con las APIs.
+4. ¿Tu clave está segura? → si no, no habrá registro.
+
+## 3 · La tabla final
+
+| Eres | Haz |
+|---|---|
+| Usuario de tiendas | nada |
+| Sideloader | ADB o flujo (24 h) |
+| Desarrollador | registra paquetes |
+| Empresa | canal gestionado |
+| ROM propia | nada |
+
+## 4 · La regla de oro
+Decide una vez, documenta tu decisión y no la cambies por un titular.
+
+## 5 · En esta casa (medido)
+Esta parte no añade hechos nuevos: convierte los del 17-dic en una decisión práctica.
+
+---
+
+# La 307 · Seguridad y libertad: cómo pensar el equilibrio (sin bandos)
+
+*La discusión se calienta porque toca dos bienes reales. Esto la ordena sin elegir bando.*
+
+---
+
+## 1 · La balanza, con Feynman
+
+Piensa en una balanza con dos platos:
+- **Seguridad**: que nadie te estafe con una app falsa.
+- **Libertad**: que puedas instalar lo que quieras sin pedir permiso.
+
+Ninguno pesa cero. Quien dice «solo la seguridad» aceptaría no instalar nada sin permiso; quien dice «solo la libertad» aceptaría instalar malware sin aviso. El debate real es cuánto de cada uno, y con qué mecanismo.
+
+## 2 · Qué dice cada lado (hechos)
+
+- **Google**: la verificación pone responsabilidad detrás de las apps; el sideloading sigue con pasos.
+- **Críticos**: la identidad obligatoria excluye a quien no la puede dar; el control de quién puede publicar puede ser censura.
+- **Ambos coinciden**: el sideloading no desaparece, ADB sigue, las ROMs sin GMS no se ven afectadas.
+
+## 3 · Cómo se evalúa un mecanismo (no una intención)
+
+1. ¿Resuelve el problema (malware)? → no se sabe del todo.
+2. ¿A qué coste (fricción, exclusión)? → medible: 24 h, 50 dispositivos, 25 USD.
+3. ¿Hay alternativa menos costosa? → esa es la pregunta que sigue abierta (ej., avisos en vez de bloqueos).
+4. ¿Se puede deshacer la decisión? → el usuario puede activar el flujo; el desarrollador puede registrarse.
+
+## 4 · La trampa de los bandos
+
+- «Google es el mal»: no explica por qué hay malware de sideloading.
+- «Google tiene razón»: no explica por qué el software libre anónimo se frena.
+- Lo mejor: qué dato falta para decidir → la lista de la 283.
+
+## 5 · En esta casa (medido)
+
+No se toma partido: se dan los hechos con su fecha, las posturas con su origen, y la pregunta abierta con su hueco declarado.
+
+---
+
+# La 308 · Otras plataformas: cómo lo hacen iOS, Windows y Linux
+
+*Android no es el único que pone puertas. Comparar ayuda a entender qué es normal y qué no. (Datos generales; cada sistema cambia sus detalles: se consulta su documentación.)*
+
+---
+
+## 1 · iOS
+- Instalar apps fuera de la App Store requiere cuenta de desarrollador o herramientas específicas (y certificados con caducidad).
+- La Unión Europea abrió tiendas alternativas con la ley de mercados digitales.
+- Es el más restrictivo por defecto.
+
+## 2 · Windows
+- SmartScreen avisa («Windows protegió tu PC») ante ejecutables desconocidos.
+- Firmar el ejecutable con un certificado reduce los avisos.
+- Hay «ejecutar de todas formas», con confirmación.
+
+## 3 · macOS
+- Gatekeeper: aviso para apps no notarizadas.
+- Se puede permitir en Ajustes (paso manual).
+- Más fricción que Windows, menos que iOS.
+
+## 4 · Linux
+- Sin verificación central: la de tu distro (repositorios firmados).
+- Puedes instalar un binario suelto si tú quieres.
+- Es el más libre por defecto (y el que más responsabilidad exige).
+
+## 5 · La comparación
+
+| Sistema | Por defecto | Para instalar algo externo |
+|---|---|---|
+| iOS | muy cerrado | cuenta de desarrollador o tienda alternativa (UE) |
+| Android (con política) | medio | flujo avanzado / ADB / registro |
+| Windows | aviso | «ejecutar de todas formas» |
+| macOS | aviso | ajuste manual |
+| Linux | abierto | tú decides |
+
+Android queda en medio: ni el más cerrado ni el más abierto.
+
+## 6 · En esta casa (medido)
+
+Los detalles por plataforma son generales y pueden cambiar; se citan para comparar, no como ley.
+
+---
+
+# La 309 · Cierre de la verificación: lo que se puede afirmar hoy
+
+*El último resumen, con las fechas al lado y los huecos dichos.*
+
+---
+
+## 1 · Lo que se puede afirmar (17-dic-2026)
+- Las protecciones rigen en 4 países desde el 30-sep-2026; global en 2027.
+- 25 USD la cuenta completa; 50 dispositivos la limitada, sin ID.
+- ADB y ROMs sin servicios de Google no se ven afectadas.
+- El flujo avanzado de 24 h es la vía del usuario.
+
+## 2 · Lo que es hipótesis
+- El impacto real en el software libre.
+- Si el flujo avanzado es suficiente para el usuario normal.
+- El porcentaje de malware no verificado (la cifra de Google no tiene auditoría independiente).
+
+## 3 · Lo que no se sabe y no se inventa
+- Las fechas exactas de la expansión 2027.
+- Cómo evolucionará el coste.
+- Qué concluirán las investigaciones de competencia.
+
+## 4 · Las correcciones que hizo esta serie
+- El borrador del 28-jul tenía la fecha como futura: hoy rige.
+- Decía 20 dispositivos: hoy la FAQ dice 50.
+- Las dos correcciones llevan su fuente y su fecha.
+
+## 5 · La frase final
+Una política nueva no se juzga por su titular, sino por lo que mide: qué se bloquea, qué se permite, a qué coste, y qué falta por saber. Eso es lo que esta serie dejó escrito.
+
+---
+
+# La 310 · Las fuentes de esta serie, explicadas una por una
+
+*Qué es cada fuente, qué dijo y cómo usarla. Para que se pueda verificar sin depender de mi palabra.*
+
+---
+
+## 1 · Las que leí hoy (17-dic-2026)
+
+**1 · `developer.android.com/developer-verification`** (página oficial)
+Qué es: la fuente primaria del programa: cronología, caminos de verificación y enlaces a guías.
+Qué dice hoy: la fecha del 30-sep pasó; expansión global en 2027; las cuentas y el flujo avanzado.
+Cómo se usa: es la que manda. Si algo de esta serie la contradice, gana ella.
+
+**2 · `developer.android.com/developer-verification/guides/faq`** (FAQ oficial)
+Qué es: las preguntas resueltas por Google, con fecha de actualización por respuesta.
+Qué dice hoy: 25 USD · 50 dispositivos · ADB sin espera · exenciones (empresa, países sancionados) · APIs de CI/CD · guía open source.
+Cómo se usa: cada dato lleva su «Last updated»; se cita con esa fecha.
+
+**3 · El blog de Android Developers** (jun-2026)
+Qué es: el anuncio de las regiones que aplican desde el 30-sep.
+Cómo se usa: para el contexto de la región y la fecha.
+
+## 2 · Las que cito del borrador (28-jul) y NO re-abrí hoy
+
+- Jason Bayton (análisis empresarial).
+- Technology.org y The Hacker News (reportes de la fecha).
+- El foro de F-Droid, la EFF y Keep Android Open (posturas críticas).
+Se nombran para que quien quiera verifique su texto; se marcan porque no se abrieron hoy.
+
+## 3 · Cómo evalúo una fuente
+
+1. ¿Es primaria (el proyecto) o secundaria (un medio)?
+2. ¿Tiene fecha?
+3. ¿Coincide con otra?
+4. ¿Qué interesa al que la escribe?
+
+## 4 · Por qué la fuente primaria manda
+
+Porque es la que puede cambiar el hecho: un medio puede resumir mal, pero la página oficial es lo que Google aplica. Por eso la leí dos veces (página y FAQ) y cité sus fechas.
+
+## 5 · En esta casa (medido)
+
+La serie 16 declara: leídas hoy la página y la FAQ; no re-abiertas hoy las del debate. Un dato con su origen se puede corregir; uno sin origen se queda mal para siempre.
+
+---
+
+# La 311 · Una carta para quien mantiene una app
+
+*Para el que lee esto con su proyecto abierto: lo que de verdad importa, en orden.*
+
+---
+
+Si mantienes una app, esto es lo que la política te pide, sin ruido:
+
+1. **Decide** entre cuenta completa (25 USD, todos) o limitada (gratis, 50 dispositivos). No hay una «mejor»: hay la de tu caso.
+2. **Registra** cada paquete con su clave de firma. Sin clave no hay registro.
+3. **Guarda la clave** como el activo más valioso de tu proyecto.
+4. **Documenta** tu decisión en el README: tus usuarios merecen saber qué esperar.
+5. **Automatiza** si tienes CI: las APIs existen.
+6. **No entres en pánico** con los titulares: el sideloading sigue, con pasos.
+
+Y una cosa más, que no está en la política pero es la que importa: la confianza de tus usuarios se gana con transparencia, no con verificación. Un paquete registrado y una app que miente sigue siendo una app que miente. La verificación dice quién, no si es bueno: eso lo decides tú, con tu código y tu trato.
+
+Si tu proyecto es pequeño y no quieres dar tu identidad, la vía limitada y el flujo de tus usuarios existen: no es el fin, es una fricción con alternativas.
+
+Sigue publicando, sigue probando, sigue contando lo que no pudiste. En este ecosistema, el que verifica antes de prometer es el que dura.
+
+Y si algo de esto te parece injusto, dilo en el sitio donde se decide: en la issue que Google lee, en la campaña que se organiza, en la mesa donde se discute. Quejarse aquí ayuda poco; documentarlo con fecha y número, ayuda más. Es lo mismo que hacemos con nuestras propias cifras: primero se mide, después se opina.
+
+Y recuerda lo que dice la casa: una orden sin herramienta que la mida es una promesa, y las promesas no entran en el acta. Aplica lo mismo a esta política: mide qué te cambia, y decide con eso.
+
+Y con eso, la política queda contada: sus reglas, sus números, sus exenciones, sus dudas, y lo que aún no se sabe.
+Y si mañana cambia, se vuelve a medir y se corrige con la fecha al lado, como todo en esta casa.
+ Con eso, queda dicha.
+ Bien dicha.
 
 ---
 
