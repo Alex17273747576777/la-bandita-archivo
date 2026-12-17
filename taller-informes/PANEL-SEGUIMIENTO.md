@@ -22,6 +22,10 @@
 | Fecha | Herramienta | Rust (mediana) | Python (mediana) | Factor | Salida |
 |---|---|---:|---:|---:|---|
 | 2026-12-17 | clasificar_enlaces | 82 ms | 732 ms | ×8,9 | idéntica (88 URLs) |
+| 2026-12-17 | revisar_texto | 467 ms | 22.750 ms | ×48,7 | comparable (Rust sin aspell; declarado) |
+
+## El taller Rust hoy
+3 herramientas (`contar_herramientas`, `clasificar_enlaces`, `revisar_texto`), 6 pruebas unitarias, `Makefile` con `make todo` / `make pruebas` / `make limpiar`. Fase 3 (red asíncrona) pendiente: requiere dependencias de cargo con red.
 
 ## Revisión de regresiones (cada dos semanas)
 - Próxima: 2026-12-31 · ejecutar todas las pruebas (Python y Rust) y comparar con este panel.
