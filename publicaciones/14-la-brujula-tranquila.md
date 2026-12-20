@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 23–26 minutos
+⏱️ Tiempo estimado de lectura atenta: 25–28 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -320,6 +320,22 @@ Si algo tarda menos de dos minutos en empezarse, hazlo ya: abrir el fichero, pon
 Tu acción mínima de mañana: ______ (algo que dure 10 minutos o menos y puedas hacer sí o sí).
 Y la hora: ______.
 
+## 7 · Lo que la investigación mide (y lo que no)
+
+- **La regla de los 2 minutos no es una ley: es un método.** David Allen la formula en *Getting Things Done* (2001, p. 36): «¿tardará menos de dos minutos? Entonces hazlo». Es una decisión práctica para no acumular tareas pequeñas; que funcione para todos no se ha medido aquí.
+- **Formar un hábito tarda más de lo que se dice.** Lally y colaboradores (*European Journal of Social Psychology*, 2010) midieron el tiempo hasta la automaticidad: **66 días de media, con un rango de 18 a 254**. La cifra famosa de «21 días» no sale de esa medición. Y el rango importa: no hay un número único.
+- **Los planes «si pasa X, haré Y»** (intenciones de implementación) tienen apoyo experimental; un estudio de 1999 sobre alimentación sana indica que pueden contrarrestar un mal hábito, pero **suprimiéndolo de forma temporal, no eliminándolo**. Es una ayuda, no un borrado.
+
+| Afirmación popular | Lo medido | Fuente |
+|---|---|---|
+| «Un hábito se forma en 21 días» | 66 días de media (18–254) | Lally et al., 2010 |
+| «Los 2 minutos sirven para todo» | es una regla del método GTD | Allen, 2001 |
+| «Si planificas, cambias el hábito» | ayuda temporal, no lo elimina | Verplanken y Faes, 1999 |
+
+**Feynman:** un hábito es una carretera que se hace al andarla. Al principio cada paso exige atención (por eso cansa); después el camino se recorre solo (por eso el hábito ahorra). El dato de los 66 días no es una promesa: es cuánto tardó el camino en hacerse solo para los participantes de *un* estudio, con enormes diferencias entre personas.
+
+**Lo que no se afirma:** que estos números se hayan medido en ti. Son estudios con participantes concretos; la regla general es una orientación, no una garantía.
+
 ---
 
 # La Bandita 241 · Contra el bloqueo: diez minutos
@@ -539,6 +555,7 @@ Toma una cita que hayas visto hoy en una red social:
 - La de San Agustín y la de «Askela»: no verificadas en esta pasada (hueco declarado).
 - Las fuentes nuevas (20-dic): Séneca en Wikisource latino (la página de la Latin Library está perdida, «Pagina amissa», declarado), San Agustín en la Latin Library, Pomodoro y Zeigarnik en la Wikipedia en español, y la cita de Eisenhower con su discurso fechado.
 - Re-medición de atribuciones (20-dic): el «rico es el que menos necesita» aparece como refrán en Wikiquote; la de Napoleón no tiene fuente independiente (los resultados web eran copias de esta serie); «Askela» sigue sin identificar.
+- La regla de los 2 minutos: leída en la ficha de *Getting Things Done* (Allen, 2001, p. 36). El dato de hábitos: 66 días de media y rango 18–254 (Lally et al., 2010). Las intenciones de implementación: estudio de 1999 citado en la misma fuente, con su límite declarado (temporal, no elimina el hábito).
 - Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 
 ## ❓ Preguntas frecuentes
