@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 16–19 minutos
+⏱️ Tiempo estimado de lectura atenta: 21–24 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -15,6 +15,7 @@ La Bandita · 16 de diciembre de 2026
 ├── 🌱 Empezar pequeño
 ├── ⏱️ Contra el bloqueo: diez minutos
 ├── 📚 Tus lecturas
+├── 🧭 Las fuentes, una a una
 ├── ❓ Preguntas frecuentes
 └── 🔗 Enlaces
 
@@ -410,12 +411,85 @@ Tu próxima lectura: ______ · autor: ______ · ¿verificable en una biblioteca 
 
 ---
 
+# La Bandita 243 · Las fuentes de la brújula, una a una
+
+*Cada idea de esta serie, con su origen comprobado hoy (2026-12-20): dos textos primarios en latín y tres métodos modernos con su fuente declarada.*
+
+---
+
+## 1 · Séneca, carta 2 a Lucilio (texto primario, leído hoy)
+
+> «non qui parum habet, sed qui plus cupit, pauper est.»
+
+**Traducción propia:** «no es pobre el que tiene poco, sino el que desea más.»
+
+- **Dónde:** *Epistulae morales ad Lucilium*, libro I, carta 2, §6. Texto latino en Wikisource: https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_I
+- **Lo que además dice la misma carta:** «Quis sit divitiarum modus quaeris? primus habere quod necesse est, proximus quod sat est.» (traducción propia: «¿preguntas cuál es la medida de las riquezas? Primero, tener lo necesario; después, lo suficiente».)
+- **El detalle que importa:** en esa misma carta Séneca escribe que está leyendo a Epicuro («Hodiernum hoc est quod apud Epicurum nanctus sum…»). La idea de la suficiencia no le llega a Epicuro por una atribución moderna: Séneca lo está citando. Eso sí se puede afirmar. Que Epicuro la inventara, no.
+- **Lo que NO dice:** no dice que la pobreza sea buena (habla de una pobreza «honesta y alegre»), ni habla de dinero como destino: habla de deseo.
+
+## 2 · San Agustín, Confesiones I,1 (texto primario, leído hoy)
+
+> «fecisti nos ad te et inquietum est cor nostrum donec requiescat in te.»
+
+**Traducción propia:** «nos hiciste para ti, y nuestro corazón está inquieto hasta que descanse en ti.»
+
+- **Dónde:** *Confessiones*, libro I, capítulo 1. Texto latino en The Latin Library: https://www.thelatinlibrary.com/augustine/conf1.shtml
+- **Cierra un hueco de esta serie:** la 242 lo daba como tradición sin abrir su texto. Hoy se leyó literalmente.
+- **Lo que NO dice:** no es un consejo de productividad ni promete que la calma se alcance con una técnica: es una oración.
+
+## 3 · La matriz «de Eisenhower» no nace de Eisenhower (medido)
+
+- La frase que se le atribuye («I have two kinds of problems, the urgent and the important. The urgent are not important, and the important are never urgent.») la citó él, pero **no la escribió**: en el discurso del 19 de agosto de 1954 dijo que ilustraba su idea con la afirmación de un «expresidente de universidad» sin nombre.
+- **Atribución honesta:** «citada por Eisenhower, de origen anterior y anónimo». El método de los cuatro cuadrantes se conoce por él por esa cita, no porque lo inventara.
+- **Lo que no se afirma:** que Eisenhower organizara así su día; eso no está en la fuente.
+- Fuente secundaria consultada hoy: la ficha de Wikiquote de Eisenhower y la sección «Eisenhower method» de la Wikipedia en inglés, ambas con el discurso fechado.
+
+## 4 · Pomodoro (Cirillo, finales de los 80)
+
+- Método de gestión del tiempo creado por **Francesco Cirillo a finales de la década de 1980**: intervalos de 25 minutos de actividad, 5 de descanso, y pausas largas de 15 a 30 minutos cada cuatro.
+- **La lección de método:** los 25 minutos no son una ley de la naturaleza; son una elección. El método aporta segmentar y medir, no un número mágico.
+- Fuente secundaria consultada hoy: Wikipedia en español, «Técnica Pomodoro».
+
+## 5 · Zeigarnik (por qué empezar engancha)
+
+- El **efecto Zeigarnik** describe que las tareas interrumpidas o sin terminar se recuerdan mejor que las terminadas (psicología de la Gestalt).
+- **Cómo se usa aquí:** es una razón para dejar algo empezado y retomarlo con facilidad. **Lo que no prueba:** que diez minutos basten para todos; eso es una lectura práctica, no un resultado del efecto.
+- Fuente secundaria consultada hoy: Wikipedia en español, «Efecto Zeigarnik».
+
+## 6 · Lo medido, en una tabla
+
+| Idea | Fuente | Tipo |
+|---|---|---|
+| «no es pobre el que tiene poco…» | Séneca, carta 2 §6 (Wikisource latino) | primaria, leída hoy |
+| «nos hiciste para ti…» | San Agustín, *Conf.* I,1 (Latin Library) | primaria, leída hoy |
+| Lo urgente y lo importante | Eisenhower citando a un tercero (1954) | secundaria, fechada |
+| 25 minutos + 5 | Wikipedia es, «Técnica Pomodoro» | secundaria |
+| Lo interrumpido se recuerda | Wikipedia es, «Efecto Zeigarnik» | secundaria |
+| «Rico es el que menos necesita» | atribuida a Cabral; la idea, en Séneca | atribuida (ya en la 236) |
+
+## 7 · En esta casa (medido)
+
+- La verificación es literal: se descargó cada texto con `curl` y se buscó la frase con `grep`; no se copiaron de memoria.
+- Un detalle real del proceso: la página de Séneca en The Latin Library está perdida («Pagina amissa»), así que se usó Wikisource latino. Se declara la fuente que sí respondió.
+- Lo que no se midió: si las traducciones publicadas coinciden con la propia. Las de arriba son traducción propia y así se marcan.
+
+## 8 · Ejercicio de hoy
+
+Elige una frase que repitas y busca su texto original:
+1. Frase: ______
+2. ¿En qué obra y capítulo? ______
+3. Si no aparece: escríbela como «atribuida a ______, sin verificar hoy».
+
+---
+
 ## 🧾 Lo que se probó
 
 - La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
 - La atribución de Cabral: buscada en la web hoy; aparece en su página oficial.
 - La atribución a Napoleón: buscada hoy; **sin resultado**, se declara no verificada.
 - La de San Agustín y la de «Askela»: no verificadas en esta pasada (hueco declarado).
+- Las fuentes nuevas (20-dic): Séneca en Wikisource latino (la página de la Latin Library está perdida, «Pagina amissa», declarado), San Agustín en la Latin Library, Pomodoro y Zeigarnik en la Wikipedia en español, y la cita de Eisenhower con su discurso fechado.
 - Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 
 ## ❓ Preguntas frecuentes
@@ -447,17 +521,18 @@ De un mensaje al equipo, que se tomó como suelo y se amplió con lo que se pudo
 ## 🕳️ Huecos declarados
 
 - «Askela» no se identificó.
-- San Agustín no se verificó en su texto.
 - La pieza está en construcción: crece hasta el rango de la casa.
 
 ## 🔁 Actualización
 
-Medida el 2026-12-16. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
+Medida el 2026-12-16; ampliada el 2026-12-20 con las fuentes primarias de Séneca y San Agustín. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
 
 ## 🔗 Enlaces
 
 - https://www.gutenberg.org/ebooks/2000 (Don Quijote en español)
 - https://cvc.cervantes.es/literatura/clasicos/quijote/edicion/parte2/cap58/default.htm (capítulo LVIII anotado)
+- https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium/Liber_I (Séneca, carta 2, en latín)
+- https://www.thelatinlibrary.com/augustine/conf1.shtml (San Agustín, Confesiones I, en latín)
 
 ---
 
