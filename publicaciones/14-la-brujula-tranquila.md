@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 21–24 minutos
+⏱️ Tiempo estimado de lectura atenta: 23–26 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -15,7 +15,7 @@ La Bandita · 16 de diciembre de 2026
 ├── 🌱 Empezar pequeño
 ├── ⏱️ Contra el bloqueo: diez minutos
 ├── 📚 Tus lecturas
-├── 🧭 Las fuentes, una a una
+├── 🧭 Las fuentes y atribuciones
 ├── ❓ Preguntas frecuentes
 └── 🔗 Enlaces
 
@@ -483,6 +483,54 @@ Elige una frase que repitas y busca su texto original:
 
 ---
 
+# La Bandita 244 · Atribuciones, re-medidas (20-dic)
+
+*Las dos frases que esta serie daba por dudosas, buscadas otra vez hoy: una resulta ser refrán; la otra no tiene fuente independiente.*
+
+---
+
+## 1 · «No es más rico el que más tiene…»: es refrán
+
+Al buscar la frase hoy en el depósito de citas (Wikiquote en español) aparece en la colección de **refranes**: «No es más rico el que más tiene sino el que menos necesita», junto a su variante «No es más rico el que no tiene, sino el que menos desea».
+
+- **Qué cambia:** la frase no necesita un autor: es patrimonio común. Atribuírla a Cabral (o a Epicuro, o a Séneca) es ponerle dueño a algo que ya era de todos.
+- **Qué no cambia:** no prueba que Cabral no la dijera; solo que no es suya en exclusiva.
+- **Por qué encaja con la 243:** Séneca escribió la misma idea en latín y la leyó a Epicuro. La idea es vieja; el refrán es su forma popular.
+
+## 2 · «El conquistador termina siendo esclavo…»: sin fuente independiente
+
+Buscada hoy en el mismo depósito y en la web:
+
+- **Wikiquote en español:** no aparece en la página de Napoleón.
+- **Búsqueda web:** de los diez resultados examinados, **dos eran publicaciones de esta misma serie** repitiéndose a sí misma (circulares), **cero** contenían una fuente de Napoleón y el resto eran libros y artículos sin relación con la frase.
+- **Lo que eso significa:** una cita puede parecer documentada solo porque se copia. La atribución a Napoleón sigue **sin verificar**, con más motivo que ayer.
+
+## 3 · «Askela»: sigue sin identificar
+
+Una búsqueda más en el depósito de citas no devuelve nada. Se queda como hueco declarado: no se inventa quién es.
+
+## 4 · Lo medido, en una tabla
+
+| Frase | Dónde se buscó hoy | Resultado | Estado |
+|---|---|---|---|
+| «No es más rico el que más tiene…» | Wikiquote es, refranes | refrán documentado + variante | sin autor único |
+| «El conquistador…» | Wikiquote es (Napoleón) + web | nada independiente; copias de esta serie | atribuida, sin verificar |
+| «Askela» | Wikiquote es | nada | hueco declarado |
+| San Agustín | Latin Library (en la 243) | literal | verificado |
+
+## 5 · La lección de método, con Feynman
+
+El peor enemigo de una cita no es el olvido: es la **repetición**. Una frase copiada de una web a otra acaba pareciendo antigua y verdadera. Es como preguntarle su nombre a un eco: te devuelve lo que tú dijiste, con voz de otro. La única defensa es la de esta casa: ir al texto o decir que no se pudo.
+
+## 6 · Ejercicio de hoy
+
+Toma una cita que hayas visto hoy en una red social:
+1. Cita: ______
+2. Búscala entre comillas: ¿aparece en una obra o solo en copias? ______
+3. Si solo en copias: escríbela como «atribuida a ______, sin verificar».
+
+---
+
 ## 🧾 Lo que se probó
 
 - La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
@@ -490,6 +538,7 @@ Elige una frase que repitas y busca su texto original:
 - La atribución a Napoleón: buscada hoy; **sin resultado**, se declara no verificada.
 - La de San Agustín y la de «Askela»: no verificadas en esta pasada (hueco declarado).
 - Las fuentes nuevas (20-dic): Séneca en Wikisource latino (la página de la Latin Library está perdida, «Pagina amissa», declarado), San Agustín en la Latin Library, Pomodoro y Zeigarnik en la Wikipedia en español, y la cita de Eisenhower con su discurso fechado.
+- Re-medición de atribuciones (20-dic): el «rico es el que menos necesita» aparece como refrán en Wikiquote; la de Napoleón no tiene fuente independiente (los resultados web eran copias de esta serie); «Askela» sigue sin identificar.
 - Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 
 ## ❓ Preguntas frecuentes
@@ -525,7 +574,7 @@ De un mensaje al equipo, que se tomó como suelo y se amplió con lo que se pudo
 
 ## 🔁 Actualización
 
-Medida el 2026-12-16; ampliada el 2026-12-20 con las fuentes primarias de Séneca y San Agustín. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
+Medida el 2026-12-16; ampliada y re-medida el 2026-12-20 (fuentes primarias de Séneca y San Agustín, y atribuciones de la 244). Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
 
 ## 🔗 Enlaces
 
