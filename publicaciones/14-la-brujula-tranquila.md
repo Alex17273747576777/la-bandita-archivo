@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 34–37 minutos
+⏱️ Tiempo estimado de lectura atenta: 37–40 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -143,6 +143,15 @@ Haz tu lista de la semana pasada:
 1. Lo que compraste: ______
 2. Lo que de verdad usaste: ______
 3. La diferencia: ______ (esa es la lección, sin sermón)
+
+## 8 · La frase en latín, de la mano de Séneca (21-dic)
+
+La misma carta de Séneca que se cita en la 243 trae dos líneas que aclaran el origen:
+
+- **Epicuro, citado por Séneca:** «honesta res est laeta paupertas» (traducción propia: «honesta cosa es la pobreza alegre»). Séneca avisa de que está leyendo «en campo ajeno, no como tránsfuga, sino como explorador»: no presenta la idea como suya.
+- **Séneca, de su propia cosecha:** «Quis sit divitiarum modus quaeris? primus habere quod necesse est, proximus quod sat est.» (traducción propia: «¿preguntas cuál es la medida de las riquezas? Primero, tener lo necesario; después, lo suficiente».)
+
+**Lo que esto aporta:** la idea del «rico es el que menos necesita» no es una frase suelta de internet: está en un texto latino del siglo I, y su rastro llega a Epicuro sin que nadie lo invente. **Lo que no aporta:** saber si Cabral la dijo, ni cuánto necesita cada uno: la medida es de cada vida.
 
 ---
 
@@ -416,6 +425,22 @@ Ahora mismo: elige lo que llevas evitando: ______
 Pon 10 minutos, hazlo, y escribe al final:
 - ¿Seguiste? ______ - ¿Qué te faltaba en realidad? ______
 
+## 7 · La plantilla de los diez minutos (21-dic)
+
+Una forma concreta de los diez minutos, con reloj:
+
+| Minuto | Qué se hace |
+|---|---|
+| 0–1 | Elegir el trozo más pequeño y escribirlo en una línea. |
+| 1–2 | Quitar de la vista lo que no sea eso (una pestaña, una cosa). |
+| 2–8 | Trabajar sin juzgar: solo el trozo. |
+| 8–9 | Anotar dónde sigues y qué hacer después. |
+| 9–10 | Parar o seguir: decidir con el dato delante. |
+
+**Por qué se anota dónde sigues:** lo interrumpido se recuerda mejor (efecto Zeigarnik, 243), pero la memoria es frágil: la nota es más fiable que uno mismo. Y la decisión final se toma con datos (¿era tan difícil?), no con miedo.
+
+**Lo que la plantilla no promete:** que siempre te desbloquee. Si a los diez minutos sigues atascado, tienes un dato: el problema no era empezar, era otra cosa; toca cambiarla.
+
 ---
 
 # La Bandita 242 · Tus lecturas: la estantería de la brújula
@@ -685,6 +710,50 @@ Antes de abrir una aplicación, escribe: ______ (lo que vas a buscar). Si no lo 
 
 ---
 
+# La Bandita 247 · El día que no sale (plan B)
+
+*Propuesta, no hallazgo: qué hacer cuando el día se tuerce, usando lo que la serie ya tiene medido.*
+
+---
+
+## 1 · Primero, parar dos minutos
+
+No se planifica un día malo con la cabeza en el día malo. Respira, bebe agua y escribe en una línea qué pasó: «se me fue la mañana», «no dormí», «entró una urgencia». El hecho, no la culpa.
+
+## 2 · Rebajar el plan, no abandonarlo
+
+Toma tu lista y quédate con lo mínimo:
+- una cosa del cuadrante 2 (la que más construya),
+- una cosa pequeña (dos minutos o diez),
+- y el descanso.
+
+Lo demás se mueve a mañana sin drama: el plan se rehace, no se rompe.
+
+## 3 · Elegir el tamaño correcto
+
+Si no puedes con lo grande, haz lo de diez minutos (241). Si no puedes con diez, haz lo de dos (240). Si no puedes con dos, haz lo de un minuto: abrir el fichero, escribir la primera línea, ponerte los zapatos. **Empezar es la parte cara.**
+
+## 4 · Cerrar lo que se abrió
+
+Lo interrumpido se recuerda (Zeigarnik, 243), así que antes de cambiar de tarea deja una nota: dónde sigues, qué falta, qué ibas a hacer. La nota cierra el bucle por ti.
+
+## 5 · La noche, sin juicio
+
+Tres preguntas, dos minutos:
+1. ¿Qué hice, aunque fuera poco? ______
+2. ¿Qué aprendí del día malo? ______
+3. ¿Cuál es el primer paso de mañana? ______
+
+Y una cita verificada (244), si hay ganas: es lo único que queda cuando el día se acaba y no se quiere nada más.
+
+## 6 · Lo que el plan B NO promete
+
+- No convierte un día malo en bueno: lo hace menos pesado y lo cierra.
+- No sustituye la ayuda real si el mal día se repite (sueño, salud, dinero): para eso hacen falta personas y servicios, no una lista.
+- No es una regla: si el día pide parar del todo, parar también es un plan.
+
+---
+
 ## 🧾 Lo que se probó
 
 - La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
@@ -697,6 +766,8 @@ Antes de abrir una aplicación, escribe: ______ (lo que vas a buscar). Si no lo 
 - El capítulo LVIII, comparado hoy en dos ediciones (Gutenberg 2000 y CVC anotada): coinciden en las palabras y difieren en puntuación y marcas de nota.
 - Las respuestas de los ejercicios 1 y 2 de la 235 se sacaron del texto de Gutenberg (capítulos XLVII y LVIII), no de resúmenes; y las dos preguntas nuevas de la FAQ salen de ese mismo texto.
 - La cita de Herbert Simon (1971) se verificó en su ficha de Wikiquote, que da la obra y las páginas exactas; el rastro de la frase de Eisenhower se leyó en Quote Investigator (2014, actualizado en 2025).
+- Las dos líneas latinas de Epicuro y Séneca de la 236 se leyeron en la misma carta 2 de Wikisource que la 243 (no se copiaron de una cita de segunda mano).
+- Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 - Fuente secundaria de la sección de psicología: Wikipedia (es/en), «locus de control», «cognitive appraisal» e «indefensión aprendida», consultadas hoy.
 - Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 
