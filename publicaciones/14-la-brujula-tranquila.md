@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 27–30 minutos
+⏱️ Tiempo estimado de lectura atenta: 29–32 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -77,6 +77,18 @@ Lee el capítulo LVIII completo (está en Gutenberg y en el CVC) y responde:
 1. ¿Por qué iba Don Quijote enjaulado? ______
 2. ¿Qué le respondió Sancho? ______
 3. ¿Qué libertad pequeña te falta a ti hoy? ______
+
+## 7 · Las dos ediciones, comparadas hoy (21-dic)
+
+Método literal: se descargó el texto completo de Gutenberg (ebook 2000) y la página del capítulo LVIII del Centro Virtual Cervantes; se buscó «preciosos dones» en ambos y se comparó lo que rodea a la cita.
+
+- **Coinciden en las palabras**: las dos traen «es uno de los más preciosos dones que a los hombres dieron los cielos; con ella no pueden igualarse los tesoros que encierra la tierra ni el mar encubre».
+- **Discrepan en la puntuación y en la anotación**: la edición del CVC es anotada (lleva marcas de nota que la extracción convierte en números y letras sueltas); la de Gutenberg es una transcripción sin notas. Una diferencia de comas no cambia lo que se cita, pero sí demuestra que no hay un texto único.
+- **Lo que esto no dice**: cuál edición es «la buena». Dice que dos copias coinciden en lo esencial y difieren en los detalles, y que citar exige decir de dónde se copió.
+
+**Por qué importa:** si dos ediciones del mismo capítulo no coinciden letra a letra, una cita copiada de una tercera fuente puede cambiar una palabra sin que nadie lo note. La regla de la casa (ir al texto) no es un lujo: es la única forma de saber qué dijo el original.
+
+Fuentes consultadas hoy: `pg2000.txt` de Gutenberg y la edición anotada del CVC (capítulo LVIII).
 
 ---
 
@@ -221,6 +233,15 @@ Un hecho que hoy te moleste: ______
 1. La interpretación que le pusiste: ______
 2. Otra interpretación posible: ______
 3. Qué harías distinto con la segunda: ______
+
+## 7 · Lo que la psicología mide (y lo que no)
+
+- **Interpretar no es imaginar: hay un modelo.** Lazarus y Folkman (1984) llamaron «evaluación cognitiva» a la interpretación subjetiva que hacemos de lo que pasa; forma parte de su modelo del estrés y el afrontamiento. El modelo describe; no promete que reinterpretar baste.
+- **Locus de control (Rotter, 1954):** la percepción de si lo que nos pasa depende de nosotros (interno) o de fuerzas externas (externo). La pregunta «¿qué puedo hacer con esto?» mueve hacia lo interno; no es magia: hay cosas externas de verdad.
+- **Indefensión aprendida:** tras estímulos repetidos fuera de control, el sujeto deja de intentar; en personas se relaciona con la autoeficacia. Cuidado con el salto: los experimentos originales fueron con animales y el concepto se ha criticado al extrapolarse; se usa como modelo, no como sentencia.
+- **Lo que no se afirma:** que pensar distinto cure. La mentalidad es el volante, no las cuatro ruedas (lo ya dicho en la 1).
+
+Fuente secundaria de esta sección: fichas de Wikipedia en español e inglés («locus de control», «cognitive appraisal», «indefensión aprendida»), consultadas hoy.
 
 ---
 
@@ -613,6 +634,8 @@ Toma una cita que hayas visto hoy en una red social:
 - Las fuentes nuevas (20-dic): Séneca en Wikisource latino (la página de la Latin Library está perdida, «Pagina amissa», declarado), San Agustín en la Latin Library, Pomodoro y Zeigarnik en la Wikipedia en español, y la cita de Eisenhower con su discurso fechado.
 - Re-medición de atribuciones (20-dic): el «rico es el que menos necesita» aparece como refrán en Wikiquote; la de Napoleón no tiene fuente independiente (los resultados web eran copias de esta serie); «Askela» sigue sin identificar.
 - La regla de los 2 minutos: leída en la ficha de *Getting Things Done* (Allen, 2001, p. 36). El dato de hábitos: 66 días de media y rango 18–254 (Lally et al., 2010). Las intenciones de implementación: estudio de 1999 citado en la misma fuente, con su límite declarado (temporal, no elimina el hábito).
+- El capítulo LVIII, comparado hoy en dos ediciones (Gutenberg 2000 y CVC anotada): coinciden en las palabras y difieren en puntuación y marcas de nota.
+- Fuente secundaria de la sección de psicología: Wikipedia (es/en), «locus de control», «cognitive appraisal» e «indefensión aprendida», consultadas hoy.
 - Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 
 ## ❓ Preguntas frecuentes
