@@ -485,6 +485,25 @@ Un libro en esta lista entra con autor y obra comprobados; una frase entra con s
 
 Tu próxima lectura: ______ · autor: ______ · ¿verificable en una biblioteca o dominio público? ______
 
+## 8 · El método de verificación, en seis pasos (21-dic)
+
+1. **¿Existe la cita?** Búscala entre comillas. Si solo aparece en webs que se copian, sospecha (244).
+2. **¿Hay obra?** Autor, título y capítulo. Sin capítulo no hay cita verificada.
+3. **¿Está en el texto?** Descarga la obra o edición y busca la frase literal. Coincidir de oído no es coincidir.
+4. **¿Qué edición?** Dos ediciones pueden diferir en puntuación y notas (235). Di de cuál copiaste.
+5. **¿Qué se le atribuye y qué se sabe?** Separa: verificado · atribuido · tradición · refrán (243, 244).
+6. **¿Qué no dice?** Escribe el límite: lo que la fuente no afirma importa tanto como lo que afirma.
+
+**Un ejemplo real del método:** «rico es el que menos necesita» → paso 1: aparece en muchas webs; paso 2: sin obra; paso 3: en Wikiquote resulta refrán; paso 5: se marca «sin autor único»; paso 6: no dice que la pobreza sea buena. La idea sigue siendo buena; la atribución, no.
+
+**Lo que este método no hace:** no decide si la idea es buena. Decide si es de quien se dice. Son dos preguntas distintas, y confundirlas es como nacen las citas falsas.
+
+## 9 · Lo que el método no resuelve (declarado)
+
+- Una fuente puede desaparecer (la página de Séneca en The Latin Library, hoy perdida): el método dice qué hacer (buscar otra edición y declararlo), no resucitarla.
+- Dos ediciones pueden discrepar en puntuación (235): el método obliga a decir cuál se usó, no a decidir cuál es la buena.
+- Una atribución puede quedarse sin origen para siempre (la de Napoleón): el método permite decir «no se sabe», que también es un resultado.
+
 ---
 
 # La Bandita 243 · Las fuentes de la brújula, una a una
@@ -754,6 +773,78 @@ Y una cita verificada (244), si hay ganas: es lo único que queda cuando el día
 
 ---
 
+# La Bandita 248 · Leer mucho, no muchos (Séneca, carta 2, hoy)
+
+*La carta que se citó en la 236 y la 243, leída entera: no es solo sobre el dinero. Es sobre cuántos libros a la vez.*
+
+---
+
+## 1 · Lo que dice la carta (texto primario, leído hoy)
+
+Tres frases de la carta 2 a Lucilio:
+
+> «Nusquam est qui ubique est.»
+
+Traducción propia: «en ninguna parte está el que está en todas».
+
+> «Distringit librorum multitudo; itaque cum legere non possis quantum habueris, satis est habere quantum legas.»
+
+«La multitud de libros distrae; por eso, como no puedes leer todo lo que tienes, basta con tener lo que sí lees.»
+
+> «Fastidientis stomachi est multa degustare; quae ubi varia sunt et diversa, inquinant non alunt.»
+
+«Probar muchas cosas es de estómago delicado; cuando son variadas y distintas, contaminan en vez de alimentar.»
+
+## 2 · Qué significa, con Feynman
+
+Es la diferencia entre regar una planta y regar cien con un chorrito: la que se queda en su sitio crece («non convalescit planta quae saepe transfertur», «no se repone la planta que se trasplanta a menudo»). Un libro leído a fondo deja algo; diez empezados dejan cansancio y la sensación de haber leído. No es que la variedad sea mala: es que la atención no se multiplica.
+
+## 3 · Lo que la carta NO dice
+
+- No manda leer un solo libro para siempre: dice volver a los buenos («ad priores redi»).
+- No es un estudio: es una carta de consejo del siglo I, y se cita como tal.
+- No dice que todos los libros valgan: recomienda los probados («Probatos itaque semper lege»).
+
+## 4 · Cómo se usa en esta serie
+
+- Una fuente a la vez: la 243 se hizo con dos textos latinos y dos fichas, no con cien.
+- Un dato al día que se digiere: «unum excerpe quod illo die concoquas» (escoge uno que ese día digieras) es casi el método de estas piezas: una ronda, una sección, validada.
+- Y el resto, a la lista: lo que no se lee hoy no se pierde si queda anotado con su enlace y su fecha.
+
+## 5 · En esta casa (medido)
+
+- La página de Séneca en The Latin Library no responde («Pagina amissa»): se leyó en Wikisource latino, la que sí responde. Leer mucho no es acumular fuentes: es leer la que se puede abrir y decirlo.
+- La cita «rico es el que menos necesita» resultó refrán y carta latina (236, 243): dos fuentes para la misma idea, una leída a fondo.
+
+## 6 · Ejercicio de hoy
+
+Elige **un** texto para esta semana: ______
+Y lo que dejarás de abrir mientras lo lees: ______
+
+## 7 · Las líneas que no se citaron
+
+La carta no termina en los libros; termina en dos encargos diarios:
+
+> «Aliquid cotidie adversus paupertatem, aliquid adversus mortem auxili compara, nec minus adversus ceteras pestes.»
+
+Traducción propia: «cada día prepara algo contra la pobreza, algo contra la muerte, y no menos contra las demás plagas».
+
+- **Contra la pobreza:** no es acumular, es tener lo necesario y lo suficiente (lo dice la misma carta, 236).
+- **Contra la muerte:** no es angustiarse, es tener algo hecho hoy que no dependa del mañana.
+- **Contra las demás plagas:** las que no se nombran; la carta no las enumera y no las inventamos.
+
+Y el cierre, que es el método de esta serie:
+
+> «cum multa percurreris, unum excerpe quod illo die concoquas».
+
+«Cuando hayas recorrido muchas cosas, escoge una que digieras ese día.»
+
+**Lo que se mide con eso:** una carta del siglo I escrita a un amigo propone lo mismo que este taller practica: pocas fuentes, una al día, digerida. No es moderno: es viejo y sigue funcionando.
+
+**Lo que no dice:** no promete que leer poco te haga sabio. Promete que lo leído se digiera mejor si no se mezcla con todo lo demás. La sabiduría no es la cantidad de libros: es lo que queda después de cerrarlos.
+
+---
+
 ## 🧾 Lo que se probó
 
 - La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
@@ -797,6 +888,12 @@ No: el encantamiento era el plan del cura y el barbero para llevarlo a casa. Él
 **8 · ¿Sancho se creía el encantamiento?**
 El narrador dice que era el único que no estaba encantado, aunque le faltaba poco para compartir la enfermedad de su amo. Su respuesta sobre los escudos lo demuestra: ve el mundo como es.
 
+**9 · ¿Cuántos libros a la vez?**
+Séneca recomienda pocos y buenos, y volver a ellos (248). No es una ley medida; es un consejo del siglo I que sigue siendo útil.
+
+**10 · ¿Qué hago si dos ediciones no coinciden?**
+Cita la edición que usaste y anota la diferencia (como en la 235). Un texto no es único; la honestidad es decir cuál copiaste.
+
 ## ⚖️ Veredicto
 
 - **Afirmable**: la cita del Quijote y su capítulo; la regla de no repetir una cita sin fuente.
@@ -833,3 +930,5 @@ Remate propio: una cita sin fuente no es cultura, es rumor con buena letra.
 ---
 
 **Nota del corte (16-dic):** decimocuarta publicación, nacida del mensaje al equipo y ampliada con fuentes verificadas; crece por partes.
+
+**Nota del corte (21-dic):** cruzado el mínimo de la casa con las rondas del 20 y 21 de diciembre; cada cita se vuelve a medir antes de usarla.
