@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 29–32 minutos
+⏱️ Tiempo estimado de lectura atenta: 31–34 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -89,6 +89,14 @@ Método literal: se descargó el texto completo de Gutenberg (ebook 2000) y la p
 **Por qué importa:** si dos ediciones del mismo capítulo no coinciden letra a letra, una cita copiada de una tercera fuente puede cambiar una palabra sin que nadie lo note. La regla de la casa (ir al texto) no es un lujo: es la única forma de saber qué dijo el original.
 
 Fuentes consultadas hoy: `pg2000.txt` de Gutenberg y la edición anotada del CVC (capítulo LVIII).
+
+## 8 · Las respuestas del texto (ejercicios 1 y 2)
+
+**1 · ¿Por qué iba Don Quijote enjaulado?** No por un encantamiento, aunque él lo creyera: fue un plan del cura y del barbero para llevarlo a su aldea y procurar «la cura de su locura». El texto lo cuenta: se concertaron con un carretero de bueyes y «hicieron una como jaula de palos enrejados», y mientras dormía lo ataron de pies y manos y lo encerraron dentro, clavando los maderos. Los disfrazados eran don Fernando, sus camaradas, los criados de don Luis, los cuadrilleros y el ventero, «todos por orden y parecer del cura». Don Quijote despertó, no pudo moverse y «se creyó que todas aquellas figuras eran fantasmas de aquel encantado castillo»: la ironía es que el lector ve el engaño y él lo vive como magia.
+
+**2 · ¿Qué le respondió Sancho?** Al discurso sobre la libertad, Sancho contesta con la bolsa: «Con todo eso [...] no es bien que se quede sin agradecimiento de nuestra parte docientos escudos de oro que en una bolsilla me dio el mayordomo del duque, que como píctima y confortativo la llevo puesta sobre el corazón [...] que no siempre hemos de hallar castillos donde nos regalen, que tal vez toparemos con algunas ventas donde nos apaleen.» No le discute la libertad: le añade el pan. Y el narrador ya avisó de que Sancho era el único que no estaba encantado, aunque le faltaba poco para tener «la mesma enfermedad de su amo».
+
+**Lo medido:** las dos respuestas salen del texto de Gutenberg (segunda parte, capítulos XLVII y LVIII), no de un resumen. La tercera pregunta del ejercicio (qué libertad te falta a ti) no tiene respuesta en el libro: es tuya.
 
 ---
 
@@ -635,6 +643,7 @@ Toma una cita que hayas visto hoy en una red social:
 - Re-medición de atribuciones (20-dic): el «rico es el que menos necesita» aparece como refrán en Wikiquote; la de Napoleón no tiene fuente independiente (los resultados web eran copias de esta serie); «Askela» sigue sin identificar.
 - La regla de los 2 minutos: leída en la ficha de *Getting Things Done* (Allen, 2001, p. 36). El dato de hábitos: 66 días de media y rango 18–254 (Lally et al., 2010). Las intenciones de implementación: estudio de 1999 citado en la misma fuente, con su límite declarado (temporal, no elimina el hábito).
 - El capítulo LVIII, comparado hoy en dos ediciones (Gutenberg 2000 y CVC anotada): coinciden en las palabras y difieren en puntuación y marcas de nota.
+- Las respuestas de los ejercicios 1 y 2 de la 235 se sacaron del texto de Gutenberg (capítulos XLVII y LVIII), no de resúmenes; y las dos preguntas nuevas de la FAQ salen de ese mismo texto.
 - Fuente secundaria de la sección de psicología: Wikipedia (es/en), «locus de control», «cognitive appraisal» e «indefensión aprendida», consultadas hoy.
 - Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 
@@ -657,6 +666,12 @@ No: es una lista de lecturas y consejos con sus fuentes, sin promesas.
 
 **6 · ¿De dónde nace la 14?**
 De un mensaje al equipo, que se tomó como suelo y se amplió con lo que se pudo verificar (techo).
+
+**7 · ¿Don Quijote estaba realmente encantado?**
+No: el encantamiento era el plan del cura y el barbero para llevarlo a casa. Él lo creía, y eso hace la escena cómica y triste a la vez.
+
+**8 · ¿Sancho se creía el encantamiento?**
+El narrador dice que era el único que no estaba encantado, aunque le faltaba poco para compartir la enfermedad de su amo. Su respuesta sobre los escudos lo demuestra: ve el mundo como es.
 
 ## ⚖️ Veredicto
 
