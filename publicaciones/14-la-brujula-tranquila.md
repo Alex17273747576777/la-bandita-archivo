@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 31–34 minutos
+⏱️ Tiempo estimado de lectura atenta: 34–37 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -305,6 +305,12 @@ Tus cinco cosas de hoy:
 5. ______ → cuadrante _
 ```
 Y marca la del 2 que harás de verdad.
+
+## 7 · Lo que se rastreó sobre la frase (21-dic)
+
+Quote Investigator (Garson O'Toole, 2014, actualizado en 2025) siguió el rastro de la cita: Eisenhower dijo una versión en 1954 y **no se atribuyó la ocurrencia**, sino a un «expresidente de universidad» sin nombre. En el mismo discurso mencionó a «President Miller», que era el presidente entonces de la Universidad Northwestern (no un expresidente), y el rastreador aclara que no se la atribuía a él. La ficha plantea además otros candidatos de atribución posteriores, sin resolverla.
+
+**Lo medido:** la frase es anterior y anónima en su origen; «de Eisenhower» es una atribución de segunda mano. **Lo que no se sabe:** quién la dijo primero.
 
 ---
 
@@ -633,6 +639,52 @@ Toma una cita que hayas visto hoy en una red social:
 
 ---
 
+# La Bandita 246 · La atención, el recurso que se gasta
+
+*La idea que une las piezas anteriores: la información sobra; lo que falta es atención. La frase es de 1971 y se puede citar.*
+
+---
+
+## 1 · La frase, verificada
+
+> «What information consumes is rather obvious: it consumes the attention of its recipients. Hence a wealth of information creates a poverty of attention…»
+
+— Herbert A. Simon, «Designing Organizations for an Information-Rich World», en M. Greenberger (ed.), *Computers, Communication, and the Public Interest*, Johns Hopkins Press, 1971, pp. 40–41.
+
+**Traducción propia:** «lo que la información consume es evidente: consume la atención de quien la recibe. Por eso una abundancia de información crea una pobreza de atención».
+
+## 2 · Qué significa, con Feynman
+
+La información no es el recurso escaso: el recurso escaso es el filtro que la recibe. Es la diferencia entre tener una biblioteca entera y tener una hora para leer. La biblioteca es el estante; la hora es la atención. Por eso tener más información disponible no te hace más sabio: reparte el mismo tiempo entre más cosas.
+
+## 3 · Lo que la cita NO dice
+
+- No dice que la información sea mala: dice que es abundante y que su coste se paga en atención.
+- No es un consejo moral sobre el teléfono: es una descripción de economía.
+- No es una medición clínica de tu cansancio: es un ensayo de 1971.
+
+## 4 · Las piezas de esta serie, vistas desde la atención
+
+| Pieza | Qué gasta o ahorra |
+|---|---|
+| 239 · urgente/importante | lo urgente te quita la atención; lo importante la invierte |
+| 240 · empezar pequeño | reduce el coste de entrada (atención para empezar) |
+| 241 · diez minutos | acota la atención a un bloque que sí cabe |
+| 243 · pomodoro | segmenta la atención y le da descanso |
+| 244 · atribuciones | la cita repetida gasta atención en lo falso |
+| 245 · el día | reparte la atención de una jornada |
+
+## 5 · En esta casa (medido)
+
+- El rastreo de atribuciones dio copias circulares de esta misma serie: parte de la información que consume atención no aporta nada nuevo.
+- El taller mide antes de contar: cada herramienta con su prueba. Medir es la forma de no gastar atención en lo que no se sostiene.
+
+## 6 · Ejercicio de hoy
+
+Antes de abrir una aplicación, escribe: ______ (lo que vas a buscar). Si no lo puedes escribir en una línea, no lo abras todavía.
+
+---
+
 ## 🧾 Lo que se probó
 
 - La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
@@ -644,6 +696,7 @@ Toma una cita que hayas visto hoy en una red social:
 - La regla de los 2 minutos: leída en la ficha de *Getting Things Done* (Allen, 2001, p. 36). El dato de hábitos: 66 días de media y rango 18–254 (Lally et al., 2010). Las intenciones de implementación: estudio de 1999 citado en la misma fuente, con su límite declarado (temporal, no elimina el hábito).
 - El capítulo LVIII, comparado hoy en dos ediciones (Gutenberg 2000 y CVC anotada): coinciden en las palabras y difieren en puntuación y marcas de nota.
 - Las respuestas de los ejercicios 1 y 2 de la 235 se sacaron del texto de Gutenberg (capítulos XLVII y LVIII), no de resúmenes; y las dos preguntas nuevas de la FAQ salen de ese mismo texto.
+- La cita de Herbert Simon (1971) se verificó en su ficha de Wikiquote, que da la obra y las páginas exactas; el rastro de la frase de Eisenhower se leyó en Quote Investigator (2014, actualizado en 2025).
 - Fuente secundaria de la sección de psicología: Wikipedia (es/en), «locus de control», «cognitive appraisal» e «indefensión aprendida», consultadas hoy.
 - Se valida con `validar_publicacion.py` en cada pasada; se mide con `wc -m`.
 
