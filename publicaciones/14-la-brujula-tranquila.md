@@ -1,6 +1,6 @@
 # Publicación 14 · La brújula tranquila: lecturas y consejos para el día
 
-⏱️ Tiempo estimado de lectura atenta: 25–28 minutos
+⏱️ Tiempo estimado de lectura atenta: 27–30 minutos
 
 La Bandita · 16 de diciembre de 2026
 
@@ -547,6 +547,63 @@ Toma una cita que hayas visto hoy en una red social:
 
 ---
 
+# La Bandita 245 · Un día con la brújula (propuesta de uso)
+
+*No es un hallazgo medido: es una propuesta de cómo usar las piezas 235–244 en un día normal, con la advertencia de cada una.*
+
+---
+
+## 1 · Al despertar (cinco minutos): lo urgente y lo importante
+
+- Escribe lo que tienes hoy (cinco cosas como mucho) y ponle cuadrante: 1 hazlo ya · 2 planifícalo · 3 redúcelo · 4 elimínalo (pieza 239).
+- Antes del primer mensaje, haz **una** del cuadrante 2: es la que no grita y la que construye.
+- **Advertencia (244):** la matriz no es de Eisenhower; es un esquema útil, no una ley.
+
+## 2 · Primera hora: la acción mínima
+
+- Diez minutos de lo que elegiste ayer; si no lo elegiste, elige ahora algo que quepa en diez (pieza 240).
+- Empieza por lo más pequeño del proyecto, no por lo más difícil (pieza 241).
+- **Advertencia:** 66 días es la media de un estudio, con rango 18–254 (pieza 240). No es una promesa para ti.
+
+## 3 · Media mañana: la bandeja de los dos minutos
+
+- Todo lo que tarde menos de dos minutos, hazlo ya: responder, abrir el fichero, ponerte los zapatos (método GTD, pieza 240).
+- Y el límite: los dos minutos son para lo pequeño, no una excusa para no hacer lo grande.
+
+## 4 · El bloque de trabajo: un pomodoro
+
+- 25 minutos de actividad, 5 de descanso, pausa larga cada cuatro (pieza 243).
+- Deja anotado dónde sigues antes de parar: lo interrumpido se recuerda mejor (efecto Zeigarnik, pieza 243).
+- **Advertencia:** 25 no es un número mágico; es una elección.
+
+## 5 · La pausa: descansar no es premio
+
+- Camina o mira lejos; no cambies una pantalla por otra.
+- Si vuelves con una idea, apúntala en una línea y sigue el bloque.
+
+## 6 · La tarde: el balance
+
+- Tres preguntas: ¿cuántas del cuadrante 2 hice? ¿cuántas del 4 se colaron? ¿qué se quedó a medias y por qué?
+- Si algo falló, se anota; no se maquilla (es la misma regla con la que se escriben estas piezas).
+
+## 7 · La noche: una lectura y una cita
+
+- Lee una pieza de la serie (235–244).
+- Elige una cita que repitas y busca si tiene fuente: si no aparece en su obra, escríbela como «atribuida a ______, sin verificar» (pieza 244).
+- Una cita verificada al día es una biblioteca que crece sin ruido.
+
+## 8 · La regla del día, en una línea
+
+**Una cosa del cuadrante 2, una cosa pequeña y una cita verificada.** Con eso el día no se pierde aunque lo urgente lo ocupe casi todo.
+
+## 9 · Lo que esta propuesta NO promete
+
+- No se ha medido con personas: es un uso razonable de las ideas, no un resultado.
+- No sustituye a la salud, al dinero ni a la seguridad (pieza 238).
+- No es un horario rígido: si el día se tuerce, se vuelve al paso 1 con calma.
+
+---
+
 ## 🧾 Lo que se probó
 
 - La cita del Quijote: buscada en el texto completo de Gutenberg (ebook 2000), hallada literal en el capítulo LVIII, y confirmada en la edición del Centro Virtual Cervantes.
@@ -591,7 +648,7 @@ De un mensaje al equipo, que se tomó como suelo y se amplió con lo que se pudo
 
 ## 🔁 Actualización
 
-Medida el 2026-12-16; ampliada y re-medida el 2026-12-20 (fuentes primarias de Séneca y San Agustín, y atribuciones de la 244). Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
+Medida el 2026-12-16; ampliada y re-medida el 2026-12-20 (fuentes primarias de Séneca y San Agustín, atribuciones de la 244, hábitos de la 240) y con la propuesta de uso del 2026-12-21. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
 
 ## 🔗 Enlaces
 
