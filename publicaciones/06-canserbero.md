@@ -427,6 +427,24 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
 
+## 🥊 Decimotercera canción estudiada: «Sin Mercy» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 7 de `Muerte` (2012), de 3:23 (MusicBrainz). Genius anota la producción de Kpú y la autoría de Canserbero (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El estribillo pone una frontera: «no comparen» su música con la de otros. Y la apoya en un aforismo sobre la mentira que reformula el famoso «se puede engañar a todos un tiempo, a unos siempre, pero no a todos siempre»; la canción le añade un final más duro, el «o te lleva el coco».
+- El verso es una batalla (battle rap) con exceso: se burla de los «hipócritas», presume de soledad y de estilo, cita a Haile Selassie y a «real hip hop», y se pone a sí mismo en la duda de si es «poeta o hardcore».
+- Hay un momento de lucidez dentro del alarde: «admito peco de arrogante por decir la verdad cruda». Reconoce el vicio que la propia canción exhibe.
+- La comparación violenta del estribillo (un símil) es un recurso del género, no una afirmación histórica; se lee como exceso retórico, no como lección.
+- El outro baja el tono: «bájale dos». Después de tres minutos de dureza, el cierre quita hierro a lo dicho.
+
+**Lo que no se afirma.** No es la intención del autor. No se identifica a quién van dirigidas las burlas, ni se afirma que las acusaciones sean ciertas. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 ## 🔗 Enlaces
 
 Todos los recursos citados en esta pieza:
