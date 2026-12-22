@@ -445,6 +445,25 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
 
+## ⚖️ Decimocuarta canción estudiada: «La Hora del Juicio» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 11 de `Muerte` (2012), de 3:52 (MusicBrainz). Genius anota la producción de Kpú, la autoría de Canserbero y un sample de «Mother Twilight», de Faun Fables (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El estribillo junta fiesta y protesta con el mismo verbo: bailar brincando y protestar brincando. No separa la crítica de la celebración, y ésa es su apuesta.
+- El primer verso cuenta un sueño: alguien ofrece dinero, joyas, mujeres y carros a cambio de su alma. La respuesta es un chiste («no suelo negociar sin cigarrillos») que desinfla lo solemne, y al despertar saca una conclusión ética: no quiere «donaciones de prospectos» y quiere ganarse el pan con su esfuerzo.
+- La mitología personal se mezcla con filosofía de bolsillo: se compara con Cronos y retuerce el «pienso, luego existo» por «primero pienso, luego existo». Es un alarde de rapero, no un tratado.
+- El puente convierte la canción en un juicio: «quiénes son reales», el Apocalipsis de «la música sin alma». El segundo verso reparte el veredicto entre la envidia, la industria que ocupa «puestos que no debe ocupar», el «último poeta maldito» y un «jurado de leones».
+- Hay una ironía grande en el papel de juez que se da a sí mismo («dictar el veredicto que obedecerán ustedes»): lo leo como personaje retórico, no como política.
+- La autocrítica se asoma: reconoce que miente al decir que miente, y prefiere «dar conocimiento» antes que fingir un movimiento que no siente.
+
+**Lo que no se afirma.** No es la intención del autor. No se identifica a las personas o grupos aludidos. La línea sobre la «dictadura del rap real» es una hipérbole del género, no un programa. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 ## 🔗 Enlaces
 
 Todos los recursos citados en esta pieza:

@@ -445,6 +445,25 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
+## ⚖️ Decimocuarta canción estudiada: «La Hora del Juicio» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 11 de `Muerte` (2012), de 3:52 (MusicBrainz). Genius anota la producción de Kpú, la autoría de Canserbero y un sample de «Mother Twilight», de Faun Fables (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El estribillo junta fiesta y protesta con el mismo verbo: bailar brincando y protestar brincando. No separa la crítica de la celebración, y ésa es su apuesta.
+- El primer verso cuenta un sueño: alguien ofrece dinero, joyas, mujeres y carros a cambio de su alma. La respuesta es un chiste («no suelo negociar sin cigarrillos») que desinfla lo solemne, y al despertar saca una conclusión ética: no quiere «donaciones de prospectos» y quiere ganarse el pan con su esfuerzo.
+- La mitología personal se mezcla con filosofía de bolsillo: se compara con Cronos y retuerce el «pienso, luego existo» por «primero pienso, luego existo». Es un alarde de rapero, no un tratado.
+- El puente convierte la canción en un juicio: «quiénes son reales», el Apocalipsis de «la música sin alma». El segundo verso reparte el veredicto entre la envidia, la industria que ocupa «puestos que no debe ocupar», el «último poeta maldito» y un «jurado de leones».
+- Hay una ironía grande en el papel de juez que se da a sí mismo («dictar el veredicto que obedecerán ustedes»): lo leo como personaje retórico, no como política.
+- La autocrítica se asoma: reconoce que miente al decir que miente, y prefiere «dar conocimiento» antes que fingir un movimiento que no siente.
+
+**Lo que no se afirma.** No es la intención del autor. No se identifica a las personas o grupos aludidos. La línea sobre la «dictadura del rap real» es una hipérbole del género, no un programa. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
