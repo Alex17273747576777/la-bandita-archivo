@@ -500,6 +500,25 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
 
+## 🪞 Decimoséptima canción estudiada: «Y En Un Espejo Vi» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 10 de `Muerte` (2012), de 4:19 (MusicBrainz). Genius anota la producción de Kpú y la autoría de Canserbero (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El marco es un cementerio: la canción abre visitando una tumba entre lápidas y concluye con la frase de que pronto acompañará a quien está allí. Eso la convierte en una elegía de sí mismo, no solo en un retrato.
+- La historia se cuenta en tercera persona y por edades: un niño, un adolescente, un adulto, «un tipo en Venezuela». Es la misma vida vista cuatro veces, y la lección se repite: la vida es diferente y podría ser mejor.
+- El detalle social no es caricatura: el niño ve a otro con su consola y a dos padres que se abrazan y hablan, y entiende la diferencia de un golpe.
+- El espejo es el momento de reconocimiento: el reflejo le habla a él («¿qué tal es verte a mí?»). La imagen de la coraza y del mundo en blanco y negro describe a quien se protege tanto que ya no ve matices.
+- El ciego que le dice que la vida es un suspiro es el tópico clásico del que no ve y sin embargo ve más; le empuja a escribir «más vida».
+- El final no es una cura: el poeta canta con la frente arriba pero no puede deshacerse del todo del rencor. El estribillo cambia una palabra -la coraza pasa a sonrisa, el blanco y negro a empeño-, y ese cambio mínimo es lo más honesto de la canción: no se transforma en otro, solo cambia de gesto.
+
+**Lo que no se afirma.** No es una autobiografía demostrada, aunque se lea como autorretrato: no se identifica a ninguna persona real. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 ## 🔗 Enlaces
 
 Todos los recursos citados en esta pieza:

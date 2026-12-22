@@ -7,13 +7,17 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🪪 La ficha y los alias
-├── 📀 La obra completa
-├── 🕯️ La muerte y sus dos fechas
-├── 📦 Lo que una base de datos no guarda
-├── 🎧 Playlist honesta
+├── 🪪 La ficha y los alias (medido hoy, 14-dic-2026)
 ├── ❓ Preguntas frecuentes
-└── 📤 Compartir sin enlaces
+├── 💽 Los discos largos, pista a pista (medido)
+├── 🏠 Dónde está de verdad (enlaces declarados por la fuente)
+├── 🏷️ Las ediciones, tal como la fuente las declara
+├── 🎼 La obra según MusicBrainz (medida hoy, 20-dic-2026)
+├── 🎭 Una canción estudiada: «Es Épico» (con fuentes, 20-dic-2026)
+├── 📖 Otra canción estudiada: «Jeremías 17:5» (con fuentes, 20-dic-2026)
+├── 🌑 Tercera canción estudiada: «C'est la Mort» (con fuentes, 20-dic-2026)
+├── 🎭 Quinta canción estudiada: «Maquiavélico» (con fuentes, 22-dic)
+└── 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
 
 ## ⚡ En una página
 
@@ -48,65 +52,6 @@ La Bandita · 14 de diciembre de 2026
 | Wikipedias que lo tienen | 9: es, en, fr, ar, arz, ast, ca, eu + Commons | sitelinks |
 
 Los alias no son un adorno: el nombre real y los apodos explican que la misma persona aparezca en las fuentes como «Canserbero», «Can» o «Índigo». Sin ellos, se pierden discos al buscar.
-
-## 📀 La obra completa, tal como la fuente la declara
-
-MusicBrainz, release-groups del artista (consulta de hoy, límite 100). **25 entradas**: 8 álbumes, 1 EP, 15 sencillos y 1 sin tipo.
-
-| Tipo | Fecha | Título |
-|---|---|---|
-| sin tipo | sin fecha | El Mundito del Rap |
-| Single | sin fecha | Na |
-| Album | 2009 | Guía para la acción |
-| Album | 2010 | Vida |
-| Single | 2010-03-15 | Mi Pobre Gente Pobre |
-| Single | 2010-10-17 | Corre |
-| Single | 2010-12-01 | Quisiera |
-| Single | 2011-04-12 | Tripolar |
-| Single | 2011-09-11 | De la Vida Como Película, Tragedia, Comedia y Ficción |
-| Single | 2011-09-16 | Querer Querernos |
-| Album | 2012 | Muerte |
-| Single | 2012-09-01 | All You Need Is Hate Live |
-| Album | 2013-03 | Apa y Can |
-| Single | 2013-09-07 | Hipócritas |
-| Single | 2013-11-12 | Canción de Rap |
-| Album | 2014-06-03 | Give Me 5 |
-| Single | 2014-07-07 | Las Ánimas |
-| Album | 2015 | Resurrección |
-| EP | 2015-03-01 | Give Me 5 |
-| Single | 2015-08-01 | Siempre |
-| Album | 2015-08-14 | Can Vive |
-| Single | 2015-10-26 | Jamming Sin Fronteras |
-| Album | 2016 | Can + Zoo Índigo |
-| Single | 2016-08-26 | En Directo Desde la Cabina |
-| Single | 2018-06-26 | Sigo Siendo el Rey |
-
-Lo que esta tabla enseña sin adorno:
-- **Siete entradas con fecha posterior a enero de 2015**: entre ellas el EP `Give Me 5` (2015-03-01), el álbum `Can Vive` (2015-08-14) y `Can + Zoo Índigo` (2016). El álbum `Resurrección` está fechado solo «2015»: podría ser anterior o posterior y no se afirma, porque la fuente no da el mes.
-- El nombre «Give Me 5» aparece dos veces: como **álbum** (2014) y como **EP** (2015): no es un error de la tabla, es cómo la fuente lo declara.
-- Dos entradas sin fecha (una sin tipo): se declaran como hueco, no se adivinan.
-
-**Una corrección honesta:** en noviembre de 2026 se midió **24** agrupaciones y la más antigua era de **2010**. Hoy la fuente declara **25** y la más antigua es **2009** (`Guía para la acción`). O la base cambió o el lector viejo contaba mal; desde aquí no se puede saber cuál. Se dan las dos cifras con su fecha.
-
-## 🕯️ La muerte y sus dos fechas
-
-- Wikidata declara **dos** fechas para el mismo hecho: **2015-01-19** y **2015-01-20**.
-- MusicBrainz, en la ficha del artista, declara `end: 2015-01-20` (la segunda).
-- Esta pieza usa la primera para la edad (26 años cumplidos) y dice que hay dos. Una sola sería más limpia y menos verdadera.
-
-Lo que esta pieza **no** hace: contar el expediente, los rumores ni las teorías. No lo hemos medido y no es nuestro tema.
-
-## 📦 Lo que una base de datos no guarda
-
-Una base guarda el identificador, la fecha y el tipo. 39 propiedades, 9 sitelinks, 25 discos… y aun así no guarda lo que hizo que un muchacho venezolano se volviera la voz de un continente.
-
-Por eso el archivo de la casa escribe lo que mide y declara lo que no: un dato sin fuente es una opinión con números.
-
-## 🎧 Playlist honesta
-
-Ya no hace falta evitarla: la fuente declara los títulos. Para empezar sin equivocarte: los **8 álbumes** de la tabla (de `Guía para la acción`, 2009, a `Can + Zoo Índigo`, 2016), o el EP `Give Me 5` (2015). Los singles están con fecha en la tabla para quien quiera ir a uno concreto.
-
-Regla de la casa respetada: cada título de la playlist está en la fuente con su fecha.
 
 ## ❓ Preguntas frecuentes
 
@@ -500,6 +445,25 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
+## 🪞 Decimoséptima canción estudiada: «Y En Un Espejo Vi» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 10 de `Muerte` (2012), de 4:19 (MusicBrainz). Genius anota la producción de Kpú y la autoría de Canserbero (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El marco es un cementerio: la canción abre visitando una tumba entre lápidas y concluye con la frase de que pronto acompañará a quien está allí. Eso la convierte en una elegía de sí mismo, no solo en un retrato.
+- La historia se cuenta en tercera persona y por edades: un niño, un adolescente, un adulto, «un tipo en Venezuela». Es la misma vida vista cuatro veces, y la lección se repite: la vida es diferente y podría ser mejor.
+- El detalle social no es caricatura: el niño ve a otro con su consola y a dos padres que se abrazan y hablan, y entiende la diferencia de un golpe.
+- El espejo es el momento de reconocimiento: el reflejo le habla a él («¿qué tal es verte a mí?»). La imagen de la coraza y del mundo en blanco y negro describe a quien se protege tanto que ya no ve matices.
+- El ciego que le dice que la vida es un suspiro es el tópico clásico del que no ve y sin embargo ve más; le empuja a escribir «más vida».
+- El final no es una cura: el poeta canta con la frente arriba pero no puede deshacerse del todo del rencor. El estribillo cambia una palabra -la coraza pasa a sonrisa, el blanco y negro a empeño-, y ese cambio mínimo es lo más honesto de la canción: no se transforma en otro, solo cambia de gesto.
+
+**Lo que no se afirma.** No es una autobiografía demostrada, aunque se lea como autorretrato: no se identifica a ninguna persona real. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
@@ -626,3 +590,9 @@ Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato 
 **Nota del corte (22-dic):** cierre en VENTANA con lo verificado; la ampliación canción a canción queda documentada en el relevo.
 
 #LaBandita #SoftwareLibre #publicacion #canserbero #ficha #musica
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🎧 Playlist honesta · ## 📦 Lo que una base de datos no guarda. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🕯️ La muerte y sus dos fechas. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 📀 La obra completa, tal como la fuente la declara. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
