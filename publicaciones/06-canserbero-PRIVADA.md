@@ -482,6 +482,24 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
 
+## 🥃 Decimosexta canción estudiada: «El Primer Trago» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 12 de `Muerte` (2012), de 6:22 (MusicBrainz). Genius anota la producción de Kpú y la autoría de Canserbero (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- La canción empieza hablando del tiempo antes de hablar de la muerte: cada segundo convierte la frase anterior en recuerdo. Los símiles de la primera estrofa (la página pasada, la flor marchita, la foto ya tomada, alguien querido cuyo tiempo acabó) preparan la elegía sin decir todavía de quién.
+- El estribillo es un brindis: el primer trago al suelo, la mirada al cielo, «un año más sin ti». Recoge una máxima popular («no se muere quien se va, sólo se muere el que se olvida») y la cierra con una idea más oscura: la muerte va segura de ganar. La consolación y la desolación conviven en la misma cuarteta.
+- El segundo verso lleva el duelo a la fiesta: cumpleaños, Navidades, carnavales, todos riendo mientras él mira una foto. Quiere llamar al más allá, y teme que no haya reencarnación y que la religión haya mentido; desea estar equivocado.
+- El tercero pasa del dolor propio a la rabia general (la codicia humana) y a la pregunta directa: cómo aceptar esta realidad. La imagen del nudo en la garganta peor que cualquier trago es la más precisa del disco para el duelo.
+- Hay un giro exhortativo al final: «valora, ama y adora mientras puedas». La elegía se vuelve consejo para quien escucha, y termina con una definición: la muerte como «la vida invertida».
+
+**Lo que no se afirma.** No es la intención del autor ni se identifica a la persona recordada. La máxima del estribillo es popular, no de su autoría. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 ## 🔗 Enlaces
 
 Todos los recursos citados en esta pieza:
