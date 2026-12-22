@@ -387,6 +387,26 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto:** Genius (`Genius`), consultado hoy.
 
+## 🌧️ Undécima canción estudiada: «Llovía» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 9 de `Muerte` (2012), de 4:52 (MusicBrainz). Genius anota la publicación del disco el 22-mar-2012, la producción de Primobeatz (PER) y Kpú y un sample de «La Casa Nueva», de Los Hermanos Arriagada (datos de la ficha de Genius).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El estribillo cambia una sola palabra y lo dice todo: primero cae **sangre**, luego **balas**, luego **lágrimas**. Siempre «llovía», y siempre «la paz escampaba». La misma imagen sirve para la violencia y para el duelo; que escampe la paz, y no la tormenta, es la ironía de la canción.
+- La historia sigue a Benito en tres edades: a los dieciocho, matando; tiroteado; y a los veintitrés, ya «muerto viviente». El dinero y la venganza pasan de mano en mano: el traidor cae, y la venganza vuelve a casa - la llamada que cuenta la paliza a su madre.
+- Benito se presenta como un anti-héroe del barrio, distinto de los personajes clásicos del hampa cantada: aquí el final «no será la muerte», sino algo más largo, ser fantasma.
+- El interludio dice la tesis: «Respeto no merece el malo, sino el que consigue la felicidad». Y el verso 4 deja la advertencia: entrar al hampa para luego no poder salir, con el dilema «morir o sufrir».
+- El outro mezcla la ternura («All we need is love») con sonidos de tormenta: la tormenta no ha parado porque alguien lo diga.
+
+**Lo que la ficha de Genius sostiene** (y se le atribuye): que la canción busca conciencia sobre el círculo de violencia de la venganza y muestra que en el mundo de las drogas y la violencia no hay ganadores; y que un estudio Gallup de 2009–2013 daba a Venezuela como el país más inseguro del mundo. Ese estudio no lo he abierto: se cita como lo cita Genius.
+
+**Lo que no se afirma.** No es la intención del autor: no hay declaración suya que la confirme. La letra es de un texto editado por la comunidad de Genius, y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
