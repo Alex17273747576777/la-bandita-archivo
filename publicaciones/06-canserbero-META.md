@@ -407,6 +407,26 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
+## 🎤 Duodécima canción estudiada: «Ser Vero» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 3 de `Muerte` (2012), de 3:38 (MusicBrainz). Genius anota el disco publicado el 22-mar-2012, la producción de Kpú, el sample de «I Love You», de Eddie Holman, y la grabación en El Techo, Maracay (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El estribillo es una llamada y respuesta consigo mismo: dice la primera mitad de su nombre y el público contesta la segunda. No pide atención: la da por hecha, y la alterna entre «aquí» y «allá».
+- El verso es una fanfarronada larga, el género del alarde: desprecio a los «dizque artistas», defensa del hip-hop frente al «gusano mainstream», y metáforas de dominio (domina el diccionario, ve a los otros como vacas que se engordan para el bistec, o como peones que sirven para coronar reinas ajenas). La exageración es el modo, no una biografía.
+- La crítica social se cuela en el alarde: la imagen de los peones en las damas describe cómo la industria usa a unos artistas para que avancen otros.
+- Repite la idea que ya aparecía en «En El Valle de las Sombras»: se declara «muerto ya» y por eso difícil de impresionar. Dos canciones, la misma máscara del que ya no teme.
+- El sample es una canción de amor soul; contra eso, el verso es agresivo. Es un contraste que se ve en los datos de la ficha (yo no he escuchado el disco): la ternura de la muestra y la dureza de la letra conviven a propósito.
+
+**Lo que la ficha de Genius sostiene** (y se le atribuye, sin ser revisada): que en esta canción se diferencia de los artistas modernos del hip-hop latino.
+
+**Lo que no se afirma.** No es la intención del autor. No se identifica a quién va dirigido, y no se afirma que las figuras aludidas sean personas concretas. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
