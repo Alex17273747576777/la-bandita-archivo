@@ -313,6 +313,46 @@ Fuentes consultadas hoy: `Steemit` (análisis de Muerte) · `Musica` · `Smdani/
 
 Fuentes consultadas hoy: `Letras/canserbero/maquiavelico-2/significado.html` · páginas de fans en Facebook y TikTok · vídeos de YouTube.
 
+## 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
+
+**Ficha medida.** Pista 5 de `Vida` (2010), de 3:54 (MusicBrainz).
+
+**Cómo la lee la fuente.** El análisis de smdani (Daniel Pajuelo, vídeo del 26-abr-2020, 11:52) la lee como una pregunta al oyente: no basta con estar de acuerdo con una denuncia, hay que comprometerse con el cambio. Repasa tres pausas: la crítica a una religión que adormece, la educación y el compromiso con quienes sufren. Y la dirige también a sí mismo como creyente: qué hace su fe frente a la injusticia.
+
+**Lo que no se afirma.** Es la lectura de un analista, no del autor de la canción; no se reproduce la letra ni se cierra su intención. La ficha (disco, pista, duración) sí es medible.
+
+**Fuente:** `Smdani/canserbero-aceptas` · MusicBrainz.
+
+## 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic)
+
+**Ficha medida.** Pista 6 de `Muerte` (2012), de 4:45 (MusicBrainz).
+
+**Cómo la lee la fuente.** smdani (vídeo del 6-oct-2019, 11:54) describe una misma historia contada desde tres recorridos que se cruzan: una petición de ayuda ignorada acaba alcanzando a quienes la desatendieron. Relaciona la «piedra» con un corazón incapaz de dejarse afectar por el sufrimiento ajeno, y sigue los cruces a través del reloj, las llamadas sin atender y el anciano que observa. El estribillo, en inglés, repite la idea del corazón de piedra según la fuente.
+
+**Lo que no se afirma.** La interpretación de los tres recorridos es del analista; no se confirma con una entrevista del autor. No se reproduce la letra.
+
+**Fuente:** `Smdani/canserbero-mundo-de-piedra` · MusicBrainz.
+
+## 🕯️ Octava canción estudiada: «Perdiendo la fe» (con fuentes, 22-dic)
+
+**Ficha medida.** Pista 15 de `Vida` (2010), de 4:26 (MusicBrainz).
+
+**Cómo la lee la fuente.** smdani (vídeo del 15-may-2018, 17:56) la lee como la pregunta por creer en un Dios bueno cuando sufren personas inocentes. Distingue dos cosas: la objeción filosófica (¿el mal permite sostener la existencia de Dios?) y el dolor vivido de quien se siente abandonado. Critica la idea de prometer bienestar a cambio de creer, porque convierte el sufrimiento en un doble reproche, y rechaza responsabilizar a la víctima de su falta de fe.
+
+**Lo que no se afirma.** El análisis es de un creyente que se incluye en la pregunta; no es la posición del autor de la canción ni una prueba teológica. La duración y la pista son medibles.
+
+**Fuente:** `Smdani/canserbero-perdiendo-la-fe` · MusicBrainz.
+
+## 🎹 Novena canción estudiada: «Tiempos de cambio» (con fuentes, 22-dic)
+
+**Ficha medida.** No es pista de `Vida` ni de `Muerte`: la fuente la sitúa en una **sesión en vídeo publicada por Delta Records (2013)**, con piano de César López y grabación de Julio Monroy. Se dice lo que la fuente declara; no se inventa número de pista.
+
+**Cómo la lee la fuente.** smdani (vídeo del 7-abr-2019, 12:46) la describe como un recorrido por escenas cotidianas donde la belleza convive con la desigualdad y la violencia, y la lee como la pregunta por lo que nos falta para vivir de otra manera, a la que él responde con el amor. Destaca la desnudez de la voz y el piano, sin percusión.
+
+**Lo que no se afirma.** La fecha y los músicos son datos de la fuente, no comprobados en un registro oficial. La interpretación es del analista.
+
+**Fuente:** `Smdani/canserbero-tiempos-de-cambio`.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
