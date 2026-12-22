@@ -353,6 +353,22 @@ Fuentes consultadas hoy: `Letras/canserbero/maquiavelico-2/significado.html` · 
 
 **Fuente:** `Smdani/canserbero-tiempos-de-cambio`.
 
+## 🌐 La discografía en tres bases públicas (medido hoy, 22-dic)
+
+Tres servicios independientes, consultados hoy, coinciden en que la obra es amplia y discrepan en los detalles:
+
+- **MusicBrainz** (ya en esta pieza): 29 ediciones y 28 grupos de edición para el artista `70a3344d-…`.
+- **Deezer** (artista `4813087`, 996.237 seguidores declarados): **32 entradas de álbum**, con ediciones repetidas de la misma obra: `Vida` dos veces, `Muerte` dos veces, `Give Me 5` tres veces, `Apa y Can` dos veces.
+- **iTunes** (búsqueda pública de álbumes): **25 resultados**, con álbumes y sencillos, cada uno con su fecha y número de pistas.
+
+**Lo que coincide entre bases:** `Enfermo` aparece con fecha 2026-12-03 en iTunes y en MusicBrainz; `La Niña` (2026-10-29) figura en MusicBrainz. Que esté en dos bases lo hace **existente en ellas**, no oficial: las tiendas aceptan subidas de terceros y no se ha verificado quién sube cada reedición.
+
+**Lo que no se afirma:** que cada entrada sea oficial, que las fechas sean las de la primera publicación ni que las reediciones tengan la misma calidad. Las bases son catálogos, no actas.
+
+**Feynman:** son tres bibliotecas del mismo barrio. Si las tres tienen un libro, el libro existe; si cada una le pone un autor distinto, nadie sabe todavía quién lo escribió.
+
+**Fuentes:** MusicBrainz (`MusicBrainz`), Deezer (`Api`) e iTunes (`Itunes`), consultados hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
