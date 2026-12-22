@@ -369,6 +369,24 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuentes:** MusicBrainz (`MusicBrainz`), Deezer (`Api`) e iTunes (`Itunes`), consultados hoy.
 
+## 🕳️ Décima canción estudiada: «En el Valle de las Sombras» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 4 de `Muerte` (2012), de 5:41 (MusicBrainz).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El estribillo, en inglés, sigue casi literal el salmo 23: «aunque ande en valle de sombra de muerte, no temeré mal alguno». Pero le añade una vuelta de tuerca: el que no teme es el que «ya está muerto». El consuelo religioso se convierte en ironía: quien nada tiene que perder no teme perderlo.
+- La estructura alterna ese coro con dos versos muy largos (el 3 y el 4) y un outro de estudio. En el 3 domina la desconfianza: reproches, imágenes de caza (el caimán con la boca abierta), de traición y de apariencias. La línea de que no confía «ni en mi sombra» es el resumen del tono.
+- El 4 cambia: habla de conciencia, de muerte y de rabia acumulada, y termina con una reivindicación del hip-hop latino. La misma voz que se siente rodeada pasa al desafío.
+- Hay juego de identidades: se nombra a sí mismo por su nombre de pila en tercera persona (como si el narrador y el cantante se separaran) y cita una de sus otras canciones como lo único que alguien conoce de él.
+- El outro es de estudio: el productor y su alias, repetidos como firma.
+
+**Lo que no se afirma.** No es la intención del autor: no hay entrevista ni declaración que la confirme. No encontré análisis publicado de esta canción que haya podido abrir; es mi lectura, atribuida a mí, y puede estar equivocada. La ficha (disco, pista, duración) es lo único medible.
+
+**Fuente del texto:** Genius (`Genius`), consultado hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
