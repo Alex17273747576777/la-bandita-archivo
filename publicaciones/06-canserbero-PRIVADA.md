@@ -519,6 +519,25 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
 
+## 🌎 Decimoctava canción estudiada: «Americanos» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 8 de `Vida` (2010), de 2:34 (MusicBrainz). Genius anota el 20-jun-2010 como fecha de publicación, la producción de Kpú, la autoría de Canserbero y samples de José José (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El título redefine una palabra: «americanos» son los venezolanos, colombianos, peruanos, haitianos, brasileños… y la última línea lo dice sin rodeos: no solo los del norte, sino los que aman nuestra América. Es una corrección del uso que en el norte se da a la palabra.
+- La forma es un recuento: tres estribillos que van nombrando países, casi como una lista que se canta.
+- La parte histórica es la carga más fuerte: los indígenas muertos, las riquezas robadas de Potosí, y la idea de retomar «la evolución que en la invasión perdimos».
+- La crítica a la dependencia es tanto cultural como política: el inglés estudiado para olvidar el español, McDonald's y Coca-Cola frente a la arepa, Michael Jackson frente al héroe de la independencia, MTV como identidad prestada. No es un reproche solo al norte: también a «pueblos hermanos» que actúan como si hubieran olvidado lo que son.
+- Los reclamos son concretos: universidades en los barrios bajos y en las cárceles, las armas como preparación más que las balas, y que las ganas de poder sean menores que las de ser feliz.
+- La tensión: el orgullo («hagamos de nuestra tierra un pueblo envidiado») y el lamento conviven, y no se resuelven.
+
+**Lo que no se afirma.** Es una canción, no un programa político; mi lectura no es su intención. No se identifica a ningún gobierno concreto: la «invasión» se lee en el texto como la conquista histórica, sin añadirle más. La letra la edita la comunidad y puede tener erratas.
+
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 ## 🔗 Enlaces
 
 Todos los recursos citados en esta pieza:
@@ -659,7 +678,7 @@ Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque 
 
 Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato sin fiarse de esta tabla.
 
-**Nota del corte (22-dic):** cierre en VENTANA con lo verificado; la ampliación canción a canción queda documentada en el relevo.
+**Nota del corte (22-dic):** ampliada hasta el mínimo de la casa con lecturas propias atribuidas; cada una con su fuente.
 
 
 **Nota de la versión privada (15-dic):** 14 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.

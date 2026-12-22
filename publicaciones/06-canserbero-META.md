@@ -464,6 +464,25 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
+## 🌎 Decimoctava canción estudiada: «Americanos» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 8 de `Vida` (2010), de 2:34 (MusicBrainz). Genius anota el 20-jun-2010 como fecha de publicación, la producción de Kpú, la autoría de Canserbero y samples de José José (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- El título redefine una palabra: «americanos» son los venezolanos, colombianos, peruanos, haitianos, brasileños… y la última línea lo dice sin rodeos: no solo los del norte, sino los que aman nuestra América. Es una corrección del uso que en el norte se da a la palabra.
+- La forma es un recuento: tres estribillos que van nombrando países, casi como una lista que se canta.
+- La parte histórica es la carga más fuerte: los indígenas muertos, las riquezas robadas de Potosí, y la idea de retomar «la evolución que en la invasión perdimos».
+- La crítica a la dependencia es tanto cultural como política: el inglés estudiado para olvidar el español, McDonald's y Coca-Cola frente a la arepa, Michael Jackson frente al héroe de la independencia, MTV como identidad prestada. No es un reproche solo al norte: también a «pueblos hermanos» que actúan como si hubieran olvidado lo que son.
+- Los reclamos son concretos: universidades en los barrios bajos y en las cárceles, las armas como preparación más que las balas, y que las ganas de poder sean menores que las de ser feliz.
+- La tensión: el orgullo («hagamos de nuestra tierra un pueblo envidiado») y el lamento conviven, y no se resuelven.
+
+**Lo que no se afirma.** Es una canción, no un programa político; mi lectura no es su intención. No se identifica a ningún gobierno concreto: la «invasión» se lee en el texto como la conquista histórica, sin añadirle más. La letra la edita la comunidad y puede tener erratas.
+
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
@@ -587,12 +606,8 @@ Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque 
 
 Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato sin fiarse de esta tabla.
 
-**Nota del corte (22-dic):** cierre en VENTANA con lo verificado; la ampliación canción a canción queda documentada en el relevo.
+**Nota del corte (22-dic):** ampliada hasta el mínimo de la casa con lecturas propias atribuidas; cada una con su fuente.
 
 #LaBandita #SoftwareLibre #publicacion #canserbero #ficha #musica
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🎧 Playlist honesta · ## 📦 Lo que una base de datos no guarda. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
-
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🕯️ La muerte y sus dos fechas. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
-
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 📀 La obra completa, tal como la fuente la declara. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🎧 Playlist honesta · ## 📦 Lo que una base de datos no guarda · ## 🕯️ La muerte y sus dos fechas · ## 📀 La obra completa, tal como la fuente la declara. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
