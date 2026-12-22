@@ -464,6 +464,24 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
+## 💔 Decimoquinta canción estudiada: «Pensando en Ti» (lectura propia, 22-dic)
+
+**Ficha medida.** Pista 10 de `Vida` (2010), de 4:04 (MusicBrainz). Genius anota el 20-jun-2010 como fecha de publicación, producción de Kpú y autoría de Canserbero (datos de su ficha).
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- La primera estrofa encadena símiles de derrumbe: dominós, castillo de naipes, un paracaidista sin paracaídas. Son imágenes de algo frágil que cae, y una sola línea las vuelve personales: no se derrumbó porque alguno de los dos quisiera.
+- El reproche no es solo a la otra parte: menciona «no tener un buen detector de mentiras» y admite que él también tiene defectos, no se pone de «nuevo Dios». Es una pelea contada desde la confusión (llorar, enfadarse, buscar, esperar), no desde la certeza.
+- La exageración llega a la fe («o Dios no existe o Dios es bipolar»): es una hipérbole del dolor, no una tesis teológica, y así la leo.
+- El verso más honesto es el que reconoce la contradicción: imaginarse con otra persona «pensando en ti». No finge haber superado nada.
+- El puente corrige el tono: no dice que morirá sin ella porque no lo cree, ni que no pueda vivir sin ella porque puede. La frase final escoge: «sencillamente es que no quiero». Es más maduro que el dramatismo del resto.
+
+**Lo que no se afirma.** No es la intención del autor ni un retrato de una relación concreta: es una canción. No se identifica a nadie. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
+
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
