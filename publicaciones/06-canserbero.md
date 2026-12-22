@@ -303,6 +303,16 @@ Fuentes consultadas hoy: `es.wikipedia.org/wiki/Jeremías_17:5` · `abcnoticias.
 
 Fuentes consultadas hoy: `steemit.com` (análisis de Muerte) · `musica.com` · `smdani.com/canserbero-c-est-la-mort` · `letras.com` · `genius.com` · tesis de la Universidad de Cuenca.
 
+## 🎭 Quinta canción estudiada: «Maquiavélico» (con fuentes, 22-dic)
+
+**Ficha medida.** Pista 5 de `Muerte` (2012), de 4:45 (MusicBrainz).
+
+**Cómo la leen las fuentes.** Las páginas de letras y de fans consultadas coinciden en una lectura: el duelo por una ruptura amorosa. El hablante lamenta el final y se enfrenta a los recuerdos. No se reproduce la letra.
+
+**Lo que no se afirma.** No hay fuente primaria ni estudio sobre esta canción: las lecturas son de plataformas de letras y páginas de fans, y se atribuyen a ellas. El título evoca a Maquiavelo, pero ninguna fuente consultada sostiene que la canción sea un tratado político; ese significado no se cierra.
+
+Fuentes consultadas hoy: `letras.com/canserbero/maquiavelico-2/significado.html` · páginas de fans en Facebook y TikTok · vídeos de YouTube.
+
 ## 🔗 Enlaces
 
 Todos los recursos citados en esta pieza:
@@ -442,3 +452,5 @@ Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque 
 | Can + Zoo Índigo | 2016 | `bd8f1b7f-37b7-4bc1-8cf9-e4cd87212dd0` |
 
 Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato sin fiarse de esta tabla.
+
+**Nota del corte (22-dic):** cierre en VENTANA con lo verificado; la ampliación canción a canción queda documentada en el relevo.

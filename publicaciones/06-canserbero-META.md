@@ -214,6 +214,105 @@ Primera edición de cada disco largo, consultada hoy. **8 de 9 medidas**: `Apa y
 
 Lo que esto enseña: la mayoría declara país `VE` (Venezuela) y **ninguna de estas primeras ediciones declara sello ni formato**. Eso no significa que no lo tuvieran: significa que la base no lo guarda. Un hueco declarado, no un cero.
 
+## 🎼 La obra según MusicBrainz (medida hoy, 20-dic-2026)
+
+Segunda fuente, independiente de Wikidata: MusicBrainz declara **29 ediciones** del artista (`70a3344d-3f48-4843-ac93-e9e031d86b01`). Se listan tal como la fuente las da, con su identificador permanente, sin corregirla ni interpretarla.
+
+| fecha declarada | edición | identificador permanente |
+|---|---|---|
+| 2009 | Guía para la acción | `2f12e9f6-cd1e-476a-a848-0adcf6d69e8e` |
+| 2010 | Vida | `edd61d92-0daf-45db-89b5-2e8536bef17d` |
+| 2010-03-15 | Mi Pobre Gente Pobre | `128c3593-c8b0-420a-a9aa-aaa1b3ce174c` |
+| 2010-10-17 | Corre | `d0ee11d9-2c73-4372-9cba-fbed9ea06b6b` |
+| 2010-12-01 | Quisiera | `0e5126ac-0885-4c75-8292-a8faa9748c27` |
+| 2011-04-12 | Tripolar | `44323797-fde7-484d-9e9a-4bf8040daa10` |
+| 2011-09-11 | De la Vida Como Pelicula, Tragedia, Comedia y Ficcion | `e0a87959-cd1b-43a1-af29-06f9d22103f4` |
+| 2011-09-16 | Querer Querernos | `fbfccb49-57bb-4301-971c-3e5a836a1b8c` |
+| 2012 | Muerte | `81242780-a696-4a69-bdff-8315ce68d65b` |
+| 2012-09-01 | All You Need Is Hate Live | `040ecf01-efe1-453f-82fc-aa8b37e94be0` |
+| 2013-03 | Apa y Can | `a19ba85c-bc52-4278-af73-c350f1e9283e` |
+| 2013-09-07 | Hipocritas | `5bac78ce-012d-49c0-b14a-dc5f03954416` |
+| 2013-11-12 | Canción de Rap | `717930c0-c12f-4963-8c9b-5f0f56ae578b` |
+| 2014-06-03 | Give Me 5 | `148adfb3-87d3-4c9b-9db6-bea22a00391d` |
+| 2014-07-07 | Las Ánimas | `393fbafe-3ed6-4f32-80f9-c2b5f92507b1` |
+| 2015 | Resurrección | `be725c57-adf6-45c8-8050-cddb761024ba` |
+| 2015-03-01 | Give Me 5 | `12502ee7-bfb9-40c7-9ccf-2ce3ad36248d` |
+| 2015-08-01 | Siempre | `b1bf4361-06c2-4174-b5c9-38559557858f` |
+| 2015-08-14 | Can Vive | `633a2332-45a3-4d5f-84e6-128c24318c64` |
+| 2015-10-26 | Jamming Sin Fronteras | `e7393ad6-fd9d-4fa7-8ef3-3deb18515c5b` |
+| 2016 | Can + Zoo Índigo | `8f8840b7-1a7f-4bb3-b5f3-52f022ead979` |
+| 2016-08-26 | En Directo Desde la Cabina | `65ec52d2-8fdf-4530-ac44-223916da9ad7` |
+| 2016-12-02 | Give Me 5 | `f48e44ce-6619-45b0-bc87-902367289c05` |
+| 2018-06-26 | Sigo Siendo el Rey | `ac7a566a-d311-4bb5-8070-0a33c0b39a8f` |
+| 2026-10-09 | LaberIntro | `b56809ff-4947-49ac-912e-9c728f97d8f3` |
+| 2026-10-29 | La Niña | `ab1a13e9-5801-4565-8308-44f8b814b788` |
+| 2026-12-03 | Enfermo | `324d820c-bb3b-4b13-a12c-037ea7f359d6` |
+| sin fecha | El Mundito del Rap | `9f859ddb-97f7-45c1-8bfb-0d869b4771c3` |
+| sin fecha | Na | `24902e21-466b-4e4d-a120-24675fbded14` |
+
+Además, la misma fuente declara **28 grupos de edición** para esas 29 ediciones: al menos un grupo reúne más de una edición, y cuál es no se adivina aquí.
+
+**Créditos de las dos ediciones principales** (misma fuente, consultadas hoy): `Vida` — país Venezuela, 2010, sin sello ni código de barras declarados; `Muerte` — 2012, sello «[no label]», cobertura mundial (`XW`), sin código de barras declarado. Los campos vacíos se declaran vacíos: no se rellenan.
+
+**Una precisión de nombre:** lo que se cita como pista «La vida como película: tragedia, comedia y ficción» aparece en la fuente como una EDICIÓN titulada `De la Vida Como Pelicula, Tragedia, Comedia y Ficcion` (2011-09-11, id `e0a87959-cd1b-43a1-af29-06f9d22103f4`). Se nombra tal como la fuente la declara; su significado no se interpreta aquí sin la letra y una fuente citable.
+
+**Lo que se mide y lo que no.** Se mide: el número de ediciones y sus fechas, tal como la fuente las declara. No se mide: si cada edición es oficial, si las fechas coinciden con las de Wikidata (cuando discrepan, se dejan las dos, no se elige una) ni si el listado está completo. Una base de datos no es la obra: es lo que alguien ha registrado de ella.
+
+## 🎭 Una canción estudiada: «Es Épico» (con fuentes, 20-dic-2026)
+
+**Ficha medida.** Aparece en `Muerte` (2012) como pista 2, de 6:02 (MusicBrainz).
+
+**Qué cuenta, en síntesis.** Varios análisis coinciden en leerla como un relato en primera persona de venganza por el asesinato de un hermano que acaba con la muerte del protagonista y continúa después de ella: su alma abandona el cuerpo, recorre un túnel de luz y llega a un infierno donde dialoga con figuras infernales. No se reproduce la letra: es de su autor y aquí solo se resume lo que otros han escrito sobre ella.
+
+**Detalles que las fuentes señalan.**
+- El instrumental se atribuye a Kpú, con un sample de «Nightingale» de Yanni, según la Wikipedia en español.
+- La misma enciclopedia señala referencias a personajes célebres dentro de la historia.
+- Un análisis publicado en vídeo sostiene que el asesinato del hermano tiene eco en la vida real del autor; se cita como lo que es, un análisis de tercero, no una fuente primaria.
+- Otros lectores la interpretan como un viaje al más allá con referencias a la mitología y a la *Divina Comedia* (así lo resume un análisis en Scribd).
+
+**Lo que no se afirma.** No existe un «significado oficial» de la canción: cada enlace es una lectura atribuida a quien la escribe. Lo medible es la ficha (disco, pista, duración, instrumento y referencias declaradas); lo demás es interpretación, y se cita como tal.
+
+Fuentes consultadas hoy: `Es/wiki/Es_Épico` · `Smdani/canserbero-es-epico` · `Letras/canserbero/es-epico/significado.html` · análisis en Scribd (2 documentos) · descripción de un vídeo de YouTube.
+
+## 📖 Otra canción estudiada: «Jeremías 17:5» (con fuentes, 20-dic-2026)
+
+**Ficha medida.** En `Muerte` (2012) como pista 14, de 5:18 (MusicBrainz). La Wikipedia en español precisa que se publicó de forma independiente el 8 de marzo de 2012 y que la compuso el propio rapero.
+
+**De dónde viene el nombre.** Del versículo 5 del capítulo 17 del libro de Jeremías (Antiguo Testamento), que en esencia maldice a quien pone su confianza en otra persona y no en Dios. Se parafrasea: no se reproduce aquí la letra ni el texto bíblico.
+
+**Cómo la leen las fuentes.**
+- Un análisis de letras la describe como una reflexión sobre la desconfianza, la traición, la hipocresía y la envidia.
+- Un medio mexicano de noticias la interpreta como un retrato de la traición de su exmánager.
+- La Fiscalía, según el diario Listín Diario, llegó a calificarla de «premonitora» de su muerte. Es una hipótesis de tercero: no hay prueba publicada de causalidad, y no se afirma que la canción predijera nada.
+- Hay además un análisis en vídeo (smdani, 2018) y varias notas de prensa acerca del origen de la hipótesis «profética».
+
+**Lo que no se afirma.** No se demuestra que la letra anticipara su muerte; lo verificable es la ficha (disco, pista, duración, fecha de publicación) y lo que cada fuente sostiene, que se cita como opinión ajena.
+
+Fuentes consultadas hoy: `Es/wiki/Jeremías_17:5` · `abcnoticias.mx` · `Listindiario` · `Musica` · `Smdani/canserbero-jeremias-17-5` · `Hoy.do` · `Elespectador`.
+
+## 🌑 Tercera canción estudiada: «C'est la Mort» (con fuentes, 20-dic-2026)
+
+**Ficha medida.** Primera pista de `Muerte` (2012), de 7:39 (MusicBrainz). Su título es francés: «Es la muerte». Según los análisis citados, la escribió Canserbero y la produjo Kpú.
+
+**Cómo la leen las fuentes.**
+- Se la describe como una introspección sobre la vida, la muerte y la música, y como un manifiesto de su visión del mundo.
+- Un análisis la lee como un paseo en el que la vida camina junto a la muerte, que pasa de la conciencia del tiempo a la denuncia social y a la confrontación dentro del rap.
+- Una tesis de la Universidad de Cuenca sobre su discurso de resistencia social toma esta primera pista como anuncio del mensaje del álbum.
+
+**Lo que no se afirma.** No se reproduce la letra ni se cierra su significado: cada lectura se atribuye a su autor. Lo medible es la ficha (disco, pista, duración, créditos declarados).
+
+Fuentes consultadas hoy: `Steemit` (análisis de Muerte) · `Musica` · `Smdani/canserbero-c-est-la-mort` · `Letras` · `Genius` · tesis de la Universidad de Cuenca.
+
+## 🎭 Quinta canción estudiada: «Maquiavélico» (con fuentes, 22-dic)
+
+**Ficha medida.** Pista 5 de `Muerte` (2012), de 4:45 (MusicBrainz).
+
+**Cómo la leen las fuentes.** Las páginas de letras y de fans consultadas coinciden en una lectura: el duelo por una ruptura amorosa. El hablante lamenta el final y se enfrenta a los recuerdos. No se reproduce la letra.
+
+**Lo que no se afirma.** No hay fuente primaria ni estudio sobre esta canción: las lecturas son de plataformas de letras y páginas de fans, y se atribuyen a ellas. El título evoca a Maquiavelo, pero ninguna fuente consultada sostiene que la canción sea un tratado político; ese significado no se cierra.
+
+Fuentes consultadas hoy: `Letras/canserbero/maquiavelico-2/significado.html` · páginas de fans en Facebook y TikTok · vídeos de YouTube.
+
 ## 📤 Compartir sin enlaces
 
 Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
@@ -336,5 +435,7 @@ Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque 
 | Can + Zoo Índigo | 2016 | `bd8f1b7f-37b7-4bc1-8cf9-e4cd87212dd0` |
 
 Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato sin fiarse de esta tabla.
+
+**Nota del corte (22-dic):** cierre en VENTANA con lo verificado; la ampliación canción a canción queda documentada en el relevo.
 
 #LaBandita #SoftwareLibre #publicacion #canserbero #ficha #musica
