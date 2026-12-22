@@ -7,7 +7,6 @@ La Bandita · 14 de diciembre de 2026
 🗺️ Mapa de esta guía
 
 ├── ⚡ En una página
-├── 🪪 La ficha y los alias (medido hoy, 14-dic-2026)
 ├── ❓ Preguntas frecuentes
 ├── 💽 Los discos largos, pista a pista (medido)
 ├── 🏠 Dónde está de verdad (enlaces declarados por la fuente)
