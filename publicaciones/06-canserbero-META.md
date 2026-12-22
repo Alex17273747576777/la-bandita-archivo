@@ -31,28 +31,6 @@ La Bandita · 14 de diciembre de 2026
 
 **Qué NO encontrarás.** Biografía inventada, títulos que no salgan de la fuente, ni una cifra sin su consulta.
 
-## 🪪 La ficha y los alias (medido hoy, 14-dic-2026)
-
-| Hecho | Dato | De dónde salió |
-|---|---|---|
-| Identificador Wikidata | Q18821745 | consulta por identificador |
-| Etiqueta / descripción | «Canserbero» · «rapero venezolano» | Wikidata labels/descriptions |
-| Nacimiento | 1988-03-11 | Wikidata P569 |
-| Muerte declarada | **2015-01-19** y **2015-01-20** | Wikidata P570 (dos valores) |
-| País declarado | Venezuela (Q717) | Wikidata P27 |
-| Alias declarados | Tirone José González Orama · El Chamo González · Índigo · Can | Wikidata aliases |
-| Propiedades declaradas | 39 · 9 sitelinks | conteo del JSON |
-| Identificador MusicBrainz | 70a3344d-3f48-4843-ac93-e9e031d86b01 | Wikidata P434 (y MusicBrainz) |
-| Lugar de nacimiento | **Caracas** (Q1533) | Wikidata P19 |
-| Lugar de muerte | **Maracay** (Q333928) | Wikidata P20 |
-| Ocupación declarada | rapero (Q2252262) | Wikidata P106 |
-| Género declarado | hip hop latino (Q3827483) | Wikidata P136 |
-| Instrumento declarado | voz (Q17172850) | Wikidata P1303 |
-| Apellido declarado | González (Q5576697) | Wikidata P734 |
-| Wikipedias que lo tienen | 9: es, en, fr, ar, arz, ast, ca, eu + Commons | sitelinks |
-
-Los alias no son un adorno: el nombre real y los apodos explican que la misma persona aparezca en las fuentes como «Canserbero», «Can» o «Índigo». Sin ellos, se pierden discos al buscar.
-
 ## ❓ Preguntas frecuentes
 
 **1 · ¿Dos fechas de muerte?**
@@ -611,3 +589,5 @@ Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato 
 #LaBandita #SoftwareLibre #publicacion #canserbero #ficha #musica
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🎧 Playlist honesta · ## 📦 Lo que una base de datos no guarda · ## 🕯️ La muerte y sus dos fechas · ## 📀 La obra completa, tal como la fuente la declara. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🪪 La ficha y los alias (medido hoy, 14-dic-2026). El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
