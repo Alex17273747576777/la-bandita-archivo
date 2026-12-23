@@ -1,5 +1,7 @@
 # Publicación 06 · Canserbero: la ficha dice esto, la música dice más
 
+**Cómo se lee este documento:** es acumulativo. Cada sección lleva la fecha en que se midió; «hoy» significa el día de esa sección, no la fecha de la última.
+
 ⏱️ Tiempo estimado de lectura atenta: 17–20 minutos
 
 La Bandita · 14 de diciembre de 2026
@@ -16,7 +18,8 @@ La Bandita · 14 de diciembre de 2026
 ├── 📖 Otra canción estudiada: «Jeremías 17:5» (con fuentes, 20-dic-2026)
 ├── 🌑 Tercera canción estudiada: «C'est la Mort» (con fuentes, 20-dic-2026)
 ├── 🎭 Quinta canción estudiada: «Maquiavélico» (con fuentes, 22-dic)
-└── 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
+├── 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
+└── 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic)
 
 ## ⚡ En una página
 
@@ -475,7 +478,7 @@ Remate propio: medir a un artista es respetarlo; inventarle, no.
 ---
 
 **Nota del corte (14-dic):** re-hecha con el molde nuevo y ampliada con la obra completa y los alias, medidos hoy. Se declaran los cambios respecto a noviembre (24→25 agrupaciones; 2010→2009 la más antigua).
-**Nota pendiente (14-dic):** esta pieza no llega al mínimo de longitud de la guía (40.000) porque los hechos medidos no se estiran sin inventar; se dice en vez de rellenarla.
+**Nota (14-dic, actualizada el 23-dic):** la pieza llegó al mínimo de la casa (50.000; antes era 40.000) con las ampliaciones verificadas posteriores; lo que no se pudo verificar se sigue declarando en vez de rellenarlo.
 
 ## 🎙️ Grabaciones declaradas (medido hoy, 15-dic)
 
@@ -484,7 +487,7 @@ MusicBrainz declara **149 grabaciones** del artista en la ficha de su obra. Una 
 Lo que no se hace aquí: no se listan los 149 títulos como si se hubieran revisado uno a uno. La cifra se declara como lo que es: el recuento de la fuente en la consulta de hoy.
 
 ## 🧪 Lo que se probó
-- `wc -m`: 13.440 caracteres (por debajo del mínimo nuevo de 50.000).
+- `wc -m` al cierre: 50.937 caracteres (el dato de 13.440 era del 14-dic y ya no corresponde al documento).
 - Wikidata y MusicBrainz consultados el 14-dic (JSON guardado): P569, P570 (dos valores), P27, 39 propiedades; 25 release-groups con títulos y fechas.
 
 ## ⚖️ Veredicto
@@ -563,7 +566,7 @@ Contadas las 25 agrupaciones de MusicBrainz por año de primera publicación:
 | 2012 | 2 | 2018 | 1 |
 | 2013 | 3 | sin fecha | 2 |
 
-Total: 25. Se observa lo que la tabla dice y nada más: 2015 (el año de su muerte) concentra cinco entradas, y hay publicaciones hasta 2018.
+Total: 25. Se observa lo que la tabla dice y nada más: 2015 (el año de su muerte) concentra cinco entradas, y hay publicaciones declaradas hasta 2018. Aparte figuran entradas de tienda de 2026 (Enfermo, La Niña) cuya oficialidad no se afirma: se listan en la tabla de ediciones, no como obra confirmada.
 
 ## 💿 Los discos largos, con su identificador permanente
 
