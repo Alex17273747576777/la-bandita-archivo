@@ -1,0 +1,298 @@
+{
+ "repos": {
+  "Animetail": {
+   "ficheros_texto": 2673,
+   "tipos": {
+    ".kt": 2010,
+    ".xml": 505,
+    ".sqm": 83,
+    ".sq": 34,
+    ".kts": 22
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 24,
+    "readBytes()": 15,
+    "Bitmap.createBitmap": 4,
+    "synchronized": 37
+   }
+  },
+  "Animiru": {
+   "ficheros_texto": 1571,
+   "tipos": {
+    ".kt": 1115,
+    ".xml": 359,
+    ".sqm": 40,
+    ".kts": 24,
+    ".sq": 18
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 9,
+    "readBytes()": 4,
+    "Bitmap.createBitmap": 1,
+    "synchronized": 12
+   }
+  },
+  "Kybio": {
+   "ficheros_texto": 1424,
+   "tipos": {
+    ".kt": 1092,
+    ".xml": 255,
+    ".kts": 25,
+    ".sqm": 20,
+    ".md": 12
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 3,
+    "readBytes()": 7,
+    "Bitmap.createBitmap": 2,
+    "synchronized": 18
+   }
+  },
+  "TachiyomiAZ": {
+   "ficheros_texto": 1615,
+   "tipos": {
+    ".kt": 753,
+    ".swift": 399,
+    ".xml": 342,
+    ".java": 64,
+    ".md": 15
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 9,
+    "readBytes()": 2,
+    "Bitmap.createBitmap": 0,
+    "synchronized": 5
+   }
+  },
+  "TachiyomiSY": {
+   "ficheros_texto": 1879,
+   "tipos": {
+    ".kt": 1449,
+    ".xml": 314,
+    ".sqm": 54,
+    ".kts": 25,
+    ".sq": 19
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 8,
+    "readBytes()": 6,
+    "Bitmap.createBitmap": 3,
+    "synchronized": 22
+   }
+  },
+  "anikku": {
+   "ficheros_texto": 2215,
+   "tipos": {
+    ".kt": 1275,
+    ".xml": 842,
+    ".kts": 29,
+    ".sq": 25,
+    ".yml": 14
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 21,
+    "readBytes()": 7,
+    "Bitmap.createBitmap": 2,
+    "synchronized": 9
+   }
+  },
+  "komikku": {
+   "ficheros_texto": 2245,
+   "tipos": {
+    ".kt": 1417,
+    ".xml": 696,
+    ".sqm": 48,
+    ".sq": 23,
+    ".kts": 20
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 34,
+    "readBytes()": 8,
+    "Bitmap.createBitmap": 3,
+    "synchronized": 14
+   }
+  },
+  "tachiyomiJ2K": {
+   "ficheros_texto": 1349,
+   "tipos": {
+    ".kt": 698,
+    ".xml": 636,
+    ".yml": 7,
+    ".kts": 4,
+    ".md": 3
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 8,
+    "readBytes()": 7,
+    "Bitmap.createBitmap": 2,
+    "synchronized": 4
+   }
+  },
+  "tsundoku": {
+   "ficheros_texto": 1642,
+   "tipos": {
+    ".kt": 1261,
+    ".xml": 271,
+    ".sqm": 42,
+    ".kts": 22,
+    ".sq": 14
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 24,
+    "readBytes()": 18,
+    "Bitmap.createBitmap": 2,
+    "synchronized": 46
+   }
+  },
+  "yokai": {
+   "ficheros_texto": 1638,
+   "tipos": {
+    ".kt": 883,
+    ".xml": 680,
+    ".sqm": 30,
+    ".kts": 17,
+    ".sq": 11
+   },
+   "anti_patrones_kt": {
+    "runBlocking": 24,
+    "readBytes()": 3,
+    "Bitmap.createBitmap": 5,
+    "synchronized": 5
+   }
+  }
+ },
+ "pares": {
+  "Animetail∩Animiru": {
+   ".kt": 193
+  },
+  "Animetail∩Kybio": {
+   ".kt": 233
+  },
+  "Animetail∩TachiyomiAZ": {
+   ".kt": 3
+  },
+  "Animetail∩TachiyomiSY": {
+   ".kt": 221
+  },
+  "Animetail∩anikku": {
+   ".kt": 131
+  },
+  "Animetail∩komikku": {
+   ".kt": 118
+  },
+  "Animetail∩tachiyomiJ2K": {
+   ".kt": 8
+  },
+  "Animetail∩tsundoku": {
+   ".kt": 178
+  },
+  "Animetail∩yokai": {
+   ".kt": 20
+  },
+  "Animiru∩Kybio": {
+   ".kt": 295
+  },
+  "Animiru∩TachiyomiAZ": {
+   ".kt": 1
+  },
+  "Animiru∩TachiyomiSY": {
+   ".kt": 273
+  },
+  "Animiru∩anikku": {
+   ".kt": 122
+  },
+  "Animiru∩komikku": {
+   ".kt": 107
+  },
+  "Animiru∩tachiyomiJ2K": {
+   ".kt": 4
+  },
+  "Animiru∩tsundoku": {
+   ".kt": 233
+  },
+  "Animiru∩yokai": {
+   ".kt": 7
+  },
+  "Kybio∩TachiyomiAZ": {
+   ".kt": 3
+  },
+  "Kybio∩TachiyomiSY": {
+   ".kt": 546
+  },
+  "Kybio∩anikku": {
+   ".kt": 111
+  },
+  "Kybio∩komikku": {
+   ".kt": 169
+  },
+  "Kybio∩tachiyomiJ2K": {
+   ".kt": 8
+  },
+  "Kybio∩tsundoku": {
+   ".kt": 424
+  },
+  "Kybio∩yokai": {
+   ".kt": 20
+  },
+  "TachiyomiAZ∩TachiyomiSY": {
+   ".kt": 3
+  },
+  "TachiyomiAZ∩anikku": {
+   ".kt": 9
+  },
+  "TachiyomiAZ∩komikku": {
+   ".kt": 13
+  },
+  "TachiyomiAZ∩tachiyomiJ2K": {
+   ".kt": 7
+  },
+  "TachiyomiAZ∩tsundoku": {
+   ".kt": 4
+  },
+  "TachiyomiAZ∩yokai": {
+   ".kt": 10
+  },
+  "TachiyomiSY∩anikku": {
+   ".kt": 114
+  },
+  "TachiyomiSY∩komikku": {
+   ".kt": 187
+  },
+  "TachiyomiSY∩tachiyomiJ2K": {
+   ".kt": 8
+  },
+  "TachiyomiSY∩tsundoku": {
+   ".kt": 408
+  },
+  "TachiyomiSY∩yokai": {
+   ".kt": 18
+  },
+  "anikku∩komikku": {
+   ".kt": 455
+  },
+  "anikku∩tsundoku": {
+   ".kt": 114
+  },
+  "anikku∩yokai": {
+   ".kt": 14
+  },
+  "komikku∩tachiyomiJ2K": {
+   ".kt": 2
+  },
+  "komikku∩tsundoku": {
+   ".kt": 175
+  },
+  "komikku∩yokai": {
+   ".kt": 31
+  },
+  "tachiyomiJ2K∩tsundoku": {
+   ".kt": 8
+  },
+  "tachiyomiJ2K∩yokai": {
+   ".kt": 12
+  },
+  "tsundoku∩yokai": {
+   ".kt": 20
+  }
+ }
+}

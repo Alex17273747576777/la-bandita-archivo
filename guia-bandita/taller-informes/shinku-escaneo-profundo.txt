@@ -1,0 +1,38 @@
+== runBlocking (bloquea el hilo que lo llama) ==
+core/migration/MigrateUtils.kt:3:import kotlinx.coroutines.runBlocking
+core/migration/MigrateUtils.kt:10:        runBlocking {
+core/migration/Migrator.kt:8:import kotlinx.coroutines.runBlocking
+core/migration/Migrator.kt:38:    fun awaitAndRelease(): Boolean = runBlocking {
+data/download/DownloadManager.kt:30:import kotlinx.coroutines.runBlocking
+data/download/DownloadManager.kt:122:        val toAdd = existingDownload ?: runBlocking { Download.fromChapterId(chapterId) } ?: return
+data/download/DownloadStore.kt:7:import kotlinx.coroutines.runBlocking
+data/download/DownloadStore.kt:103:                    runBlocking { getManga.await(mangaId) }
+data/download/DownloadStore.kt:106:                val chapter = runBlocking { getChapter.await(chapterId) } ?: continue
+data/library/LibraryUpdateJob.kt:111:import kotlinx.coroutines.runBlocking
+data/library/LibraryUpdateJob.kt:645:            val downloadingManga = runBlocking { getMergedMangaForDownloading.await(manga.id) }
+data/notification/NotificationReceiver.kt:24:import kotlinx.coroutines.runBlocking
+data/notification/NotificationReceiver.kt:160:        val manga = runBlocking { getManga.await(mangaId) }
+data/notification/NotificationReceiver.kt:161:        val chapter = runBlocking { getChapter.await(chapterId) }
+domain/source/interactor/GeminiVibeSearch.kt:487:            val result = kotlinx.coroutines.runBlocking { activeEngine.generateTitles(prompt) }
+exh/debug/DebugFunctions.kt:20:import kotlinx.coroutines.runBlocking
+exh/debug/DebugFunctions.kt:58:        return runBlocking { strategy(migrations).await() }
+exh/debug/DebugFunctions.kt:66:        return runBlocking { strategy(migrations).await() }
+exh/debug/DebugFunctions.kt:70:        runBlocking {
+exh/debug/DebugFunctions.kt:87:        runBlocking {
+
+== readBytes() (carga el fichero entero) ==
+data/download/DownloadCache.kt:112:                            ProtoBuf.decodeFromByteArray<RootDirectory>(it.readBytes())
+data/sync/service/GoogleDriveSyncService.kt:73:            val rawBytes = file.openInputStream().use { it.readBytes() }
+data/sync/service/GoogleDriveSyncService.kt:77:                GZIPInputStream(ByteArrayInputStream(rawBytes)).use { it.readBytes() }
+ui/browse/source/globalsearch/SearchScreenModel.kt:209:            val bytes = inputStream?.readBytes()
+ui/reader/loader/ArchivePageLoader.kt:79:                                        stream.readBytes()
+
+== Bitmap.createBitmap ==
+data/coil/TachiyomiImageDecoder.kt:207:            val strip = Bitmap.createBitmap(fullBitmap, 0, top, fullBitmap.width, rows)
+data/coil/UpscalingInterceptor.kt:79:            val scaled = Bitmap.createBitmap(
+data/coil/UpscalingInterceptor.kt:110:        val dest = Bitmap.createBitmap(width, height, src.config ?: Bitmap.Config.ARGB_8888)
+presentation/more/stats/components/SanctuaryShareCardRenderer.kt:108:        val rendered = Bitmap.createBitmap(width, height, Bitmap.Config.ARGB_8888)
+source/online/all/EHentai.kt:1270:                            Bitmap.createBitmap(
+ui/reader/ReaderActivity.kt:1634:                val bitmap = android.graphics.Bitmap.createBitmap(
+ui/reader/ReaderActivity.kt:1672:            val bitmap = android.graphics.Bitmap.createBitmap(width, height, android.graphics.Bitmap.Config.ARGB_8888)
+ui/reader/ReaderViewModel.kt:2643:                val cropped = android.graphics.Bitmap.createBitmap(bitmap, left, top, width, height)

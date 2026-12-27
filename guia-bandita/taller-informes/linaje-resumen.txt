@@ -1,0 +1,32 @@
+# Linaje: Miyomi y las fuentes leídas (2026-12-15)
+
+- miyomiorg/Miyomi: HOY ya no contiene la app Android (0 ficheros .kt; 463 ficheros verificados contra la API; hoy es un proyecto web TypeScript con worker y drizzle, 18 MB declarados, push de hoy). El linaje de código no está ahí: se declara.
+- anipirate.xyz: índice de películas/anime/TV/juegos/apps (misma categoría que FMHY → contenido de tercero; riesgo Meta).
+- appteka.store: tienda comunitaria de APK (350K+ apps, 42 categorías, descargas directas, escaneo de seguridad, DMCA). Cliente Android open source: solkin/appteka-android · ★1.523 · GPL-3.0 · push 2026-12-15.
+
+ShinKu: 1542 ficheros .kt únicos por contenido
+AniZen: 1306 ficheros .kt únicos por contenido
+Kototoro: 4732 ficheros .kt únicos por contenido
+kisara: 2847 ficheros .kt únicos por contenido
+
+idénticos byte a byte entre pares (ficheros .kt):
+  ShinKu   ∩ AniZen   =    7
+  ShinKu   ∩ Kototoro =    2
+  ShinKu   ∩ kisara   =   24
+  AniZen   ∩ Kototoro =    2
+  AniZen   ∩ kisara   =  229
+  Kototoro ∩ kisara   =   22
+
+anti-patrones por repo (ficheros .kt con al menos un uso):
+  runBlocking            ShinKu 28 · AniZen 13 · Kototoro 303 · kisara 32
+  readBytes\(\)          ShinKu 11 · AniZen 7 · Kototoro 48 · kisara 23
+  Bitmap\.createBitmap   ShinKu 12 · AniZen 4 · Kototoro 47 · kisara 13
+  synchronized           ShinKu 17 · AniZen 18 · Kototoro 102 · kisara 43
+
+ejemplos heredados ShinKu ∩ AniZen (misma ruta):
+   = core/common/src/main/kotlin/eu/kanade/tachiyomi/network/ProgressListener.kt
+   = core/common/src/main/kotlin/eu/kanade/tachiyomi/network/interceptor/UncaughtExceptionInterceptor.kt
+   = core/common/src/main/kotlin/eu/kanade/tachiyomi/network/interceptor/UserAgentInterceptor.kt
+   = core/common/src/main/kotlin/eu/kanade/tachiyomi/network/interceptor/IgnoreGzipInterceptor.kt
+   = core/common/src/main/kotlin/eu/kanade/tachiyomi/network/interceptor/RateLimitInterceptor.kt
+   = core/common/src/main/kotlin/eu/kanade/tachiyomi/network/interceptor/SpecificHostRateLimitInterceptor.kt

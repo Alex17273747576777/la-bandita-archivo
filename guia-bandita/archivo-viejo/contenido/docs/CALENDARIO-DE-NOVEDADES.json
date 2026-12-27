@@ -1,0 +1,719 @@
+{
+ "_nota": "Registro de novedades de la casa. Cada entrada es un hallazgo MEDIDO contra la API de GitHub, con fecha. Una pieza no puede presentar como nuevo nada que no esté aquí: el testigo G13 lo comprueba (docs/CALENDARIO-DE-NOVEDADES.json). Sin fecha no hay novedad, hay opinión.",
+ "_regla": "Se mide el día que se usa. Si la medida tiene más de 90 días, G13 la marca rancias y obliga a re-medir.",
+ "_corte": "2026-11-29",
+ "novedades": [
+  {
+   "id": "NOV-2026-001",
+   "medido_en": "2026-11-03",
+   "titulo": "El fork que está vivo y el original que lleva 503 días quieto: OmniShizuku contra Shizuku",
+   "repos": [
+    {
+     "repo": "krishna3163/OmniShizuku",
+     "estrellas": 17,
+     "creado": "2026-10-24",
+     "empujon": "2026-11-02",
+     "licencia": "Apache-2.0",
+     "archivado": false,
+     "madurez": "beta temprana: v1.0.5-dev del 2-nov-2026, tres releases en un día, cero forks; se recomienda como hallazgo, nunca como reemplazo de nada instalado",
+     "ultima_release": {
+      "tag": "v1.0.5-dev",
+      "fecha": "2026-11-02",
+      "adjuntos": 3
+     },
+     "rol": "fork vivo"
+    },
+    {
+     "repo": "RikkaApps/Shizuku",
+     "estrellas": 32705,
+     "creado": "2017-05-24",
+     "empujon": "2025-06-18",
+     "licencia": "Apache-2.0",
+     "archivado": false,
+     "madurez": "maduro pero sin movimiento: última release v13.6.0 del 25-may-2025, último empujón 18-jun-2025",
+     "ultima_release": {
+      "tag": "v13.6.0",
+      "fecha": "2025-05-25",
+      "adjuntos": 1
+     },
+     "rol": "original dormido"
+    }
+   ],
+   "por_que_es_nuevo": "Creado el 24-oct-2026 y empujado ayer: es el único fork verificado del proyecto, amplía Shizuku con utilidades y ajustes de sistema, y se mide contra un original con 503 días de silencio. Es el caso que fundó la doctrina de novedad (Parte 0-BIS) y el que se cita como ejemplo de cómo se elige."
+  },
+  {
+   "id": "NOV-2026-003",
+   "medido_en": "2026-11-03",
+   "titulo": "sinceus: privacidad dentro de una pareja, medida sin nube",
+   "repos": [
+    {
+     "repo": "DerDieDasLian/sinceus",
+     "estrellas": 26,
+     "creado": "2026-09-30",
+     "empujon": "2026-11-02",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "madurez media: ★26, catorce releases hasta v2.15.1, empujón de ayer",
+     "ultima_release": {
+      "tag": "v2.15.1",
+      "fecha": "2026-11-02",
+      "adjuntos": 3
+     }
+    }
+   ],
+   "por_que_es_nuevo": "Cuenta el tiempo compartido de dos personas sin subirlo a ningún servidor. Nació el 30-sep-2026 y no está en el radar de nadie; el tema (privacidad afectiva) no lo cubre ninguna pieza del archivo."
+  },
+  {
+   "id": "NOV-2026-004",
+   "medido_en": "2026-11-03",
+   "titulo": "Burkan: mantener vivo el renderizador Vulkan de un Galaxy S23",
+   "repos": [
+    {
+     "repo": "barq-al-layl/Burkan",
+     "estrellas": 24,
+     "creado": "2026-10-04",
+     "empujon": "2026-10-27",
+     "licencia": "Apache-2.0",
+     "archivado": false,
+     "madurez": "beta: ★24, creado 4-oct-2026, v1.1.1",
+     "ultima_release": {
+      "tag": "v1.1.1",
+      "fecha": "2026-10-21",
+      "adjuntos": 1
+     }
+    }
+   ],
+   "por_que_es_nuevo": "Un módulo de un solo propósito para un solo teléfono: la clase de hallazgo que ninguna lista de moda recoge y que sí resuelve un problema concreto a quien tiene ese aparato."
+  },
+  {
+   "id": "NOV-2026-005",
+   "medido_en": "2026-11-03",
+   "titulo": "APK-Toolbox: clonar, instalar y fusionar paquetes desde el propio teléfono",
+   "repos": [
+    {
+     "repo": "bl3xand/APK-Toolbox",
+     "estrellas": 102,
+     "creado": "2026-10-08",
+     "empujon": "2026-10-28",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "madurez media-alta: ★102, creado 8-oct-2026, catorce releases hasta v1.1.6",
+     "ultima_release": {
+      "tag": "v1.1.6",
+      "fecha": "2026-10-28",
+      "adjuntos": 5
+     }
+    }
+   ],
+   "por_que_es_nuevo": "Hace en el teléfono lo que normalmente exige una computadora: rastrear, clonar y fusionar APK. Es de las pocas herramientas nuevas de esta cosecha con trabajo técnico real detrás."
+  },
+  {
+   "id": "NOV-2026-006",
+   "medido_en": "2026-11-03",
+   "titulo": "PocketSense: las cuentas de la casa sin salir del aparato",
+   "repos": [
+    {
+     "repo": "software-ace/PocketSense",
+     "estrellas": 13,
+     "creado": "2026-09-26",
+     "empujon": "2026-11-01",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "beta: ★13, creado 26-sep-2026, v2.4.2, escritorio y Android",
+     "ultima_release": {
+      "tag": "v2.4.2",
+      "fecha": "2026-11-01",
+      "adjuntos": 8
+     }
+    }
+   ],
+   "por_que_es_nuevo": "Finanzas personales offline, sin cuenta ni sincronización. Cierra un hueco que la serie no había tocado y lo hace con el criterio de la casa: nada sale del teléfono."
+  },
+  {
+   "id": "NOV-2026-007",
+   "medido_en": "2026-11-03",
+   "titulo": "MacSubsystemForAndroid: apps de Android como apps del Mac",
+   "repos": [
+    {
+     "repo": "harkhowalia-1/MacSubsystemForAndroid",
+     "estrellas": 532,
+     "creado": "2026-10-15",
+     "empujon": "2026-11-02",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "beta: ★532, creado 15-oct-2026, v0.3.5",
+     "ultima_release": {
+      "tag": "v0.3.5",
+      "fecha": "2026-11-02",
+      "adjuntos": 1
+     }
+    }
+   ],
+   "por_que_es_nuevo": "La cosecha más alta de este censo y aun así fuera de las listas conocidas: cada app en su ventana, sin emulador de escritorio completo. Sirve de contraste contra las soluciones viejas de virtualización."
+  },
+  {
+   "id": "NOV-2026-002",
+   "medido_en": "2026-11-03",
+   "titulo": "El turno de los que nacieron este trimestre: 1.238 novedades encontradas, 12 que aguantan el escrutinio",
+   "por_que_es_nuevo": "No están en el catálogo de la tienda auditada (0 de 4 paquetes repetidos) y no salen en las listas de siempre: las cuatro llevan menos de quinientas estrellas. Lo nuevo no es que existan: es que se midieron el 2026-11-29 leyendo su manifiesto, y ninguna ficha de tienda lo había hecho.",
+   "repos": [
+    {
+     "repo": "Gathin23/cleanyourtv",
+     "estrellas": 50995,
+     "creado": "2026-10-17",
+     "empujon": "2026-11-03",
+     "licencia": "NOASSERTION",
+     "archivado": false,
+     "escrutinio": 43,
+     "madurez": "estable con entregas fechadas",
+     "ultima_release": {
+      "tag": "v3.3.0",
+      "fecha": "2026-11-01",
+      "adjuntos": 0
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "rddmwmddr/android-ad-cleaner",
+     "estrellas": 6041,
+     "creado": "2026-10-24",
+     "empujon": "2026-11-03",
+     "licencia": "MIT",
+     "archivado": false,
+     "escrutinio": 71,
+     "madurez": "estable con entregas fechadas",
+     "ultima_release": {
+      "tag": "v0.3.1",
+      "fecha": "2026-11-03",
+      "adjuntos": 5
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "InukaAsith/TwinDesk",
+     "estrellas": 3176,
+     "creado": "2026-10-14",
+     "empujon": "2026-11-02",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "escrutinio": 61,
+     "madurez": "versión cero/alfa, declarada por su autor",
+     "ultima_release": {
+      "tag": "v2.5.0-beta.1",
+      "fecha": "2026-10-29",
+      "adjuntos": 7
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "Clash-Projects/LastWave-Native",
+     "estrellas": 2474,
+     "creado": "2026-07-30",
+     "empujon": "2026-11-03",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "escrutinio": 56,
+     "madurez": "estable con entregas fechadas",
+     "ultima_release": {
+      "tag": "5.0.0",
+      "fecha": "2026-10-30",
+      "adjuntos": 4
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "flectar/mail",
+     "estrellas": 1747,
+     "creado": "2026-09-03",
+     "empujon": "2026-11-03",
+     "licencia": "AGPL-3.0",
+     "archivado": false,
+     "escrutinio": 68,
+     "madurez": "versión cero/alfa, declarada por su autor",
+     "ultima_release": {
+      "tag": "v0.1.0-alpha.7",
+      "fecha": "2026-10-08",
+      "adjuntos": 12
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "humblemuzzu/dumbtv",
+     "estrellas": 1903,
+     "creado": "2026-10-18",
+     "empujon": "2026-11-03",
+     "licencia": "NOASSERTION",
+     "archivado": false,
+     "escrutinio": 64,
+     "madurez": "estable con entregas fechadas",
+     "ultima_release": {
+      "tag": "launcher-v1.7",
+      "fecha": "2026-11-03",
+      "adjuntos": 2
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "Verlintas/NOIR",
+     "estrellas": 1693,
+     "creado": "2026-10-31",
+     "empujon": "2026-11-03",
+     "licencia": "MIT",
+     "archivado": false,
+     "escrutinio": 71,
+     "madurez": "estable con entregas fechadas",
+     "ultima_release": {
+      "tag": "v0.2.5",
+      "fecha": "2026-11-02",
+      "adjuntos": 4
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "udhaykumarbala/cleanyourtv-app",
+     "estrellas": 1512,
+     "creado": "2026-10-21",
+     "empujon": "2026-11-03",
+     "licencia": "MIT",
+     "archivado": false,
+     "escrutinio": 63,
+     "madurez": "versión cero/alfa, declarada por su autor",
+     "ultima_release": {
+      "tag": "v0.4.9-beta1",
+      "fecha": "2026-11-03",
+      "adjuntos": 2
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "mokshablr/gander",
+     "estrellas": 1356,
+     "creado": "2026-07-19",
+     "empujon": "2026-11-03",
+     "licencia": "MIT",
+     "archivado": false,
+     "escrutinio": 56,
+     "madurez": "estable con entregas fechadas",
+     "ultima_release": {
+      "tag": "v2.8",
+      "fecha": "2026-10-31",
+      "adjuntos": 1
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "man15h/tellyscope",
+     "estrellas": 1322,
+     "creado": "2026-10-22",
+     "empujon": "2026-11-03",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "escrutinio": 53,
+     "madurez": "versión cero/alfa, declarada por su autor",
+     "ultima_release": {
+      "tag": "v0.15.0-alpha.1",
+      "fecha": "2026-11-03",
+      "adjuntos": 1
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "metasequoiaime/msime",
+     "estrellas": 1138,
+     "creado": "2026-09-02",
+     "empujon": "2026-11-03",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "escrutinio": 65,
+     "madurez": "estable con entregas fechadas",
+     "ultima_release": {
+      "tag": "nightly",
+      "fecha": "2026-10-15",
+      "adjuntos": 45
+     },
+     "rol": "ficha con nota"
+    },
+    {
+     "repo": "Turtlecute33/Fonte",
+     "estrellas": 19,
+     "creado": "2026-10-25",
+     "empujon": "2026-11-02",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "escrutinio": 38,
+     "madurez": "versión cero/alfa, declarada por su autor",
+     "ultima_release": {
+      "tag": "v0.1.9",
+      "fecha": "2026-11-02",
+      "adjuntos": 1
+     },
+     "rol": "ficha con nota"
+    }
+   ],
+   "_nota": "Medido con la API de GitHub y con herramientas/04_banco_apk.py (manifiesto AXML real) el 2026-11-29. Los cuatro paquetes de esta entrada se leyeron del binario, no de la ficha de ninguna tienda."
+  },
+  {
+   "id": "NOV-2026-008",
+   "medido_en": "2026-11-29",
+   "titulo": "Cuatro de la banda de descubrimiento: menos de quinientas estrellas y paquete medido en el APK",
+   "por_que_es_nuevo": "No están en el catálogo de la tienda auditada (0 de 4 paquetes repetidos) y no salen en las listas de siempre: las cuatro llevan menos de quinientas estrellas. Lo nuevo no es que existan: es que se midieron el 2026-11-29 leyendo su manifiesto, y ninguna ficha de tienda lo había hecho.",
+   "repos": [
+    {
+     "repo": "parawanderer/opentagviewer",
+     "estrellas": 497,
+     "creado": "2025-03-18",
+     "empujon": "2026-11-29",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "estable, v1.2.0; solo arm64 y x86_64 (no hay build de 32 bits publicada)",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "1.2.0",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "dev.wander.android.opentagviewer",
+      "sha256": "e18a1c202b10bf7c9540341bf61f63dbf09f5b3e687de50603f2cbd96f50852a",
+      "archivo": "OpenTagViewer-1.2.0.apk",
+      "abis": [
+       "arm64-v8a",
+       "x86_64"
+      ],
+      "veredicto": "APTO (solo arm64-v8a,x86_64)"
+     }
+    },
+    {
+     "repo": "mjaakko/neostumbler",
+     "estrellas": 496,
+     "creado": "2023-10-10",
+     "empujon": "2026-11-29",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "estable, v2.4.3; la build medida es la de F-Droid y el paquete lo dice (xyz.malkki.neostumbler.fdroid)",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "2.4.3",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "xyz.malkki.neostumbler.fdroid",
+      "sha256": "126d88a588a124b456ae913ff3b4ddef5a36834d13378cd4c7438c27085d745a",
+      "archivo": "app-fdroid-default-release.apk",
+      "abis": [
+       "arm64-v8a",
+       "armeabi-v7a"
+      ],
+      "veredicto": "APTO"
+     }
+    },
+    {
+     "repo": "confeden/nova-android",
+     "estrellas": 497,
+     "creado": "2026-02-21",
+     "empujon": "2026-11-20",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "proyecto de 2026, v1.35.2; versionado alto con dos builds por release",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "1.35.2",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "com.brent.nova",
+      "sha256": "9879f8736c89a093a7589526f0fd4c3e98616bc02b07426357970282f3d279ef",
+      "archivo": "Nova_1.35.2-fdroid.apk",
+      "abis": [
+       "arm64-v8a",
+       "armeabi-v7a"
+      ],
+      "veredicto": "APTO"
+     }
+    },
+    {
+     "repo": "leanbitlab/flauncherl",
+     "estrellas": 496,
+     "creado": "2026-01-16",
+     "empujon": "2026-11-29",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "activo, versión 2026.11.28 (un día antes de la pieza); solo arm64",
+     "rol": "banda de descubrimiento",
+     "ultima_release": {
+      "tag": "2026.11.28",
+      "adjuntos": 1
+     },
+     "_medido": {
+      "paquete": "com.leanbitlab.ltvL",
+      "sha256": "ef42c74c0dbe9f47135449e07c5ee0b4dd224452397da48f3ded25c7e8169f9c",
+      "archivo": "LTvLauncher-arm64-v8a-release.apk",
+      "abis": [
+       "arm64-v8a"
+      ],
+      "veredicto": "APTO (solo arm64-v8a)"
+     }
+    }
+   ],
+   "_nota": "Medido con la API de GitHub y con herramientas/04_banco_apk.py (manifiesto AXML real) el 2026-11-29. Los cuatro paquetes de esta entrada se leyeron del binario, no de la ficha de ninguna tienda."
+  },
+  {
+   "id": "NOV-2026-009",
+   "medido_en": "2026-11-29",
+   "titulo": "Siete de la cola: estrenos de Android con menos de quinientas estrellas, medidos uno por uno",
+   "por_que_es_nuevo": "Nacieron entre mayo y octubre de 2026, ninguno pasa de quinientas estrellas y ninguno sale en las listas de siempre. La novedad no es que existan: es que se midió su entrega, su licencia y su huella el mismo día que se citan, y dos de ellos (TaoSheng y PixelMusic) se midieron por primera vez aquí.",
+   "repos": [
+    {
+     "repo": "0xCoach/TaoSheng",
+     "estrellas": 496,
+     "creado": "2026-10-24",
+     "empujon": "2026-11-29",
+     "licencia": "NOASSERTION",
+     "archivado": false,
+     "madurez": "v0.6.0 del 2026-11-26; 8 adjuntos; publica su propia firma o suma",
+     "ultima_release": {
+      "tag": "v0.6.0",
+      "fecha": "2026-11-26",
+      "adjuntos": 8
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "jiayuxuan123/YunGet",
+     "estrellas": 493,
+     "creado": "2026-08-25",
+     "empujon": "2026-11-29",
+     "licencia": "AGPL-3.0",
+     "archivado": false,
+     "madurez": "v2.7.51 del 2026-11-29; 8 adjuntos; publica su propia firma o suma",
+     "ultima_release": {
+      "tag": "v2.7.51",
+      "fecha": "2026-11-29",
+      "adjuntos": 8
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "lllucccian/Deekseep",
+     "estrellas": 483,
+     "creado": "2026-07-15",
+     "empujon": "2026-11-05",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v1.7.5.1 del 2026-09-21; 2 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v1.7.5.1",
+      "fecha": "2026-09-21",
+      "adjuntos": 2
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "hxreborn/morphe-patches",
+     "estrellas": 483,
+     "creado": "2026-07-17",
+     "empujon": "2026-11-29",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v1.91.0 del 2026-11-29; 1 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v1.91.0",
+      "fecha": "2026-11-29",
+      "adjuntos": 1
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "shardulvs/xnotes-android",
+     "estrellas": 482,
+     "creado": "2026-05-23",
+     "empujon": "2026-11-23",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "v0.9.11 del 2026-11-23; 1 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v0.9.11",
+      "fecha": "2026-11-23",
+      "adjuntos": 1
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "ianshulyadav/PixelMusic",
+     "estrellas": 477,
+     "creado": "2026-06-26",
+     "empujon": "2026-11-19",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v1.8.11 del 2026-10-31; 4 adjuntos; solo hash de la API",
+     "ultima_release": {
+      "tag": "v1.8.11",
+      "fecha": "2026-10-31",
+      "adjuntos": 4
+     },
+     "rol": "banda de descubrimiento"
+    },
+    {
+     "repo": "SysAdminDoc/HushFeed",
+     "estrellas": 471,
+     "creado": "2026-09-05",
+     "empujon": "2026-11-30",
+     "licencia": "GPL-3.0",
+     "archivado": false,
+     "madurez": "v0.85.0 del 2026-11-25; 2 adjuntos; publica su propia firma o suma",
+     "ultima_release": {
+      "tag": "v0.85.0",
+      "fecha": "2026-11-25",
+      "adjuntos": 2
+     },
+     "rol": "banda de descubrimiento"
+    }
+   ],
+   "fuente": "docs/MEDICION-ESTRENOS-2026-11-29.json · tools/medir_estrenos.py",
+   "pieza": [
+    "03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md"
+   ]
+  },
+  {
+   "id": "NOV-2026-010",
+   "medido_en": "2026-11-30",
+   "titulo": "El estreno de cuatro meses que firma mejor que el de noventa mil estrellas",
+   "por_que_es_nuevo": "Los cinco nacieron entre agosto y octubre de 2026 y se midieron por primera vez el 29-nov. Lo nuevo no es que existan: es el contraste medido —photocraft y pdfcraft publican 22 y 24 firmas o sumas; dsh-our-free-model, con seis veces más estrellas, publica una sola— y que la cifra de estrellas de los veinte primeros se remedió a las 24 horas para que la pieza no publique un número sin hora.",
+   "repos": [
+    {
+     "repo": "storytold/pdfcraft",
+     "estrellas": 22096,
+     "creado": "2026-09-30",
+     "empujon": "2026-11-30",
+     "licencia": "Apache-2.0",
+     "archivado": false,
+     "madurez": "v0.22.0 del 2026-11-23; 54 adjuntos; 24 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v0.22.0",
+      "fecha": "2026-11-23",
+      "adjuntos": 54
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "storytold/photocraft",
+     "estrellas": 82168,
+     "creado": "2026-09-30",
+     "empujon": "2026-11-30",
+     "licencia": "Apache-2.0",
+     "archivado": false,
+     "madurez": "v0.23.1 del 2026-11-12; 52 adjuntos; 22 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v0.23.1",
+      "fecha": "2026-11-12",
+      "adjuntos": 52
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "KnifeLemon/Filee",
+     "estrellas": 32568,
+     "creado": "2026-09-29",
+     "empujon": "2026-11-29",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "v2.5.0 del 2026-11-16; 20 adjuntos; 10 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v2.5.0",
+      "fecha": "2026-11-16",
+      "adjuntos": 20
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "Niko1221/Strata",
+     "estrellas": 49218,
+     "creado": "2026-09-24",
+     "empujon": "2026-11-28",
+     "licencia": "MIT",
+     "archivado": false,
+     "madurez": "v0.2.23 del 2026-11-27; 47 adjuntos; 6 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v0.2.23",
+      "fecha": "2026-11-27",
+      "adjuntos": 47
+     },
+     "rol": "estreno con huella"
+    },
+    {
+     "repo": "Ebony-Vinyl/dsh-our-free-model",
+     "estrellas": 90713,
+     "creado": "2026-09-24",
+     "empujon": "2026-11-29",
+     "licencia": "NOASSERTION",
+     "archivado": false,
+     "madurez": "v2.9.2 del 2026-11-29; 3 adjuntos; 1 firmas o sumas propias",
+     "ultima_release": {
+      "tag": "v2.9.2",
+      "fecha": "2026-11-29",
+      "adjuntos": 3
+     },
+     "rol": "estreno con huella"
+    }
+   ],
+   "fuente": "docs/MEDICION-ESTRENOS-2026-11-29.json · tools/medir_estrenos.py · remedido 2026-11-30 21:40 AST",
+   "pieza": [
+    "03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.md",
+    "docs/CORTE-ESTRENOS-2026-11-30.md"
+   ]
+  },
+  {
+   "id": "NOV-2026-011",
+   "medido_en": "2026-12-01",
+   "titulo": "Seis programas distintos, un solo ejecutable dentro",
+   "por_que_es_nuevo": "Los seis nacieron el 27-nov entre las 15:09 y las 15:37 UTC, cada uno con una utilidad de Windows distinta y entre 1.968 y 2.160 estrellas en cuatro días. No es que se parezcan: bajados el 1-dic, los seis zips contienen un .exe de 1.050.048 B con el mismo SHA-256 —63d0d02d…— y el mismo libvlc.dll de 2.153.063 B. Lo nuevo es la medición: seis nombres distintos, un solo binario, y ocho bifurcaciones entre los seis repositorios.",
+   "repos": [
+    {
+     "repo": "quartzdev666/windows-pdf-editor",
+     "estrellas": 2139,
+     "empujon": "2026-11-27",
+     "madurez": "v4.0.4 del 27-nov 15:09; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "hollow-445/windows-keyboard-manager",
+     "estrellas": 2062,
+     "empujon": "2026-11-27",
+     "madurez": "v4.0.0 del 27-nov 15:16; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "riveran0226/windows-explorer-blur-mica",
+     "estrellas": 1968,
+     "empujon": "2026-11-27",
+     "madurez": "v4.4.0 del 27-nov 15:23; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "Leaf82770/windows-mica-backdrop-customizer",
+     "estrellas": 2160,
+     "empujon": "2026-11-27",
+     "madurez": "v4.0.5 del 27-nov 15:26; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+     "estrellas": 2010,
+     "empujon": "2026-11-27",
+     "madurez": "v4.4.1 del 27-nov 15:28; 1 adjunto; con SHA256SUMS propio",
+     "rol": "mismo binario"
+    },
+    {
+     "repo": "Quill400/windows-image-viewer",
+     "estrellas": 2039,
+     "empujon": "2026-11-27",
+     "madurez": "v4.1.5 del 27-nov 15:37; 1 adjunto; sin firma propia",
+     "rol": "mismo binario"
+    }
+   ],
+   "fuente": "docs/MEDICION-PIEZA-04-2026-12-01.json · zips descargados y abiertos el 1-dic",
+   "pieza": [
+    "04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.md"
+   ]
+  }
+ ]
+}

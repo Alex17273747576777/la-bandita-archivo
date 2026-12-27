@@ -1,0 +1,16 @@
+Miyomi: 463 ficheros · ShinKu: 2246 · comunes por ruta: 5
+  idénticos byte a byte (heredados tal cual): 0
+  modificados: 5
+  ejemplos heredados idénticos:
+  ejemplos modificados:
+    M .gitignore
+    M AGENTS.md
+    M CONTRIBUTING.md
+    M LICENSE
+    M README.md
+
+anti-patrones, por ficheros con al menos un uso:
+  runBlocking              Miyomi   0 · ShinKu  28
+  readBytes\(\)            Miyomi   0 · ShinKu  11
+  Bitmap\.createBitmap     Miyomi   0 · ShinKu  12
+  synchronized             Miyomi   0 · ShinKu  17

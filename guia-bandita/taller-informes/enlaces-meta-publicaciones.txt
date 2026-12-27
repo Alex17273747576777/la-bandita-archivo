@@ -1,0 +1,14 @@
+  02-aprender-y-construir.md                 2 URLs  SEGURO:2
+  04-ayudar-y-entender.md                    1 URLs  SEGURO:1
+  05-fundamentos.md                          3 URLs  SEGURO:3
+  08-datos-y-verdad.md                       1 URLs  SEGURO:1
+  03-ecosistema-open-source.md               4 URLs  SEGURO:4
+  06-canserbero.md                          15 URLs  REVISAR:14  SEGURO:1
+  07-shizuku-omnishizuku.md                  5 URLs  SEGURO:5
+  01-empezar-aqui.md                        41 URLs  ALTO RIESGO:6  REVISAR:30  SEGURO:5
+       ⚠ https://everythingmoe.com/ · agregador de contenido no autorizado · HTTP 200
+       ⚠ https://fmhy.net · agregador de contenido no autorizado · HTTP 200
+       ⚠ https://privateers.wiki/ · agregador de contenido no autorizado · HTTP 200
+       ⚠ https://theindex.moe · agregador de contenido no autorizado · HTTP 200
+       ⚠ https://thewiki.moe/ · agregador de contenido no autorizado · HTTP 200
+       ⚠ https://wotaku.wiki/ · agregador de contenido no autorizado · HTTP 200

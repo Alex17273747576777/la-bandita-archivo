@@ -26,7 +26,7 @@ CUBIERTAS: tuple[str, ...] = (
     "registry", "schemas", "Arena-Reimagined/01-PUBLICACIONES",
     "Arena-Reimagined/PROPUESTA-2026-10-31", "docs", "LEGAL",
     "CIMIENTOS", "SKILLS", "PROCESOS", "corpus-la-bandita",
-    "guia-maestra",
+    "guia-maestra", "guia-bandita",
     ".github", "LICENSES", ".reuse",
     "README.md", "ARQUITECTURA.md", "MAPA-DEL-ARCHIVO.md",
     "MANIFIESTO-ARQUITECTURA.md", "CORAZON-LA-BANDITA.md",
