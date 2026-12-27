@@ -1979,3 +1979,26 @@ siendo de `coteja.py --atribucion` y del ojo de quien escribe.
 Prueba que muerde: `tests/test_g25_cotejo.py` monta un árbol falso y comprueba las dos direcciones
 (una cifra inventada cierra; una respaldada abre). **131 pruebas.**
 
+## NOTA DE REGLA — una cita con fecha se juzga en su fecha, y la cifra de herramientas sale de un archivo — sábado 12 de diciembre de 2026 (UTC-4)
+
+La pieza cita repositorios tal como eran cuando se escribió. Si la línea de la cita lleva una fecha
+explícita (`27-nov`, `2026-12-01`) y hoy el repositorio está borrado o archivado, **G7 lo informa
+como cita fechada y no cierra la puerta**: lo que se juzga es si la cita era cierta en su fecha, y
+eso lo sostiene la fecha y la medición que la acompaña. Sin fecha, un repositorio hoy ausente sigue
+siendo una errata y cierra. Los errores de red o legales (504, DNS, 451) pasan a **sin objeto**:
+no engordan el recuento de fallos, se dicen en el detalle y ahí queda constancia.
+
+Y la cifra de herramientas deja de salir de la memoria: `tools/contar_herramientas.py` la mide con
+una sola regla comprobable —herramienta es el `.py` con bloque `__main__`; lo demás son módulos— y
+no se cuenta a sí misma. El 12-dic la cifra era **81 programas + 3 módulos**; las que se cruzaban
+antes (31, 33, 84 ficheros) venían de contar cosas distintas con el mismo nombre.
+
+**Pruebas que muerden:** `tests/test_vara_g7.py` suma la cita fechada con su control negativo (sin
+fecha, borrado sigue cerrando) —13 en total— y `tests/test_contar_herramientas.py` fija la regla de
+conteo y la autoexclusión —2 pruebas—. Acta: `docs/ACTA-2026-12-12-G7-y-conteo.md`.
+
+*Reconstrucción del 2026-12-27: el código original de este cierre no se localizó en ninguna forja
+ni copia revisada; se reescribió desde el acta citada, con sus mismas cifras de aceptación
+(81 + 3; G7 13 pruebas; contador 2 pruebas). El resello de esta reconstrucción es el lote de su
+fecha, no el del 12-dic original.*
+

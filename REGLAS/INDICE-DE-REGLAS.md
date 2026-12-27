@@ -166,6 +166,17 @@ toca, con nota fechada.*
   **04 · 112 cifras · 0 fuera**. Con prueba que muerde (`tests/test_g25_cotejo.py`: una cifra inventada
   cierra la compuerta y una respaldada la abre) y con el mapa de códigos al día. **131 pruebas.**
 
+- **(12-dic-2026 — G7 distingue citas fechadas, y la cifra de herramientas sale de un archivo):**
+  si la línea de una cita `owner/repo` lleva fecha explícita (`27-nov`, `2026-12-01`), un
+  repositorio hoy ausente o archivado se informa como **cita fechada** y no cierra la puerta; sin
+  fecha, sigue cerrando. Los errores de red o legales (504, DNS, 451) pasan a **sin objeto** y no
+  engordan los fallos. Y `tools/contar_herramientas.py` mide la cifra con una sola regla
+  (herramienta = `.py` con bloque `__main__`; no se cuenta a sí misma): **81 programas + 3 módulos**
+  en el cierre del 12-dic. 13 pruebas de G7 (cita fechada + control negativo) y 2 del contador.
+  Ver el acta `docs/ACTA-2026-12-12-G7-y-conteo.md` y la nota de regla homónima del CORAZON.
+  *(Reconstruido el 2026-12-27 desde el acta: el código original no se localizó en GitLab,
+  Codeberg, GitHub ni en la copia preservada; el resello es el lote de la reconstrucción.)*
+
 ## Cómo se cambia una regla
 
 1. Nota fechada en el CORAZON (o addendum a una nota existente).

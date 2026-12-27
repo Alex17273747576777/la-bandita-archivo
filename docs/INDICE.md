@@ -2,7 +2,7 @@
 
 *Generado por `tools/indice_docs.py`. No se edita a mano: se vuelve a correr.*
 
-**TL;DR —** 200 documentos en `docs/`, agrupados en 19 familias, y 84 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
+**TL;DR —** 201 documentos en `docs/`, agrupados en 19 familias, y 85 herramientas en `tools/`. Cada herramienta se presenta con la primera frase de su propio código, así que el índice no puede desactualizarse sin que el código cambie primero.
 
 ## Para qué sirve este índice
 
@@ -14,6 +14,7 @@
 
 | Documento | Título | De qué va | Líneas |
 |---|---|---|---|
+| [`ACTA-2026-12-12-G7-y-conteo.md`](ACTA-2026-12-12-G7-y-conteo.md) | Acta · G7 distingue citas fechadas, y la cifra de herramientas sale de un archivo | La regla de conteo: herramienta = `.py` con bloque `__main__`; lo demás son módulos. | 40 |
 | [`ACTA-CATALOGO-2026-11-05.md`](ACTA-CATALOGO-2026-11-05.md) | Acta · el catálogo por recurso (5-nov-2026, 11:30–11:55 UTC) | Las **30 guías** del racimo `descargas`, escritas a mano una por una: motores de terminal (`aria2`, `axel`, `wget2`, `lux`, `you-get`, `gallery-dl`,… | 269 |
 | [`ACTA-DUPLICADOS-Y-RECURSOS-2026-11-01.md`](ACTA-DUPLICADOS-Y-RECURSOS-2026-11-01.md) | Acta — duplicados retirados y recursos nuevos | Regla aplicada: **la serie nueva (2026-10-31 en adelante) es la canónica** para cada número. | 45 |
 | [`ACTA-ESCRUTINIO-2026-11-03.md`](ACTA-ESCRUTINIO-2026-11-03.md) | Acta del escrutinio · 3 de noviembre de 2026 | La primera corrida pedía las entregas dentro de una consulta agrupada de veinte repositorios por llamada. | 43 |
@@ -309,6 +310,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`censo_medir.py`](../tools/censo_medir.py) | RE-MEDICIÓN DEL REGISTRO · deja de mirar el censo del 15-oct y lo vuelve a medir hoy. | 324 |
 | [`censo_tema.py`](../tools/censo_tema.py) | CENSO DE UN TEMA · contar sin pedir permiso a la memoria (error E12). | 113 |
 | [`cola.py`](../tools/cola.py) | COLA · el trabajo largo se hace en tramos cortos y se reanuda solo. | 202 |
+| [`contar_herramientas.py`](../tools/contar_herramientas.py) | contar_herramientas.py · la cifra de herramientas sale de un archivo, no de memoria. | 48 |
 | [`coteja.py`](../tools/coteja.py) | COTEJO · comprueba que cada cifra de una pieza exista de verdad en su medición. | 379 |
 | [`cuadre.py`](../tools/cuadre.py) | CUADRE · convierte un JSON de medición en prosa con los números escritos por código. | 115 |
 | [`derivar_plataformas.py`](../tools/derivar_plataformas.py) | (sin docstring) | 221 |
@@ -372,7 +374,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`sync_fuentes.py`](../tools/sync_fuentes.py) | sync_fuentes.py · pone al día los créditos y las versiones de lo que la biblioteca cita. | 104 |
 | [`tareas.py`](../tools/tareas.py) | TAREAS · el extractor del archivo: de las piezas al tablero, sin copiar a mano. | 398 |
 | [`tres_lecturas.py`](../tools/tres_lecturas.py) | TRES LECTURAS · la misma medición, tres veces y por tres caminos distintos. | 303 |
-| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 1338 |
+| [`vara.py`](../tools/vara.py) | LA VARA · las diecisiete compuertas de la casa, ejecutables en un solo comando. | 1362 |
 | [`vara_idiomas.py`](../tools/vara_idiomas.py) | (sin docstring) | 146 |
 | [`vencimiento.py`](../tools/vencimiento.py) | VENCIMIENTO · qué ficha sigue vigente, cuál está por vencer y cuál hay que volver a medir. | 306 |
 | [`verificar_checksums_byte.py`](../tools/verificar_checksums_byte.py) | Verificación byte a byte: hash descargado vs hash publicado. | 84 |

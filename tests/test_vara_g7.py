@@ -133,5 +133,19 @@ class Enlaces(unittest.TestCase):
         self.assertTrue(g.pasa)
         self.assertNotIn("SIN MEDIR por credencial", g.detalle)
 
+    def test_una_cita_fechada_no_cierra_y_sin_fecha_si(self):
+        # Acta del 2026-12-12 (reconstruida el 2026-12-27): con fecha explícita en la línea,
+        # el repo se juzga tal como era ese día; sin fecha, borrado sigue cerrando la puerta.
+        self.pieza("Medido el 27-nov en `acme/fantasma`, que hoy no existe.\n"
+                   "Y sin fecha ninguna: `acme/otro`.\n")
+        self.estados = {"acme/fantasma": "borrado", "acme/otro": "borrado"}
+        g = self.mide()
+        self.assertFalse(g.pasa)
+        self.assertIn("1 citas fechadas", g.detalle)
+        self.assertFalse(any("acme/fantasma" in f for f in g.fallos),
+                         "la cita fechada no engorda los fallos")
+        self.assertTrue(any("acme/otro" in f for f in g.fallos),
+                        "sin fecha, borrado sigue siendo errata")
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

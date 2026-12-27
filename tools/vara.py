@@ -411,6 +411,10 @@ def g6_anti_plantilla(informe: InformeVara) -> None:
 
 _CARPETAS_DEL_ARBOL = {p.name for p in RAIZ.iterdir() if p.is_dir()}
 
+# Fecha explícita en una línea (`27-nov`, `2026-12-01`): la cita habla del repo tal como era
+# ese día, no de cómo está hoy (acta del 2026-12-12, reconstruida el 2026-12-27).
+_PATRON_FECHA = re.compile(r"\b\d{4}-\d{2}-\d{2}\b|\b\d{1,2}-(?:ene|feb|mar|abr|may|jun|jul|ago|sep|oct|nov|dic)\b")
+
 
 def g7_enlaces(informe: InformeVara) -> None:
     """G7: enlaces y repositorios citados, medidos contra la red; y ningún binario recetado.
@@ -420,11 +424,15 @@ def g7_enlaces(informe: InformeVara) -> None:
     salía en verde **sin haber abierto nada**. Desde el 2026-11-29 mide además los repositorios que
     la pieza cita en `backticks` (`owner/repo`): los pide a la API y comprueba que existen y que no
     están archivados. Un repositorio borrado citado como vivo es una errata que se puede medir.
+    Excepción fechada (2026-12-12): si la línea de la cita lleva una fecha explícita, el repo se
+    juzga tal como era ese día; si hoy está borrado o archivado, se informa como cita fechada y
+    no cierra la puerta. Sin fecha, sigue cerrando. Los errores de red o legales (504, DNS, 451)
+    son sin objeto: no engordan el recuento de fallos.
     """
     piezas = _piezas_texto()
     enlaces = 0
     binarios: list[str] = []
-    repos: dict[str, str] = {}
+    repos: dict[str, tuple[str, bool]] = {}
     for nombre, contenido in piezas:
         for m in re.finditer(r"https?://[^\s)\]>\"']+", contenido):
             enlaces += 1
@@ -432,31 +440,44 @@ def g7_enlaces(informe: InformeVara) -> None:
             # Recetar la descarga directa de un binario es lo que esta casa no hace.
             if re.search(r"\.(apk|exe|msi|dmg|iso|zip|rar|7z|bin)(\?|$)", url, re.IGNORECASE):
                 binarios.append(f"{nombre}: {url[:70]}")
-        for m in re.finditer(r"`([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)`", contenido):
-            repo = m.group(1)
-            # Una ruta del árbol (`docs/MEDICION-…json`, `tools/medir_…py`) también casa el patrón
-            # de «owner/repo», y el 2026-11-30 la compuerta la mandó a la API, que contestó 404 y la
-            # contó como repositorio inexistente. Falso positivo que acusaba a la pieza de citar un
-            # fantasma. Si el nombre tiene extensión de archivo, es una ruta, no un repositorio.
-            if re.search(r"\.[a-z0-9]{2,5}$", repo, re.IGNORECASE):
-                continue
-            # Tampoco es un repositorio una ruta de la casa que todavía no existe (una cita muerta
-            # de la ley, que mide G18): el primer tramo es una carpeta del árbol.
-            if repo.split("/")[0] in _CARPETAS_DEL_ARBOL:
-                continue
-            repos.setdefault(repo.lower(), nombre)
+        for linea in contenido.splitlines():
+            for m in re.finditer(r"`([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)`", linea):
+                repo = m.group(1)
+                # Una ruta del árbol (`docs/MEDICION-…json`, `tools/medir_…py`) también casa el patrón
+                # de «owner/repo», y el 2026-11-30 la compuerta la mandó a la API, que contestó 404 y la
+                # contó como repositorio inexistente. Falso positivo que acusaba a la pieza de citar un
+                # fantasma. Si el nombre tiene extensión de archivo, es una ruta, no un repositorio.
+                if re.search(r"\.[a-z0-9]{2,5}$", repo, re.IGNORECASE):
+                    continue
+                # Tampoco es un repositorio una ruta de la casa que todavía no existe (una cita muerta
+                # de la ley, que mide G18): el primer tramo es una carpeta del árbol.
+                if repo.split("/")[0] in _CARPETAS_DEL_ARBOL:
+                    continue
+                # Cita fechada: solo lo es si TODAS sus apariciones llevan fecha explícita en la línea.
+                fechada = bool(_PATRON_FECHA.search(linea))
+                clave = repo.lower()
+                if clave in repos:
+                    anterior = repos[clave]
+                    repos[clave] = (anterior[0], anterior[1] and fechada)
+                else:
+                    repos[clave] = (nombre, fechada)
 
     fallos: list[str] = list(binarios)
     sin_credencial: list[str] = []
+    sin_medicion: list[str] = []
+    citas_fechadas: list[str] = []
     medidos = 0
     if repos and os.environ.get("VARA_RED", "1") != "0":
-        for repo, nombre in sorted(repos.items()):
+        for repo, (nombre, fechada) in sorted(repos.items()):
             estado = _estado_repo(repo)
             medidos += 1
-            if estado == "borrado":
-                fallos.append(f"{nombre[:34]}: cita «{repo}», que la API da por inexistente")
-            elif estado == "archivado":
-                fallos.append(f"{nombre[:34]}: cita «{repo}», archivado por su autor")
+            if estado == "borrado" or estado == "archivado":
+                if fechada:
+                    citas_fechadas.append(f"{nombre[:34]}: cita fechada «{repo}» ({estado})")
+                elif estado == "borrado":
+                    fallos.append(f"{nombre[:34]}: cita «{repo}», que la API da por inexistente")
+                else:
+                    fallos.append(f"{nombre[:34]}: cita «{repo}», archivado por su autor")
             elif estado.startswith("error"):
                 # Un 403/429 NO es «el repositorio no existe» ni «no hay objeto que mirar»: es la API
                 # negándose. El 1-dic la CI se puso roja con cuatro «error 403» que aquí, con token, se
@@ -467,11 +488,14 @@ def g7_enlaces(informe: InformeVara) -> None:
                 if estado in ("error 403", "error 429"):
                     sin_credencial.append(f"{nombre[:34]}: «{repo}» ({estado})")
                 else:
-                    # Un 504, un DNS caído o un tiempo agotado tampoco son culpa de la pieza.
-                    fallos.append(f"{nombre[:34]}: «{repo}» no se pudo medir ({estado}); G7 sin objeto para ese repo")
-    pasa = len([f for f in fallos if "no se pudo medir" not in f]) == 0
+                    # Un 504, un DNS caído, un 451 legal o un tiempo agotado tampoco son culpa de
+                    # la pieza: sin objeto (2026-12-12), fuera del recuento de fallos.
+                    sin_medicion.append(f"{nombre[:34]}: «{repo}» ({estado})")
+    pasa = len(fallos) == 0
     detalle = (f"{enlaces} enlaces · {medidos} repositorios medidos · "
-               f"{len(binarios)} binarios recetados · {len([f for f in fallos if 'no se pudo medir' in f])} sin medir")
+               f"{len(binarios)} binarios recetados · {len(sin_medicion)} sin medir")
+    if citas_fechadas:
+        detalle += f" · {len(citas_fechadas)} citas fechadas"
     if sin_credencial:
         detalle += f" · {len(sin_credencial)} SIN MEDIR por credencial (403/429)"
     informe.compuertas.append(Compuerta("G7", "enlaces", "puerta", pasa, detalle, fallos,
