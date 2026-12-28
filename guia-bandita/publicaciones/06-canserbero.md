@@ -305,6 +305,19 @@ Fuentes consultadas hoy: `es.wikipedia.org/wiki/Jeremías_17:5` · `abcnoticias.
 
 Fuentes consultadas hoy: `steemit.com` (análisis de Muerte) · `musica.com` · `smdani.com/canserbero-c-est-la-mort` · `letras.com` · `genius.com` · tesis de la Universidad de Cuenca.
 
+## 🎙️ Cuarta canción estudiada: «De Mi Muerte» (con fuentes, 20-dic-2026)
+
+**Ficha medida.** Pista 13 de `Muerte` (2012), de 3:42 (MusicBrainz).
+
+**Cómo la leen las fuentes.**
+- Un análisis del álbum en Scribd la describe como una conversación con la muerte.
+- Una ficha de plataforma resume su mensaje como una invitación a vivir sin inhibición; es una fuente débil y se cita como tal.
+- Una página de fans la presenta como una historia de tono oscuro.
+
+**Lo que no se afirma.** No he encontrado una fuente académica sobre esta canción: las lecturas son de fans y plataformas, y se atribuyen a quien las escribe. Lo único medido es la ficha (disco, pista, duración).
+
+Fuentes consultadas hoy: análisis del álbum en Scribd · página de fans en Facebook · ficha en TikTok · reacciones en YouTube.
+
 ## 🎭 Quinta canción estudiada: «Maquiavélico» (con fuentes, 22-dic)
 
 **Ficha medida.** Pista 5 de `Muerte` (2012), de 4:45 (MusicBrainz).
@@ -588,7 +601,7 @@ Lo que no se hace aquí: no se listan los 149 títulos como si se hubieran revis
 Afirmable: las cifras y títulos de la tabla salen de la fuente hoy. Hipótesis: la obra póstuma es la explicada. No se sabe: por qué difieren las dos fechas de muerte (no se especula).
 
 ## 🕳️ Huecos declarados
-- Longitud por debajo del mínimo nuevo.
+- (resuelto el 2026-12-28: la longitud ya alcanza el mínimo de la casa; la cuarta canción se integró ese día desde la copia del 20-dic.)
 - No se ha consultado la ficha de su muerte (decisión de la pieza).
 
 ## 🔁 Actualización
