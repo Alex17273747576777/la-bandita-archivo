@@ -570,6 +570,207 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Fuentes:** Genius (ficha y texto, consultado hoy) · MusicBrainz · Wikipedia, «Muerte (álbum de Canserbero)».
 
+## 🔰 Vigésima canción estudiada: «Prologo» (lectura propia, 28-dic-2026)
+**Ficha medida.** Pista 1 de `Vida` (2010), de 2:48 (MusicBrainz). Según su ficha de Genius, editada por la comunidad, productor: Kpú; fecha de lanzamiento indicada: 20-jun-2010.
+**Texto leído:** la letra completa, obtenida de Genius hoy (ficha «Prólogo (Vida)»). Se cita la fuente; **no se reproduce la letra**.
+**Lectura propia (interpretación mía, no del autor):**
+- Forma de prólogo-manifiesto: no hay relato cerrado, sino una cadena de consignas, presentaciones y anticipos que anuncian los temas del disco que empieza.
+- La voz se presenta dividida entre el nombre real y el artístico, y defiende una música entendida como verdad dicha en voz alta frente a la injusticia y a la pérdida de fe.
+- Una enumeración de diferencias —origen, creencia, riqueza, raza, cordura— sirve para imaginar un sujeto colectivo amplio, americano y popular, llamado a asumir el futuro en primera persona del plural.
+- El cierre con juramento, puño levantado e intercalaciones en inglés refuerza el tono de convocatoria: menos contemplación del rap como espectáculo y más adhesión a una propuesta compartida.
+**Lo que no se afirma.** No localicé una declaración primaria del autor que fije un significado oficial de esta pista, ni un estudio académico accesible sobre ella. La bio de la ficha es comunitaria y la transcripción puede contener erratas; por eso la lectura anterior es solo mía.
+**Fuentes:** genius.com; es.wikipedia.org
+
+## 👋 Vigésima primera canción estudiada: «Mucho gusto» (lectura propia, 28-dic-2026)
+**Ficha medida.** Pista 2 de `Vida` (2010), de 4:13 (MusicBrainz). Según su ficha de Genius, editada por la comunidad, productor: Kpú; fecha de lanzamiento indicada: 20-jun-2010.
+**Texto leído:** la letra completa, obtenida de Genius hoy (ficha «Mucho Gusto»). Se cita la fuente; **no se reproduce la letra**.
+**Lectura propia (interpretación mía, no del autor):**
+- Es una carta de presentación autobiográfica: sitúa el nacimiento en Venezuela y contrapone clima, geografía y belleza del lugar con precios imposibles, leyes incumplidas, violencia capitalina y corrupción impune.
+- La trayectoria personal insiste en el rap desde la infancia, la improvisación callejera y el canto ante públicos, para refutar el prejuicio de que ese género sea solo violencia o delincuencia, válido también para jóvenes y mayores.
+- Se describe con dureza —barrio precario, alimentación repetitiva, carácter difícil, problemas psicológicos reconocidos y escepticismo religioso— y rechaza la lectura fácil de vago o aficionado, reivindicando trabajo y estudio.
+- Frente a quienes querrían ficharlo para hacerlo bailable y maleable, afirma que prefiere la precariedad a deformar aquello que entiende como expresión interior; el estribillo pide una escucha que se sienta, con el cuerpo en tensión, antes que un baile cómodo.
+- El segundo verso despliega deseos de alcance utópico —menos racismo y avaricia, armas convertidas en alimento, amor como religión común, tratar mejor a animales y oficiales corruptos—, pero se contiene: por ahora, seguir rapeando.
+**Lo que no se afirma.** No localicé una declaración primaria del autor que fije un significado oficial de esta canción, ni un estudio académico accesible sobre ella. La bio de la ficha es comunitaria, no una declaración del autor, y la transcripción puede contener erratas.
+**Fuentes:** genius.com; es.wikipedia.org
+
+## 🌴 Vigésima segunda canción estudiada: «Clima tropical» (lectura propia, 28-dic-2026)
+**Ficha medida.** Pista 3 de `Vida` (2010), de 4:24 (MusicBrainz). Según su ficha de Genius, editada por la comunidad, productor: Kpú; fecha de lanzamiento indicada: 20-jun-2010.
+**Texto leído:** la letra completa, obtenida de Genius hoy (ficha «Clima Tropical»). Se cita la fuente; **no se reproduce la letra**.
+**Lectura propia (interpretación mía, no del autor):**
+- Relato en viñetas de barrio: parejas que se quiebran, jóvenes entre drogas y clase alta, infancia durmiendo en la calle, consuelo religioso rechazado por el hambre, miedo nocturno a las armas y policías distraídas; los vecinos aparecen divididos por lealtad política y necesidad.
+- El estribillo opone el calor del trópico a la frialdad humana y nombra violencia cotidiana, prejuicio racial y desigualdad de clase como clima moral del país, no solo como fenómenos aislados.
+- La segunda parte desplaza el foco a las instituciones: una abuela espera atención mientras se prioriza a quien tiene seguro, una madre comprende tarde la violencia de su hijo muerto y un accidente deja a un sobreviviente obsesionado con encontrar al culpable.
+- El inventario se vuelve estructural —transporte, camas hospitalarias, cupos educativos, alumbrado y asfalto escasos— frente a discursos oficiales y a una riqueza petrolera que no elimina desempleo ni delito.
+- El cierre desmonta la postal del paraíso natural: el paisaje puede celebrarse, pero sin solidaridad ni justicia esa imagen se vuelve, en mi lectura, una farsa.
+**Lo que no se afirma.** No localicé una declaración primaria del autor que fije un significado oficial de esta canción, ni un estudio académico accesible sobre ella. La ficha consultada no ofrece bio interpretativa y la transcripción comunitaria puede contener erratas.
+**Fuentes:** genius.com; es.wikipedia.org
+
+## 🌱 Vigésima tercera canción estudiada: «Vida» (lectura propia, 28-dic-2026)
+**Ficha medida.** Pista 4 de `Vida` (2010), de 2:56 (MusicBrainz). Según datos de su ficha de Genius, editada por la comunidad, fue producida por Kpú y publicada el 20 de junio de 2010; la ficha atribuye la composición a Canserbero y las voces adicionales a Denise LaSalle.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**. La página la organiza en versos, coro, puente y cierre, con voces adicionales señaladas.
+
+**Lectura propia (interpretación mía, no del autor):**
+- La voz arranca con un nacimiento y una primera mirada al mundo, y enseguida sitúa esa escena en un ciclo amplio: paso del tiempo, conflictos futuros, olvido de canciones y relevo generacional.
+- Unas viñetas breves cambian de escala: vejez solitaria, esfuerzo deportivo bajo la lluvia, enfermedad enfrentada con sonrisa y una pareja junto al mar. La suma busca retratar experiencias reconocibles sin detenerse en una sola biografía.
+- Después enumera contrastes sociales y vitales —creencias, riqueza y pobreza, orígenes, lenguas, territorios, sentidos y acciones cotidianas— y cierra con la recepción externa: crítica, envidia, escucha y apoyo.
+- El estribillo formula una duda sobre la necesidad interna de escribir, mientras el puente pasa a un deseo ético colectivo contra la violencia, el hambre, la ambición y la exclusión, a favor de más existencia compartida.
+- Formalmente predomina la enumeración encadenada y el contraste; el material vocal en inglés que la ficha asocia a una muestra funciona como fondo interrogante repetido.
+
+**Lo que no se afirma.** No localicé un significado oficial declarado por el autor ni un estudio académico específico sobre esta pista. Mi lectura no debe presentarse como intención probada. La letra de Genius la edita la comunidad y puede contener erratas o decisiones de transcripción discutibles.
+
+**Fuentes:** genius.com; es.wikipedia.org.
+
+## 🔨 Vigésima cuarta canción estudiada: «Martillos y ruedas» (lectura propia, 28-dic-2026)
+**Ficha medida.** Pista 6 de `Vida` (2010), de 3:38 (MusicBrainz). Según datos de su ficha de Genius, editada por la comunidad, fue producida por Kpú y publicada el 20 de junio de 2010; la ficha atribuye la composición a Canserbero y las voces del coro a Kpú.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**. La página la organiza en introducción, coro repetido, dos versos y un cierre insistente.
+
+**Lectura propia (interpretación mía, no del autor):**
+- La canción se dirige a un hermano y le pide no aceptar la etiqueta degradante de clase baja con la frente baja; desde ahí redefine ese término para desplazarlo hacia quienes se benefician del pueblo o viven de dádivas interesadas.
+- El primer relato sigue a Juan Pérez, vendedor ambulante de periódicos: orgullo por la graduación de sus hijos, ropa y zapatos gastados, rutina laboral y trato desigual según la apariencia o el dinero aparente.
+- Juan Pérez deja de ser solo un personaje y se convierte en símbolo de campesinos, docentes, comerciantes, estudiantes, cuidadoras y otros trabajadores madrugadores, tratados con dignidad.
+- En contraste, aparecen el abuso de autoridad, la corrupción interesada, la indiferencia y la pobreza de esperanza o de empeño. La propuesta no es esperar un cambio, sino actuar, formarse, ejercer derechos y sembrar para generaciones futuras.
+- El coro bilingüe y el outro repetitivo convierten la metáfora del título en imagen de movimiento colectivo: trabajo manual y desplazamiento como motor del país.
+
+**Lo que no se afirma.** No localicé un significado oficial declarado por el autor ni un análisis académico específico accesible sobre esta pista. La lectura anterior es interpretación propia a partir del texto leído. La letra de Genius la edita la comunidad y puede contener erratas o decisiones de transcripción discutibles.
+
+**Fuentes:** genius.com; es.wikipedia.org.
+
+## 💭 Vigésima quinta canción estudiada: «Hace falta soñar» (lectura propia, 28-dic-2026)
+**Ficha medida.** Pista 7 de `Vida` (2010), de 6:04 (MusicBrainz). Según datos de su ficha de Genius, editada por la comunidad, fue producida por Kpú y Frank Di Polo y publicada el 20 de junio de 2010; la ficha atribuye la composición a Canserbero y la trompeta a Frank Di Polo.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**. La página la organiza en cuatro versos, varios estribillos variables, un solo de trompeta y un cierre.
+
+**Lectura propia (interpretación mía, no del autor):**
+- El marco es cotidiano: despertar sonriendo, mirar por la ventana, preguntar por la fe y encontrarla aparentemente ausente. Una anciana en la acera conecta esa observación con la memoria familiar.
+- De ahí surgen preguntas sobre la injusticia y sobre un orden justo, y el impulso de escribir propuestas, sueños o pensamientos como respuesta posible.
+- El bloque social contrapone el gasto en armamento y campañas con las necesidades de escuelas y hospitales de barrio, e incorpora una pérdida personal en un contexto de violencia.
+- Después amplía la crítica a la división entre territorios, la desigualdad instituida, las riquezas eclesiásticas, la postura frente a la anticoncepción, el sida y las prioridades de exploración espacial frente a urgencias inmediatas.
+- El giro final es autorreflexivo: antes de culpar solo a otros, propone evaluarse y cambiar; la duda sobre la utilidad de soñar se resuelve recuperando fe y ganas. El solo de trompeta da respiro instrumental antes del cierre.
+
+**Lo que no se afirma.** No localicé un significado oficial declarado por el autor. Existe una bio comunitaria en Genius y un artículo de Wikipedia que cita análisis ajenos, pero no los tomo como intención del autor ni los leí como fuente primaria completa. La letra de Genius la edita la comunidad y puede contener erratas.
+
+**Fuentes:** genius.com; es.wikipedia.org.
+
+## 🎼 Vigésima sexta canción estudiada: «Interludio» (lectura propia, 28-dic-2026)
+
+**Ficha medida.** Pista 9 de `Vida` (2010), de 1:51 (MusicBrainz). Según los datos de su ficha de Genius, editada por la comunidad, figura como «Interludio K219», producida por Kpú y publicada el 20 de junio de 2010, con Kpú también acreditado como autor.
+
+**Texto leído:** no hay letra que leer. La ficha de Genius consultada hoy declara expresamente que se trata de una canción instrumental. Por eso no se reproduce letra alguna y la descripción se limita a su condición formal, su duración y su posición entre las pistas vecinas del álbum.
+
+**Lectura propia (interpretación mía, no del autor):**
+- Es una pieza muy breve, de menos de dos minutos, frente a la duración habitual de las canciones cantadas del disco.
+- Al no tener voz ni versos, su función formal es de transición o respiro dentro del recorrido del álbum.
+- La ficha la etiqueta también como instrumental e interludio, lo que refuerza esa lectura de pieza puente.
+- El código «K219» del título de Genius no viene explicado en la ficha, así que no lo interpreto más allá de constatar su presencia.
+
+**Lo que no se afirma.** No localicé en las fuentes accesibles un significado oficial explicado por el autor, ni un análisis académico, ni una explicación del código del título, ni tampoco describo instrumentación o tempo no verificados en esas fuentes. Los datos de la ficha los edita la comunidad y pueden contener erratas o simplificaciones.
+
+**Fuentes:** genius.com; es.wikipedia.org
+
+## 🌤️ Vigésima séptima canción estudiada: «Y la felicidad que» (lectura propia, 28-dic-2026)
+
+**Ficha medida.** Pista 11 de `Vida` (2010), de 4:56 (MusicBrainz). Según los datos de su ficha de Genius, editada por la comunidad, fue producida por Kpú y publicada el 20 de junio de 2010, con Canserbero acreditado como autor.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**. La pieza combina un estribillo construido sobre la pregunta del título, cuatro versos y un refrán reiterado, en parte bilingüe, centrado en el amor y la esperanza.
+
+**Lectura propia (interpretación mía, no del autor):**
+- La pregunta del título funciona como reproche a conductas cotidianas: quejas, envidia, trabajo sin descanso, monotonía y desatención a la familia.
+- El paso del tiempo es un tema central: la juventud se acaba y muchas personas advierten tarde qué dejaron de disfrutar.
+- La canción contrapone la felicidad entendida como dinero o bienes con el afecto, las relaciones y las cosas simples.
+- La muerte de un ser querido aparece como experiencia que obliga a replantear prioridades y a aprovechar la vida presente.
+- El refrán insiste en amor y esperanza como respuesta provisional a esa búsqueda de felicidad.
+
+**Lo que no se afirma.** No localicé un significado oficial explicado por Canserbero ni un estudio académico sobre la canción en las fuentes accesibles. La breve descripción biográfica de Genius la aporta un colaborador de la comunidad, no el autor. La letra, editada por la comunidad, puede contener erratas de transcripción.
+
+**Fuentes:** genius.com; es.wikipedia.org
+
+## ✊ Vigésima octava canción estudiada: «No justice» (lectura propia, 28-dic-2026)
+
+**Ficha medida.** Pista 12 de `Vida` (2010), de 4:06 (MusicBrainz). Según los datos de su ficha de Genius, editada por la comunidad, fue producida por Kpú, con su colaboración y la de Lil Supa, y publicada el 20 de junio de 2010.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy. Se cita la fuente; **no se reproduce la letra**. La estructura alterna versos en español, de Canserbero y Kpú, con un estribillo en inglés a cargo principalmente de Lil Supa, además de un puente breve antes de repetir ese estribillo.
+
+**Lectura propia (interpretación mía, no del autor):**
+- El tema organizador es la injusticia entendida en sentido amplio: pobreza, hambre, enfermedad, violencia y desigualdad de oportunidades.
+- La crítica alcanza tanto a la indiferencia cotidiana como al abuso policial y a un gobierno percibido como distante o burlón.
+- Hay un contraste entre dormir y soñar un mundo ordenado y despertar a una realidad de sufrimiento, barrio, crimen y precariedad.
+- La muerte y la fe aparecen como preguntas sin respuesta sencilla: aparece incluso la duda de si quienes ya no sufren están, en cierto modo, mejor.
+- El estribillo en inglés convierte la denuncia en llamada colectiva a dejar de mirar hacia otro lado.
+
+**Lo que no se afirma.** No localicé un significado oficial explicado por los autores ni un estudio académico sobre la canción en las fuentes accesibles. La descripción de Genius es una biografía de colaboradores, no una declaración del autor. La letra la edita la comunidad y puede tener erratas, sobre todo en pasajes bilingües o de varios intérpretes.
+
+**Fuentes:** genius.com; es.wikipedia.org
+
+## 🤝 Vigésima novena canción estudiada: «Unetenos» (lectura propia, 28-dic-2026)
+
+**Ficha medida.** Pista 13 de `Vida` (2010), de 3:14 (MusicBrainz). Según los datos de su ficha de Genius, editada por la comunidad: productor Kpú y fecha de publicación 20 de junio de 2010.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy, 28-dic-2026. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- La pieza se abre con una intervención hablada previa al primer verso, atribuida en la transcripción —con una marca de incertidumbre— a Eduardo Galeano. Su función en mi lectura es programática: plantear la unidad como tarea colectiva que no exige borrar la diversidad.
+- El primer verso se presenta como una declaración de trayectoria y oficio: años dedicados a escribir, incomprensión del entorno y motivación sostenida por una minoría receptiva. El rap aparece allí no como exhibición de dureza, sino como práctica capaz de construir memoria y conciencia.
+- El estribillo, repetido entre versos, cambia el tono: en lugar de pedir seguidores, invita a acompañar, abrir los ojos y reflexionar. Esa insistencia convierte la canción en una convocatoria más que en una simple exhibición del intérprete.
+- El cierre rebaja deliberadamente la escala del gesto individual: lo aportado se describe como una contribución pequeña frente a problemas enormes, insuficiente en solitario y orientada a sumarse a un esfuerzo común, con referencias a la cultura y a los héroes venezolanos.
+
+**Lo que no se afirma.** No localicé un significado oficial declarado por el autor ni un estudio académico sobre esta canción en las fuentes accesibles hoy. La letra de Genius la edita la comunidad y puede contener erratas; la propia transcripción marca con incertidumbre la atribución de la introducción hablada.
+
+**Fuentes:** genius.com; es.wikipedia.org.
+
+## ❓ Trigésima canción estudiada: «Quien eres?» (lectura propia, 28-dic-2026)
+
+**Ficha medida.** Pista 14 de `Vida` (2010), de 4:14 (MusicBrainz). Según los datos de su ficha de Genius, editada por la comunidad: productor Kpú y fecha de publicación 20 de junio de 2010.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy, 28-dic-2026. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- La forma es interrogativa de principio a fin: la pregunta del título funciona menos como curiosidad que como examen de identidad. El interlocutor es interpelado una y otra vez a definirse dentro del hip hop, y su silencio forma parte del efecto dramático.
+- El primer verso contrapone una memoria del rap como instrumento de paz y comunidad con perfiles críticos que, a juicio del hablante, no aportan nada: hablan desde fuera, buscan atención o se aprovechan del trabajo ajeno sin sostener a los suyos.
+- El segundo verso amplía el retrato hacia figuras reconocibles del medio: quien solo domina un elemento, quien persigue los medios o la fama, quien modifica su acento para parecer más creíble y quien evita decir lo que ocurre en su propio país.
+- El tercero se concentra en la técnica vacía: velocidad, métrica y demostración de habilidad sin contenido verificable. El estribillo bilingüe, repetido, declara una pertenencia al hip hop real y desplaza la discusión desde el estilo hacia la credibilidad.
+
+**Lo que no se afirma.** No localicé un significado oficial declarado por el autor ni un estudio académico sobre esta canción en las fuentes accesibles hoy. La letra de Genius la edita la comunidad y puede contener erratas, en especial en pasajes bilingües y coloquiales de transcripción delicada.
+
+**Fuentes:** genius.com; es.wikipedia.org.
+
+## 🧊 Trigésima primera canción estudiada: «Ley de hielo» (lectura propia, 28-dic-2026)
+
+**Ficha medida.** Pista 16 de `Vida` (2010), de 3:33 (MusicBrainz). Según los datos de su ficha de Genius, editada por la comunidad —donde el título figura como «Ley del Hielo»—: productor Kpú y fecha de publicación 20 de junio de 2010.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy, 28-dic-2026. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- La canción adopta la voz de un niño que interpreta una ausencia como si fuera un juego de escondite. La figura buscada está presente para él en ciertos momentos, pero no responde; el silencio se vive como un castigo prolongado y la búsqueda se repite sin resultado.
+- El estribillo organiza esa experiencia como un círculo: contar, cerrar los ojos, intentar alcanzar a la figura y volver a no encontrarla. La promesa infantil de portarse mejor para merecer respuesta contrasta con la imposibilidad de negociar con lo que el niño no entiende.
+- En los versos, el hogar empieza a cambiar: los hermanos ya no están, el padre se muestra distante y aparecen visitas médicas y una mujer que el niño rechaza como sustituta. Leí ese desplazamiento como el momento en que la explicación doméstica deja de sostener al personaje.
+- El refrán final abandona progresivamente el juego y se convierte en una decisión de búsqueda sin límites conocidos. La canción queda así entre duelo, confusión infantil y resistencia a aceptar lo que otros intentan hacerle ver.
+
+**Lo que no se afirma.** No localicé un significado oficial declarado por el autor ni un estudio académico que verifique las lecturas biográficas circulantes; la biografía breve de la ficha de Genius es también texto de la comunidad y no la trato como fuente primaria. La letra editada por la comunidad puede contener erratas.
+
+**Fuentes:** genius.com; es.wikipedia.org.
+
+## 🌇 Trigésima segunda canción estudiada: «Epilogo» (lectura propia, 28-dic-2026)
+
+**Ficha medida.** Pista 17 de `Vida` (2010), de 7:08 (MusicBrainz). Según los datos de su ficha de Genius, editada por la comunidad: participación de Lil Supa, productor Kpú y fecha de publicación 20 de junio de 2010.
+
+**Texto leído:** la letra completa, obtenida de Genius hoy, 28-dic-2026. Se cita la fuente; **no se reproduce la letra**.
+
+**Lectura propia (interpretación mía, no del autor):**
+
+- Contrariamente a lo que podría sugerir su posición final y su duración, no es una pieza principalmente hablada: la transcripción muestra dos versos muy largos, compartidos e entrelazados entre Canserbero y Lil Supa, un estribillo repetido con mezcla de inglés y español, un puente declamado y un cierre coral.
+- Su extensión se explica por acumulación: defensa del oficio, respuesta a críticos y recién llegados, reivindicación del trabajo constante de escritura y contraste entre el respeto ganado con hechos y la visibilidad buscada por otros caminos.
+- En el primer verso se insinúa una distinción entre el nombre artístico y la persona que escribe tras él, asociada respectivamente a la confrontación pública y a una búsqueda de despertar colectivo. El segundo verso extiende la polémica a la escena venezolana y latinoamericana y a un modelo de rap percibido como fácil o comercial.
+- El puente final funciona como despedida y lista de pertenencia: nombra colaboradores, compañeros y lugares, y separa a quienes permanecen cerca de quienes solo han criticado. Leída en el álbum, la pieza actúa menos como epílogo narrativo que como manifiesto de cierre y de continuidad.
+
+**Lo que no se afirma.** No localicé un significado oficial declarado por el autor ni un estudio académico sobre esta canción en las fuentes accesibles hoy. La letra de Genius la edita la comunidad y puede contener erratas; la transcripción presenta además alternancias de voces y fragmentos bilingües difíciles de fijar con certeza.
+
+**Fuentes:** genius.com; es.wikipedia.org.
+
 ## 🔗 Enlaces
 
 Enlaces de la ficha y de las fuentes principales (las canciones citan sus fuentes por nombre):

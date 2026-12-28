@@ -1,7 +1,7 @@
 {
  "fecha": "2026-12-28",
  "archivos": 16032,
- "huella": "38eb1355e049bfe656eac958af7d27ca4cea7fe81c2e8f01fe5d4121a085bceb",
+ "huella": "650336d46f7b8631cd709dd447174d4d3ee19d5cca686c48b81f66b50db6da8f",
  "anterior": "a1cdd18d98f694f258ae8703345d3c492835fb8fbdcc22fc3e3d0ca4bcf1c068",
  "tabla": {
   ".github/ISSUE_TEMPLATE/config.yml": "dcf920ae3992f211fdd9f6178d7510821127490416b00d55d7598ed22abdbae9",
@@ -2211,8 +2211,8 @@
   "guia-bandita/publicaciones/05-fundamentos-PRIVADA.md": "f6ddf7e6e393637b36da5300f58cf680ac7de6de715b5766189b7c3eba93690b",
   "guia-bandita/publicaciones/05-fundamentos.md": "5729c39f8e1e5aedee1e272dfd12560eacfb7e68a9d7a3bde06faeabcabde8a8",
   "guia-bandita/publicaciones/06-canserbero-META.md": "ece7b4b1f4418c6d6c9d22be43c4e2a7eec2f41d77aee3d72a60e70295070936",
-  "guia-bandita/publicaciones/06-canserbero-PRIVADA.md": "a80ce2fa541d8c5f8d6fb4df924b91837e35c691cb331f70c88c08eb7b6fb9ec",
-  "guia-bandita/publicaciones/06-canserbero.md": "998c013de6610a938126bdd149ea9b70c0ccb6d90ec0a38c9e6638071a47d275",
+  "guia-bandita/publicaciones/06-canserbero-PRIVADA.md": "f1ccddbeeec5046ef4abcc86ba08eb1a47ddd04200b7ca665714bcb928dc3022",
+  "guia-bandita/publicaciones/06-canserbero.md": "1967913a829923f7211f7beffbda02097d0773d02c6a15fc783fd8655a28f4cc",
   "guia-bandita/publicaciones/07-shizuku-omnishizuku-META.md": "805cc18c6b18f415ed368be2268cf4a00f6f90b6819f6e906ebc202d1dacc390",
   "guia-bandita/publicaciones/07-shizuku-omnishizuku-PRIVADA.md": "1cb7637e0fed27dadc062bdf83579cbfe6512bc039c01ed749a27c3e94dd6054",
   "guia-bandita/publicaciones/07-shizuku-omnishizuku.md": "59925dcee2fcefdd50391b2a2091982493e99d887e6670c9a91b45722134e5ed",
