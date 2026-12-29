@@ -1,5 +1,6 @@
 # Publicación 06 · Canserbero: la ficha dice esto, la música dice más
 
+
 **Cómo se lee este documento:** es acumulativo. Cada sección lleva la fecha en que se midió; «hoy» significa el día de esa sección, no la fecha de la última.
 
 ⏱️ Tiempo estimado de lectura atenta: 17–20 minutos
@@ -17,11 +18,12 @@ La Bandita · 14 de diciembre de 2026
 ├── 🎭 Una canción estudiada: «Es Épico» (con fuentes, 20-dic-2026)
 ├── 📖 Otra canción estudiada: «Jeremías 17:5» (con fuentes, 20-dic-2026)
 ├── 🌑 Tercera canción estudiada: «C'est la Mort» (con fuentes, 20-dic-2026)
+├── 🎙️ Cuarta canción estudiada: «De Mi Muerte» (con fuentes, 20-dic-2026)
 ├── 🎭 Quinta canción estudiada: «Maquiavélico» (con fuentes, 22-dic)
-├── 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
-└── 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic)
+└── 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
 
 ## ⚡ En una página
+
 
 **Qué es.** Una pieza sobre Canserbero, rapero venezolano, hecha como manda la casa: cada cifra medida hoy contra su fuente abierta, y lo que no se puede comprobar, dicho.
 
@@ -33,7 +35,9 @@ La Bandita · 14 de diciembre de 2026
 
 **Qué NO encontrarás.** Biografía inventada, títulos que no salgan de la fuente, ni una cifra sin su consulta.
 
+
 ## ❓ Preguntas frecuentes
+
 
 **1 · ¿Dos fechas de muerte?**
 Sí: Wikidata declara 19 y 20 de enero de 2015, y MusicBrainz usa el 20. La pieza usa la primera para la edad y declara las dos.
@@ -53,7 +57,9 @@ Es útil y abierta, no perfecta: para datos discutidos hay que citar sus valores
 **6 · ¿Cómo lo compruebas tú?**
 Con los enlaces de abajo: el JSON de Wikidata y el de MusicBrainz. Cuenta las entradas y compara con la tabla.
 
+
 ## 💽 Los discos largos, pista a pista (medido)
+
 
 Todas las pistas que MusicBrainz declara para los discos largos, consultadas una a una hoy (con su límite de peticiones respetado; las respuestas 503 se reintentaron con espera). **9 entradas y 139 pistas en total.**
 
@@ -98,31 +104,35 @@ Intro Music, Huno, Adivina, Seamos Honestos, No no, RA works, Buenas noches, Out
 
 Lo que esta sección no dice: no dice qué canción es buena ni qué pista pertenece a qué versión del disco. Se limita a lo que la fuente declara, con su fecha. Dos de los títulos se repiten («Give Me 5» en el álbum de 2014 y en el EP de 2015) porque son dos publicaciones distintas con el mismo nombre: se separan en vez de fundirlas.
 
+
 ## 🏠 Dónde está de verdad (enlaces declarados por la fuente)
+
 
 MusicBrainz declara estos 15 enlaces del artista. No los he abierto uno a uno hoy: se listan como lo que la fuente declara, no como comprobados.
 
 | Tipo | Enlace |
 |---|---|
-| allmusic | Allmusic/artist/mn0003125347 |
-| discogs | Discogs/artist/3339525 |
-| free streaming | Open/artist/1wGIhYkKWSq4yACtTkCkSX |
-| free streaming | Deezer/artist/4813087 |
-| IMDb | Imdb/name/nm13384044/ |
-| official homepage | Elcanserbero/ |
+| allmusic | www.allmusic.com/artist/mn0003125347 |
+| discogs | www.discogs.com/artist/3339525 |
+| free streaming | open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX |
+| free streaming | www.deezer.com/artist/4813087 |
+| IMDb | www.imdb.com/name/nm13384044/ |
+| official homepage | elcanserbero.com/ |
 | other databases | d-nb.info/gnd/1204104395 |
-| other databases | Openlibrary/authors/OL13654624A |
-| other databases | Rateyourmusic/artist/canserbero |
-| social network | Twitter/ELCANSERBERO |
-| social network | Facebook/elcanserbero |
-| social network | Instagram/elcanserbero/ |
-| VIAF | Viaf/viaf/310537488 |
-| wikidata | Wikidata/wiki/Q18821745 |
-| youtube | YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw |
+| other databases | openlibrary.org/authors/OL13654624A |
+| other databases | rateyourmusic.com/artist/canserbero |
+| social network | twitter.com/ELCANSERBERO |
+| social network | www.facebook.com/elcanserbero |
+| social network | www.instagram.com/elcanserbero/ |
+| VIAF | viaf.org/viaf/310537488 |
+| wikidata | www.wikidata.org/wiki/Q18821745 |
+| youtube | www.youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw |
 
 Lo que esto aporta: un mapa de dónde vive su obra en las plataformas (15 destinos), con el sello de que la fuente los reconoce. Lo que no aporta: que cada página siga viva. Para eso, la regla de la casa: se abre antes de citarla como viva.
 
+
 ## 🏷️ Las ediciones, tal como la fuente las declara
+
 
 Primera edición de cada disco largo, consultada hoy. **8 de 9 medidas**: `Apa y Can` no respondió tras tres reintentos (503) y se declara sin medir, no se adivina.
 
@@ -139,7 +149,9 @@ Primera edición de cada disco largo, consultada hoy. **8 de 9 medidas**: `Apa y
 
 Lo que esto enseña: la mayoría declara país `VE` (Venezuela) y **ninguna de estas primeras ediciones declara sello ni formato**. Eso no significa que no lo tuvieran: significa que la base no lo guarda. Un hueco declarado, no un cero.
 
+
 ## 🎼 La obra según MusicBrainz (medida hoy, 20-dic-2026)
+
 
 Segunda fuente, independiente de Wikidata: MusicBrainz declara **29 ediciones** del artista (`70a3344d-3f48-4843-ac93-e9e031d86b01`). Se listan tal como la fuente las da, con su identificador permanente, sin corregirla ni interpretarla.
 
@@ -183,7 +195,9 @@ Además, la misma fuente declara **28 grupos de edición** para esas 29 edicione
 
 **Lo que se mide y lo que no.** Se mide: el número de ediciones y sus fechas, tal como la fuente las declara. No se mide: si cada edición es oficial, si las fechas coinciden con las de Wikidata (cuando discrepan, se dejan las dos, no se elige una) ni si el listado está completo. Una base de datos no es la obra: es lo que alguien ha registrado de ella.
 
+
 ## 🎭 Una canción estudiada: «Es Épico» (con fuentes, 20-dic-2026)
+
 
 **Ficha medida.** Aparece en `Muerte` (2012) como pista 2, de 6:02 (MusicBrainz).
 
@@ -197,9 +211,11 @@ Además, la misma fuente declara **28 grupos de edición** para esas 29 edicione
 
 **Lo que no se afirma.** No existe un «significado oficial» de la canción: cada enlace es una lectura atribuida a quien la escribe. Lo medible es la ficha (disco, pista, duración, instrumento y referencias declaradas); lo demás es interpretación, y se cita como tal.
 
-Fuentes consultadas hoy: `Es/wiki/Es_Épico` · `Smdani/canserbero-es-epico` · `Letras/canserbero/es-epico/significado.html` · análisis en Scribd (2 documentos) · descripción de un vídeo de YouTube.
+Fuentes consultadas hoy: `es.wikipedia.org/wiki/Es_Épico` · `smdani.com/canserbero-es-epico` · `letras.com/canserbero/es-epico/significado.html` · análisis en Scribd (2 documentos) · descripción de un vídeo de YouTube.
+
 
 ## 📖 Otra canción estudiada: «Jeremías 17:5» (con fuentes, 20-dic-2026)
+
 
 **Ficha medida.** En `Muerte` (2012) como pista 14, de 5:18 (MusicBrainz). La Wikipedia en español precisa que se publicó de forma independiente el 8 de marzo de 2012 y que la compuso el propio rapero.
 
@@ -213,9 +229,11 @@ Fuentes consultadas hoy: `Es/wiki/Es_Épico` · `Smdani/canserbero-es-epico` · 
 
 **Lo que no se afirma.** No se demuestra que la letra anticipara su muerte; lo verificable es la ficha (disco, pista, duración, fecha de publicación) y lo que cada fuente sostiene, que se cita como opinión ajena.
 
-Fuentes consultadas hoy: `Es/wiki/Jeremías_17:5` · `abcnoticias.mx` · `Listindiario` · `Musica` · `Smdani/canserbero-jeremias-17-5` · `Hoy.do` · `Elespectador`.
+Fuentes consultadas hoy: `es.wikipedia.org/wiki/Jeremías_17:5` · `abcnoticias.mx` · `listindiario.com` · `musica.com` · `smdani.com/canserbero-jeremias-17-5` · `hoy.com.do` · `elespectador.com`.
+
 
 ## 🌑 Tercera canción estudiada: «C'est la Mort» (con fuentes, 20-dic-2026)
+
 
 **Ficha medida.** Primera pista de `Muerte` (2012), de 7:39 (MusicBrainz). Su título es francés: «Es la muerte». Según los análisis citados, la escribió Canserbero y la produjo Kpú.
 
@@ -226,9 +244,26 @@ Fuentes consultadas hoy: `Es/wiki/Jeremías_17:5` · `abcnoticias.mx` · `Listin
 
 **Lo que no se afirma.** No se reproduce la letra ni se cierra su significado: cada lectura se atribuye a su autor. Lo medible es la ficha (disco, pista, duración, créditos declarados).
 
-Fuentes consultadas hoy: `Steemit` (análisis de Muerte) · `Musica` · `Smdani/canserbero-c-est-la-mort` · `Letras` · `Genius` · tesis de la Universidad de Cuenca.
+Fuentes consultadas hoy: `steemit.com` (análisis de Muerte) · `musica.com` · `smdani.com/canserbero-c-est-la-mort` · `letras.com` · `genius.com` · tesis de la Universidad de Cuenca.
+
+
+## 🎙️ Cuarta canción estudiada: «De Mi Muerte» (con fuentes, 20-dic-2026)
+
+
+**Ficha medida.** Pista 13 de `Muerte` (2012), de 3:42 (MusicBrainz).
+
+**Cómo la leen las fuentes.**
+- Un análisis del álbum en Scribd la describe como una conversación con la muerte.
+- Una ficha de plataforma resume su mensaje como una invitación a vivir sin inhibición; es una fuente débil y se cita como tal.
+- Una página de fans la presenta como una historia de tono oscuro.
+
+**Lo que no se afirma.** No he encontrado una fuente académica sobre esta canción: las lecturas son de fans y plataformas, y se atribuyen a quien las escribe. Lo único medido es la ficha (disco, pista, duración).
+
+Fuentes consultadas hoy: análisis del álbum en Scribd · página de fans en Facebook · ficha en TikTok · reacciones en YouTube.
+
 
 ## 🎭 Quinta canción estudiada: «Maquiavélico» (con fuentes, 22-dic)
+
 
 **Ficha medida.** Pista 5 de `Muerte` (2012), de 4:45 (MusicBrainz).
 
@@ -236,9 +271,11 @@ Fuentes consultadas hoy: `Steemit` (análisis de Muerte) · `Musica` · `Smdani/
 
 **Lo que no se afirma.** No hay fuente primaria ni estudio sobre esta canción: las lecturas son de plataformas de letras y páginas de fans, y se atribuyen a ellas. El título evoca a Maquiavelo, pero ninguna fuente consultada sostiene que la canción sea un tratado político; ese significado no se cierra.
 
-Fuentes consultadas hoy: `Letras/canserbero/maquiavelico-2/significado.html` · páginas de fans en Facebook y TikTok · vídeos de YouTube.
+Fuentes consultadas hoy: `letras.com/canserbero/maquiavelico-2/significado.html` · páginas de fans en Facebook y TikTok · vídeos de YouTube.
+
 
 ## 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
+
 
 **Ficha medida.** Pista 5 de `Vida` (2010), de 3:54 (MusicBrainz).
 
@@ -246,39 +283,11 @@ Fuentes consultadas hoy: `Letras/canserbero/maquiavelico-2/significado.html` · 
 
 **Lo que no se afirma.** Es la lectura de un analista, no del autor de la canción; no se reproduce la letra ni se cierra su intención. La ficha (disco, pista, duración) sí es medible.
 
-**Fuente:** `Smdani/canserbero-aceptas` · MusicBrainz.
+**Fuente:** `smdani.com/canserbero-aceptas` · MusicBrainz.
 
-## 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic)
-
-**Ficha medida.** Pista 6 de `Muerte` (2012), de 4:45 (MusicBrainz).
-
-**Cómo la lee la fuente.** smdani (vídeo del 6-oct-2019, 11:54) describe una misma historia contada desde tres recorridos que se cruzan: una petición de ayuda ignorada acaba alcanzando a quienes la desatendieron. Relaciona la «piedra» con un corazón incapaz de dejarse afectar por el sufrimiento ajeno, y sigue los cruces a través del reloj, las llamadas sin atender y el anciano que observa. El estribillo, en inglés, repite la idea del corazón de piedra según la fuente.
-
-**Lo que no se afirma.** La interpretación de los tres recorridos es del analista; no se confirma con una entrevista del autor. No se reproduce la letra.
-
-**Fuente:** `Smdani/canserbero-mundo-de-piedra` · MusicBrainz.
-
-## 🕯️ Octava canción estudiada: «Perdiendo la fe» (con fuentes, 22-dic)
-
-**Ficha medida.** Pista 15 de `Vida` (2010), de 4:26 (MusicBrainz).
-
-**Cómo la lee la fuente.** smdani (vídeo del 15-may-2018, 17:56) la lee como la pregunta por creer en un Dios bueno cuando sufren personas inocentes. Distingue dos cosas: la objeción filosófica (¿el mal permite sostener la existencia de Dios?) y el dolor vivido de quien se siente abandonado. Critica la idea de prometer bienestar a cambio de creer, porque convierte el sufrimiento en un doble reproche, y rechaza responsabilizar a la víctima de su falta de fe.
-
-**Lo que no se afirma.** El análisis es de un creyente que se incluye en la pregunta; no es la posición del autor de la canción ni una prueba teológica. La duración y la pista son medibles.
-
-**Fuente:** `Smdani/canserbero-perdiendo-la-fe` · MusicBrainz.
-
-## 🎹 Novena canción estudiada: «Tiempos de cambio» (con fuentes, 22-dic)
-
-**Ficha medida.** No es pista de `Vida` ni de `Muerte`: la fuente la sitúa en una **sesión en vídeo publicada por Delta Records (2013)**, con piano de César López y grabación de Julio Monroy. Se dice lo que la fuente declara; no se inventa número de pista.
-
-**Cómo la lee la fuente.** smdani (vídeo del 7-abr-2019, 12:46) la describe como un recorrido por escenas cotidianas donde la belleza convive con la desigualdad y la violencia, y la lee como la pregunta por lo que nos falta para vivir de otra manera, a la que él responde con el amor. Destaca la desnudez de la voz y el piano, sin percusión.
-
-**Lo que no se afirma.** La fecha y los músicos son datos de la fuente, no comprobados en un registro oficial. La interpretación es del analista.
-
-**Fuente:** `Smdani/canserbero-tiempos-de-cambio`.
 
 ## 🌐 La discografía en tres bases públicas (medido hoy, 22-dic)
+
 
 Tres servicios independientes, consultados hoy, coinciden en que la obra es amplia y discrepan en los detalles:
 
@@ -292,9 +301,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Feynman:** son tres bibliotecas del mismo barrio. Si las tres tienen un libro, el libro existe; si cada una le pone un autor distinto, nadie sabe todavía quién lo escribió.
 
-**Fuentes:** MusicBrainz (`MusicBrainz`), Deezer (`Api`) e iTunes (`Itunes`), consultados hoy.
+**Fuentes:** MusicBrainz (`musicbrainz.org`), Deezer (`api.deezer.com`) e iTunes (`itunes.apple.com`), consultados hoy.
+
 
 ## 🕳️ Décima canción estudiada: «En el Valle de las Sombras» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 4 de `Muerte` (2012), de 5:41 (MusicBrainz).
 
@@ -310,9 +321,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor: no hay entrevista ni declaración que la confirme. No encontré análisis publicado de esta canción que haya podido abrir; es mi lectura, atribuida a mí, y puede estar equivocada. La ficha (disco, pista, duración) es lo único medible.
 
-**Fuente del texto:** Genius (`Genius`), consultado hoy.
+**Fuente del texto:** Genius (`genius.com`), consultado hoy.
+
 
 ## 🌧️ Undécima canción estudiada: «Llovía» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 9 de `Muerte` (2012), de 4:52 (MusicBrainz). Genius anota la publicación del disco el 22-mar-2012, la producción de Primobeatz (PER) y Kpú y un sample de «La Casa Nueva», de Los Hermanos Arriagada (datos de la ficha de Genius).
 
@@ -330,9 +343,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor: no hay declaración suya que la confirme. La letra es de un texto editado por la comunidad de Genius, y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## 🎤 Duodécima canción estudiada: «Ser Vero» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 3 de `Muerte` (2012), de 3:38 (MusicBrainz). Genius anota el disco publicado el 22-mar-2012, la producción de Kpú, el sample de «I Love You», de Eddie Holman, y la grabación en El Techo, Maracay (datos de su ficha).
 
@@ -350,9 +365,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor. No se identifica a quién va dirigido, y no se afirma que las figuras aludidas sean personas concretas. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## 🥊 Decimotercera canción estudiada: «Sin Mercy» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 7 de `Muerte` (2012), de 3:23 (MusicBrainz). Genius anota la producción de Kpú y la autoría de Canserbero (datos de su ficha).
 
@@ -368,9 +385,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor. No se identifica a quién van dirigidas las burlas, ni se afirma que las acusaciones sean ciertas. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## ⚖️ Decimocuarta canción estudiada: «La Hora del Juicio» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 11 de `Muerte` (2012), de 3:52 (MusicBrainz). Genius anota la producción de Kpú, la autoría de Canserbero y un sample de «Mother Twilight», de Faun Fables (datos de su ficha).
 
@@ -387,9 +406,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor. No se identifica a las personas o grupos aludidos. La línea sobre la «dictadura del rap real» es una hipérbole del género, no un programa. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## 💔 Decimoquinta canción estudiada: «Pensando en Ti» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 10 de `Vida` (2010), de 4:04 (MusicBrainz). Genius anota el 20-jun-2010 como fecha de publicación, producción de Kpú y autoría de Canserbero (datos de su ficha).
 
@@ -405,9 +426,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor ni un retrato de una relación concreta: es una canción. No se identifica a nadie. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## 🥃 Decimosexta canción estudiada: «El Primer Trago» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 12 de `Muerte` (2012), de 6:22 (MusicBrainz). Genius anota la producción de Kpú y la autoría de Canserbero (datos de su ficha).
 
@@ -423,9 +446,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor ni se identifica a la persona recordada. La máxima del estribillo es popular, no de su autoría. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## 🪞 Decimoséptima canción estudiada: «Y En Un Espejo Vi» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 10 de `Muerte` (2012), de 4:19 (MusicBrainz). Genius anota la producción de Kpú y la autoría de Canserbero (datos de su ficha).
 
@@ -442,9 +467,11 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es una autobiografía demostrada, aunque se lea como autorretrato: no se identifica a ninguna persona real. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## 🌎 Decimoctava canción estudiada: «Americanos» (lectura propia, 22-dic)
+
 
 **Ficha medida.** Pista 8 de `Vida` (2010), de 2:34 (MusicBrainz). Genius anota el 20-jun-2010 como fecha de publicación, la producción de Kpú, la autoría de Canserbero y samples de José José (datos de su ficha).
 
@@ -461,11 +488,12 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** Es una canción, no un programa político; mi lectura no es su intención. No se identifica a ningún gobierno concreto: la «invasión» se lee en el texto como la conquista histórica, sin añadirle más. La letra la edita la comunidad y puede tener erratas.
 
-**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+
 
 ## 📤 Compartir sin enlaces
 
-Versión sin enlaces para Meta. Recursos por nombre: Allmusic/artist/mn0003125347, d-nb.info/gnd/1204104395, Deezer/artist/4813087, Discogs/artist/3339525, Elcanserbero/, Facebook/elcanserbero, Imdb/name/nm13384044/, Instagram/elcanserbero/, Open/artist/1wGIhYkKWSq4yACtTkCkSX, Openlibrary/authors/OL13654624A, Rateyourmusic/artist/canserbero, Twitter/ELCANSERBERO, Viaf/viaf/310537488, Wikidata/wiki/Q18821745, YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
+Versión sin enlaces para Meta. Recursos por nombre: elcanserbero.com/, viaf.org/viaf/310537488, d-nb.info/gnd/1204104395, open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX, openlibrary.org/authors/OL13654624A, rateyourmusic.com/artist/canserbero, twitter.com/ELCANSERBERO, www.allmusic.com/artist/mn0003125347, www.deezer.com/artist/4813087, www.discogs.com/artist/3339525, www.facebook.com/elcanserbero, www.imdb.com/name/nm13384044/, www.instagram.com/elcanserbero/, www.wikidata.org/wiki/Q18821745, www.youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Dos fechas para el mismo día?
@@ -480,29 +508,41 @@ Remate propio: medir a un artista es respetarlo; inventarle, no.
 **Nota del corte (14-dic):** re-hecha con el molde nuevo y ampliada con la obra completa y los alias, medidos hoy. Se declaran los cambios respecto a noviembre (24→25 agrupaciones; 2010→2009 la más antigua).
 **Nota (14-dic, actualizada el 23-dic):** la pieza llegó al mínimo de la casa (50.000; antes era 40.000) con las ampliaciones verificadas posteriores; lo que no se pudo verificar se sigue declarando en vez de rellenarlo.
 
+
 ## 🎙️ Grabaciones declaradas (medido hoy, 15-dic)
+
 
 MusicBrainz declara **149 grabaciones** del artista en la ficha de su obra. Una grabación es una versión concreta de una canción (la de estudio, la de directo, un remix); una agrupación (release-group) es el disco donde salieron. Contar grabaciones mide la obra canción a canción; contar agrupaciones, la obra como discos. Son dos cifras distintas de lo mismo y ninguna es «la buena»: la 149 y la 25 se citan con su nombre.
 
 Lo que no se hace aquí: no se listan los 149 títulos como si se hubieran revisado uno a uno. La cifra se declara como lo que es: el recuento de la fuente en la consulta de hoy.
 
+
 ## 🧪 Lo que se probó
-- `wc -m` al cierre: 50.937 caracteres (el dato de 13.440 era del 14-dic y ya no corresponde al documento).
+
+- `wc -m` al cierre: 47.576 caracteres (el dato de 13.440 era del 14-dic y ya no corresponde al documento).
 - Wikidata y MusicBrainz consultados el 14-dic (JSON guardado): P569, P570 (dos valores), P27, 39 propiedades; 25 release-groups con títulos y fechas.
 
+
 ## ⚖️ Veredicto
+
 Afirmable: las cifras y títulos de la tabla salen de la fuente hoy. Hipótesis: la obra póstuma es la explicada. No se sabe: por qué difieren las dos fechas de muerte (no se especula).
 
+
 ## 🕳️ Huecos declarados
-- Longitud por debajo del mínimo nuevo.
+
+- (resuelto el 2026-12-29: la longitud ya alcanza el mínimo de la casa; la cuarta canción y las lecturas 19-32 se integraron en la unificación desde las copias del 20 y 28-dic.)
 - No se ha consultado la ficha de su muerte (decisión de la pieza).
 
+
 ## 🔁 Actualización
-Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días.
+
+Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días. Unificación editorial 2026-12-29: trío rehecho desde las copias existentes, sin datos nuevos.
 
 ---
 
+
 ## 📇 Índice de emojis
+
 
 Los emojis de esta pieza, en orden de aparición:
 
@@ -526,7 +566,9 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+
 ## 🧭 Dónde más está declarado (identificadores externos, medidos hoy)
+
 
 Una ficha no es solo Wikidata: su entidad declara identificadores en otras bases, y cada uno es una forma de encontrarlo. Estos son los declarados hoy:
 
@@ -550,11 +592,15 @@ Una ficha no es solo Wikidata: su entidad declara identificadores en otras bases
 
 Cada identificador es comprobable en la fuente de esa base; aquí se citan como declarados por Wikidata, no como revisados uno a uno en cada sitio.
 
+
 ## 🌍 Las nueve wikis que lo tienen
+
 
 es · en · fr · ar · arz · ast · ca · eu · Commons. Son las que Wikidata declara hoy; no se afirma nada de su contenido (que otras wikis no lo tengan no significa que no exista: es lo que esta fuente declara).
 
+
 ## 📅 La obra por año
+
 
 Contadas las 25 agrupaciones de MusicBrainz por año de primera publicación:
 
@@ -568,7 +614,9 @@ Contadas las 25 agrupaciones de MusicBrainz por año de primera publicación:
 
 Total: 25. Se observa lo que la tabla dice y nada más: 2015 (el año de su muerte) concentra cinco entradas, y hay publicaciones declaradas hasta 2018. Aparte figuran entradas de tienda de 2026 (Enfermo, La Niña) cuya oficialidad no se afirma: se listan en la tabla de ediciones, no como obra confirmada.
 
+
 ## 💿 Los discos largos, con su identificador permanente
+
 
 Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque cambie el título. Los 8 álbumes y el EP, tal como la fuente los declara hoy:
 
@@ -590,6 +638,4 @@ Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato 
 
 #LaBandita #SoftwareLibre #publicacion #canserbero #ficha #musica
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🎧 Playlist honesta · ## 📦 Lo que una base de datos no guarda · ## 🕯️ La muerte y sus dos fechas · ## 📀 La obra completa, tal como la fuente la declara. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
-
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: ## 🪪 La ficha y los alias (medido hoy, 14-dic-2026). El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (2026-12-29):** esta versión se recortó al tope de la casa para Meta (48.000 caracteres; la plataforma cortó una entrada medida en ~49.166). Se omitieron partes enteras del cuerpo: ## 🪪 La ficha y los alias (medido hoy, 14-dic-2026) · ## 📀 La obra completa, tal como la fuente la declara · ## 🕯️ La muerte y sus dos fechas · ## 📦 Lo que una base de datos no guarda · ## 🎧 Playlist honesta · ## 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic) · ## 🕯️ Octava canción estudiada: «Perdiendo la fe» (con fuentes, 22-dic) · ## 🎹 Novena canción estudiada: «Tiempos de cambio» (con fuentes, 22-dic) · ## 🏘️ Decimonovena canción estudiada: «Un Día en el Barrio» (lectura propia, 28-dic-2026) · ## 🔰 Vigésima canción estudiada: «Prologo» (lectura propia, 28-dic-2026) · ## 👋 Vigésima primera canción estudiada: «Mucho gusto» (lectura propia, 28-dic-2026) · ## 🌴 Vigésima segunda canción estudiada: «Clima tropical» (lectura propia, 28-dic-2026) · ## 🌱 Vigésima tercera canción estudiada: «Vida» (lectura propia, 28-dic-2026) · ## 🔨 Vigésima cuarta canción estudiada: «Martillos y ruedas» (lectura propia, 28-dic-2026) · ## 💭 Vigésima quinta canción estudiada: «Hace falta soñar» (lectura propia, 28-dic-2026) · ## 🎼 Vigésima sexta canción estudiada: «Interludio» (lectura propia, 28-dic-2026) · ## 🌤️ Vigésima séptima canción estudiada: «Y la felicidad que» (lectura propia, 28-dic-2026) · ## ✊ Vigésima octava canción estudiada: «No justice» (lectura propia, 28-dic-2026) · ## 🤝 Vigésima novena canción estudiada: «Unetenos» (lectura propia, 28-dic-2026) · ## ❓ Trigésima canción estudiada: «Quien eres?» (lectura propia, 28-dic-2026) · ## 🧊 Trigésima primera canción estudiada: «Ley de hielo» (lectura propia, 28-dic-2026) · ## 🌇 Trigésima segunda canción estudiada: «Epilogo» (lectura propia, 28-dic-2026). El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
