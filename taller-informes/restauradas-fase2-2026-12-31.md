@@ -1,0 +1,1538 @@
+# Inventario y restauraciones · Fase 2, lote 1
+
+**Fecha de corte:** 31 de diciembre de 2026. **Rama:** `fork/14-brujula`, confirmada en `f0b992a` antes del trabajo. El commit de esta tarea es local; no se hizo push.
+
+## Método y límites
+
+Se contaron los ficheros reales con recorridos recursivos de `Path.rglob` y se midieron extensiones, años explícitos en nombres y directorios. Los temas se infieren mecánicamente del nombre; no se presentan como categorías editoriales confirmadas. En unidades candidatas se cotejaron títulos, contenido y secciones en `publicaciones/`. La foto vigente externa es `entorno-de-herramientas-de-trabajo/taller-informes/foto-publicaciones-2026-12-31.md`; se usó solo en lectura.
+
+El archivo `archivo-viejo/indices/temas-de-las-piezas-viejas.txt` tiene 362 entradas no vacías. Contraste de cada entrada contra el comienzo del nombre base de los 1.086 ficheros: las 362 (100 %) aparecen como prefijo de al menos un fichero; no hay entradas sin correspondencia. Las 724 restantes son documentos auxiliares u otras variantes que no tienen una entrada propia en el índice. El índice sí cubre las piezas nombradas, pero no todo el archivo; se cuenta su cobertura por prefijo, no como igualdad de fichero.
+
+## Conteo completo por bloque
+
+| Bloque | Ficheros | Bytes | Caracteres UTF-8 decodificados | Extensiones | Años explícitos en nombre |
+|---|---:|---:|---:|---|---|
+| `archivo-viejo/` | 1,086 | 96,180,186 | 95,178,988 | .b64: 4, .html: 367, .json: 256, .md: 432, .py: 23, .tsv: 1, .txt: 3 | 2000: 2, 2014: 1, 2019: 1, 2026: 823, 2027: 3, 2048: 1, 2065: 1 |
+| `partes/` | 306 | 695,277 | 679,517 | .md: 306 | 2027: 1 |
+| `borradores/` | 30 | 64,101 | 61,156 | .md: 30 | ninguno |
+| `publicaciones-viejas/` | 1 | 274 | 269 | .md: 1 | ninguno |
+
+Los conteos de extensión son recursivos. «Años explícitos» solo cuenta tokens `20xx` presentes en nombres (un fichero puede aportar más de un año); no equivale a fecha de creación ni vigencia. Conteo real: archivo 1.086, partes 306, borradores 30, publicaciones-viejas 1.
+
+### Cobertura temática inferida por nombres
+
+La tabla agrupa los cuatro bloques completos por coincidencias de palabras en el nombre; cada ruta exacta queda enumerada al final. Los temas se solapan solo si un humano los interpreta así; el script asigna la primera regla coincidente.
+
+| Bloque | Seguridad/privacidad | Manga/anime | Audio/vídeo | Datos/verificación | Programación | Tiendas/licencias | Comunidad/reportes | Otros |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| `archivo-viejo/` | 59 | 88 | 28 | 143 | 60 | 23 | 80 | 605 |
+| `partes/` | 16 | 26 | 2 | 23 | 18 | 8 | 8 | 205 |
+| `borradores/` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 30 |
+| `publicaciones-viejas/` | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
+
+## Solape de publicaciones vigentes
+
+La carpeta vigente se midió independientemente en 62 ficheros recursivos: 51 en raíz y 11 en `comentarios/`, 17 tríos de piezas (16 números, duplicación de número 14) y 2.584.589 caracteres, según la foto referida arriba. No se modificó ningún fichero vigente.
+
+### Clasificación del lote solicitado, unidad por unidad
+
+| Unidad fuente | Clasificación | Cobertura vigente comprobable | Evidencia concreta |
+|---|---|---|---|
+| `partes/01-nivel-1-entretenimiento.md` | YA CUBIERTO | `publicaciones/01-empezar-aqui*` | La pieza 01 incluye entretenimiento, juegos, verificación, herramientas y privacidad. |
+| `partes/02-nivel-2-programacion.md` | YA CUBIERTO | `publicaciones/02-aprender-y-construir* + 09-aprender-a-programar*` | Aprendizaje de programación y aportes; contenido cotejado por asunto. |
+| `partes/03-confirmar-tecnologia.md` | YA CUBIERTO | `publicaciones/03-ecosistema-open-source* + 08-datos-y-verdad*` | Verificación y criterios para comprobar tecnología/datos. |
+| `partes/04-juegos-y-emuladores.md` | YA CUBIERTO | `publicaciones/01-empezar-aqui*` | Secciones de juegos, emuladores y descargas. |
+| `partes/05-apendice-herramientas.md` | YA CUBIERTO | `publicaciones/05-fundamentos*` | Herramientas/fundamentos; el apéndice de herramientas está incorporado. |
+| `partes/06-preguntas-frecuentes.md` | YA CUBIERTO | `FAQ de publicaciones/01, 02, 03, 04 y 05` | Cabeceras `Preguntas frecuentes` halladas en varias vigentes; pieza 06 actual es Canserbero y no se toma como pareja. |
+| `partes/07-mapa-de-recursos.md` | YA CUBIERTO | `publicaciones/03-ecosistema-open-source* + 05-fundamentos*` | Mapas y enlaces de recursos integrados en esas piezas. |
+| `partes/08-tu-telefono-por-dentro.md` | YA CUBIERTO | `publicaciones/11-sistemas-y-hardware*` | Sistemas Android y teléfono por dentro. |
+| `partes/09-metodo-auditar-una-app.md` | YA CUBIERTO | `publicaciones/04-ayudar-y-entender*` | Método de auditoría y evaluación de apps dentro de la pieza de ayuda. |
+| `partes/10-glosario-y-como-seguir.md` | YA CUBIERTO | `publicaciones/05-fundamentos* + 09-aprender-a-programar*` | Glosario y continuación/aprendizaje. |
+| `partes/11-seguridad-practica.md` | YA CUBIERTO | `publicaciones/01-empezar-aqui* + 11-sistemas-y-hardware* + 15-grabar-llamadas*` | Seguridad, permisos, cuentas, dispositivo y privacidad. |
+| `partes/12-como-funciona-tu-app.md` | YA CUBIERTO | `publicaciones/12-tu-biblioteca* + 13-extensiones-y-fuentes*` | Funcionamiento de lector, biblioteca, fuentes y extensiones. |
+| `partes/101-verificar-una-descarga.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/102-contar-sin-confundirse.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/103-automatizar-verificacion.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/104-graficos-que-mienten.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/105-encuestas.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/106-datos-abiertos.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/107-reproducibilidad.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/108-citar-fuentes.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/109-redondeos-y-unidades.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/110-paradoja-de-simpson.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/111-cuanto-confiar.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/112-escribir-un-informe.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/113-datos-personales.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+| `partes/114-datos-que-cambian.md` | YA CUBIERTO | `publicaciones/08-datos-y-verdad` (pública, privada y META) | La pieza vigente tiene encabezado y sección correspondiente; cotejo de texto completo: secciones adaptadas, con coincidencia textual íntegra en 11 de 14 fuentes y ampliación/ajustes editoriales en 106, 111 y 113. |
+
+**Resultado clasificatorio del lote:** 26 YA CUBIERTO; 0 RESTAURABLE ÚNICO; 0 FUSIONABLE pendiente; 0 OBSOLETO/NO VERIFICABLE. No se duplica en `borradores/restauradas-2026-12-31/` contenido ya publicado. «Fusionable» se reserva aquí para una unidad que no aparezca incorporada y requiera integración futura; no se usa como sinónimo de cobertura.
+
+### Medición de cobertura directa 101–114
+
+En `publicaciones/08-datos-y-verdad.md` se localizaron con `rg` los encabezados de 101 a 114, en líneas 528, 588, 637, 692, 738, 794, 849, 897, 947, 983, 1025, 1071, 1122 y 1181 respectivamente. El cotejo de cada fuente contra el texto de su sección encontró coincidencia textual íntegra en 11/14; las secciones 106, 111 y 113 están adaptadas/ampliadas, con mismo tema y encabezado, no se presentan como copia byte a byte. Su longitud medida es 51.595 caracteres (`wc -m`); la foto vigente confirma 51.094 pública, 51.242 privada y 46.516 META (los ficheros son variantes distintas). Las unidades antiguas no son candidatas de restauración, sino fuentes ya incorporadas.
+
+## Restauraciones y validador
+
+No se creó ningún fichero restaurado: todas las 26 unidades solicitadas ya tienen cobertura vigente verificable. Por tanto no hay longitud de restauración ni invocaciones de `validar_publicacion.py` que reportar. Aplicar el validador a cero artefactos evita inventar un resultado.
+
+Datos nuevos verificados incorporados: ninguno. Datos históricos que se hayan actualizado: ninguno. Datos no verificables retirados de restauraciones: ninguno, porque no hubo restauración. La actualización de datos no autoriza modificar publicaciones vigentes en esta fase.
+
+## Lotes siguientes sugeridos
+
+Orden temático inferido de títulos de las unidades restantes de `partes/`; antes de restaurar cada bloque se repetirá el cotejo de cobertura vigente:
+
+1. **Open source y licencias (13–24)**: licencias, repositorios, métricas, salud de proyectos y contribución.
+2. **Tiendas, extensiones y bibliotecas (25–36)**: permisos, fuentes, respaldos, duplicados y privacidad.
+3. **Juegos y medios (37–48)**: emulación, ROMs legales, partidas, formatos y streaming.
+4. **Aprendizaje y fundamentos (49–60)**.
+5. **Programación (61–72)**.
+6. **Android y hardware (73–84)**.
+7. **Datos y verificación restante (85–96)**.
+8. **Comunidad e informes (97–108)**.
+9. **Herramientas de la casa y cierre (109–120)**.
+10. **Unidades 121 en adelante** agrupadas por temática después de inventariar títulos y vigencia.
+
+## Candidatas a fusión para Fase 3
+
+No hay candidatas derivadas del lote 01–12 / 101–114: sus secciones ya aparecen en las piezas vigentes indicadas. En particular, 101–114 ya forman parte de la pieza 08; no se propone una segunda fusión. Para el resto del histórico, la comparación detallada no se presume a partir de nombres: deberá construirse en cada lote.
+
+## Inventario trazable completo
+
+Listado recursivo generado desde los cuatro bloques el 2026-12-31. Las rutas identifican cada fichero contado; agrupación por bloque y ruta exacta permite reproducir el universo.
+
+### `archivo-viejo/` (1086 ficheros)
+- `archivo-viejo/contenido/CHANGELOG.md` · 22577 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/CONTRIBUTING.md` · 4819 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/README.md` · 7883 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ACTA-2026-12-12-G7-y-conteo.md` · 2030 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-12-12
+- `archivo-viejo/contenido/docs/ACTA-CATALOGO-2026-11-05.md` · 20181 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ACTA-DUPLICADOS-Y-RECURSOS-2026-11-01.md` · 4832 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/ACTA-ESCRUTINIO-2026-11-03.md` · 3259 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-ETIQUETAS-2026-11-04.md` · 3208 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-FEYNMAN-2026-11-21.md` · 1607 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-21
+- `archivo-viejo/contenido/docs/ACTA-INTEGRACION-LOCAL-2026-11-02.md` · 3007 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/ACTA-LICENCIAS-2026-11-03.json` · 22691 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-LIMPIEZA-2026-11-02.md` · 5074 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/ACTA-LIMPIEZA-2026-11-09.md` · 3130 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/ACTA-MCP-2026-11-03.md` · 2110 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-ORDEN-Y-VERIFICACION-2026-11-03.md` · 5211 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-01-2026-11-03.md` · 2913 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-01-ESCRITA-DE-NUEVO-2026-11-04.md` · 3857 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-01-REHECHA-2026-11-03.md` · 3650 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-01-REMEDIDA-2026-11-04.md` · 4104 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-02-REHECHA-2026-11-03.md` · 3258 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-03-2026-11-30.md` · 4123 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-30
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-03-REHECHA-2026-11-03.md` · 4578 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-04-2026-11-03.md` · 3494 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-04-2026-12-01.md` · 4485 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-04-REHECHA-2026-11-04.md` · 4536 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-04-WA-2026-11-03.md` · 2174 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-06-2026-11-03.md` · 4658 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-12-CORREGIDA-2026-11-04.md` · 2365 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-13-2026-11-04.md` · 2375 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-14-2026-11-04.md` · 2171 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-15-2026-11-04.md` · 2068 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-16-2026-11-04.md` · 3329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-17-2026-11-04.md` · 3005 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-18-2026-11-05.md` · 2274 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-19-2026-11-05.md` · 2636 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-20-2026-11-05.md` · 2970 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-21-2026-11-05.md` · 5169 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ACTA-PIEZA-22-2026-11-05.md` · 5577 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ACTA-PODA-2026-11-03.md` · 3973 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-REEMPLAZO-19-2026-11-05.md` · 2809 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ACTA-REFINADO-Y-VERIFICACION-2026-11-03-B.md` · 6035 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-REGLAS-Y-PUBLICACIONES-2026-11-21.md` · 1648 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-21
+- `archivo-viejo/contenido/docs/ACTA-REINICIO-CICLO-2026-11-02.md` · 7948 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/ACTA-REMEDICION-2026-11-03.md` · 9290 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ACTA-REMEDICION-ECOSISTEMA-2026-11-04.md` · 5260 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ACTA-RESELLADO-2026-11-14.md` · 5438 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-14
+- `archivo-viejo/contenido/docs/ALE-67-CIERRE-2026-11-28.md` · 8026 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-28
+- `archivo-viejo/contenido/docs/AUDITORIA-ISSUES-2026-11-09.json` · 62789 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/AUDITORIA-TIENDAS-2026-11-05.json` · 25543 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/BARRIDO-AL-MINIMO-ERROR-2026-11-01.md` · 6068 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/CALENDARIO-DE-NOVEDADES.json` · 23228 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/CANAL-WHATSAPP.md` · 3042 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/CANDIDATOS-MIYOMI-2026-11-09.json` · 7403 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/CENSO-FMHY-2026-11-09.json` · 994033 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/CENSO-MEDIDO-2026-11-09.json` · 1456236 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/CENSO-MIYOMI-2026-11-09.json` · 29133 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/CENSO-archivos-2026-11-04-noche.json` · 515 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-audio-2026-11-04-tarde.json` · 486 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-audio-2026-11-04.json` · 486 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-casa-2026-11-04-tarde.json` · 430 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-extensiones-2026-11-04-noche.json` · 632 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-parches-2026-11-04-tarde.json` · 409 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-red-2026-11-04-noche.json` · 460 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-seguridad-2026-11-04-tarde.json` · 496 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-seguridad-2026-11-04.json` · 405 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-sistema-2026-11-04-tarde.json` · 394 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-sistema-2026-11-04.json` · 394 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CENSO-televisor-2026-11-04-tarde.json` · 460 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/CODIGO.md` · 18060 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `archivo-viejo/contenido/docs/CONFORMIDAD-MANUAL-2026-11-01.md` · 6038 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/CONFORMIDAD-MANUAL-2026-11-02.md` · 4791 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/CORTE-37-CHECKSUM-2026-11-27.md` · 3775 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/CORTE-APPS-CATEGORIAS-2026-11-28.md` · 7594 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-28
+- `archivo-viejo/contenido/docs/CORTE-EMO-2026-11-27.md` · 4711 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/CORTE-ESTRENOS-2026-11-30.md` · 3420 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-30
+- `archivo-viejo/contenido/docs/DECISIONES-2026-10-31.md` · 3884 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/docs/DEFECTOS-2026-11-09.md` · 3905 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/DESCUBRIMIENTOS-2026-10-31.md` · 5806 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/docs/ERRATA-2026-10-31.md` · 9695 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/docs/ERRATA-2026-11-21-G13.md` · 1867 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-21
+- `archivo-viejo/contenido/docs/ERRORES.md` · 16783 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ESCRUTINIO-2026-11-03.json` · 315741 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/ESCRUTINIO-2026-11-04.json` · 348009 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/ESCRUTINIO-2026-11-05.json` · 67463 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/ESTADO-2026-11-27.md` · 4172 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/ESTADO-2026-11-28.md` · 6008 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-28
+- `archivo-viejo/contenido/docs/EVIDENCIA-ALE67-2026-11-28.md` · 4716 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-28
+- `archivo-viejo/contenido/docs/FECHA-VIVA.json` · 704 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `archivo-viejo/contenido/docs/FICHA-PROFUNDA-2026-11-03.json` · 148990 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/FRESCO-2026-11-03-movers.json` · 115079 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/FRESCO-2026-11-03-nuevos.json` · 119862 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/HABILIDADES.md` · 26876 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/HUECOS-FMHY-2026-11-09.json` · 2 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/INDICE.md` · 62776 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/INDICES-2026-11-09.md` · 4927 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/INFORME-DE-CIERRE-2026-10-31.md` · 17878 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/docs/INTELIGENCIA.md` · 3912 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/INVENTARIO-ENLACES-01-10-2026-11-01.md` · 12980 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/INVESTIGACION-RECURSOS-2026-11-01.md` · 9882 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/ISSUE-FMHY-7162.md` · 5832 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ISSUES-RESPALDO-2026-11-09/CAMBIOS-APLICADOS.json` · 280643 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ISSUES-RESPALDO-2026-11-09/CAMBIOS-COMENTARIOS-ABIERTOS.json` · 18992 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ISSUES-RESPALDO-2026-11-09/CAMBIOS-COMENTARIOS.json` · 23498 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ISSUES-RESPALDO-2026-11-09/COMENTARIOS-CERRADOS.json` · 31839 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ISSUES-RESPALDO-2026-11-09/LEEME.md` · 2761 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ISSUES-RESPALDO-2026-11-09/PLAN-APLICADO.json` · 29611 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/ISSUES-RESPALDO-2026-11-09/RESPALDO-COMPLETO.json` · 279628 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/LOTE-11-aplicaciones-2026-11-04.md` · 2034 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-12-recursos-2026-11-04.md` · 2390 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-13-recursos-2026-11-04.md` · 2113 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-14-recursos-2026-11-04.md` · 1585 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-15-recursos-2026-11-04.md` · 826 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-16-recursos-2026-11-04.md` · 1188 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-17-recursos-2026-11-04.md` · 1315 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-18-recursos-2026-11-04.md` · 1407 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/LOTE-19-recursos-2026-11-05.md` · 1128 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/MAPA-125-FACEBOOK.md` · 30647 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/MCP-2026-11-03.json` · 13608 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/MEDICION-01-2026-11-04.json` · 5940 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-01-tarde-2026-11-04.json` · 5940 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-02-2026-11-04.json` · 6736 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-02-tarde-2026-11-04.json` · 8556 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-03-2026-11-04.json` · 4714 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-03-tarde-2026-11-04.json` · 5055 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-04-2026-11-04.json` · 9106 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-04-tarde-2026-11-04.json` · 8935 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-05-2026-11-04.json` · 11299 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-05-tarde-2026-11-04.json` · 24240 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-06-2026-11-04.json` · 3749 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-06-tarde-2026-11-04.json` · 6100 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-06b-tarde-2026-11-04.json` · 6161 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-07-tarde-2026-11-04.json` · 5831 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-08-noche-2026-11-04.json` · 6912 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-09-noche-2026-11-04.json` · 5913 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-10-noche-2026-11-04.json` · 18959 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-11-noche-2026-11-04.json` · 16950 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-11b-noche-2026-11-04.json` · 17491 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-11c-noche-2026-11-04.json` · 17508 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-12-noche-2026-11-04.json` · 17791 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-12b-noche-2026-11-04.json` · 20163 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-13c-noche-2026-11-04.json` · 18602 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-14-noche-2026-11-04.json` · 13093 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-15-noche-2026-11-04.json` · 10472 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-15b-noche-2026-11-04.json` · 10735 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-16-noche-2026-11-04.json` · 7547 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-17-noche-2026-11-04.json` · 11710 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-18-noche-2026-11-04.json` · 10938 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/MEDICION-19-tiendas-2026-11-05.json` · 6960 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/MEDICION-19b-apps-2026-11-05.json` · 4337 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/MEDICION-24-2026-11-08.json` · 3423 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-25-2026-11-08.json` · 4659 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-26-2026-11-08.json` · 4162 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-27-2026-11-08.json` · 3016 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-28-2026-11-08.json` · 3436 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-29-2026-11-08.json` · 1762 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-32-2026-11-08.json` · 5955 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-33-2026-11-08.json` · 5794 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-34-2026-11-08.json` · 2904 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-36-dominios-2026-11-08.json` · 2559 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-08
+- `archivo-viejo/contenido/docs/MEDICION-ESTRENOS-2026-11-29.json` · 36389 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/docs/MEDICION-ESTRENOS-2026-12-01.json` · 25070 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/docs/MEDICION-P01-2026-11-09.json` · 8623 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P02-2026-11-09.json` · 10418 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P03-2026-11-09.json` · 5749 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P04-2026-11-09.json` · 7735 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P05-2026-11-09.json` · 201763 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P06-2026-11-09.json` · 7090 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P07-2026-11-09.json` · 6188 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P08-2026-11-09.json` · 8548 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P09-2026-11-09.json` · 8622 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P10-2026-11-09.json` · 7892 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P11-2026-11-09.json` · 7768 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P12-2026-11-09.json` · 7837 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P13-2026-11-09.json` · 6974 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P14-2026-11-09.json` · 6981 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P15-2026-11-09.json` · 6941 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P16-2026-11-09.json` · 3617 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P17-2026-11-09.json` · 4503 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P18-2026-11-09.json` · 5727 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P19-2026-11-09.json` · 6920 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P20-2026-11-09.json` · 7122 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P21-2026-11-09.json` · 4845 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P22-2026-11-09.json` · 6197 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P23-2026-11-09.json` · 6116 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P24-2026-11-09.json` · 6114 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P25-2026-11-09.json` · 6216 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P26-2026-11-09.json` · 6172 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P27-2026-11-09.json` · 3285 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P28-2026-11-09.json` · 6101 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P29-2026-11-09.json` · 6147 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P30-2026-11-09.json` · 6154 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P31-2026-11-09.json` · 4091 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P32-2026-11-09.json` · 6136 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P33-2026-11-09.json` · 4117 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P34-2026-11-09.json` · 5326 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P35-2026-11-09.json` · 1401 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P36-2026-11-09.json` · 3461 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P37-2026-11-09.json` · 4675 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P38-2026-11-09.json` · 1752 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P39-2026-11-09.json` · 3388 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P40-2026-11-09.json` · 1558 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P41-2026-11-09.json` · 13841 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P42-2026-11-09.json` · 18450 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P43-44-2026-11-09.json` · 3892 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-P45-2026-11-09.json` · 4758 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/MEDICION-PIEZA-04-2026-12-01.json` · 12875 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/docs/METODO-FEYNMAN-OBLIGATORIO.md` · 6250 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/MUDANZAS-2026-11-09.json` · 3174 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/NLNET-BORRADOR.md` · 11487 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/NLNET-REGISTRO-PROMPTS.md` · 4947 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/NUEVOS-RECURSOS-2026-11-01.md` · 11974 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/PENDIENTES.md` · 18054 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/PLAN-120.md` · 5611 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/POLITICA-DUPLICADOS-Y-DATOS.md` · 8242 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `archivo-viejo/contenido/docs/POLITICA-DUPLICADOS.md` · 2990 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/POLITICA-ETIQUETAS.md` · 3824 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/POLITICA-FRESCURA.json` · 3636 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/POLITICA-MCP.md` · 1610 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/PREFLIGHT-descarga-2026-11-04.json` · 9658 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/PREFLIGHT-historial-2026-11-05.json` · 777 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/PREFLIGHT-historial-2026-11-06.json` · 791 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-06
+- `archivo-viejo/contenido/docs/PREFLIGHT-radio-2026-11-05.json` · 3634 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/PREFLIGHT-teclado-2026-11-05.json` · 8809 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/PREFLIGHT-teclados-ia-2026-11-05.json` · 795 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/PREFLIGHT-tiendas-extensiones-2026-11-05.json` · 802 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/PREFLIGHT-torrent-2026-11-04.json` · 3468 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/PROMPTS-OVERDRIVE-2026-11-02.md` · 28909 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/PROTOCOLO-CORRECCION-2026-11-01.md` · 3898 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/REFERENTES-AUDITORIA-2026-11-27.md` · 8375 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/REFERENTES-MEDIDOS-2026-11-27.json` · 4087 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/REGLA-DE-ALMACENAMIENTO-2026-11-04.md` · 2717 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/REGLAS-DE-PUBLICACION-Y-ARCHIVO.md` · 6054 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/REPARTO-40-PIEZAS-2026-11-09.md` · 5053 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-09
+- `archivo-viejo/contenido/docs/RESPUESTA-ISSUE-7162-nbats.md` · 3560 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `archivo-viejo/contenido/docs/RETIRADA-ISSUES-2026-11-27.json` · 18912 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/RETIRADA-ISSUES-2026-11-27.md` · 7136 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/REVISION-EN-VIVO-2026-11-01-0615.md` · 7930 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/REVISION-PROFUNDA-2026-11-01.md` · 10224 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/SCORECARD-2026-11-03.json` · 6897 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/SWHID-2026-11-03.json` · 2603 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/SWHID-2026-11-04.json` · 19216 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/TAREAS-ORIGEN.json` · 1219 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/TAREAS.md` · 3531 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/TMO-2026-11-01.md` · 4611 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/docs/VENCIMIENTOS.md` · 632095 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_censo/parcial-0001.json` · 15892 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_censo/parcial-0002.json` · 200536 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_censo/parcial-0003.json` · 1033586 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_cola/estado.json` · 5104 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/093ee78dcfff10407f1c0507.json` · 11661 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/13cbdbe3046464cc557252cb.json` · 265010 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/17873a5300d298828ff2403b.json` · 85360 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/189875612dbaba1e1a9be03d.json` · 105 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/1b5b4f99705cde3b21092c00.json` · 4262 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/1ce3bb95c87f59305f1cd07e.json` · 5462 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/1dfa2af2b5b5e518559cb4e2.json` · 5665 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/22d38896afd7be599187ac3c.json` · 144 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/23f90596df9ca9d76dc03e22.json` · 5197383 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/25589434ec6a2211e857cd69.json` · 1202434 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/25f9a6be67cacc8c628c758d.json` · 171840 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/267f020d68f144938dabbb93.json` · 127 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/2881f4e2bab30422e292b7b0.json` · 17594 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/292360d34532c3050fde0d1e.json` · 8568 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/2ba8bdc00e0769c1127d8cd4.json` · 195203 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/2c8ac1f65d76979b3a1fcc8e.json` · 6993 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/30718af9e77b74920b482f84.json` · 5942 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/3476fbb19d08f4f7e07a7505.json` · 11226 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/36fcc1333021bcbd0183469b.json` · 7315 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/382e543888ded8768c5e3033.json` · 7003 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/3dcb2f23653b3626b552757b.json` · 5842 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/3df51ad793e81cdf83f37367.json` · 16079 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/400f7ae0a2ce9b7e31b83754.json` · 150 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/404cbb17372bf33cc56585c6.json` · 100153 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/455191be1e1fc0592f34179a.json` · 2186 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/48c8d04c3f31b97fed763f86.json` · 5009 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/4aa860a526d1a953993bad37.json` · 80691 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/4b569d323a5404da81d59798.json` · 118 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/58d45a4a69a918cbd92a43f8.json` · 5973 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/5c2f41ff87eea528c256847a.json` · 200112 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/5d6b91913aa936b053d7da00.json` · 15111 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/5d888033a0820f1ad95404a1.json` · 114 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/5e251e80a07db1f95fb23f05.json` · 12813 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/5f9e469f68072d63916d2c25.json` · 6438 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/60a356675ed0cf6778af79e0.json` · 7667 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/65675cb04f250801b207ba99.json` · 17981 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/66b9a201442d90ca5fa7db92.json` · 11974 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2014
+- `archivo-viejo/contenido/docs/_medicion-cache/6a5659f05d3988e96d85d821.json` · 139 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/6de3014660d7cfad0c381810.json` · 150566 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/7027e6691c1a39477902a7ea.json` · 151 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/70d4355cde6781ff2b0adadf.json` · 6697 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/71c83440bfb52d37e148412d.json` · 20394 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/7257793d41dfa564c549ab39.json` · 7186 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/75b758895eb2c85d5749d37b.json` · 157072 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/7778039be8c80a98b8a955ca.json` · 6853 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/778a7e830bf7cc387355ddb3.json` · 150 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/7899553afa3fff822186fd3f.json` · 7139 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/7c4b003ffb708581e2048130.json` · 1253272 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2048
+- `archivo-viejo/contenido/docs/_medicion-cache/7c77b7d574643ced1253cce2.json` · 6600 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/7f793f0db3419cca2e50fc71.json` · 223650 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/7fa4e3106c82358e01d7036c.json` · 5608 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/856ba9fa6281a831e6d3278e.json` · 379233 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/85f46094356a1d78c083039e.json` · 6424 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/86a999ab358ae2a3663b66b1.json` · 109 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/8ad7f6c1aff4a1e6af16c946.json` · 144 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/8ce36f425a0b864e7e4cdb71.json` · 402945 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/8dd0d5b468a32eb08e6b64e8.json` · 117 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/8e840e11c9e047fe0d8a1b5d.json` · 147 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/8ef99ed8a6103490a8d1afbf.json` · 114 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/9129eba9383d5e1d9dae2d09.json` · 7179 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/91a582da369c298cb4c7505f.json` · 23846 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/93069e9dbee844cf091e18f5.json` · 34023 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/9b0b77740b24664c59fadfdf.json` · 457651 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/9ba47c311018906f445f7980.json` · 127760 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/9f2a52666d16969a425a2d9a.json` · 6947 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/a0bec83db4f64785fd975391.json` · 7030 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/a2ce9a3edbc689c96fdd8ecd.json` · 148 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/a485568f1e8e44b50ef4b8bb.json` · 5898 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/a5c74daa5ea218deb203f8cd.json` · 266890 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/a6707f2a97e40a81d32f92b5.json` · 6732 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/acf558454ba5f8de155d6caf.json` · 10719 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/b32943882eee1e662ef9abaf.json` · 10228 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/b5fb5d7dafb288fcedc57f5f.json` · 2177 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/b7930f125698deb6f9181b15.json` · 7166 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/b89d8ebe56a2e38918d69fd2.json` · 135 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/bafb45ffa0841582bdfff028.json` · 6774 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/c2bdaa547085876f82187405.json` · 1514195 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/c58618e16e5f1b33e06e26f8.json` · 310108 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/caacc6ae4426453816187e13.json` · 6659 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/cd6e433c17f7b16f787db2e9.json` · 504202 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/cf2c4bb0d674c4ad481ee1bb.json` · 147 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/d75b6a928a2904f40e075705.json` · 6958 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/d79c19168714daea08f63d75.json` · 3932 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/db5b874f6c73a9c5a7086d5a.json` · 24105 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/df126a118f91f1f7a73ec4e0.json` · 121 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/e0713ec2324734e4dabebedd.json` · 18532 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/e17166e2211302e0e9f31311.json` · 6227 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/e3b4e708541ab5632ef01b83.json` · 6581 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/e568f594420191e9ed453d1e.json` · 6730 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2019
+- `archivo-viejo/contenido/docs/_medicion-cache/e6349c00b39afa72c47c2c50.json` · 1285460 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/e6acd75e6d45b1625b2e2d7e.json` · 13799 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/e7c85596852e3b2272d8b36e.json` · 15865 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/e990cef6a06aa692a08dff4e.json` · 120 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/eca113da50ea0d7ec3090fed.json` · 5627 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/ee56aad6eeb42584be9f9257.json` · 6930 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/f657cfb7d58dbeaf373a9fa8.json` · 6146 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/f857560b5d2bb77ed54c38f0.json` · 16661 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/f9346d1948d8e7382f570b54.json` · 6776 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_medicion-cache/fe388a27206565223e29007e.json` · 99460 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2065
+- `archivo-viejo/contenido/docs/_medicion-cache/fe76d50aac609dd1a91d44d1.json` · 117 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/_remedicion.json` · 102 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/01.md` · 10104 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/02.md` · 11426 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/03.md` · 8226 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/04.md` · 8710 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/05.md` · 12307 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/06.md` · 8355 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/07.md` · 7715 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/08.md` · 9001 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/09.md` · 8594 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/10.md` · 8376 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/11.md` · 6837 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/12.md` · 6845 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/13.md` · 6360 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/14.md` · 6317 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/15.md` · 6763 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/16.md` · 6499 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/17.md` · 6055 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/18.md` · 6729 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/19.md` · 6566 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/20.md` · 5715 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/21.md` · 5797 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/22.md` · 5774 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/23.md` · 6004 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/24.md` · 5284 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/25.md` · 6094 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/26.md` · 5735 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/27.md` · 5709 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/28.md` · 5491 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/29.md` · 5467 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/30.md` · 7058 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/31.md` · 5613 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/32.md` · 6406 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/33.md` · 5553 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/34.md` · 5368 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/35.md` · 6938 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/36.md` · 7375 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/37.md` · 7098 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/38.md` · 7135 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/39.md` · 7746 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/40.md` · 6891 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/41.md` · 8366 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/almas/42.md` · 7965 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/bandas.json` · 27585 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/candidatos-2026-10-31-nuevos.txt` · 29292 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/docs/candidatos-2026-10-31.tsv` · 68463 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/docs/checksums-byte-a-byte-2026-11-28.json` · 1936 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-28
+- `archivo-viejo/contenido/docs/cierres/CIERRE-nueve-piezas-medidas.md` · 3567 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/cierres/CIERRE-publicaciones.md` · 3432 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/cierres/PLAN-bandita.md` · 2607 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/cierres/fijados_24_34-SUPERADO-por-tools-fijados.py` · 6774 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/02-2026-11-29/02-Facebook.md` · 18485 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/02-2026-11-29/02-Instagram.md` · 1563 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/02-2026-11-29/02-Telegram.md` · 18799 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/02-2026-11-29/02-WhatsApp.md` · 18809 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/02-2026-11-29/COMO-SE-MANDA-02-whatsapp.md` · 11679 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/02-2026-11-29/LEEME.md` · 497 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/03-2026-11-30/03-Facebook.md` · 18526 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/03-2026-11-30/03-Instagram.md` · 2430 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/03-2026-11-30/03-Telegram.md` · 18915 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/03-2026-11-30/03-WhatsApp.md` · 19018 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/03-2026-11-30/COMO-SE-MANDA-03-whatsapp.md` · 853 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/03-2026-11-30/LEEME.md` · 512 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/04-2026-12-01/04-Facebook.md` · 15982 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/04-2026-12-01/04-Instagram.md` · 2472 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/04-2026-12-01/04-Telegram.md` · 16179 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/04-2026-12-01/04-WhatsApp.md` · 16214 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/04-2026-12-01/COMO-SE-MANDA-04-whatsapp.md` · 849 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/04-2026-12-01/LEEME.md` · 468 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/COMO-SE-MANDA.md` · 5413 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/_envios-facebook.json` · 1032002 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/_envios-whatsapp.json` · 360513 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/00-LA-LISTA-ecosistema-libre-en-16-guias-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 12005 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/05-TMO-caida-clones-no-iniciar-sesion-Facebook-La-Bandita-2026-09-22-dominicano-ES.md` · 2125 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/06-Forks-lectores-Mihon-Aniyomi-segundas-generaciones-Facebook-La-Bandita-2026-09-22-dominicano-ES.md` · 5556 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/07-El-arbol-vecino-Usagi-Kotatsu-Redo-Futon-Kototoro-Facebook-La-Bandita-2026-09-22-dominicano-ES.md` · 6850 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/08-Musica-FOSS-clientes-con-repo-La-Bandita-2026-09-22-dominicano-ES.md` · 8715 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/09-Herramientas-FOSS-caja-de-oficio-Facebook-La-Bandita-2026-09-22-dominicano-ES.md` · 9983 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/10-Gltools-no-se-receta-spoof-gpu-restaurada-Facebook-La-Bandita-2026-10-02-dominicano-ES.md` · 18908 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-02
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/100-La-foto-V-la-mesa-redonda-del-censo-Facebook-La-Bandita-2026-10-29.md` · 2002 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/101-La-foto-VI-el-pabellon-de-los-dormidos-Facebook-La-Bandita-2026-10-29.md` · 4979 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/102-La-foto-VII-los-invisibles-de-la-foto-Facebook-La-Bandita-2026-10-29.md` · 4625 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/103-La-foto-VIII-las-licencias-de-la-mesa-Facebook-La-Bandita-2026-10-29.md` · 4727 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/104-La-foto-IX-las-casas-con-apellido-Facebook-La-Bandita-2026-10-29.md` · 4557 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/105-La-foto-X-el-dia-de-la-foto-Facebook-La-Bandita-2026-10-29.md` · 1961 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/106-La-foto-final-el-empalme-de-la-foto-Facebook-La-Bandita-2026-10-29.md` · 1991 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/107-La-galeria-del-barrio-los-tres-muebles-de-la-foto-Facebook-La-Bandita-2026-10-29.md` · 4359 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/108-El-sotano-de-las-copias-el-testamento-Facebook-La-Bandita-2026-10-29.md` · 5832 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/109-El-cine-sin-taquilla-Orvid-y-el-video-privado-con-Tor-Facebook-La-Bandita-2026-10-29.md` · 5222 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/110-La-app-vacia-y-las-fuentes-firmadas-el-motor-y-el-contenido-Facebook-La-Bandita-2026-10-29.md` · 5378 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/111-La-tienda-sin-tienda-Obtainium-y-las-actualizaciones-desde-la-forja-Facebook-La-Bandita-2026-10-29.md` · 4937 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/112-La-soberania-local-LocalSend-y-RustDesk-sin-nube-ajena-Facebook-La-Bandita-2026-10-29.md` · 10712 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/113-El-bolsillo-que-juega-Unciv-PPSSPP-y-Windows-en-el-telefono-Facebook-La-Bandita-2026-10-29.md` · 5080 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/114-La-red-con-vara-v2rayNG-ClashMeta-y-Orbot-en-tres-niveles-Facebook-La-Bandita-2026-10-29.md` · 4890 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/115-Descargar-con-fecha-YTDLnis-vivo-y-la-leccion-de-Seal-Facebook-La-Bandita-2026-10-29.md` · 4226 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/116-Las-ramas-nuevas-del-lector-DropSauce-Chimahon-y-Kaisoku-Facebook-La-Bandita-2026-10-29.md` · 4934 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/117-La-tienda-sobre-las-forjas-Komi-Store-y-el-fenomeno-de-las-20000-Facebook-La-Bandita-2026-10-29.md` · 4053 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2000, 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/118-Cuando-el-padre-se-archiva-las-sucesiones-firmadas-Facebook-La-Bandita-2026-10-29.md` · 5749 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/119-El-papel-y-el-e-reader-Rakuyomi-KCC-y-la-mesa-del-Kindle-Facebook-La-Bandita-2026-10-29.md` · 5114 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/120-La-mesa-de-trabajo-del-manga-traducir-con-FrankYomik-y-bajar-con-FMD2-Facebook-La-Bandita-2026-10-29.md` · 4149 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/121-Ghost-Downloader-3-el-administrador-que-baja-de-todo-Facebook-La-Bandita-2026-10-29.md` · 4962 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/122-Universal-Patch-Manager-el-taller-de-parches-universal-Facebook-La-Bandita-2026-10-29.md` · 4654 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/123-Modules-Manager-el-cartelero-de-LSPosed-que-nacio-la-semana-pasada-Facebook-La-Bandita-2026-10-29.md` · 4893 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/124-Orvid-confirmado-linea-por-linea-el-re-pulso-del-hallazgo-Facebook-La-Bandita-2026-10-29.md` · 4872 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/125-La-familia-de-los-administradores-bajar-parchear-y-montar-con-recibo-Facebook-La-Bandita-2026-10-29.md` · 5666 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/126-La-cosecha-de-descargas-del-dueno-RibbT-Hamstr-LinkLift-ytindir-Facebook-La-Bandita-2026-10-29.md` · 6164 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/127-YumaPlayer-y-la-musica-hibrida-Spotify-descubre-YouTube-suena-Facebook-La-Bandita-2026-10-29.md` · 4566 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/128-Tu-Telegram-es-tu-nube-TeleDrive-y-la-soberania-prestada-Facebook-La-Bandita-2026-10-29.md` · 3933 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/129-El-mueble-de-archivos-joven-MP-Manager-Strata-y-los-dos-paneles-Facebook-La-Bandita-2026-10-29.md` · 4568 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/130-La-TV-limpia-Aerial-Plume-y-las-estrellas-que-corren-Facebook-La-Bandita-2026-10-29.md` · 4450 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/131-La-lectura-en-tres-pantallas-Epigraph-Kodex-y-Bokumi-Facebook-La-Bandita-2026-10-29.md` · 4981 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/26-Cajon-del-muro-privacidad-parsers-miscelaneo-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 15690 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/27-Musica-II-las-sucesiones-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 5406 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/28-El-tronco-raiz-gestion-y-tiendas-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 12974 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/29-Los-mayordomos-gestores-perfiles-bloat-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 12001 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/30-La-cara-del-sistema-lanzadores-teclados-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 8801 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/31-Los-pequenos-del-sistema-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10171 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/32-El-cable-y-el-escudo-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 8863 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/33-Los-archivos-del-taller-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 9390 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/34-Los-que-tenian-otro-nombre-ambiguos-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 6716 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/35-La-estanteria-la-estirpe-del-lector-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 9969 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/36-Los-libros-biblioteca-de-bolsillo-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 8949 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/37-La-puerta-grande-anime-video-I-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10351 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/38-El-vivero-los-germinantes-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10103 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/39-La-bodega-servidores-y-bibliotecas-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 5879 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/40-El-estudio-lectores-de-escritorio-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10029 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/41-Los-cazadores-anime-y-video-III-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 11550 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/42-La-fosa-el-sotano-II-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10563 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/43-La-corriente-geografia-de-las-fuentes-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 15748 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/44-Los-pequenos-las-casas-que-no-hacen-ruido-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 11145 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/45-Las-canciones-la-voz-de-america-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 3796 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/46-La-sala-de-las-novelas-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 6519 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/47-La-ultima-puerta-del-catalogo-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 7938 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/48-El-archivo-la-V25-vuelve-hecha-mejor-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2029 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/49-Las-mil-puertas-el-barrido-de-la-V25-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 3028 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/50-La-discoteca-I-la-mina-de-las-231-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10257 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/51-La-discoteca-II-el-jugador-grande-y-la-mudanza-de-Finamp-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10231 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/52-La-discoteca-III-el-censo-completo-del-baile-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 9960 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/53-Las-otras-forjas-gitlab-codeberg-y-los-sitios-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2245 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/54-Las-puertas-del-sistema-y-el-taller-de-la-mina-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 28939 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/55-Las-puertas-del-lector-y-las-bibliotecas-de-la-mina-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 36377 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/56-Las-puertas-del-anime-y-los-servidores-de-la-mina-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 33785 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/57-La-hornada-del-lector-la-mina-con-nombre-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10995 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/58-La-hornada-del-anime-el-segundo-territorio-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10357 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/59-La-hornada-del-taller-herramientas-de-la-mina-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 11508 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/60-La-hornada-de-las-bibliotecas-los-ordenadores-de-la-mina-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10154 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/61-La-hornada-de-los-servidores-el-sotano-de-la-mina-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 13505 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/62-La-hornada-de-los-ayudantes-los-pequenos-del-censo-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 4548 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/63-La-segunda-fila-del-lector-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 9683 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/64-La-segunda-fila-del-anime-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 9474 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/65-La-segunda-fila-del-taller-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 12080 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/66-La-segunda-fila-de-las-bibliotecas-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 9797 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/67-La-segunda-fila-del-sotano-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 9296 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/68-La-segunda-fila-de-los-ayudantes-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 10259 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/69-La-vara-de-las-forjas-I-gitlab-y-codeberg-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2913 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/70-La-vara-de-las-forjas-II-fdroid-y-las-tiendas-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2525 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/71-Las-puertas-calladas-los-ceros-de-verdad-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 7360 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/72-Las-actas-del-censo-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2365 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/73-Espejos-homonimos-y-mudanzas-el-libro-de-los-nombres-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 5912 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/74-Los-vivos-de-la-semana-la-fila-de-las-fechas-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 11235 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/75-El-podio-de-la-mina-los-veinte-mayores-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 13909 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/76-El-recuento-de-la-quincena-la-arquitectura-de-las-ochenta-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2149 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/77-La-frontera-del-lunes-lo-que-queda-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2048 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/78-LA-LISTA-del-techo-las-ochenta-en-una-pagina-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 3618 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/79-La-octogesima-el-techo-tocado-Facebook-La-Bandita-2026-09-15-dominicano-ES.md` · 2005 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/80-El-mapa-del-salon-la-pared-que-mide-Facebook-La-Bandita-2026-10-15.md` · 3506 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/81-Miyorare-el-lector-de-las-semillas-propias-Facebook-La-Bandita-2026-10-15.md` · 2032 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/82-La-regleta-del-root-el-enchufe-de-los-modulos-Facebook-La-Bandita-2026-10-15.md` · 3856 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/83-La-tienda-de-modulos-MMRL-el-estante-del-root-con-ley-Facebook-La-Bandita-2026-10-29.md` · 3612 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/84-El-escondite-Zygisk-Assistant-el-manto-del-root-con-vara-Facebook-La-Bandita-2026-10-29.md` · 3571 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/85-Pixel-en-mano-PixelXpert-el-taller-del-Pixel-Facebook-La-Bandita-2026-10-29.md` · 3736 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/86-La-fabrica-revanced-magisk-module-el-molde-diario-Facebook-La-Bandita-2026-10-29.md` · 3724 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/87-El-parche-APatch-la-raiz-cosida-en-el-kernel-Facebook-La-Bandita-2026-10-29.md` · 3508 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/88-El-mapa-awesome-android-root-el-cartelero-del-root-Facebook-La-Bandita-2026-10-29.md` · 3897 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/89-El-espejo-ReZygisk-el-piso-invisible-Facebook-La-Bandita-2026-10-29.md` · 3489 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/90-La-varita-Shizuku-la-mano-del-sistema-sin-abrir-puertas-Facebook-La-Bandita-2026-10-29.md` · 3661 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/91-El-mayordomo-Inure-el-orden-de-la-casa-de-apps-Facebook-La-Bandita-2026-10-29.md` · 3813 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/92-La-taquigrafa-ShizuCallRecorder-la-voz-que-se-guarda-Facebook-La-Bandita-2026-10-29.md` · 3801 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/93-La-bodega-Neo-Backup-la-poliza-que-duerme-fuera-Facebook-La-Bandita-2026-10-29.md` · 3544 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/94-El-termostato-ACC-la-corriente-que-se-gobierna-Facebook-La-Bandita-2026-10-29.md` · 3692 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/95-El-mapa-de-la-fila-la-biblioteca-mirandose-Facebook-La-Bandita-2026-10-29.md` · 3688 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/96-La-foto-I-el-retrato-del-ecosistema-Facebook-La-Bandita-2026-10-29.md` · 3658 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/97-La-foto-II-las-familias-del-muro-Facebook-La-Bandita-2026-10-29.md` · 3646 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/98-La-foto-III-el-sotano-completo-Facebook-La-Bandita-2026-10-29.md` · 4288 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/99-La-foto-IV-los-jovenes-del-censo-Facebook-La-Bandita-2026-10-29.md` · 3616 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/docs/envios/_historico/facebook/_INDICE.md` · 22044 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/00-LA-LISTA-ecosistema-libre-guia-por-guia-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 78446 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/04-Almacenes-de-extensiones-KeiSource-AbiSource-y-el-resurtimiento-del-manga-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 71330 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/05-TMO-caida-clones-no-iniciar-sesion-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 65301 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/06-Forks-lectores-Mihon-Aniyomi-segundas-generaciones-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 71545 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/07-El-arbol-vecino-Usagi-Kotatsu-Redo-Futon-Kototoro-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 69461 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/08-Musica-FOSS-clientes-con-repo-SimpMusic-bloquea-reempaques-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 70585 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/09-Herramientas-FOSS-caja-de-oficio-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 78208 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/10-GLTools-no-se-receta-spoof-GPU-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 65825 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/100-La-foto-V-la-mesa-redonda-del-censo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4652 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/101-La-foto-VI-el-pabellon-de-los-dormidos-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 12632 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/102-La-foto-VII-los-invisibles-de-la-foto-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 16658 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/103-La-foto-VIII-las-licencias-de-la-mesa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 14425 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/104-La-foto-IX-las-casas-con-apellido-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 13014 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/105-La-foto-X-el-dia-de-la-foto-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 2109 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/106-La-foto-final-el-empalme-de-la-foto-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3967 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/107-La-galeria-del-barrio-los-tres-muebles-de-la-foto-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5426 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/108-El-sotano-de-las-copias-el-testamento-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 7361 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/109-La-utilidad-que-habla-con-Shizuku-OmniShizuku-y-el-taller-sin-root-WhatsApp-La-Bandita-2026-10-31-dominicano-ES.md` · 18256 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/11-Vela-Maps-el-mapa-que-no-le-cuenta-tu-vida-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 63198 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/12-Grabar-llamadas-sin-root-ShizuCallRecorder-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 64208 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/13-Android-en-iPhone-Husk-traduce-en-vez-de-emular-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 64669 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/14-Android-dentro-de-Android-DSU-GSI-hallazgo-del-dueno-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 64405 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/15-El-mapa-manga-FOSS-de-Android-la-familia-y-las-sucesiones-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 72144 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/16-El-mapa-video-YT-frontends-streamers-y-la-diaspora-aniyomi-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 69418 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/17-El-taller-de-parcheo-Morphe-MicroG-RE-y-los-parches-Hush-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 68167 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/18-El-bolsillo-que-se-volvio-computadora-Vectras-QEMU-Winlator-y-Termux-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 65809 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/19-El-panorama-de-la-IA-abierta-MCP-Jan-NextChat-y-airi-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 68162 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/20-El-mapa-del-conservatorio-y-del-sotano-Audio-y-root-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 67251 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/21-La-cosecha-musical-del-censo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 53440 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/22-La-repisa-de-lectura-KOReader-Koodo-y-los-muebles-del-libro-libre-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 40591 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/23-La-sala-grande-SmartTube-CloudStream-y-la-IPTV-del-censo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 42547 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/24-El-escudo-y-la-llave-v2rayNG-las-listas-que-bloquean-y-el-testamento-de-Bromite-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 40853 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/25-El-taller-de-herramientas-Shizuku-quieta-el-inspector-y-el-descargador-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 43651 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/26-El-sotano-de-las-copias-Syncthing-la-abuela-restic-y-Kopia-los-guardianes-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 43258 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/27-El-tronco-de-las-llaves-KeePassDX-cumple-nueve-la-boveda-sin-testamento-y-el-faro-de-69-mil-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 41512 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/28-El-cajon-del-correo-Thunderbird-Android-quince-anos-y-FairEmail-el-oficio-fino-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 42490 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/29-Los-mayordomos-KDE-Connect-une-las-pantallas-y-Home-Assistant-toma-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 42282 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/30-La-cara-de-la-casa-tres-escritorios-y-dos-teclados-del-primer-toque-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 43163 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/31-El-portero-del-barrio-AFWall-catorce-anos-NetGuard-en-quietud-y-TrackerControl-firmando-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 41621 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/32-El-almacen-la-venta-que-quedo-quieta-y-el-fork-que-rescato-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 42333 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/33-El-apoderado-Dhizuku-y-la-escuela-del-permiso-delegado-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 41579 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/34-El-consultorio-Inure-respira-y-la-pareja-de-la-carga-lleva-dos-actas-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 41693 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/35-La-puerta-de-las-apps-Obtainium-Droid-ify-y-Aurora-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 43021 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/36-La-boveda-Seedvault-guarda-y-Neo-Backup-saca-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 41099 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/37-La-libreta-ConnectYou-guarda-la-gente-y-Quik-viste-los-mensajes-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4392 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/38-El-cerrojo-Aegis-y-la-segunda-cerradura-de-las-cuentas-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4702 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/39-El-timbre-Fossify-Phone-y-Koler-la-llamada-con-dueno-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4546 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/40-La-torre-AppManager-y-el-cierre-del-bloque-del-sistema-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4071 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/41-El-navegante-Cromite-e-IronFox-la-ventana-que-no-reporta-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5323 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/42-El-faro-Rethink-el-indice-cifrado-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4826 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/43-El-tunel-WireGuard-el-viaje-cifrado-del-barrio-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5616 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/44-El-alambre-Syncthing-los-muebles-de-la-casa-se-hablan-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5688 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/45-El-mensajero-Signal-y-SimpleX-la-conversacion-de-dos-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5602 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/46-El-router-OpenWrt-el-cerebro-del-aire-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4903 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/47-El-radar-WiFiAnalyzer-el-aire-de-la-casa-medido-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4132 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/48-El-cargador-LibreTorrent-y-qBittorrent-la-manada-del-archivo-grande-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4962 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/49-El-empuje-LocalSend-la-mesa-del-barrio-nitida-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3913 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/50-El-mapa-del-aire-los-diez-del-bloque-al-vistazo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5846 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/51-La-nube-de-la-casa-Nextcloud-el-taller-propio-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5939 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/52-El-album-vivo-Immich-la-galeria-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4680 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/53-El-cine-de-la-casa-Jellyfin-la-renta-jubilada-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4985 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/54-La-casa-que-piensa-Home-Assistant-el-cerebro-en-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4706 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/55-La-pared-del-barrio-AdGuard-Home-el-silencio-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4690 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/56-El-cofre-de-la-casa-Vaultwarden-las-llaves-con-dueno-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4004 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/57-La-forja-de-la-casa-Gitea-la-memoria-del-oficio-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4101 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/58-El-tunel-de-la-casa-Headscale-la-red-privada-de-la-familia-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4663 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/59-El-archivo-del-despacho-Paperless-ngx-los-papeles-con-memoria-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4306 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/60-El-tablero-de-la-casa-Uptime-Kuma-el-pulso-del-taller-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4726 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/61-La-mente-propia-Ollama-la-IA-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4416 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/62-La-cara-de-la-mente-OpenWebUI-el-chat-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4958 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/63-El-protocolo-de-las-manos-MCP-la-mente-que-actua-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4934 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/64-La-aprendiz-del-taller-OpenInterpreter-el-codigo-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5160 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/65-La-companera-del-sofa-airi-el-corazon-de-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5518 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/66-El-taller-de-bolsillo-Termux-la-computadora-en-tu-mano-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 6389 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/67-La-raiz-del-telefono-Magisk-el-poder-con-poliza-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4954 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/68-La-casa-de-los-pensares-transformers-donde-nacen-las-mentes-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5019 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/69-El-taller-del-sazon-Unsloth-la-ensenanza-local-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4801 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/70-El-cerebro-de-los-papeles-AnythingLLM-la-memoria-habla-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 6037 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/71-La-sala-de-las-consolas-RetroArch-veinte-maquinas-en-un-mueble-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3968 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/72-El-windows-de-la-mesa-Winlator-la-oficina-en-el-bolsillo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3908 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/73-El-salon-del-cubo-Dolphin-el-gamecube-y-la-wii-en-la-casa-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4022 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/74-La-bolsilla-de-los-viajes-PPSSPP-la-era-portatil-en-tu-telefono-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4232 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/75-La-negra-chiquita-DuckStation-la-era-32-bits-corriendo-fina-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4143 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/76-El-cartucho-eterno-mGBA-la-era-de-bolsillo-que-nunca-se-apago-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3944 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/77-El-traductor-de-lenguas-box64-el-programa-de-PC-hablando-brazo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3964 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/78-La-doble-pantalla-melonDS-la-era-del-libro-que-se-abria-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3814 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/79-Los-relatos-ScummVM-la-biblioteca-de-las-aventuras-narradas-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4853 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/80-El-mapa-del-salon-la-pared-que-mide-las-diez-placas-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3863 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/81-Miyorare-lector-manga-novelas-source-packs-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5734 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/82-La-regleta-ZygiskNext-el-enchufe-de-los-modulos-del-root-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 8304 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/83-La-tienda-de-modulos-MMRL-el-estante-del-root-con-ley-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3921 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/84-El-escondite-Zygisk-Assistant-el-manto-del-root-con-vara-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3957 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/85-Pixel-en-mano-PixelXpert-el-taller-que-le-devuelve-la-mano-al-dueno-del-Pixel-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4154 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/86-La-fabrica-revanced-magisk-module-el-molde-diario-de-las-apps-re-cosidas-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4139 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/87-El-parche-APatch-la-raiz-cosida-adentro-del-kernel-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4751 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/88-El-mapa-awesome-android-root-el-cartelero-del-mundo-root-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4285 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/89-El-espejo-ReZygisk-el-piso-invisible-de-la-fila-root-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4836 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/90-La-varita-Shizuku-la-mano-del-sistema-sin-abrir-puertas-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 3968 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/91-El-mayordomo-Inure-el-orden-de-la-casa-de-apps-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4155 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/92-La-taquigrafa-ShizuCallRecorder-la-voz-que-se-guarda-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5598 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/93-La-bodega-Neo-Backup-la-poliza-que-duerme-fuera-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5387 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/94-El-termostato-ACC-la-corriente-que-se-gobierna-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 4056 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/95-El-mapa-de-la-fila-la-biblioteca-mirandose-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5722 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/96-La-foto-I-el-retrato-del-ecosistema-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5702 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/97-La-foto-II-las-familias-del-muro-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 5336 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/98-La-foto-III-el-sotano-completo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 7339 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/99-La-foto-IV-los-jovenes-del-censo-WhatsApp-La-Bandita-2026-10-15-dominicano-ES.md` · 6519 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/docs/envios/_historico/whatsapp/_INDICE.md` · 19492 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/_medicion-facebook.json` · 240409 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/_medicion-whatsapp.json` · 31198 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/facebook/08-La-red-seis-caminos-seis-precios-el-programa-mas-nuevo-del-tema-saca-ochenta-y-los-dos-mas-instalados-no-firman-nada-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 48868 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/09-Archivos-copias-y-nubes-propias-cuatro-de-diecisiete-dan-la-huella-y-las-dos-herramientas-de-copia-llevan-410-y-185-dias-sin-publicar-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 51904 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/10-Las-tiendas-cincuenta-y-seis-repositorios-vivos-doce-mil-cuatrocientos-ochenta-y-siete-archivos-y-diez-sumas-de-comprobacion-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 56319 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/11-Las-aplicaciones-que-leen-lo-que-la-pieza-10-midio-cincuenta-y-una-aplicaciones-y-cincuenta-y-ocho-millones-de-descargas-con-ciento-dieciseis-archivos-firmados-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 57736 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/12-El-kit-de-reemplazo-cincuenta-y-nueve-recursos-medidos-hoy-para-tirar-el-stack-viejo-del-meme-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 56762 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/13-El-audio-que-le-faltaba-al-kit-cincuenta-y-cuatro-programas-medidos-hoy-de-la-musica-propia-al-registro-de-lo-que-oyes-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 55161 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/14-Spotify-sin-Spotify-cuarenta-y-cinco-clientes-medidos-hoy-quince-nacidos-en-2026-tres-muertos-y-la-proporcion-de-firma-mas-alta-de-la-serie-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 51040 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/15-Descargar-es-un-acto-tecnico-treinta-y-un-programas-medidos-hoy-ocho-de-2026-y-los-dos-famosos-que-estan-parados-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 50363 bytes · tema por nombre: programación y herramientas · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/16-El-torrent-que-no-se-rinde-veintidos-piezas-medidas-hoy-nueve-de-2026-y-la-proporcion-de-firma-mas-baja-del-ano-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 45968 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/17-El-teclado-que-escribe-por-ti-treinta-y-cuatro-teclados-y-dictados-medidos-hoy-diez-de-2026-y-la-proporcion-de-firma-mas-alta-del-ano-Facebook-La-Bandita-2026-11-04-dominicano-ES.md` · 53950 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/docs/envios/facebook/18-La-radio-y-el-directo-treinta-y-dos-piezas-medidas-hoy-el-enlace-que-dura-un-minuto-y-la-guia-que-hay-que-mantener-a-mano-Facebook-La-Bandita-2026-11-05-dominicano-ES.md` · 54221 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/envios/facebook/19-La-tienda-que-le-sirve-a-tu-app-quince-repositorios-clonados-y-leidos-hoy-ocho-que-sirven-y-siete-que-no-con-su-motivo-Facebook-La-Bandita-2026-11-05-dominicano-ES.md` · 52431 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/envios/facebook/20-El-teclado-que-obedece-once-teclados-clonados-y-leidos-hoy-diez-teclas-medidas-en-el-codigo-y-veintidos-textos-con-once-comprobaciones-Facebook-La-Bandita-2026-11-05-dominicano-ES.md` · 51191 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/envios/facebook/21-La-variante-que-cambio-OmniShizuku-deja-de-publicar-la-version-ligera-el-mismo-dia-que-enciende-tres-funciones-Facebook-La-Bandita-2026-11-05-dominicano-ES.md` · 47437 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/envios/facebook/22-El-modulo-que-no-necesita-root-AxManager-su-plugin-y-los-siete-ecosistemas-contados-hoy-Facebook-La-Bandita-2026-11-05-dominicano-ES.md` · 51431 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/docs/envios/facebook/25-El-scanner-de-bolsillo-del-papel-al-PDF-legible-Umi-OCR-y-episteme-Facebook-La-Bandita-2026-11-06-dominicano-ES.md` · 9484 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-06
+- `archivo-viejo/contenido/docs/envios/facebook/_INDICE.md` · 6983 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/envios/whatsapp/01-La-puerta-y-el-recibo-que-se-reenvia-que-se-pierde-y-que-se-comprueba-hoy-WhatsApp-La-Bandita-2026-11-02-dominicano-ES.md` · 70132 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/envios/whatsapp/02-La-musica-que-no-se-cae-el-inventario-que-nadie-hace-y-el-disco-prestado-WhatsApp-La-Bandita-2026-11-02-dominicano-ES.md` · 70184 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/envios/whatsapp/03-La-caja-del-bolsillo-la-libreta-que-se-moja-el-codigo-que-caduca-cada-treinta-segundos-y-el-sobre-que-nadie-prepara-WhatsApp-La-Bandita-2026-11-02-dominicano-ES.md` · 70506 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/docs/envios/whatsapp/04-Los-cinco-herederos-de-Shizuku-el-original-que-no-se-mueve-y-los-cuatro-que-publican-todos-los-dias-WhatsApp-La-Bandita-2026-11-03-dominicano-ES.md` · 69739 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/envios/whatsapp/05-La-guia-maestra-contada-despacio-doce-capitulos-setenta-fichas-y-un-metodo-repetible-WhatsApp-La-Bandita-2026-11-03-dominicano-ES.md` · 73564 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/envios/whatsapp/_INDICE.md` · 1939 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/mediciones-2026-11-27/corte-37-checksum-2026-11-27.json` · 25598 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-27
+- `archivo-viejo/contenido/docs/mediciones-2026-11-27/corte-37-remedido.json` · 19942 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/mediciones-2026-11-27/cruce-everythingmoe-34.json` · 24792 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/mediciones-2026-11-27/cruce-reparto.json` · 8774 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza15/LEEME.md` · 851 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza15/a15.py` · 9291 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza15/b15.py` · 9163 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza15/c15.py` · 30155 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza15/d15.py` · 4426 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza16/LEEME.md` · 1068 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza16/a16.py` · 8837 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza16/b16.py` · 11175 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza16/c16.py` · 18421 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza16/d16.py` · 4510 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza16/e16.py` · 9837 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza17/LEEME.md` · 933 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza17/a17.py` · 12415 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza17/b17.py` · 19478 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza17/c17.py` · 18871 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza17/d17.py` · 4269 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/LEEME.md` · 972 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/a18.py` · 11922 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/b18.py` · 21717 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/c18.py` · 18469 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/d18.py` · 4269 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/pieza18.md` · 46928 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/s1.md` · 9735 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/s2.md` · 17708 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza18/s3.md` · 19485 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19/LEEME.md` · 1086 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19/a19.py` · 15785 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19/b19.py` · 19565 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19/c19.py` · 16953 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19/d19.py` · 5914 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19v2/LEEME.md` · 1008 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19v2/cifras.py` · 1235 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza19v2/pieza.md` · 46254 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/talleres/pieza20/pieza.md` · 46930 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/docs/verificaciones/orden-2026-11-03-AB.json` · 4438 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/docs/verificaciones/orden-2026-11-03-C.json` · 4001 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/piezas/00-la-lista-ecosistema-libre-en-16-guias-facebook-la-bandita-2026-09-15-dominicano-es.html` · 36690 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/00-la-lista-ecosistema-libre-guia-por-guia-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 106161 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/01-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/01-La-puerta-y-el-recibo-que-se-reenvia-que-se-pierde-y-que-se-comprueba-hoy-WhatsApp-La-Bandita-2026-11-02-dominicano-ES.html` · 2498 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/piezas/01-la-huella-o-el-silencio-quince-programas-nacidos-en-octubre-seis-que-firman-algo-y-nueve-que-te-piden-fe-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2591 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/01-tiendas-apk-legales-mods-reloj-2027-facebook-la-bandita-2026-09-15-dominicano-es.html` · 45476 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-09-15, 2027
+- `archivo-viejo/contenido/piezas/01-tiendas-apk-legales-mods-reloj-2027-whatsapp-la-bandita-2026-10-31-dominicano-es.html` · 100538 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-31, 2027
+- `archivo-viejo/contenido/piezas/01-tiendas-con-dueno-y-tiendas-sin-el-el-instalador-que-falta-facebook-la-bandita-2026-11-01-dominicano-es.html` · 72967 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/02-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-Facebook-2026-11-29.html` · 22920 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-Instagram-2026-11-29.html` · 4682 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-MAESTRO-2026-11-29.html` · 23700 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-Telegram-2026-11-29.html` · 24028 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/02-Diecisiete-programas-que-no-estaban-y-ahora-estan-es-dominicano-WhatsApp-2026-11-29.html` · 23609 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/02-La-musica-que-no-se-cae-el-inventario-que-nadie-hace-y-el-disco-prestado-WhatsApp-La-Bandita-2026-11-02-dominicano-ES.html` · 2495 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/piezas/02-el-barrio-cambio-de-gente-el-mueble-de-los-comics-hoy-facebook-la-bandita-2026-11-01-dominicano-es.html` · 74387 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/02-el-mueble-de-los-tres-cajones-familia-tachiyomi-servidores-y-archivo-whatsapp-la-bandita-2026-10-31-dominicano-es.html` · 103659 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/piezas/02-kototoro-el-mueble-de-tres-cajones-la-dos-que-faltaba-facebook-la-bandita-2026-10-29.html` · 27686 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/02-kototoro-mueble-de-tres-cajones-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 94033 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/02-la-musica-que-no-se-cae-trece-repositorios-de-audio-medidos-hoy-dos-que-firman-y-once-que-te-piden-fe-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2582 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/03-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/03-La-caja-del-bolsillo-la-libreta-que-se-moja-el-codigo-que-caduca-cada-treinta-segundos-y-el-sobre-que-nadie-prepara-WhatsApp-La-Bandita-2026-11-02-dominicano-ES.html` · 2624 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/piezas/03-Los-estrenos-que-si-firman-es-dominicano-Facebook-2026-11-29.html` · 22479 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/03-Los-estrenos-que-si-firman-es-dominicano-Instagram-2026-11-29.html` · 5516 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/03-Los-estrenos-que-si-firman-es-dominicano-MAESTRO-2026-11-29.html` · 23486 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/03-Los-estrenos-que-si-firman-es-dominicano-Telegram-2026-11-29.html` · 23822 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/03-Los-estrenos-que-si-firman-es-dominicano-WhatsApp-2026-11-29.html` · 23091 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-29
+- `archivo-viejo/contenido/piezas/03-la-caja-fuerte-del-bolsillo-nueve-repositorios-de-contrase-as-medidos-hoy-tres-que-firman-y-seis-que-te-piden-fe-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2615 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/03-la-cerradura-que-cambio-de-dueno-firmas-atestacion-y-el-aviso-del-sistema-facebook-la-bandita-2026-11-01-dominicano-e.html` · 72368 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/03-la-cerradura-que-cambio-de-dueno-verificacion-de-desarrolladores-whatsapp-la-bandita-2026-11-01-dominicano-es.html` · 100777 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/03-verificacion-desarrolladores-hito-30-sep-2026-facebook-la-bandita-2026-09-22-dominicano-es.html` · 29581 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026, 2026-09-22
+- `archivo-viejo/contenido/piezas/03-verificacion-desarrolladores-hito-30-sep-2026-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 92804 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026, 2026-10-15
+- `archivo-viejo/contenido/piezas/03-verificacion-desarrolladores-hito-30-sep-2027-facebook-la-bandita-2026-09-15-dominicano-es.html` · 28317 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15, 2027
+- `archivo-viejo/contenido/piezas/04-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/04-Los-cinco-herederos-de-Shizuku-el-original-que-no-se-mueve-y-los-cuatro-que-publican-todos-los-dias-WhatsApp-La-Bandita-2026-11-03-dominicano-ES.html` · 2576 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/piezas/04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-Facebook-2026-12-01.html` · 20100 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/piezas/04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-Instagram-2026-12-01.html` · 5591 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/piezas/04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-MAESTRO-2026-12-01.html` · 21505 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/piezas/04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-Telegram-2026-12-01.html` · 21821 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/piezas/04-Los-estrenos-que-se-miden-a-si-mismos-es-dominicano-WhatsApp-2026-12-01.html` · 21388 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-12-01
+- `archivo-viejo/contenido/piezas/04-almacenes-de-extensiones-keisource-abisource-y-el-resurtimiento-del-manga-facebook-la-bandita-2026-09-22-dominicano-e.html` · 30209 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/04-almacenes-de-extensiones-keisource-abisource-y-el-resurtimiento-del-manga-whatsapp-la-bandita-2026-10-15-dominicano-e.html` · 96339 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/04-almacenes-de-extensiones-keiyoushi-yuzono-y-el-resurtido-del-manga-whatsapp-la-bandita-2026-11-01-dominicano-es.html` · 98773 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/04-el-colmado-de-las-extensiones-quien-resurte-los-catalogos-facebook-la-bandita-2026-11-01-dominicano-es.html` · 73445 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/04-extensiones-tres-arboles-hubs-parsers-facebook-la-bandita-2026-09-15-dominicano-es.html` · 34181 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/04-extensiones-tres-arboles-hubs-parsers-facebook-la-bandita-2026-09-22-dominicano-es.html` · 29580 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/04-extensiones-tres-arboles-hubs-parsers-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 98205 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/04-la-lista-del-permiso-dieciocho-programas-que-piden-el-control-del-sistema-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2498 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/05-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/05-La-guia-maestra-contada-despacio-doce-capitulos-setenta-fichas-y-un-metodo-repetible-WhatsApp-La-Bandita-2026-11-03-dominicano-ES.html` · 2531 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-03
+- `archivo-viejo/contenido/piezas/05-clones-contrasenas-y-sesiones-el-dia-que-el-enlace-no-era-el-sitio-facebook-la-bandita-2026-11-01-dominicano-es.html` · 72934 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/05-clones-contrasenas-y-sesiones-por-que-no-se-inicia-sesion-en-un-clon-whatsapp-la-bandita-2026-11-01-dominicano-es.html` · 98557 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/05-la-guia-maestra-doce-capitulos-sesenta-y-seis-cifras-que-se-movieron-y-veintidoss-fichas-que-te-dan-con-que-comprobar-el-archivo-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2663 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/05-tmo-caida-clones-no-iniciar-sesion-facebook-la-bandita-2026-09-15-dominicano-es.html` · 28302 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/05-tmo-caida-clones-no-iniciar-sesion-facebook-la-bandita-2026-09-22-dominicano-es.html` · 26499 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/05-tmo-caida-clones-no-iniciar-sesion-whatsapp-la-bandita-2026-09-22-dominicano-es.html` · 35780 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/05-tmo-caida-clones-no-iniciar-sesion-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 93704 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/06-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/06-Kototoro-v2.3.12-y-las-20-naves-del-codigo-abierto-actualizadas-noviembre-2026-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2513 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026, 2026-11-07
+- `archivo-viejo/contenido/piezas/06-el-taller-los-gestores-de-parches-firman-cincuenta-y-cinco-de-sus-ciento-noventa-archivos-y-los-conjuntos-de-parches-no-firman-ninguno-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2681 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/06-forks-lectores-mihon-aniyomi-segundas-generaciones-facebook-la-bandita-2026-09-15-dominicano-es.html` · 31868 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/06-forks-lectores-mihon-aniyomi-segundas-generaciones-facebook-la-bandita-2026-09-22-dominicano-es.html` · 29051 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/06-forks-lectores-mihon-aniyomi-segundas-generaciones-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 95415 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/06-las-segundas-generaciones-quien-sigue-leyendo-cuando-el-tronco-se-seca-facebook-la-bandita-2026-11-01-dominicano-es.html` · 79015 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/06-las-segundas-generaciones-quien-sigue-leyendo-cuando-el-tronco-se-seca-whatsapp-la-bandita-2026-11-01-dominicano-es.html` · 99045 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/07-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/07-TMO-clones-dominios-estado-alternativas-verificadas-noviembre-2026-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2477 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026, 2026-11-07
+- `archivo-viejo/contenido/piezas/07-el-arbol-vecino-los-lectores-que-nunca-heredaron-nada-facebook-la-bandita-2026-11-01-dominicano-es.html` · 75802 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/07-el-arbol-vecino-usagi-kotatsu-redo-futon-kototoro-facebook-la-bandita-2026-09-22-dominicano-es.html` · 30320 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/07-el-arbol-vecino-usagi-kotatsu-redo-futon-kototoro-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 92749 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/07-la-pantalla-grande-y-la-casa-que-no-hace-ruido-cuatro-gigantes-sin-un-solo-adjunto-y-cuatro-proyectos-recientes-que-firman-el-suyo-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2669 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/07-usagi-viva-cadena-kotatsu-yukimi-usagi-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32478 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/08-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/08-La-red-seis-caminos-seis-precios-el-programa-mas-nuevo-del-tema-saca-ochenta-y-los-dos-mas-instalados-no-firman-nada-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2627 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/piezas/08-apoyo-desarrolladores-nuevas-apps-explorar-noviembre-2026-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2449 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026, 2026-11-07
+- `archivo-viejo/contenido/piezas/08-musica-foss-clientes-con-repo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 34502 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/08-musica-foss-clientes-con-repo-la-bandita-2026-09-22-dominicano-es.html` · 32350 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/08-musica-foss-clientes-con-repo-simpmusic-bloquea-reempaques-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 95125 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/08-musica-libre-en-el-telefono-los-clientes-con-repositorio-y-los-reempaques-facebook-la-bandita-2026-11-01-dominicano-e.html` · 74647 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/09-Archivos-copias-y-nubes-propias-cuatro-de-diecisiete-dan-la-huella-y-las-dos-herramientas-de-copia-llevan-410-y-185-dias-sin-publicar-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2678 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/piezas/09-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/09-herramientas-foss-caja-de-oficio-facebook-la-bandita-2026-09-15-dominicano-es.html` · 35477 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/09-herramientas-foss-caja-de-oficio-facebook-la-bandita-2026-09-22-dominicano-es.html` · 33602 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/09-herramientas-foss-caja-de-oficio-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 102514 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/09-la-caja-de-oficio-del-telefono-archivos-terminal-y-la-copia-que-cambio-de-dueno-facebook-la-bandita-2026-11-01-domini.html` · 74164 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/09-tutorial-recuperar-biblioteca-kototoro-migracion-v2-3-noviembre-2026-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2482 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026, 2026-11-07
+- `archivo-viejo/contenido/piezas/10-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/10-Las-tiendas-cincuenta-y-seis-repositorios-vivos-doce-mil-cuatrocientos-ochenta-y-siete-archivos-y-diez-sumas-de-comprobacion-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2651 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/piezas/10-el-taller-de-parches-lo-que-se-toca-lo-que-se-firma-y-lo-que-no-se-receta-facebook-la-bandita-2026-11-01-dominicano-e.html` · 72267 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/10-gltools-no-se-receta-spoof-gpu-facebook-la-bandita-2026-09-15-dominicano-es.html` · 28240 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/10-gltools-no-se-receta-spoof-gpu-restaurada-facebook-la-bandita-2026-10-02-dominicano-es.html` · 43708 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-02
+- `archivo-viejo/contenido/piezas/10-gltools-no-se-receta-spoof-gpu-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 89365 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/10-la-ballenita-vuelve-al-mar-telefono-perdido-nuevo-perfil-facebook-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2473 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/100-la-foto-v-la-mesa-redonda-del-censo-facebook-la-bandita-2026-10-29.html` · 26227 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/100-la-foto-v-la-mesa-redonda-del-censo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28579 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/101-la-foto-vi-el-pabellon-de-los-dormidos-facebook-la-bandita-2026-10-29.html` · 28388 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/101-la-foto-vi-el-pabellon-de-los-dormidos-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 35869 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/102-la-foto-vii-los-invisibles-de-la-foto-facebook-la-bandita-2026-10-29.html` · 28179 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/102-la-foto-vii-los-invisibles-de-la-foto-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 39704 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/103-la-foto-viii-las-licencias-de-la-mesa-facebook-la-bandita-2026-10-29.html` · 28317 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/103-la-foto-viii-las-licencias-de-la-mesa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 38126 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/104-la-foto-ix-las-casas-con-apellido-facebook-la-bandita-2026-10-29.html` · 28009 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/104-la-foto-ix-las-casas-con-apellido-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 36398 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/105-la-foto-x-el-dia-de-la-foto-facebook-la-bandita-2026-10-29.html` · 26181 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/105-la-foto-x-el-dia-de-la-foto-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 26662 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/106-la-foto-final-el-empalme-de-la-foto-facebook-la-bandita-2026-10-29.html` · 26216 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/106-la-foto-final-el-empalme-de-la-foto-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27711 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/107-la-galeria-del-barrio-los-tres-muebles-de-la-foto-facebook-la-bandita-2026-10-29.html` · 27936 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/107-la-galeria-del-barrio-los-tres-muebles-de-la-foto-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29249 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/108-el-sotano-de-las-copias-el-testamento-facebook-la-bandita-2026-10-29.html` · 29334 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/108-el-sotano-de-las-copias-el-testamento-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 30799 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/109-el-cine-sin-taquilla-orvid-y-el-video-privado-con-tor-facebook-la-bandita-2026-10-29.html` · 28865 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/109-la-utilidad-que-habla-con-shizuku-omnishizuku-y-el-taller-sin-root-whatsapp-la-bandita-2026-10-31-dominicano-es.html` · 44008 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-31
+- `archivo-viejo/contenido/piezas/11-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/11-Las-aplicaciones-que-leen-lo-que-la-pieza-10-midio-cincuenta-y-una-aplicaciones-y-cincuenta-y-ocho-millones-de-descargas-con-ciento-dieciseis-archivos-firmados-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2756 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/piezas/11-anizen-vivo-el-lector-de-anime-que-empuja-contra-la-fila-de-los-forks-facebook-la-bandita-2026-11-01-dominicano-es.html` · 70958 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/11-tu-manga-online-cierre-dominios-clon-analisis-verificado-noviembre-2026-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2492 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026, 2026-11-07
+- `archivo-viejo/contenido/piezas/11-vela-maps-el-mapa-que-no-le-cuenta-tu-vida-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 88162 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/110-la-app-vacia-y-las-fuentes-firmadas-el-motor-y-el-contenido-facebook-la-bandita-2026-10-29.html` · 28972 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/111-la-tienda-sin-tienda-obtainium-y-las-actualizaciones-desde-la-forja-facebook-la-bandita-2026-10-29.html` · 28658 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/112-la-soberania-local-localsend-y-rustdesk-sin-nube-ajena-facebook-la-bandita-2026-10-29.html` · 34002 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/113-el-bolsillo-que-juega-unciv-ppsspp-y-windows-en-el-telefono-facebook-la-bandita-2026-10-29.html` · 28721 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/114-la-red-con-vara-v2rayng-clashmeta-y-orbot-en-tres-niveles-facebook-la-bandita-2026-10-29.html` · 28430 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/115-descargar-con-fecha-ytdlnis-vivo-y-la-leccion-de-seal-facebook-la-bandita-2026-10-29.html` · 27788 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/116-las-ramas-nuevas-del-lector-dropsauce-chimahon-y-kaisoku-facebook-la-bandita-2026-10-29.html` · 28490 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/117-la-tienda-sobre-las-forjas-komi-store-y-el-fenomeno-de-las-20000-facebook-la-bandita-2026-10-29.html` · 27686 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2000, 2026-10-29
+- `archivo-viejo/contenido/piezas/118-cuando-el-padre-se-archiva-las-sucesiones-firmadas-facebook-la-bandita-2026-10-29.html` · 29246 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/119-el-papel-y-el-e-reader-rakuyomi-kcc-y-la-mesa-del-kindle-facebook-la-bandita-2026-10-29.html` · 28474 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/12-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/12-El-kit-de-reemplazo-cincuenta-y-nueve-recursos-medidos-hoy-para-tirar-el-stack-viejo-del-meme-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2558 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/piezas/12-carta-a-la-manada-azul-potencial-miedo-conexiones-vacias-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2447 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/12-fmhy-wiki-de-pistas-no-catalogo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 28195 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/12-grabar-llamadas-sin-root-el-trabajo-repartido-entre-shizuku-bcr-y-la-familia-de-grabadoras-facebook-la-bandita-2026-1.html` · 71083 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026
+- `archivo-viejo/contenido/piezas/12-grabar-llamadas-sin-root-shizucallrecorder-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 85031 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/120-la-mesa-de-trabajo-del-manga-traducir-con-frankyomik-y-bajar-con-fmd2-facebook-la-bandita-2026-10-29.html` · 27669 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/121-ghost-downloader-3-el-administrador-que-baja-de-todo-facebook-la-bandita-2026-10-29.html` · 28553 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/122-universal-patch-manager-el-taller-de-parches-universal-facebook-la-bandita-2026-10-29.html` · 28211 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/123-modules-manager-el-cartelero-de-lsposed-que-nacio-la-semana-pasada-facebook-la-bandita-2026-10-29.html` · 28567 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/124-orvid-confirmado-linea-por-linea-el-re-pulso-del-hallazgo-facebook-la-bandita-2026-10-29.html` · 28555 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/125-la-familia-de-los-administradores-bajar-parchear-y-montar-con-recibo-facebook-la-bandita-2026-10-29.html` · 29265 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/126-la-cosecha-de-descargas-del-dueno-ribbt-hamstr-linklift-ytindir-facebook-la-bandita-2026-10-29.html` · 29748 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/127-yumaplayer-y-la-musica-hibrida-spotify-descubre-youtube-suena-facebook-la-bandita-2026-10-29.html` · 28169 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/128-tu-telegram-es-tu-nube-teledrive-y-la-soberania-prestada-facebook-la-bandita-2026-10-29.html` · 27547 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/129-el-mueble-de-archivos-joven-mp-manager-strata-y-los-dos-paneles-facebook-la-bandita-2026-10-29.html` · 28165 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/13-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/13-El-audio-que-le-faltaba-al-kit-cincuenta-y-cuatro-programas-medidos-hoy-de-la-musica-propia-al-registro-de-lo-que-oyes-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2633 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-04
+- `archivo-viejo/contenido/piezas/13-android-dentro-de-un-iphone-husk-la-cadena-de-firmas-y-el-huesped-pesado-facebook-la-bandita-2026-11-01-dominicano-es.html` · 71004 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/13-android-en-iphone-husk-traduce-en-vez-de-emular-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 87074 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/13-kung-fu-panda-viaje-tres-almas-control-fe-destino-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2425 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/13-rama-aniyomi-animetail-anime-y-manga-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32583 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/130-la-tv-limpia-aerial-plume-y-las-estrellas-que-corren-facebook-la-bandita-2026-10-29.html` · 28027 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/131-la-lectura-en-tres-pantallas-epigraph-kodex-y-bokumi-facebook-la-bandita-2026-10-29.html` · 28469 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/14-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/14-Spotify-sin-Spotify-cuarenta-y-cinco-clientes-medidos-hoy-quince-nacidos-en-2026-tres-muertos-y-la-proporcion-de-firma-mas-alta-de-la-serie-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2696 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/piezas/14-android-dentro-de-android-dsu-gsi-hallazgo-del-dueno-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 83997 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/14-android-dentro-de-android-la-familia-dsu-y-el-invitado-que-se-borra-facebook-la-bandita-2026-11-01-dominicano-es.html` · 72136 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/14-canserbero-filosofo-asfalto-legado-que-no-muere-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2420 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/14-rama-animiru-anikku-anime-puro-facebook-la-bandita-2026-09-15-dominicano-es.html` · 29801 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/15-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/15-Descargar-es-un-acto-tecnico-treinta-y-un-programas-medidos-hoy-ocho-de-2026-y-los-dos-famosos-que-estan-parados-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2615 bytes · tema por nombre: programación y herramientas · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/piezas/15-el-mapa-manga-foss-de-android-la-familia-y-las-sucesiones-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 91222 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/15-rama-j2k-los-nueve-herederos-y-el-apellido-que-se-heredaba-facebook-la-bandita-2026-11-01-dominicano-es.html` · 72184 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/15-rama-tachiyomij2k-yokai-rokku-reikai-hayai-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33333 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/16-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/16-El-torrent-que-no-se-rinde-veintidos-piezas-medidas-hoy-nueve-de-2026-y-la-proporcion-de-firma-mas-baja-del-ano-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2612 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/piezas/16-el-mapa-video-yt-frontends-streamers-y-la-diaspora-aniyomi-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 90587 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/16-rama-sy-y-komikku-los-dos-motores-que-si-publican-y-el-servidor-que-los-alimenta-facebook-la-bandita-2026-11-01-domin.html` · 72271 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/17-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/17-El-teclado-que-escribe-por-ti-treinta-y-cuatro-teclados-y-dictados-medidos-hoy-diez-de-2026-y-la-proporcion-de-firma-mas-alta-del-ano-Facebook-La-Bandita-2026-11-04-dominicano-ES.html` · 2678 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026, 2026-11-04
+- `archivo-viejo/contenido/piezas/17-el-taller-de-parcheo-morphe-microg-re-y-los-parches-hush-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 90700 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/17-la-capa-de-inmersion-el-servidor-en-la-casa-y-el-lector-que-no-pide-cuenta-facebook-la-bandita-2026-11-01-dominicano-.html` · 73038 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/18-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/18-La-radio-y-el-directo-treinta-y-dos-piezas-medidas-hoy-el-enlace-que-dura-un-minuto-y-la-guia-que-hay-que-mantener-a-mano-Facebook-La-Bandita-2026-11-05-dominicano-ES.html` · 2642 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/piezas/18-el-bolsillo-que-se-volvio-computadora-vectras-qemu-winlator-y-termux-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 88721 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/18-libros-el-catalogo-de-metadatos-los-seis-servidores-nuevos-y-la-raya-legal-facebook-la-bandita-2026-11-01-dominicano-.html` · 73039 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/19-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/19-La-tienda-que-le-sirve-a-tu-app-quince-repositorios-clonados-y-leidos-hoy-ocho-que-sirven-y-siete-que-no-con-su-motivo-Facebook-La-Bandita-2026-11-05-dominicano-ES.html` · 2633 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/piezas/19-el-panorama-de-la-ia-abierta-mcp-jan-nextchat-y-airi-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 88391 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/19-panorama-multi-el-que-quiso-leerlo-todo-y-las-novelas-que-llegaron-tarde-facebook-la-bandita-2026-11-01-dominicano-es.html` · 73391 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/20-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/20-El-teclado-que-obedece-once-teclados-clonados-y-leidos-hoy-diez-teclas-medidas-en-el-codigo-y-veintidos-textos-con-once-comprobaciones-Facebook-La-Bandita-2026-11-05-dominicano-ES.html` · 2681 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/piezas/20-el-mapa-del-conservatorio-y-del-sotano-audio-y-root-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 87623 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/20-la-biblioteca-el-plano-de-las-veinte-puertas-y-el-archivo-que-quedo-medido-facebook-la-bandita-2026-11-01-dominicano-.html` · 73327 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/21-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/21-La-variante-que-cambio-OmniShizuku-deja-de-publicar-la-version-ligera-el-mismo-dia-que-enciende-tres-funciones-Facebook-La-Bandita-2026-11-05-dominicano-ES.html` · 2609 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/piezas/21-la-cosecha-musical-del-censo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 80004 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/21-musica-ii-los-diez-reproductores-y-la-biblioteca-que-nadie-te-devuelve-facebook-la-bandita-2026-11-02-dominicano-es.html` · 71068 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/piezas/22-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/22-El-modulo-que-no-necesita-root-AxManager-su-plugin-y-los-siete-ecosistemas-contados-hoy-Facebook-La-Bandita-2026-11-05-dominicano-ES.html` · 2540 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-05
+- `archivo-viejo/contenido/piezas/22-el-papeleo-del-telefono-escanear-ordenar-y-leer-lo-que-llega-en-pdf-facebook-la-bandita-2026-11-02-dominicano-es.html` · 71590 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/piezas/22-la-repisa-de-lectura-koreader-koodo-y-los-muebles-del-libro-libre-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 67086 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/23-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/23-keiyoushi-catalogo-extensiones-mihon-variantes-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2417 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/23-la-sala-grande-smarttube-cloudstream-y-la-iptv-del-censo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 69097 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/23-la-sala-la-tele-que-no-depende-de-una-caja-servidor-clientes-y-reproductores-facebook-la-bandita-2026-11-02-dominican.html` · 71410 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/piezas/24-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/24-Yuzono-anime-extensions-para-Animiru-y-Anikku-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2414 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/24-el-escudo-y-la-llave-v2rayng-las-listas-que-bloquean-y-el-testamento-de-bromite-whatsapp-la-bandita-2026-10-15-domini.html` · 67760 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/24-el-sotano-la-casa-que-se-sirve-a-si-misma-diez-servicios-y-un-aparato-facebook-la-bandita-2026-11-02-dominicano-es.html` · 72119 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-02
+- `archivo-viejo/contenido/piezas/25-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/25-El-scanner-de-bolsillo-del-papel-al-PDF-legible-Umi-OCR-y-episteme-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2477 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/25-el-dictado-hablar-en-vez-de-escribir-y-el-espejo-que-compila-lo-que-el-autor-no-reparte-facebook-la-bandita-2026-11-0.html` · 71816 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11
+- `archivo-viejo/contenido/piezas/25-el-taller-de-herramientas-shizuku-quieta-el-inspector-y-el-descargador-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 69925 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/26-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/26-UsagiApp-Usagi-lector-manga-fork-Kotatsu-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2399 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/26-cajon-del-muro-privacidad-parsers-miscelaneo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 39133 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/26-el-sotano-de-las-copias-syncthing-la-abuela-restic-y-kopia-los-guardianes-whatsapp-la-bandita-2026-10-15-dominicano-e.html` · 69513 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/27-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/27-DropSauce-lector-comic-novela-Jetpack-Compose-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2414 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/27-el-tronco-de-las-llaves-keepassdx-cumple-nueve-la-boveda-sin-testamento-y-el-faro-de-69-mil-whatsapp-la-bandita-2026-.html` · 67627 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026
+- `archivo-viejo/contenido/piezas/27-musica-ii-las-sucesiones-facebook-la-bandita-2026-09-15-dominicano-es.html` · 29062 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/28-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/28-Mangayomi-extensiones-m2k3a-repositorio-publico-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2420 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/28-el-cajon-del-correo-thunderbird-android-quince-anos-y-fairemail-el-oficio-fino-whatsapp-la-bandita-2026-10-15-dominic.html` · 68896 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/28-el-tronco-raiz-gestion-y-tiendas-facebook-la-bandita-2026-09-15-dominicano-es.html` · 36068 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/29-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/29-LNReader-lnreader-plugins-extensiones-novelas-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2414 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/29-los-mayordomos-gestores-perfiles-bloat-facebook-la-bandita-2026-09-15-dominicano-es.html` · 35618 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/29-los-mayordomos-kde-connect-une-las-pantallas-y-home-assistant-toma-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-.html` · 68625 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/30-Cloudstream-MegaRepo-self-similarity-repositorio-extensiones-Facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2459 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/30-Comentario-fijado-facebook-La-Bandita-2026-11-07-dominicano-ES.html` · 2329 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-11-07
+- `archivo-viejo/contenido/piezas/30-la-cara-de-la-casa-tres-escritorios-y-dos-teclados-del-primer-toque-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 69540 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/30-la-cara-del-sistema-lanzadores-teclados-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32102 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/31-el-portero-del-barrio-afwall-catorce-anos-netguard-en-quietud-y-trackercontrol-firmando-whatsapp-la-bandita-2026-10-1.html` · 67868 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10
+- `archivo-viejo/contenido/piezas/31-los-pequenos-del-sistema-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33385 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/32-el-almacen-la-venta-que-quedo-quieta-y-el-fork-que-rescato-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 68887 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/32-el-cable-y-el-escudo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32264 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/33-el-apoderado-dhizuku-y-la-escuela-del-permiso-delegado-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 68061 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/33-los-archivos-del-taller-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32723 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/34-el-consultorio-inure-respira-y-la-pareja-de-la-carga-lleva-dos-actas-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 68285 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/34-los-que-tenian-otro-nombre-ambiguos-facebook-la-bandita-2026-09-15-dominicano-es.html` · 29939 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/35-la-estanteria-la-estirpe-del-lector-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33359 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/35-la-puerta-de-las-apps-obtainium-droid-ify-y-aurora-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 69325 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/36-la-boveda-seedvault-guarda-y-neo-backup-saca-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 67906 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/36-los-libros-biblioteca-de-bolsillo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32354 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/37-la-libreta-connectyou-guarda-la-gente-y-quik-viste-los-mensajes-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27969 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/37-la-puerta-grande-anime-video-i-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33495 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/38-el-cerrojo-aegis-y-la-segunda-cerradura-de-las-cuentas-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28271 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/38-el-vivero-los-germinantes-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32973 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/39-el-timbre-fossify-phone-y-koler-la-llamada-con-dueno-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28188 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/39-la-bodega-servidores-y-bibliotecas-facebook-la-bandita-2026-09-15-dominicano-es.html` · 29487 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/40-el-estudio-lectores-de-escritorio-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33416 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/40-la-torre-appmanager-y-el-cierre-del-bloque-del-sistema-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27734 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/41-el-navegante-cromite-e-ironfox-la-ventana-que-no-reporta-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28902 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/41-los-cazadores-anime-y-video-iii-facebook-la-bandita-2026-09-15-dominicano-es.html` · 34515 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/42-el-faro-rethink-el-indice-cifrado-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28532 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/42-la-fosa-el-sotano-ii-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33582 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/43-el-tunel-wireguard-el-viaje-cifrado-del-barrio-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29179 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/43-la-corriente-geografia-de-las-fuentes-facebook-la-bandita-2026-09-15-dominicano-es.html` · 38924 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/44-el-alambre-syncthing-los-muebles-de-la-casa-se-hablan-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29355 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/44-los-pequenos-las-casas-que-no-hacen-ruido-facebook-la-bandita-2026-09-15-dominicano-es.html` · 34027 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/45-el-mensajero-signal-y-simplex-la-conversacion-de-dos-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29247 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/45-las-canciones-la-voz-de-america-facebook-la-bandita-2026-09-15-dominicano-es.html` · 29204 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/46-el-router-openwrt-el-cerebro-del-aire-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28576 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/46-la-sala-de-las-novelas-facebook-la-bandita-2026-09-15-dominicano-es.html` · 29929 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/47-el-radar-wifianalyzer-el-aire-de-la-casa-medido-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27824 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/47-la-ultima-puerta-del-catalogo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 31072 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/48-el-archivo-la-v25-vuelve-hecha-mejor-facebook-la-bandita-2026-09-15-dominicano-es.html` · 26231 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/48-el-cargador-libretorrent-y-qbittorrent-la-manada-del-archivo-grande-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28714 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/49-el-empuje-localsend-la-mesa-del-barrio-nitida-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27580 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/49-las-mil-puertas-el-barrido-de-la-v25-facebook-la-bandita-2026-09-15-dominicano-es.html` · 26457 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/50-el-mapa-del-aire-los-diez-del-bloque-al-vistazo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29365 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/50-la-discoteca-i-la-mina-de-las-231-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33394 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/51-la-discoteca-ii-el-jugador-grande-y-la-mudanza-de-finamp-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33581 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/51-la-nube-de-la-casa-nextcloud-el-taller-propio-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29666 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/52-el-album-vivo-immich-la-galeria-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28341 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/52-la-discoteca-iii-el-censo-completo-del-baile-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33497 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/53-el-cine-de-la-casa-jellyfin-la-renta-jubilada-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28616 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/53-las-otras-forjas-gitlab-codeberg-y-los-sitios-facebook-la-bandita-2026-09-15-dominicano-es.html` · 26622 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/54-la-casa-que-piensa-home-assistant-el-cerebro-en-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28323 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/54-las-puertas-del-sistema-y-el-taller-de-la-mina-facebook-la-bandita-2026-09-15-dominicano-es.html` · 51262 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/55-la-pared-del-barrio-adguard-home-el-silencio-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28290 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/55-las-puertas-del-lector-y-las-bibliotecas-de-la-mina-facebook-la-bandita-2026-09-15-dominicano-es.html` · 58210 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/56-el-cofre-de-la-casa-vaultwarden-las-llaves-con-dueno-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27545 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/56-las-puertas-del-anime-y-los-servidores-de-la-mina-facebook-la-bandita-2026-09-15-dominicano-es.html` · 55433 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/57-la-forja-de-la-casa-gitea-la-memoria-del-oficio-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27694 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/57-la-hornada-del-lector-la-mina-con-nombre-facebook-la-bandita-2026-09-15-dominicano-es.html` · 34022 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/58-el-tunel-de-la-casa-headscale-la-red-privada-de-la-familia-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28209 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/58-la-hornada-del-anime-el-segundo-territorio-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33570 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/59-el-archivo-del-despacho-paperless-ngx-los-papeles-con-memoria-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27781 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/59-la-hornada-del-taller-herramientas-de-la-mina-facebook-la-bandita-2026-09-15-dominicano-es.html` · 34839 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/60-el-tablero-de-la-casa-uptime-kuma-el-pulso-del-taller-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28339 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/60-la-hornada-de-las-bibliotecas-los-ordenadores-de-la-mina-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33312 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/61-la-hornada-de-los-servidores-el-sotano-de-la-mina-facebook-la-bandita-2026-09-15-dominicano-es.html` · 36625 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/61-la-mente-propia-ollama-la-ia-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28040 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/62-la-cara-de-la-mente-openwebui-el-chat-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28559 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/62-la-hornada-de-los-ayudantes-los-pequenos-del-censo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 28018 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/63-el-protocolo-de-las-manos-mcp-la-mente-que-actua-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28560 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/63-la-segunda-fila-del-lector-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33124 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/64-la-aprendiz-del-taller-openinterpreter-el-codigo-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28900 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/64-la-segunda-fila-del-anime-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33057 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/65-la-companera-del-sofa-airi-el-corazon-de-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29052 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/65-la-segunda-fila-del-taller-facebook-la-bandita-2026-09-15-dominicano-es.html` · 35283 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/66-el-taller-de-bolsillo-termux-la-computadora-en-tu-mano-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29944 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/66-la-segunda-fila-de-las-bibliotecas-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33472 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/67-la-raiz-del-telefono-magisk-el-poder-con-poliza-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28513 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/67-la-segunda-fila-del-sotano-facebook-la-bandita-2026-09-15-dominicano-es.html` · 32476 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/68-la-casa-de-los-pensares-transformers-donde-nacen-las-mentes-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28621 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/68-la-segunda-fila-de-los-ayudantes-facebook-la-bandita-2026-09-15-dominicano-es.html` · 33706 bytes · tema por nombre: comunidad y reportes · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/69-el-taller-del-sazon-unsloth-la-ensenanza-local-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28402 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/69-la-vara-de-las-forjas-i-gitlab-y-codeberg-facebook-la-bandita-2026-09-15-dominicano-es.html` · 27928 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/70-el-cerebro-de-los-papeles-anythingllm-la-memoria-habla-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29556 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/70-la-vara-de-las-forjas-ii-fdroid-y-las-tiendas-facebook-la-bandita-2026-09-15-dominicano-es.html` · 27171 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/71-la-sala-de-las-consolas-retroarch-veinte-maquinas-en-un-mueble-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27540 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/71-las-puertas-calladas-los-ceros-de-verdad-facebook-la-bandita-2026-09-15-dominicano-es.html` · 30475 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/72-el-windows-de-la-mesa-winlator-la-oficina-en-el-bolsillo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27473 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/72-las-actas-del-censo-facebook-la-bandita-2026-09-15-dominicano-es.html` · 26934 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/73-el-salon-del-cubo-dolphin-el-gamecube-y-la-wii-en-la-casa-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27496 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/73-espejos-homonimos-y-mudanzas-el-libro-de-los-nombres-facebook-la-bandita-2026-09-15-dominicano-es.html` · 29636 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/74-la-bolsilla-de-los-viajes-ppsspp-la-era-portatil-en-tu-telefono-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27881 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/74-los-vivos-de-la-semana-la-fila-de-las-fechas-facebook-la-bandita-2026-09-15-dominicano-es.html` · 34835 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/75-el-podio-de-la-mina-los-veinte-mayores-facebook-la-bandita-2026-09-15-dominicano-es.html` · 37520 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/75-la-negra-chiquita-duckstation-la-era-32-bits-corriendo-fina-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27671 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/76-el-cartucho-eterno-mgba-la-era-de-bolsillo-que-nunca-se-apago-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27499 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/76-el-recuento-de-la-quincena-la-arquitectura-de-las-ochenta-facebook-la-bandita-2026-09-15-dominicano-es.html` · 26372 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/77-el-traductor-de-lenguas-box64-el-programa-de-pc-hablando-brazo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27542 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/77-la-frontera-del-lunes-lo-que-queda-facebook-la-bandita-2026-09-15-dominicano-es.html` · 26305 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/78-la-doble-pantalla-melonds-la-era-del-libro-que-se-abria-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27384 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/78-la-lista-del-techo-las-ochenta-en-una-pagina-facebook-la-bandita-2026-09-15-dominicano-es.html` · 27205 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/79-la-octogesima-el-techo-tocado-facebook-la-bandita-2026-09-15-dominicano-es.html` · 26206 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-15
+- `archivo-viejo/contenido/piezas/79-los-relatos-scummvm-la-biblioteca-de-las-aventuras-narradas-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28507 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/80-el-mapa-del-salon-la-pared-que-mide-facebook-la-bandita-2026-10-15.html` · 27090 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/80-el-mapa-del-salon-la-pared-que-mide-las-diez-placas-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27442 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/80-winnative-emu-de-windows-en-el-bolsillo-gdealz-axekin-facebook-la-bandita-2026-09-20-dominicano-es.html` · 28212 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-09-20
+- `archivo-viejo/contenido/piezas/81-miyorare-el-lector-de-las-semillas-propias-facebook-la-bandita-2026-10-15.html` · 26295 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/81-miyorare-lector-manga-novelas-source-packs-facebook-la-bandita-2026-09-22-dominicano-es.html` · 28044 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-09-22
+- `archivo-viejo/contenido/piezas/81-miyorare-lector-manga-novelas-source-packs-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29258 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/82-la-regleta-del-root-el-enchufe-de-los-modulos-facebook-la-bandita-2026-10-15.html` · 27502 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/82-la-regleta-zygisknext-el-enchufe-de-los-modulos-del-root-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 31662 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/83-la-tienda-de-modulos-mmrl-el-estante-del-root-con-ley-facebook-la-bandita-2026-10-29.html` · 27206 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/83-la-tienda-de-modulos-mmrl-el-estante-del-root-con-ley-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27494 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/84-el-escondite-zygisk-assistant-el-manto-del-root-con-vara-facebook-la-bandita-2026-10-29.html` · 27117 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/84-el-escondite-zygisk-assistant-el-manto-del-root-con-vara-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27549 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/85-pixel-en-mano-pixelxpert-el-taller-del-pixel-facebook-la-bandita-2026-10-29.html` · 27308 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/85-pixel-en-mano-pixelxpert-el-taller-que-le-devuelve-la-mano-al-dueno-del-pixel-whatsapp-la-bandita-2026-10-15-dominica.html` · 27699 bytes · tema por nombre: programación y herramientas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/86-la-fabrica-revanced-magisk-module-el-molde-diario-de-las-apps-re-cosidas-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27774 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/86-la-fabrica-revanced-magisk-module-el-molde-diario-facebook-la-bandita-2026-10-29.html` · 27340 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/87-el-parche-apatch-la-raiz-cosida-adentro-del-kernel-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28440 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/87-el-parche-apatch-la-raiz-cosida-en-el-kernel-facebook-la-bandita-2026-10-29.html` · 27069 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/88-el-mapa-awesome-android-root-el-cartelero-del-mundo-root-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27993 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/88-el-mapa-awesome-android-root-el-cartelero-del-root-facebook-la-bandita-2026-10-29.html` · 27566 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/89-el-espejo-rezygisk-el-piso-invisible-de-la-fila-root-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 28520 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/89-el-espejo-rezygisk-el-piso-invisible-facebook-la-bandita-2026-10-29.html` · 27086 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/90-la-varita-shizuku-la-mano-del-sistema-sin-abrir-puertas-facebook-la-bandita-2026-10-29.html` · 27200 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/90-la-varita-shizuku-la-mano-del-sistema-sin-abrir-puertas-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27559 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/91-el-mayordomo-inure-el-orden-de-la-casa-de-apps-facebook-la-bandita-2026-10-29.html` · 27368 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/91-el-mayordomo-inure-el-orden-de-la-casa-de-apps-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27786 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/92-la-taquigrafa-shizucallrecorder-la-voz-que-se-guarda-facebook-la-bandita-2026-10-29.html` · 27382 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/92-la-taquigrafa-shizucallrecorder-la-voz-que-se-guarda-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29227 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/93-la-bodega-neo-backup-la-poliza-que-duerme-fuera-facebook-la-bandita-2026-10-29.html` · 27097 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/93-la-bodega-neo-backup-la-poliza-que-duerme-fuera-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29112 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/94-el-termostato-acc-la-corriente-que-se-gobierna-facebook-la-bandita-2026-10-29.html` · 27182 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/94-el-termostato-acc-la-corriente-que-se-gobierna-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 27672 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/95-el-mapa-de-la-fila-la-biblioteca-mirandose-facebook-la-bandita-2026-10-29.html` · 27267 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/95-el-mapa-de-la-fila-la-biblioteca-mirandose-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29395 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/96-la-foto-i-el-retrato-del-ecosistema-facebook-la-bandita-2026-10-29.html` · 27275 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/96-la-foto-i-el-retrato-del-ecosistema-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29328 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/97-la-foto-ii-las-familias-del-muro-facebook-la-bandita-2026-10-29.html` · 27212 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/97-la-foto-ii-las-familias-del-muro-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 29087 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/98-la-foto-iii-el-sotano-completo-facebook-la-bandita-2026-10-29.html` · 27950 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/98-la-foto-iii-el-sotano-completo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 31108 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/99-la-foto-iv-los-jovenes-del-censo-facebook-la-bandita-2026-10-29.html` · 27185 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-29
+- `archivo-viejo/contenido/piezas/99-la-foto-iv-los-jovenes-del-censo-whatsapp-la-bandita-2026-10-15-dominicano-es.html` · 30317 bytes · tema por nombre: datos, medición y verificación · años en nombre: 2026-10-15
+- `archivo-viejo/contenido/piezas/LEEME-de-la-carpeta.html` · 2233 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/contenido/piezas/post-2026-11-01-mama-hueso-WhatsApp-La-Bandita-dominicano-ES.html` · 2300 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/post-2026-11-01-mama-hueso-whatsapp-la-bandita-dominicano-es.html` · 30802 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2026-11-01
+- `archivo-viejo/contenido/piezas/post-2026-11-03-hdp-01-omnishizuku-el-fork-vivo-y-el-original-callado-WhatsApp-La-Bandita-dominicano-ES.html` · 2429 bytes · tema por nombre: seguridad y privacidad · años en nombre: 2026-11-03
+- `archivo-viejo/doctrina/ARQUITECTURA.md` · 13793 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/doctrina/CORAZON-LA-BANDITA.md` · 187016 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/doctrina/MAPA-DEL-ARCHIVO.md` · 12945 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/indices/INDICE-DE-REGLAS.md` · 14950 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/indices/temas-de-las-piezas-viejas.txt` · 23596 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/respaldo/LEEME.md` · 361 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/respaldo/parte-aa.b64` · 13333336 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/respaldo/parte-ab.b64` · 13333336 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/respaldo/parte-ac.b64` · 13333336 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/respaldo/parte-ad.b64` · 13333336 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `archivo-viejo/respaldo/sha256.txt` · 65 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+
+### `partes/` (306 ficheros)
+- `partes/01-nivel-1-entretenimiento.md` · 6602 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/02-nivel-2-programacion.md` · 4497 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/03-confirmar-tecnologia.md` · 4265 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/04-juegos-y-emuladores.md` · 3700 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: sin año
+- `partes/05-apendice-herramientas.md` · 2680 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/06-preguntas-frecuentes.md` · 3971 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/07-mapa-de-recursos.md` · 6030 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/08-tu-telefono-por-dentro.md` · 4348 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/09-metodo-auditar-una-app.md` · 4379 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/10-glosario-y-como-seguir.md` · 3872 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/100-medir-antes-y-despues.md` · 2080 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/101-verificar-una-descarga.md` · 2060 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/102-contar-sin-confundirse.md` · 1853 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/103-automatizar-verificacion.md` · 1763 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/104-graficos-que-mienten.md` · 1714 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/105-encuestas.md` · 1881 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/106-datos-abiertos.md` · 1965 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/107-reproducibilidad.md` · 1653 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/108-citar-fuentes.md` · 1744 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/109-redondeos-y-unidades.md` · 1388 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/11-seguridad-practica.md` · 4314 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/110-paradoja-de-simpson.md` · 1825 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/111-cuanto-confiar.md` · 1625 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/112-escribir-un-informe.md` · 1602 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/113-datos-personales.md` · 2147 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/114-datos-que-cambian.md` · 2159 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/115-titular-y-numero.md` · 3345 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/116-primer-programa.md` · 2064 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/117-variables-funciones-errores.md` · 1822 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/118-git.md` · 2160 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/119-una-prueba-que-muerda.md` · 1889 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/12-como-funciona-tu-app.md` · 5294 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/120-depurar.md` · 2220 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/121-kotlin-desde-cero.md` · 1976 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/122-compose.md` · 2125 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/123-shell-scripting.md` · 2228 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/124-regex.md` · 2257 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/125-stack-trace.md` · 2421 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/126-primer-proyecto.md` · 2689 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/127-codigo-limpio.md` · 1854 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/128-refactor.md` · 1786 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/129-json-y-apis-en-python.md` · 2069 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/13-licencias.md` · 4939 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/130-cli-argparse.md` · 2062 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/131-segundo-proyecto.md` · 2566 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/132-publicar-tu-herramienta.md` · 1934 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/133-tercer-proyecto.md` · 2481 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/134-ejercicios-con-solucion.md` · 2153 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/135-como-seguir-aprendiendo.md` · 1976 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/136-leer-codigo-ajeno.md` · 2238 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/137-diez-errores.md` · 2455 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/138-el-espejo.md` · 2164 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/139-el-vigia.md` · 1749 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/14-que-no-es-open-source.md` · 4246 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/140-las-compuertas.md` · 2096 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/141-el-acta.md` · 1644 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/142-unidad-de-cierre.md` · 1843 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/143-el-portero.md` · 1848 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/144-auditoria-caso-real.md` · 1912 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/145-cuando-el-entorno-miente.md` · 1837 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/146-una-propuesta-que-se-acepte.md` · 1829 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/147-que-hacer-manana.md` · 1624 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/148-el-sello-encadenado.md` · 1747 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/149-la-armeria.md` · 1414 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/15-leer-un-repositorio.md` · 2776 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/150-el-contador.md` · 1304 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/151-el-validador.md` · 1854 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/152-politica-de-enlaces.md` · 1671 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/153-el-recortador-meta.md` · 1549 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/154-el-indice-maestro.md` · 1351 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/155-el-sincronizador.md` · 1450 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/156-el-estado-vivo.md` · 1357 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/157-el-comparador.md` · 1649 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/158-el-clasificador.md` · 1549 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/159-el-empujador.md` · 1415 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/16-metricas-que-enganan.md` · 3289 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/160-la-sonda.md` · 1422 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/161-prueba-de-caos.md` · 1600 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/162-certificado-de-un-informe.md` · 1297 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/163-el-plan-del-dia.md` · 1292 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/164-la-bitacora.md` · 1323 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/165-el-mapa-del-taller.md` · 4090 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/166-arm-contra-x86.md` · 1608 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/167-almacenamiento-y-particiones.md` · 1820 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/168-memoria-bajo-presion.md` · 1491 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/169-bateria-calor-tareas-largas.md` · 1665 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/17-proyecto-vivo-o-abandonado.md` · 3002 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/170-redes-dns-wifi-vpn.md` · 1800 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/171-proxy-y-certificados.md` · 1885 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/172-diagnostico-del-sistema.md` · 1671 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/173-permisos-a-fondo.md` · 1467 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/174-root-vs-shizuku.md` · 1662 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/175-desbloquear-bootloader.md` · 1787 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/176-telefono-lento-diagnostico.md` · 1971 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/177-logcat.md` · 3408 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/178-modo-avion-y-ahorro.md` · 1979 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/179-capturas-y-grabacion.md` · 2167 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/18-contribuir-sin-codigo.md` · 3410 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/180-soc-cpu-gpu-npu.md` · 1683 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/181-almacenamiento-externo.md` · 1662 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/182-pantalla.md` · 1636 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/183-sensores.md` · 1819 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/184-bluetooth-y-nfc.md` · 1430 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/185-gps-y-ubicacion.md` · 1640 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/186-kernel.md` · 1675 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/187-android-por-dentro.md` · 1721 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/188-apk-modulo-extension.md` · 1732 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/189-notificaciones.md` · 1589 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/19-elegir-entre-dos-apps.md` · 3357 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/190-comandos-del-sistema.md` · 1827 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/191-checklist-de-apagon.md` · 2963 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/192-formatos-cual-conservar.md` · 2270 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/193-organizar-biblioteca.md` · 2103 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/194-respaldos-321.md` · 2002 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/195-verificar-archivos.md` · 1708 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/196-codecs.md` · 1705 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/197-formatos-de-imagen.md` · 2003 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/198-metadatos-exif.md` · 1889 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/199-nombres-y-carpetas.md` · 1847 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/20-reposiciones-y-forks.md` · 3061 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/200-duplicados-con-hash.md` · 1999 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/201-respaldo-en-la-nube.md` · 2117 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/202-cifrar-respaldos.md` · 2034 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/203-probar-restauracion.md` · 1715 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/204-migrar-de-app-a-app.md` · 1768 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/205-biblioteca-enorme.md` · 1626 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/206-cbz-y-compresion.md` · 1646 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/207-archivo-corrupto.md` · 1656 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/208-inventario-de-biblioteca.md` · 1342 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/209-automatizar-tu-respaldo.md` · 1722 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/21-como-se-publica-un-apk.md` · 3561 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/210-tres-dos-uno-en-practica.md` · 1463 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/211-leer-en-cualquier-dispositivo.md` · 1373 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/212-compartir-tu-biblioteca.md` · 1827 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/213-rutina-mensual.md` · 1646 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/214-tu-biblioteca-para-siempre.md` · 2133 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/215-leer-sin-conexion.md` · 1528 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/216-elegir-lector.md` · 1624 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/217-emergencia-biblioteca-desaparecio.md` · 2866 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/218-extension-por-dentro.md` · 2518 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/219-tu-primera-extension.md` · 2267 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/22-cuando-un-proyecto-muere.md` · 2867 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/220-depurar-una-extension.md` · 2282 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/221-repositorio-de-extensiones.md` · 1945 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/222-firmas-y-actualizaciones.md` · 1940 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/223-novela-anime-manga.md` · 2020 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/224-seguridad-extensiones.md` · 1879 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/225-reportar-extension-rota.md` · 1714 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/226-colaborar-con-extensiones.md` · 1680 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/227-cache-y-almacenamiento.md` · 1747 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/228-shizuku-tv-wear.md` · 1529 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/229-compatibilidad-extensiones.md` · 1649 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/23-espejar-contenido.md` · 3290 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/230-mantener-extensiones.md` · 1629 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/231-resumen-extensiones.md` · 1805 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/232-extensiones-en-el-espejo.md` · 1387 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/233-cierre-del-taller-extensiones.md` · 1306 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/234-glosario-extensiones.md` · 3739 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/235-libertad-y-cautiverio.md` · 2498 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/235-saludo-y-proposito.md` · 1772 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/236-no-exigirse-de-mas.md` · 3776 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/236-riqueza-y-suficiencia.md` · 2313 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/237-conquistador-conquistado.md` · 2047 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/237-el-cuerpo-y-la-voluntad.md` · 3053 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/238-la-mentalidad.md` · 1823 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/238-lo-pequeno-y-concreto.md` · 2835 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/239-felicidad-dinero-suficiente.md` · 4086 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/239-urgente-o-importante.md` · 1750 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/24-etica-de-copiar.md` · 3542 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/240-empezar-pequeno.md` · 1688 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/240-esclavitud-interior.md` · 3553 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/241-ambicion-codicia-libertad.md` · 3194 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/241-diez-minutos.md` · 1690 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/242-atribuciones-dudosas.md` · 2801 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/242-tus-lecturas.md` · 2116 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/243-como-usar-esta-lista.md` · 1618 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/25-tiendas-de-apps.md` · 2876 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/26-extensiones-y-repositorios.md` · 3632 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/260-canciones-y-libros.md` · 3606 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/261-grabar-llamadas-sin-root.md` · 2541 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/262-consentimiento.md` · 2332 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/263-configurar.md` · 1670 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/264-que-esperar.md` · 1608 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/265-alternativas.md` · 1837 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/266-privacidad-de-las-grabaciones.md` · 1781 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/267-consentimiento-por-pais.md` · 2049 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/268-el-pulso-de-la-app.md` · 1310 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/269-preguntas-de-la-comunidad.md` · 1672 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/27-respaldos-entre-apps.md` · 3566 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/270-tres-personas-tres-usos.md` · 1178 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/271-riesgos-tecnicos.md` · 1474 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/272-grabar-sin-la-app.md` · 1563 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/273-reportar-fallo.md` · 1540 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/274-tres-familias.md` · 1762 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/275-codecs-de-audio.md` · 2025 bytes · tema por nombre: audio, vídeo y entretenimiento · años en nombre: sin año
+- `partes/275-el-proceso-tecnico.md` · 3361 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/276-espacio-y-bateria.md` · 1560 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/276-que-es-y-a-quien-afecta.md` · 2414 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/277-como-se-escucha.md` · 1528 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/277-cronologia-verificada.md` · 1969 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/278-identidad-registro-costos.md` · 2197 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/279-como-opera-en-tu-telefono.md` · 1722 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/28-rastreadores.md` · 3384 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/280-tiendas-y-lo-que-no-cambia.md` · 1723 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/281-el-flujo-avanzado.md` · 1655 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/282-impacto-por-perfil.md` · 1508 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/283-el-debate.md` · 2427 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/284-grabar-en-el-trabajo.md` · 2010 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/285-otros-sistemas.md` · 1500 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/286-preguntas-del-taller.md` · 1448 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/287-etica-del-altavoz.md` · 1532 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/288-resumen-grabacion.md` · 1353 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/289-la-prueba-de-5-minutos.md` · 1646 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/29-privacidad.md` · 3431 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/290-grabadora-del-fabricante.md` · 1239 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/291-cierre-del-taller.md` · 1099 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/292-tres-preguntas.md` · 1474 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/293-lista-de-verificacion-final.md` · 1231 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/294-apendice-de-bolsillo.md` · 3148 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/295-registro-open-source.md` · 1874 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/296-apis-de-cicd.md` · 1555 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/297-impacto-en-manga-y-extensiones.md` · 1738 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/298-instalacion-paso-a-paso.md` · 1685 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/299-preguntas-del-equipo-16.md` · 1330 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/30-instalar-al-lado.md` · 2991 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/300-glosario-verificacion.md` · 1505 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/301-tres-decisiones-desarrollador.md` · 1734 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/302-el-futuro-2027.md` · 1200 bytes · tema por nombre: otros / sin tema deducible · años en nombre: 2027
+- `partes/303-resumen-verificacion.md` · 1265 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/304-detalles-tecnicos.md` · 1565 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/305-caso-practico-instalar-lector.md` · 1621 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/306-tu-decision.md` · 1234 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/307-seguridad-y-libertad.md` · 1817 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/308-otras-plataformas.md` · 1641 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/309-cierre-verificacion.md` · 1255 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/31-pago-o-gratis.md` · 2898 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/310-fuentes-explicadas.md` · 2051 bytes · tema por nombre: manga, anime y bibliotecas · años en nombre: sin año
+- `partes/311-carta-a-un-mantenedor.md` · 2095 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/32-actualizar-sin-perder.md` · 2718 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/33-comentarios-modulares.md` · 3172 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/34-app-no-arranca.md` · 2069 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/35-como-pedir-ayuda.md` · 2894 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/36-open-core.md` · 2565 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/37-ayudar-sin-condescendencia.md` · 2997 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/38-no-lo-reproduzco.md` · 3366 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/39-cerrar-con-evidencia.md` · 2901 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/40-que-es-un-pr.md` · 2829 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/41-ensenar-con-guias.md` · 2534 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/42-documentar-un-arreglo.md` · 2647 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/43-tono-con-mantenedores.md` · 2651 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/44-mantenedor-no-responde.md` · 2407 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/45-donde-va-cada-pregunta.md` · 2562 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/46-responder-a-revision.md` · 2354 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/47-estudiar-sin-copiar.md` · 2672 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/48-reputacion-tecnica.md` · 2873 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/49-estudiar-documentacion.md` · 2649 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/50-que-es-un-algoritmo.md` · 2513 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/51-que-es-una-api.md` · 2852 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/52-que-es-una-base-de-datos.md` · 2825 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/53-que-es-un-servidor.md` · 2784 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/54-segundo-plano.md` · 2719 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/55-memoria-ram.md` · 3106 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/56-leer-un-log.md` · 2566 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/57-que-es-un-hash.md` · 2653 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/58-llaves-publicas-y-privadas.md` · 2652 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/59-procesos-e-hilos.md` · 2678 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/60-almacenamiento-y-permisos.md` · 2685 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/61-la-red-en-cuatro-palabras.md` · 2174 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/62-compresion.md` · 2469 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/63-formularios-y-datos.md` · 3173 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/64-ciclo-de-vida-android.md` · 2869 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/65-como-se-mide-una-app-lenta.md` · 2455 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/66-comentarios-para-usuarios.md` · 2809 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/67-imagenes-y-memoria.md` · 2716 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/68-metadatos.md` · 3599 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/69-inventariar-un-repositorio.md` · 2653 bytes · tema por nombre: tiendas, descargas y licencias · años en nombre: sin año
+- `partes/70-el-issue-perfecto.md` · 2608 bytes · tema por nombre: comunidad y reportes · años en nombre: sin año
+- `partes/71-documentar-un-proyecto.md` · 4470 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/72-permisos-android-13.md` · 2696 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/73-saf-carpetas.md` · 2345 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/74-leer-json.md` · 4580 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/75-semilla-shizuku.md` · 2386 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/76-familia-y-ficha-hoy.md` · 3336 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/77-tutorial-taller.md` · 3012 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/78-lista-del-vecino.md` · 2171 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/79-como-funciona-shizuku.md` · 3048 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/80-por-edad.md` · 1714 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/81-segun-quien-eres.md` · 1879 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/82-el-cajon-ordenado.md` · 3419 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/83-preguntas-de-la-fila.md` · 2876 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/84-glosario-de-la-cosecha.md` · 1829 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/85-la-varita.md` · 3183 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/86-los-herederos.md` · 3407 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/87-el-pulso.md` · 3069 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/88-el-taller.md` · 2269 bytes · tema por nombre: programación y herramientas · años en nombre: sin año
+- `partes/89-seguridad-evaluar-app.md` · 2466 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/90-cuando-no-usar-shizuku.md` · 2164 bytes · tema por nombre: seguridad y privacidad · años en nombre: sin año
+- `partes/91-el-futuro-de-la-familia.md` · 3592 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/92-una-cifra-verificable.md` · 1979 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/93-tablas-que-mienten.md` · 2282 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/94-fechas-y-zonas.md` · 2098 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/95-estadistica-de-bolsillo.md` · 2069 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/96-benchmarks.md` · 2619 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/97-comparar-versiones.md` · 2135 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `partes/98-leer-un-informe.md` · 1812 bytes · tema por nombre: datos, medición y verificación · años en nombre: sin año
+- `partes/99-el-hueco-declarado.md` · 1899 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+
+### `borradores/` (30 ficheros)
+- `borradores/_01-cabecera.md` · 1625 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_01-cierre.md` · 5124 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_02-cabecera.md` · 1269 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_02-cierre.md` · 3177 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_03-cabecera.md` · 1336 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_03-cierre.md` · 3111 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_04-cabecera.md` · 1189 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_04-cierre.md` · 2249 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_05-cabecera.md` · 1388 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_05-cierre.md` · 2869 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_07-cabecera.md` · 1521 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_07-cierre.md` · 4474 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_08-cabecera.md` · 1245 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_08-cierre.md` · 2384 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_09-cabecera.md` · 1340 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_09-cierre.md` · 2196 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_10-cabecera.md` · 1156 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_10-cierre.md` · 2032 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_11-cabecera.md` · 1350 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_11-cierre.md` · 2064 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_12-cabecera.md` · 1213 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_12-cierre.md` · 2074 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_13-cabecera.md` · 1187 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_13-cierre.md` · 2408 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_14-cabecera.md` · 1550 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_14-cierre.md` · 3573 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_15-cabecera.md` · 1361 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_15-cierre.md` · 2472 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_16-cabecera.md` · 1685 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+- `borradores/_16-cierre.md` · 3479 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+
+### `publicaciones-viejas/` (1 ficheros)
+- `publicaciones-viejas/README.md` · 274 bytes · tema por nombre: otros / sin tema deducible · años en nombre: sin año
+
+## Cierre de control
+
+Secciones comprobadas por `grep`: Método y límites; Conteo completo por bloque; Cobertura temática inferida; Solape; Clasificación; Medición; Restauraciones y validador; Lotes siguientes; Candidatas a fusión; Inventario trazable; Cierre de control. Conteos de títulos: 26 unidades del lote y 1.423 ficheros sumados en los cuatro bloques (1.086 + 306 + 30 + 1).
+
+Cierre medido: `wc -m taller-informes/restauradas-fase2-2026-12-31.md` → **269.880 caracteres**; `grep -c '^- `' taller-informes/restauradas-fase2-2026-12-31.md` → **1.423 rutas**; `grep -c '^## ' taller-informes/restauradas-fase2-2026-12-31.md` → **8 secciones principales**.
