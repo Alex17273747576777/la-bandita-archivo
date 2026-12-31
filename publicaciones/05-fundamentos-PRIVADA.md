@@ -1089,12 +1089,12 @@ Ejemplo:
 ```json
 {
   "nombre": "ShinKu",
-  "version": "2.8.9",
-  "modulos": ["app", "domain", "data"],
+  "version": "2.8.15",
+  "modulos": ["app", "core-metadata", "core:common", "data", "domain", "i18n", "i18n-sy", "macrobenchmark", "presentation-core", "presentation-widget", "source-api", "source-local"],
   "descargas": 5
 }
 ```
-Se lee como una ficha: nombre ShinKu, versión 2.8.9, tres módulos, cinco descargas.
+Se lee como una ficha: ShinKu v2.8.15 (release del 29-dic-2026), 12 módulos en su `settings.gradle.kts` y cinco assets en la release. Fuentes: https://github.com/Harrys-HQ/ShinKu/blob/v2.8.15/settings.gradle.kts y https://github.com/Harrys-HQ/ShinKu/releases/latest.
 
 ---
 
@@ -1214,6 +1214,8 @@ Porque sin fecha una nota no existe: en un mes nadie sabe si sigue siendo cierta
 
 ## 🔗 Enlaces
 
+- https://github.com/Harrys-HQ/ShinKu/blob/v2.8.15/settings.gradle.kts (módulos del ejemplo)
+- https://github.com/Harrys-HQ/ShinKu/releases/latest (versión y assets del ejemplo)
 - https://api.github.com/repos/antigem/antigem (usado en el ejercicio de la parte 51)
 - https://github.com/antigem/antigem (el proyecto de referencia)
 

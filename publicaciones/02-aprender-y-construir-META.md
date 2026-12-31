@@ -1000,7 +1000,7 @@ Y el hash es la huella de la caja entera: si cambia un tornillo, la huella cambi
 
 En la página de releases de un repo verás:
 
-- **Etiqueta (tag)**: `v2.8.9`.
+- **Etiqueta (tag)**: `v2.8.15` (ShinKu, release del 29-dic-2026; GitHub/Harrys-HQ/ShinKu/releases/latest).
 - **Notas**: qué cambió (changelog).
 - **Archivos (assets)**: el APK, y a veces varios (por arquitectura: `arm64-v8a`, `universal`…), más ficheros de sumas (`SHA256SUMS.txt`) y firmas.
 - **Fecha**: cuándo se publicó.

@@ -1,6 +1,6 @@
 # Publicación 16 · Verificación de desarrolladores de Android: qué cambió de verdad
 
-La Bandita · 17 de diciembre de 2026
+La Bandita · 31 de diciembre de 2026
 
 ⏱️ Tiempo estimado de lectura atenta: 55–60 minutos
 
@@ -21,7 +21,7 @@ La Bandita · 17 de diciembre de 2026
 
 ## ⚡ En una página
 
-**Qué es.** La decimosexta lista: la verificación obligatoria de desarrolladores de Android, leída de la fuente primaria **hoy (17-dic-2026)**, no del borrador del 28-jul.
+**Qué es.** La decimosexta lista: la verificación obligatoria de desarrolladores de Android, leída de la fuente primaria **hoy (31-dic-2026)**, no del borrador del 28-jul.
 
 **Qué se verifica aquí.** Que la fecha del 30-sep-2026 **ya pasó** (el borrador la daba como futura), que la distribución limitada es de **50 dispositivos** (el borrador decía 20), y que las exenciones (ADB, empresas, ROMs sin certificación) siguen tal cual en la FAQ oficial.
 
@@ -127,7 +127,7 @@ Y como el carné, no es obligatorio para todo: hay caminos con carné (distribuc
 
 ## 6 · En esta casa (medido hoy)
 
-La verificación se leyó en `developer.android.com/developer-verification` y su FAQ el 2026-12-17, con las fechas de cada dato. Lo que no está en la fuente no se afirma.
+La verificación se leyó en `developer.android.com/developer-verification` y su FAQ el 2026-12-31, con las fechas de cada dato. Lo que no está en la fuente no se afirma.
 
 ---
 
@@ -183,13 +183,13 @@ Escucha una grabación corta entera y anota:
 
 # La Bandita 277 · Cronología, verificada hoy
 
-*La tabla del borrador del 28-jul tenía una fecha como futura («30-sep: entrada en vigor»). Hoy, 17-dic, ya pasó. Esta es la tabla corregida con las fechas de la fuente.*
+*La tabla del borrador del 28-jul tenía una fecha como futura («30-sep: entrada en vigor»). Hoy, 31-dic, ya pasó. Esta es la tabla corregida con las fechas de la fuente.*
 
 ---
 
 ## 1 · La tabla de hoy
 
-| Fecha | Qué ocurrió / ocurrirá | Estado hoy (17-dic-2026) |
+| Fecha | Qué ocurrió / ocurrirá | Estado hoy (31-dic-2026) |
 |---|---|---|
 | Nov 2025 | anuncio inicial y acceso anticipado | pasado |
 | Mar 2026 | verificación abierta a todos los desarrolladores | pasado |
@@ -269,7 +269,7 @@ Es decir: un proyecto con CI puede registrar sus apps solo (lo que pedía el eco
 
 ## 7 · En esta casa (medido)
 
-Todo lo de esta parte sale de la FAQ oficial consultada el 2026-12-17; nada de memoria.
+Todo lo de esta parte sale de la FAQ oficial consultada el 2026-12-31; nada de memoria.
 
 ---
 
@@ -393,7 +393,7 @@ No, el flujo avanzado no afecta a ADB: no hay espera para instalar por ADB.
 
 ## 6 · En esta casa (medido)
 
-La fuente de esta parte es la FAQ oficial consultada el 2026-12-17 (entradas con fecha de marzo a noviembre 2026).
+La fuente de esta parte es la FAQ oficial consultada el 2026-12-31 (entradas con fecha de marzo a noviembre 2026).
 
 ---
 
@@ -430,7 +430,7 @@ La fuente de esta parte es la FAQ oficial consultada el 2026-12-17 (entradas con
 
 ## 4 · En esta casa (medido)
 
-Esta tabla se arma con la fuente oficial del 2026-12-17; el borrador tenía la misma idea pero con la fecha como futura.
+Esta tabla se arma con la fuente oficial del 2026-12-31; el borrador tenía la misma idea pero con la fecha como futura.
 
 ---
 
@@ -518,7 +518,7 @@ No hay una opción que sea gratis, anónima e ilimitada: la tabla lo dice tal cu
 
 ## 6 · En esta casa (medido)
 
-La guía oficial existe (enlazada desde la página de verificación el 17-dic). Su contenido no se ha copiado aquí: se cita su existencia y sus caminos tal como la página los describe.
+La guía oficial existe (enlazada desde la página de verificación el 31-dic). Su contenido no se ha copiado aquí: se cita su existencia y sus caminos tal como la página los describe.
 
 ---
 
@@ -566,7 +566,7 @@ Si el estado ya es «registrado», no se registra otra vez (idempotente).
 
 ## 6 · En esta casa (medido)
 
-La existencia de ambas APIs y su descripción salen de la FAQ oficial consultada el 2026-12-17. No se han probado aquí (requieren cuenta y credenciales).
+La existencia de ambas APIs y su descripción salen de la FAQ oficial consultada el 2026-12-31. No se han probado aquí (requieren cuenta y credenciales).
 
 ---
 
@@ -613,7 +613,7 @@ Son APKs que se cargan dentro del lector. Las que vienen de repos oficiales de e
 
 ## 7 · En esta casa (medido)
 
-Esta parte conecta los hechos oficiales del 17-dic con el ecosistema que ya hemos medido (lectores del linaje y sus extensiones); no afirma nada que la fuente no diga.
+Esta parte conecta los hechos oficiales del 31-dic con el ecosistema que ya hemos medido (lectores del linaje y sus extensiones); no afirma nada que la fuente no diga.
 
 ---
 
@@ -671,13 +671,13 @@ Instala sin verificación ni espera (para desarrollo y pruebas).
 
 ## 7 · En esta casa (medido)
 
-Este recorrido se construye con la FAQ del 2026-12-17; el flujo avanzado no se ha probado en un dispositivo desde aquí.
+Este recorrido se construye con la FAQ del 2026-12-31; el flujo avanzado no se ha probado en un dispositivo desde aquí.
 
 ---
 
 # La Bandita 299 · Preguntas del equipo (sobre la verificación)
 
-*Las dudas que surgen al leer la serie, respondidas en corto y con la fuente del 17-dic.*
+*Las dudas que surgen al leer la serie, respondidas en corto y con la fuente del 31-dic.*
 
 ---
 
@@ -788,7 +788,7 @@ Se elige por el uso: si distribuyes a desconocidos, completa; si pruebas con ami
 
 ## 6 · En esta casa (medido)
 
-La tabla sale de la FAQ oficial del 2026-12-17: los 25 USD, los 50 dispositivos, la migración de limitada a completa y la (no) inversa.
+La tabla sale de la FAQ oficial del 2026-12-31: los 25 USD, los 50 dispositivos, la migración de limitada a completa y la (no) inversa.
 
 ---
 
@@ -820,7 +820,7 @@ La tabla sale de la FAQ oficial del 2026-12-17: los 25 USD, los 50 dispositivos,
 
 ## 4 · Lo que se mide
 
-La política cambia por versiones: se cita la FAQ con su fecha (hoy 17-dic). Lo que era verdad hoy puede cambiar; el enlace oficial es la fuente.
+La política cambia por versiones: se cita la FAQ con su fecha (hoy 31-dic). Lo que era verdad hoy puede cambiar; el enlace oficial es la fuente.
 
 ## 5 · Las trampas
 
@@ -870,7 +870,7 @@ No se afirma nada sobre 2027 más allá de lo publicado: la expansión global es
 
 ## 5 · En esta casa (medido)
 
-Los datos de esta pieza son de la fuente oficial del 2026-12-17; los del debate, del borrador del 28-jul, y se marcan.
+Los datos de esta pieza son de la fuente oficial del 2026-12-31; los del debate, del borrador del 28-jul, y se marcan.
 
 ---
 
@@ -916,7 +916,7 @@ Solo quién la firma y si el paquete está registrado. Eso no dice si es malware
 
 ## 6 · En esta casa (medido)
 
-Todo lo de esta parte sale de la FAQ oficial del 2026-12-17 (entradas fechadas de 2025 y 2026).
+Todo lo de esta parte sale de la FAQ oficial del 2026-12-31 (entradas fechadas de 2025 y 2026).
 
 ---
 
@@ -1009,7 +1009,7 @@ Haz el caso con una app tuya:
 Decide una vez, documenta tu decisión y no la cambies por un titular.
 
 ## 5 · En esta casa (medido)
-Esta parte no añade hechos nuevos: convierte los del 17-dic en una decisión práctica.
+Esta parte no añade hechos nuevos: convierte los del 31-dic en una decisión práctica.
 
 ---
 
@@ -1102,7 +1102,7 @@ Los detalles por plataforma son generales y pueden cambiar; se citan para compar
 
 ---
 
-## 1 · Lo que se puede afirmar (17-dic-2026)
+## 1 · Lo que se puede afirmar (31-dic-2026)
 - Las protecciones rigen en 4 países desde el 30-sep-2026; global en 2027.
 - 25 USD la cuenta completa; 50 dispositivos la limitada, sin ID.
 - ADB y ROMs sin servicios de Google no se ven afectadas.
@@ -1134,7 +1134,7 @@ Una política nueva no se juzga por su titular, sino por lo que mide: qué se bl
 
 ---
 
-## 1 · Las que leí hoy (17-dic-2026)
+## 1 · Las que leí hoy (31-dic-2026)
 
 **1 · `developer.android.com/developer-verification`** (página oficial)
 Qué es: la fuente primaria del programa: cronología, caminos de verificación y enlaces a guías.
@@ -1208,7 +1208,7 @@ Y si mañana cambia, se vuelve a medir y se corrige con la fecha al lado, como t
 
 ## 🧾 Lo que se probó
 
-- Leídas hoy (2026-12-17) la fuente primaria https://developer.android.com/developer-verification y su FAQ https://developer.android.com/developer-verification/guides/faq, con las fechas de cada entrada.
+- Leídas hoy (2026-12-31) la fuente primaria https://developer.android.com/developer-verification y su FAQ https://developer.android.com/developer-verification/guides/faq, con las fechas de cada entrada.
 - Contrastado con el borrador del 28-jul: se corrigieron dos datos (la fecha ya vigente y los 50 dispositivos en vez de 20).
 - No se han re-abierto hoy las fuentes del debate (F-Droid, EFF, Keep Android Open): se citan del borrador con esa aclaración.
 - Se valida con `validar_publicacion.py` en cada pasada.
@@ -1253,7 +1253,7 @@ Hoy no cambia nada para quien usa tiendas oficiales. Si sideloadeas, decide si c
 
 ## 🔁 Actualización
 
-Medida el 2026-12-17. La próxima medición: antes de la expansión global (2027) o si cambia la FAQ. Vigencia del dato: 30 días.
+Medida el 2026-12-31. La próxima medición: antes de la expansión global (2027) o si cambia la FAQ. Vigencia del dato: 30 días.
 
 ## 🔗 Enlaces
 
@@ -1278,3 +1278,6 @@ Remate propio: la puerta nueva no prohíbe entrar; cobra peaje en paciencia.
 
 **Nota del corte (17-dic):** re-hecha con la fuente oficial re-leída hoy; se declara que el borrador del 28-jul tenía la fecha como futura y 20 dispositivos.
 **Nota de fuentes (17-dic):** lo del debate (F-Droid, EFF, Keep Android Open, reguladores) se cita del borrador y no se re-abrió hoy; se dice para que nadie lo confunda con verificado hoy.
+
+
+**Nota de verificación (31-dic):** se releyeron la página oficial y la FAQ. La FAQ indica actualización general el 2026-12-03 UTC; continúan publicados el inicio regional del 30-sep-2026, Android 8 (API 26)+, la cuenta limitada de hasta 50 dispositivos y la ampliación global en 2027.

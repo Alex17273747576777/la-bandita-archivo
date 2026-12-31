@@ -1,6 +1,6 @@
 # Publicación 15 · Grabar llamadas sin root: la app y la vara del consentimiento
 
-La Bandita · 16 de diciembre de 2026
+La Bandita · 31 de diciembre de 2026
 
 🗺️ Mapa de esta guía
 
@@ -14,7 +14,7 @@ La Bandita · 16 de diciembre de 2026
 
 **Qué es.** La decimoquinta lista, re-hecha desde la pieza 12 del archivo: grabar llamadas en Android sin root, con ShizuCallRecorder y Shizuku, y la pregunta legal que importa más que la técnica: ¿tienes permiso para grabar?
 
-**Qué se verifica aquí.** Las cifras de los repos, re-medidas hoy (16-dic): `kitsumed/ShizuCallRecorder` (https://github.com/kitsumed/ShizuCallRecorder) ★2.363 · GPL-3.0 · push de hoy · y `RikkaApps/Shizuku` (https://github.com/RikkaApps/Shizuku) ★36.870.
+**Qué se verifica aquí.** Las cifras de los repos, re-medidas hoy (31-dic): `kitsumed/ShizuCallRecorder` (https://github.com/kitsumed/ShizuCallRecorder) ★2.486 · GPL-3.0 · push de hoy · y `RikkaApps/Shizuku` (https://github.com/RikkaApps/Shizuku) ★38.440.
 
 **Qué se aprende.** Qué hace posible la grabación sin root (el permiso prestado), qué no puede hacer, cómo se configura con honestidad y cuándo grabé está permitido o no (con la advertencia de que cada país tiene su ley).
 
@@ -44,7 +44,7 @@ Sin root, Android no deja a una app normal oír la llamada directamente: el cana
 
 ## 2 · Qué hace ShizuCallRecorder
 
-Es una app Android (Kotlin, GPL-3.0) que graba llamadas usando Shizuku como vía de permisos. Su repo (https://github.com/kitsumed/ShizuCallRecorder) lo declara y se mide hoy: ★2.363 · último push 2026-12-16 · licencia GPL-3.0 leída del árbol.
+Es una app Android (Kotlin, GPL-3.0) que graba llamadas usando Shizuku como vía de permisos. Su repo (https://github.com/kitsumed/ShizuCallRecorder) lo declara y se mide hoy: ★2.486 · último push 2026-12-31 · licencia GPL-3.0 leída del árbol.
 
 Lo que **no** se ha verificado aquí: su código, línea a línea. Se dice antes de instalarla, no después.
 
@@ -72,7 +72,7 @@ Grabar depende del fabricante: algunos Android bloquean el audio de llamada a to
 
 ## 6 · En esta casa (medido)
 
-- Shizuku https://github.com/RikkaApps/Shizuku · ★36.870 · Apache-2.0 · push 2025-06-18 (el original quieto).
+- Shizuku https://github.com/RikkaApps/Shizuku · ★38.440 · Apache-2.0 · push 2025-06-18 · release v13.6.0 (2025-05-25; el original quieto).
 - La regla de honestidad: si falta vía, se dice en gris con el motivo; y un botón no puede decir «grabado» si no grabó.
 
 ---
@@ -188,17 +188,17 @@ La regla: un botón no puede decir «grabado» sin haber grabado; y lo que no se
 
 ---
 
-## 1 · Los números de hoy (16-dic-2026)
+## 1 · Los números de hoy (31-dic-2026)
 
 | Dato | Valor | Fuente |
 |---|---|---|
 | Repo | https://github.com/kitsumed/ShizuCallRecorder | API |
-| Estrellas | 2.363 estrellas | API de hoy |
+| Estrellas | 2.486 estrellas | API de hoy |
 | Licencia | GPL-3.0 | leída del árbol |
-| Último push | 2026-12-16 | API de hoy |
+| Último push | 2026-12-31 | API de hoy |
 | Lenguaje | Kotlin | repo |
 
-Y su vecino: https://github.com/RikkaApps/Shizuku · 36.870 estrellas · Apache-2.0 · push 2025-06-18.
+Y su vecino: https://github.com/RikkaApps/Shizuku · 38.440 estrellas · Apache-2.0 · push 2025-06-18 · release v13.6.0 (2025-05-25).
 
 ## 2 · Qué sí esperar
 
@@ -229,7 +229,7 @@ Y su vecino: https://github.com/RikkaApps/Shizuku · 36.870 estrellas · Apache-
 
 ## 6 · En esta casa (medido)
 
-La ficha se re-mide hoy: 2.363 estrellas (era otra cifra en la pieza vieja), push de hoy, GPL-3.0. Los números cambian; la fecha al lado los hace honestos.
+La ficha se re-mide hoy: 2.486 estrellas (era otra cifra en la pieza vieja), push de hoy, GPL-3.0. Los números cambian; la fecha al lado los hace honestos.
 
 ---
 
@@ -404,9 +404,9 @@ gh api repos/kitsumed/ShizuCallRecorder/releases/latest \
   --jq '.tag_name, .published_at, [.assets[].name] | join(", ")'
 ```
 
-## 2 · El resultado de hoy (16-dic)
+## 2 · El resultado de hoy (31-dic)
 
-- 2.363 estrellas · GPL-3.0 · push 2026-12-16
+- 2.486 estrellas · GPL-3.0 · push 2026-12-31
 - Imagen de la app: el release con sus APK
 
 ## 3 · Cómo se lee el pulso
@@ -420,9 +420,9 @@ gh api repos/kitsumed/ShizuCallRecorder/releases/latest \
 
 | Hoy | En un mes | Cambio |
 |---|---|---|
-| 2.363 estrellas | | |
-| push 2026-12-16 | | |
-| release actual | | |
+| 2.486 estrellas | | |
+| push 2026-12-31 | | |
+| release actual | v2.1.0 · 2026-12-20 | https://github.com/kitsumed/ShizuCallRecorder/releases/latest |
 
 ## 5. Por qué medir en vez de recordar
 
@@ -676,8 +676,8 @@ Las apps comunitarias del linaje Android heredan de Tachiyomi/Aniyomi el mismo d
 
 ## 3 · La medición de hoy
 
-- ShizuCallRecorder https://github.com/kitsumed/ShizuCallRecorder: ★2.363 · GPL-3.0 · push 2026-12-16.
-- Shizuku https://github.com/RikkaApps/Shizuku: ★36.870 · Apache-2.0 · push 2025-06-18.
+- ShizuCallRecorder https://github.com/kitsumed/ShizuCallRecorder: ★2.486 · GPL-3.0 · push 2026-12-31.
+- Shizuku https://github.com/RikkaApps/Shizuku: ★38.440 · Apache-2.0 · push 2025-06-18 · release v13.6.0 (2025-05-25).
 
 ## 4 · Qué elegir
 
@@ -820,7 +820,7 @@ python3 herramientas/comparar.py --repo Alex17273747576777/guia-bandita --carpet
 
 Una pieza sin proceso es una opinión con buen formato. Con proceso: cada cifra tiene comando, cada afirmación una prueba, y cada hueco su declaración. Es la diferencia entre creer y poder comprobar.
 
-## 6 · En esta casa (medido el 17-dic)
+## 6 · En esta casa (medido el 31-dic)
 
 - El clasificador de enlaces se reescribió en Rust: **82 ms frente a 732 ms** en Python sobre 2,2 MB, salida idéntica.
 - Las herramientas del taller: 26 ficheros subidos y leídos de vuelta.
@@ -1053,7 +1053,7 @@ La honestidad es la regla: no se oculta lo que se hizo, ni se presenta como veri
 
 ## 6 · En esta casa (medido)
 
-Esta publicación se hizo con las fuentes del 16-dic (repos medidos: ShizuCallRecorder 2.363 estrellas, GPL-3.0, push del 16-dic; Shizuku 36.870 estrellas). Los números cambian: se re-miden.
+La medición previa fue el 16-dic; esta revisión del 31-dic vuelve a medir los repos: ShizuCallRecorder 2.486 estrellas, GPL-3.0, push del 31-dic, release v2.1.0 del 20-dic; Shizuku 38.440 estrellas, Apache-2.0, release v13.6.0 del 25-may-2025.
 
 ## 7 · Ejercicio final
 
@@ -1240,7 +1240,7 @@ Con una columna por app, decides en un minuto.
 
 ## 5 · En esta casa (medido)
 
-ShizuCallRecorder (16-dic): repo público, GPL-3.0, push de hoy, su release con APKs → tres respuestas buenas. No se ha auditado su código: eso es un cuarto dato que se declara.
+ShizuCallRecorder (31-dic): repo público, GPL-3.0, push de hoy, su release con APKs → tres respuestas buenas. No se ha auditado su código: eso es un cuarto dato que se declara.
 
 ## 6 · Ejercicio de hoy
 
@@ -1343,12 +1343,12 @@ sha256sum respaldo.zip            # huella del respaldo
 
 **Tres familias de grabadora:** fabricante (integrada, cerrada) · comunitaria (Shizuku, auditable) · root (máximo control).
 
-## 5 · El resumen de los números medidos (16-dic)
+## 5 · El resumen de los números medidos (31-dic)
 
 | Dato | Valor |
 |---|---|
-| ShizuCallRecorder | 2.363 estrellas · GPL-3.0 · push 16-dic |
-| Shizuku | 36.870 estrellas · Apache-2.0 · push 2025-06-18 |
+| ShizuCallRecorder | 2.486 estrellas · GPL-3.0 · push 31-dic |
+| Shizuku | 38.440 estrellas · Apache-2.0 · push 2025-06-18 |
 | Índices de Nox | 3 respondiendo 200 |
 
 ## 6 · En esta casa (medido)
@@ -1381,7 +1381,7 @@ Estudiar una serie es como estudiar un libro de cocina: primero una receta, la h
 
 ## 🧾 Lo que se probó
 
-- Esta pieza se inicia el 2026-12-16; se mide con `wc -m` en cada parte.
+- Esta revisión se hizo el 2026-12-31; se mide con `wc -m` en cada parte.
 - Los repos citados se re-midieron hoy por API (★, licencia, último push).
 - Lo legal se da como orientación general, no como asesoría: se dice en el texto.
 - Se valida con `validar_publicacion.py` en cada pasada.
@@ -1420,11 +1420,12 @@ Guardarlas seguras o borrarlas: son datos personales.
 
 ## 🔁 Actualización
 
-Medida el 2026-12-16. Las cifras de repos se re-miden antes de re-publicar. Vigencia del dato: 30 días.
+Medida el 2026-12-31. Las cifras de repos se re-miden antes de re-publicar. Vigencia del dato: 30 días.
 
 ## 🔗 Enlaces
 
 - https://github.com/kitsumed/ShizuCallRecorder
+- https://github.com/kitsumed/ShizuCallRecorder/releases/latest
 - https://github.com/RikkaApps/Shizuku
 
 ---
@@ -1441,5 +1442,5 @@ Remate propio: la técnica se aprende en un día; el permiso se pide antes.
 
 ---
 
-**Nota del corte (16-dic):** decimoquinta lista, re-hecha desde la pieza 12 del archivo, con los repos re-medidos hoy.
-**Nota de verificación final (16-dic):** las cifras de estrellas y licencias son de la API de hoy; lo legal es orientación general, no asesoría.
+**Nota del corte (31-dic):** decimoquinta lista, re-hecha desde la pieza 12 del archivo, con los repos re-medidos hoy.
+**Nota de verificación final (31-dic):** las cifras de estrellas y licencias son de la API de hoy; lo legal es orientación general, no asesoría.

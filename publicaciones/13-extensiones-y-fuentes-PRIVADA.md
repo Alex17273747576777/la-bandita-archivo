@@ -976,7 +976,7 @@ En tu app de lectura:
 
 ## 1 · Lo que se declara
 
-- Algunas utilidades (OmniShizuku, medido hoy en el catálogo) declaran soporte para teléfono, Android TV y Wear OS.
+- Algunas utilidades (OmniShizuku, comprobado en el catálogo el 31-dic-2026) declaran soporte para teléfono, Android TV y Wear OS.
 - Shizuku en sí está pensado para Android: TV y Wear son Android también.
 
 ## 2 · Lo que cambia en TV
@@ -1003,7 +1003,7 @@ Declarado ≠ probado. En esta casa no se ha probado en un televisor ni en un re
 
 ## 6 · En esta casa (medido)
 
-- La ficha de OmniShizuku: temas `android-tv` y `wear-os` declarados por el proyecto (medido hoy).
+- La ficha de OmniShizuku: temas `android-tv` y `wear-os` declarados por el proyecto (API de GitHub, 31-dic-2026).
 - El gran-apoyo: el adb de Termux funciona (aarch64), no el oficial (x86-64).
 
 ## 7 · Ejercicio de hoy

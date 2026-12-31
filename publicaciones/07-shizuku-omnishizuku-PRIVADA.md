@@ -2,7 +2,7 @@
 
 ⏱️ Tiempo estimado de lectura atenta: 42–45 minutos
 
-La Bandita · 15 de diciembre de 2026
+La Bandita · 31 de diciembre de 2026
 
 🗺️ Mapa de esta guía
 
@@ -18,7 +18,7 @@ La Bandita · 15 de diciembre de 2026
 
 ## ⚡ En una página
 
-**Qué es.** La re-verificación y ampliación de la pieza sobre la utilidad que habla con Shizuku: el puente que presta permisos de sistema a otras apps sin root. Todo re-medido el 15-dic-2026 contra la API oficial.
+**Qué es.** La re-verificación y ampliación de la pieza sobre la utilidad que habla con Shizuku: el puente que presta permisos de sistema a otras apps sin root. Todo re-medido el 31-dic-2026 contra la API oficial.
 
 **Qué se verifica aquí.** Las cifras de cada repo de la familia (Shizuku original, el fork, Dhizuku, OmniShizuku y la lista curada), su licencia leída del árbol, y su actividad de hoy. Dos datos cambiaron desde la pieza vieja y se declaran.
 
@@ -74,15 +74,15 @@ Ninguna app seria promete eso.
 
 ## 5 · En esta casa (medido)
 
-- Shizuku original https://github.com/RikkaApps/Shizuku · ★36.801 · Apache-2.0 · último push 2025-06-18 (callado).
-- `thedjchi/Shizuku` (fork) https://github.com/thedjchi/Shizuku · ★7.430 · Apache-2.0 · push 2026-07-15 (vivo).
+- Shizuku original https://github.com/RikkaApps/Shizuku · ★38.440 · Apache-2.0 · último push 2025-06-18 (callado).
+- `thedjchi/Shizuku` (fork) https://github.com/thedjchi/Shizuku · ★7.703 · Apache-2.0 · push 2026-07-15 (vivo).
 - La casa aplica: Shizuku = `adb shell`, no root; el texto de la interfaz no puede decir «root».
 
 
 *(Cifras de estrellas y push actualizadas a la medición del 2026-12-16T00:22Z; las de días anteriores quedan en el historial.)*
 ---
 
-# La Bandita 76 · La familia y la ficha de hoy, medidas el 15-dic-2026
+# La Bandita 76 · La familia y la ficha de hoy, medidas el 31-dic-2026
 
 *Cada número de esta tabla se consultó hoy en la API oficial. El que cambió desde la pieza anterior lleva su nota.*
 
@@ -92,33 +92,33 @@ Ninguna app seria promete eso.
 
 | Repo | Estrellas hoy | Licencia (del árbol) | Último push | Nota |
 |---|---:|---|---|---|
-| `RikkaApps/Shizuku` (original) | 36.801 | Apache-2.0 | 2025-06-18 | https://github.com/RikkaApps/Shizuku · el original, callado desde hace un año |
-| `thedjchi/Shizuku` (fork) | 7.430 | Apache-2.0 | 2026-07-15 | https://github.com/thedjchi/Shizuku · vivo; la pieza vieja lo citaba como «el original» |
-| `iamr0s/Dhizuku` | 5.026 | GPL-3.0 | 2026-12-15 | https://github.com/iamr0s/Dhizuku · el apoderado; vivo hoy |
-| `krishna3163/OmniShizuku` | **143** | **GPL-3.0** | 2026-12-15 | https://github.com/krishna3163/OmniShizuku · **★10 → 143 y Apache-2.0 → GPL-3.0** respecto a la pieza vieja |
-| `krishna3163/best_shizuku_apps_for_android_no_root` | 202 | **MIT** | 2026-12-15 | **https://github.com/krishna3163/best_shizuku_apps_for_android_no_root · la pieza vieja decía «sin archivo; README CC BY-SA»** |
+| `RikkaApps/Shizuku` (original) | 38.440 | Apache-2.0 | 2025-06-18 | https://github.com/RikkaApps/Shizuku · el original, callado desde hace un año |
+| `thedjchi/Shizuku` (fork) | 7.703 | Apache-2.0 | 2026-07-15 | https://github.com/thedjchi/Shizuku · vivo; la pieza vieja lo citaba como «el original» |
+| `iamr0s/Dhizuku` | 5.458 | GPL-3.0 | 2026-12-28 | https://github.com/iamr0s/Dhizuku · el apoderado; vivo hoy |
+| `krishna3163/OmniShizuku` | **260** | **GPL-3.0** | 2026-12-31 | https://github.com/krishna3163/OmniShizuku · **★10 → 260 y Apache-2.0 → GPL-3.0** respecto a la pieza vieja |
+| `krishna3163/best_shizuku_apps_for_android_no_root` | 225 | **MIT** | 2026-12-31 | **https://github.com/krishna3163/best_shizuku_apps_for_android_no_root · la pieza vieja decía «sin archivo; README CC BY-SA»** |
 
 **Los dos cambios se declaran, no se esconden:** las licencias de OmniShizuku y de la lista curada no coinciden con lo medido el 31-oct. O el proyecto las cambió, o la medición vieja leía otra cosa (la propia pieza contaba que su medidor se corrigió por leer un «MIT» de una tabla). Hoy manda la lectura del árbol de hoy.
 
 ## 2 · La ficha de OmniShizuku, medida hoy
 
-- `krishna3163/OmniShizuku` https://github.com/krishna3163/OmniShizuku · ★150 · GPL-3.0 · creado 2026-10-24 · rama `main`
-- Último push: **2026-12-15** (hoy)
+- `krishna3163/OmniShizuku` https://github.com/krishna3163/OmniShizuku · ★260 · GPL-3.0 · creado 2026-10-24 · rama `main`
+- Último push: **2026-12-31** (hoy)
 - Lenguaje: Kotlin · 13 temas declarados: adb, android, android-app, android-tv, device-owner, dhizuku, kotlin, shizuku, shizuku-adb, shizuku-android, shizuku-start, wear-os, wireless-adb
-- Release `latest` publicada el 2026-12-10 con varios APK: `01-omnishizuku-latest-universal-release.apk`, `…arm64-v8a…`, `…armeabi-v…` (entre otros)
+- Release `latest` publicada el 2026-12-18 con varios APK: `01-omnishizuku-latest-universal-release.apk`, `…arm64-v8a…`, `…armeabi-v…` (entre otros)
 - Descripción: «An open-source Android utility for Shizuku, ADB, and Dhizuku workflows…»
 
 Lo que **no** se ha auditado: su código. No se sabe qué hace exactamente con cada permiso que pide. Se dice antes de instalarlo, no después.
 
 ## 3 · Lo que cambió desde la pieza vieja (declaración de cambios)
 
-| Dato | Pieza vieja (31-oct) | Hoy (15-dic) |
+| Dato | Pieza vieja (31-oct) | Hoy (31-dic) |
 |---|---|---|
-| OmniShizuku (estrellas) | 10 | **143** |
+| OmniShizuku (estrellas) | 10 | **260** |
 | OmniShizuku licencia | Apache-2.0 | **GPL-3.0** |
-| Shizuku «original» citado | `thedjchi` 6.642 | el original real es `RikkaApps` 36.801; `thedjchi` es el fork 7.430 (URLs en la tabla de arriba) |
-| Dhizuku (estrellas) | 4.066 | 5.026 |
-| Lista curada (estrellas) | 158 | 202 |
+| Shizuku «original» citado | `thedjchi` 6.642 | el original real es `RikkaApps` 38.440; `thedjchi` es el fork 7.703 (URLs en la tabla de arriba) |
+| Dhizuku (estrellas) | 4.066 | **5.458** |
+| Lista curada (estrellas) | 158 | 225 |
 | Lista curada licencia | «sin archivo; README CC BY-SA» | **MIT** |
 
 Re-medir no es desconfiar de lo anterior: es la única forma de que lo publicado siga siendo cierto.
@@ -167,7 +167,7 @@ En Shizuku debe decir «en ejecución». Si dice que no, no sigas: sin puerta ab
 
 ## Paso 5 · Instala la utilidad
 
-OmniShizuku publica sus APK en sus releases (`latest` del 2026-12-10, con universal, arm64-v8a, armeabi-v7a…). Descarga el **release**, no el debug, salvo que vayas a depurar algo. Elige la arquitectura de tu teléfono (casi siempre `arm64-v8a`).
+OmniShizuku publica sus APK en sus releases (`latest` del 2026-12-18, con universal, arm64-v8a, armeabi-v7a…). Descarga el **release**, no el debug, salvo que vayas a depurar algo. Elige la arquitectura de tu teléfono (casi siempre `arm64-v8a`).
 
 ## Paso 6 · Dale solo el permiso que necesita
 
@@ -212,7 +212,7 @@ Si la copias sin mirar, estás confiando en la memoria de otro.
 
 ## 2 · La medida de la pieza anterior (declarada con su fecha)
 
-El 31-oct-2026 se midió: **1.273 repositorios citados**, de ellos **42 muertos (404)** y **234 sin licencia declarada**. Hoy (15-dic) la lista curada está viva (https://github.com/krishna3163/best_shizuku_apps_for_android_no_root · ★202 · MIT · push de hoy), pero **su contenido no se ha re-medido** en esta pasada: esas cifras llevan la fecha del 31-oct y se citan como tales.
+El 31-oct-2026 se midió el contenido: **1.273 repositorios citados**, de ellos **42 muertos (404)** y **234 sin licencia declarada**. Al 31-dic, el repositorio de la lista está vivo (https://github.com/krishna3163/best_shizuku_apps_for_android_no_root · ★225 · MIT · push 2026-12-31), pero ese contenido no se ha vuelto a contar: las cifras llevan la fecha del 31-oct.
 
 Lo que sí sabemos hoy: la lista sigue actualizándose, y una lista que se actualiza puede haber arreglado o roto enlaces desde entonces.
 
@@ -244,7 +244,7 @@ Si alguna es «no», esa app no entra hoy.
 
 ## 6 · En esta casa (medido)
 
-- La lista curada: https://github.com/krishna3163/best_shizuku_apps_for_android_no_root · ★202 · MIT · push 2026-12-15 (hoy).
+- La lista curada: https://github.com/krishna3163/best_shizuku_apps_for_android_no_root · ★225 · MIT · push 2026-12-31 (hoy).
 - La regla del archivo: se mide antes de recomendar; la lista es radar, no garantía.
 - Los números del párrafo 2 son del 31-oct y se declaran pendientes de re-medición, no se presentan como de hoy.
 
@@ -637,18 +637,18 @@ Si la 3 es «no», no hagas la 2 todavía.
 
 # La Bandita 86 · Los herederos: la familia Shizuku explicada
 
-*Hay muchas apps alrededor de Shizuku. Esta parte ordena quién es quién, con lo medido hoy (15-dic-2026).*
+*Hay muchas apps alrededor de Shizuku. Esta parte ordena quién es quién, con lo medido hoy (31-dic-2026).*
 
 ---
 
 ## 1 · La familia, en un mapa
 
 ```
-                    RikkaApps/Shizuku (36.801 estrellas, Apache-2.0, quieto 2025-06-18)
+                    RikkaApps/Shizuku (38.440 estrellas, Apache-2.0, quieto 2025-06-18)
                               │  el original: presta adb shell
               ┌───────────────┼───────────────────┐
      thedjchi/Shizuku     iamr0s/Dhizuku      krishna3163/OmniShizuku
-     (7.430 estrellas,    (5.026 estrellas,    (150 estrellas,
+     (7.703 estrellas,    (5.458 estrellas,    (260 estrellas,
       fork vivo)           GPL-3.0)              GPL-3.0)
      el mismo Shizuku     otra llave:          la caja de herramientas
      con cambios          Device Owner        (Shizuku + ADB + Dhizuku)
@@ -678,14 +678,14 @@ Sin las cuatro, es una copia; con las cuatro, un heredero.
 - Confundir Dhizuku con Shizuku (otra llave).
 - Fiarse del nombre: «Shizuku» en el nombre no da permisos.
 
-## 5 · En esta casa (medido el 15-dic)
+## 5 · En esta casa (medido el 31-dic)
 
 | Repo | ★ | Licencia | Push |
 |---|---:|---|---|
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.801 | Apache-2.0 | 2025-06-18 |
-| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.430 | Apache-2.0 | 2026-07-15 |
-| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.026 | GPL-3.0 | 2026-12-15 |
-| [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 38.440 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.703 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.458 | GPL-3.0 | 2026-12-28 |
+| [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 260 | GPL-3.0 | 2026-12-31 |
 
 Cada uno con su URL en la parte 76.
 
@@ -710,14 +710,14 @@ Mira la tabla y responde:
 
 # La Bandita 87 · El pulso: cómo se mide la familia Shizuku
 
-*La casa mide antes de recomendar. Esta parte enseña el pulso exacto que se le tomó a la familia el 15-dic-2026, para que cualquiera lo repita con sus propios números.*
+*La casa mide antes de recomendar. Esta parte enseña el pulso exacto que se le tomó a la familia el 31-dic-2026, para que cualquiera lo repita con sus propios números.*
 
 ---
 
 ## 1 · La idea, con Feynman
 
 Medir un proyecto es como pesarse: el número solo sirve si dices la báscula, la hora y si llevas abrigo.
-Aquí: la herramienta (API de GitHub), la hora (15-dic) y el qué (estrellas, licencia, último push).
+Aquí: la herramienta (API de GitHub), la hora (31-dic) y el qué (estrellas, licencia, último push).
 
 ---
 
@@ -758,15 +758,15 @@ Repítelo para cada repo de la familia y tendrás la tabla de hoy.
 - Confundir fork con original (el fork hereda estrellas de su cuenta, no de su padre).
 - Creer que `pushed_at` dice que hay release: son campos distintos.
 
-## 6 · El pulso de hoy (15-dic-2026)
+## 6 · El pulso de hoy (31-dic-2026)
 
 | Repo | ★ | Licencia | Push |
 |---|---:|---|---|
-| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 36.801 | Apache-2.0 | 2025-06-18 |
-| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.430 | Apache-2.0 | 2026-07-15 |
-| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.026 | GPL-3.0 | 2026-12-15 |
-| [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 143 | GPL-3.0 | 2026-12-15 |
-| [krishna3163/best_shizuku_apps_for_android_no_root](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root) | 202 | MIT | 2026-12-15 |
+| [RikkaApps/Shizuku](https://github.com/RikkaApps/Shizuku) | 38.440 | Apache-2.0 | 2025-06-18 |
+| [thedjchi/Shizuku](https://github.com/thedjchi/Shizuku) | 7.703 | Apache-2.0 | 2026-07-15 |
+| [iamr0s/Dhizuku](https://github.com/iamr0s/Dhizuku) | 5.458 | GPL-3.0 | 2026-12-28 |
+| [krishna3163/OmniShizuku](https://github.com/krishna3163/OmniShizuku) | 260 | GPL-3.0 | 2026-12-31 |
+| [krishna3163/best_shizuku_apps_for_android_no_root](https://github.com/krishna3163/best_shizuku_apps_for_android_no_root) | 225 | MIT | 2026-12-31 |
 
 Veredicto del pulso: la familia está viva (tres con push de hoy), con el original quieto y dos proyectos que cambiaron de licencia respecto a lo medido en octubre.
 
@@ -1009,7 +1009,7 @@ Con las cinco tienes el pulso completo en dos minutos.
 
 No te ates a una app: ata tu método (respaldo, permiso mínimo, libreta del taller) a ti. Las apps cambian; el método se queda.
 
-## 6 · En esta casa (medido el 15-dic)
+## 6 · En esta casa (medido el 31-dic)
 
 - Original: quieto desde 2025-06-18.
 - Fork: 2026-07-15.
@@ -1047,13 +1047,13 @@ Mira push, licencia y release: los tres datos que no se maquillan fácil.
 
 ## 10 · Resumen en una línea
 
-La familia está sana hoy (tres repos con push del 15-dic): el original descansa, un fork empuja, Dhizuku ofrece la otra llave y OmniShizuku reúne las tres. Mide tú mismo con el bloque de arriba y compara en marzo con la fecha al lado, porque lo que no se fecha no se puede auditar.
+La foto del 31-dic muestra dos repos con push de hoy y Dhizuku con push del 28-dic: el original descansa, un fork empuja, Dhizuku ofrece la otra llave y OmniShizuku reúne las tres. Mide tú mismo con el bloque de arriba y compara en marzo con la fecha al lado, porque lo que no se fecha no se puede auditar.
 
 ---
 
 ## 🔍 Cómo se verificó
 
-- **Fuente primaria**: API oficial de GitHub, consultada el **2026-12-15**, para cada repo de la familia (estrellas, licencia, último push, temas, release).
+- **Fuente primaria**: API oficial de GitHub, consultada el **2026-12-31**, para cada repo de la familia (estrellas, licencia, último push, temas, release).
 - **Licencias**: leídas del árbol (`license.spdx_id` de la API, contrastado con la descripción de cada proyecto).
 - **Texto viejo**: extraído de la pieza 109 del archivo (`site/piezas/…omnishizuku…html`, 14.480 caracteres declarados) y reescrito, sin copiar sus cifras sin fecha.
 - **Lo que no se midió**: el comportamiento del código de ninguna de las apps. Ninguna ficha de esta casa audita binarios.
@@ -1082,17 +1082,17 @@ Puedes. Deberías usar una y entenderla antes de sumar la segunda.
 El proyecto lo declara (temas `android-tv`, `wear-os`). No lo he probado en un televisor ni en un reloj: se declara como declaración, no como hecho verificado.
 
 **8 · ¿Por qué hay dos «Shizuku»?**
-El original es `RikkaApps/Shizuku` (https://github.com/RikkaApps/Shizuku · ★36.726 · Apache-2.0, quieto desde 2025-06-18); `thedjchi/Shizuku` es un fork vivo (https://github.com/thedjchi/Shizuku · ★7.417 · Apache-2.0). La pieza vieja citaba el fork como «el original»: hoy se distinguen.
+El original es `RikkaApps/Shizuku` (https://github.com/RikkaApps/Shizuku · ★38.440 · Apache-2.0, quieto desde 2025-06-18); `thedjchi/Shizuku` es un fork vivo (https://github.com/thedjchi/Shizuku · ★7.703 · Apache-2.0). La pieza vieja citaba el fork como «el original»: hoy se distinguen.
 
 **9 · ¿Y Dhizuku?**
-Presta permisos de **Device Owner**, otra llave distinta para cosas que Shizuku no alcanza (https://github.com/iamr0s/Dhizuku · ★4.983 hoy · GPL-3.0 · push 2026-12-15).
+Presta permisos de **Device Owner**, otra llave distinta para cosas que Shizuku no alcanza (https://github.com/iamr0s/Dhizuku · ★5.458 al corte · GPL-3.0 · push 2026-12-28).
 
 **10 · ¿Cambió algo desde la pieza de octubre?**
-Sí: OmniShizuku https://github.com/krishna3163/OmniShizuku ★10→143 y Apache-2.0→GPL-3.0 (medido 2026-12-15); la lista curada pasó a MIT; Dhizuku 4.066→4.983; y el «original» era un fork. Todo declarado arriba.
+Sí: OmniShizuku https://github.com/krishna3163/OmniShizuku ★10→260 y Apache-2.0→GPL-3.0 (medido 2026-12-31); la lista curada pasó a MIT; Dhizuku 4.066→5.458; y el «original» era un fork. Todo declarado arriba.
 
 ## 🧪 Lo que se probó
 
-- Consultas reales a la API de GitHub de los 5 repos (salida usada en las tablas) el 15-dic.
+- Consultas reales a la API de GitHub de los 5 repos (salida usada en las tablas) el 31-dic.
 - Lectura del árbol de licencias (SPDX) de cada repo.
 - Extracción y lectura completas de la pieza vieja 109 (14.316 caracteres de texto).
 - **No se probó**: instalar ninguna app, ni su comportamiento, ni en TV ni en reloj.
@@ -1111,7 +1111,7 @@ Sí: OmniShizuku https://github.com/krishna3163/OmniShizuku ★10→143 y Apache
 
 ## 🔁 Actualización
 
-Medida el **2026-12-15**. Se vuelve a medir la familia antes de citarla otra vez; las cifras de estrellas caducan en semanas. Vigencia del dato: 30 días.
+Medida el **2026-12-31**. Se vuelve a medir la familia antes de citarla otra vez; las cifras de estrellas caducan en semanas. Vigencia del dato: 30 días.
 
 ## 🔗 Enlaces
 

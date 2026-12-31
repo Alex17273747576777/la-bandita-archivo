@@ -889,8 +889,8 @@ Eso es exactamente lo que piden los issues propios #129 de AniZen («federar com
 ## 6 · En esta casa (medido)
 
 - Kototoro: comunidad descentralizada con Nostr e índices estáticos en GitHub Pages, opt-in, con la privacidad en el dispositivo (leído en su `docs/community.md`).
-- ShinKu #72/#73: conector de Shikimori en capa de datos, con pruebas y sabotajes (abiertos hoy).
-- AniZen #129: federar comentarios entre conectores (abierto hoy).
+- ShinKu #72: cerrado el 31-dic-2026; el PR #73 del conector se cerró el 15-dic-2026. La propuesta ya tiene una resolución, no sigue abierta.
+- AniZen #129: federar comentarios entre conectores (abierto al 31-dic-2026; consultado en la API de GitHub).
 
 ---
 

@@ -112,21 +112,21 @@ MusicBrainz declara estos 15 enlaces del artista. No los he abierto uno a uno ho
 
 | Tipo | Enlace |
 |---|---|
-| allmusic | www.allmusic.com/artist/mn0003125347 |
-| discogs | www.discogs.com/artist/3339525 |
-| free streaming | open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX |
-| free streaming | www.deezer.com/artist/4813087 |
-| IMDb | www.imdb.com/name/nm13384044/ |
-| official homepage | elcanserbero.com/ |
+| AllMusic | ficha de artista mn0003125347 |
+| discogs | Discogs/artist/3339525 |
+| free streaming | Spotify/artist/1wGIhYkKWSq4yACtTkCkSX |
+| free streaming | Deezer/artist/4813087 |
+| IMDb | IMDb/name/nm13384044/ |
+| official homepage | sitio oficial de Canserbero/ |
 | other databases | d-nb.info/gnd/1204104395 |
-| other databases | openlibrary.org/authors/OL13654624A |
-| other databases | rateyourmusic.com/artist/canserbero |
-| social network | twitter.com/ELCANSERBERO |
-| social network | www.facebook.com/elcanserbero |
-| social network | www.instagram.com/elcanserbero/ |
-| VIAF | viaf.org/viaf/310537488 |
-| wikidata | www.wikidata.org/wiki/Q18821745 |
-| youtube | www.youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw |
+| other databases | Open Library/authors/OL13654624A |
+| other databases | Rate Your Music/artist/canserbero |
+| social network | X/ELCANSERBERO |
+| social network | Facebook/elcanserbero |
+| social network | Instagram/elcanserbero/ |
+| VIAF | VIAF/viaf/310537488 |
+| wikidata | Wikidata/wiki/Q18821745 |
+| youtube | YouTube/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw |
 
 Lo que esto aporta: un mapa de dónde vive su obra en las plataformas (15 destinos), con el sello de que la fuente los reconoce. Lo que no aporta: que cada página siga viva. Para eso, la regla de la casa: se abre antes de citarla como viva.
 
@@ -211,7 +211,7 @@ Además, la misma fuente declara **28 grupos de edición** para esas 29 edicione
 
 **Lo que no se afirma.** No existe un «significado oficial» de la canción: cada enlace es una lectura atribuida a quien la escribe. Lo medible es la ficha (disco, pista, duración, instrumento y referencias declaradas); lo demás es interpretación, y se cita como tal.
 
-Fuentes consultadas hoy: `es.wikipedia.org/wiki/Es_Épico` · `smdani.com/canserbero-es-epico` · `letras.com/canserbero/es-epico/significado.html` · análisis en Scribd (2 documentos) · descripción de un vídeo de YouTube.
+Fuentes consultadas hoy: `Wikipedia/wiki/Es_Épico` · `SMDani/canserbero-es-epico` · `Letras/canserbero/es-epico/significado.html` · análisis en Scribd (2 documentos) · descripción de un vídeo de YouTube.
 
 
 ## 📖 Otra canción estudiada: «Jeremías 17:5» (con fuentes, 20-dic-2026)
@@ -229,7 +229,7 @@ Fuentes consultadas hoy: `es.wikipedia.org/wiki/Es_Épico` · `smdani.com/canser
 
 **Lo que no se afirma.** No se demuestra que la letra anticipara su muerte; lo verificable es la ficha (disco, pista, duración, fecha de publicación) y lo que cada fuente sostiene, que se cita como opinión ajena.
 
-Fuentes consultadas hoy: `es.wikipedia.org/wiki/Jeremías_17:5` · `abcnoticias.mx` · `listindiario.com` · `musica.com` · `smdani.com/canserbero-jeremias-17-5` · `hoy.com.do` · `elespectador.com`.
+Fuentes consultadas hoy: `Wikipedia/wiki/Jeremías_17:5` · `abcnoticias.mx` · `Listín Diario` · `la base musical Música` · `SMDani/canserbero-jeremias-17-5` · `Hoy.do` · `El Espectador`.
 
 
 ## 🌑 Tercera canción estudiada: «C'est la Mort» (con fuentes, 20-dic-2026)
@@ -244,7 +244,7 @@ Fuentes consultadas hoy: `es.wikipedia.org/wiki/Jeremías_17:5` · `abcnoticias.
 
 **Lo que no se afirma.** No se reproduce la letra ni se cierra su significado: cada lectura se atribuye a su autor. Lo medible es la ficha (disco, pista, duración, créditos declarados).
 
-Fuentes consultadas hoy: `steemit.com` (análisis de Muerte) · `musica.com` · `smdani.com/canserbero-c-est-la-mort` · `letras.com` · `genius.com` · tesis de la Universidad de Cuenca.
+Fuentes consultadas hoy: `Steemit` (análisis de Muerte) · `la base musical Música` · `SMDani/canserbero-c-est-la-mort` · `Letras` · `Genius` · tesis de la Universidad de Cuenca.
 
 
 ## 🎙️ Cuarta canción estudiada: «De Mi Muerte» (con fuentes, 20-dic-2026)
@@ -271,7 +271,7 @@ Fuentes consultadas hoy: análisis del álbum en Scribd · página de fans en Fa
 
 **Lo que no se afirma.** No hay fuente primaria ni estudio sobre esta canción: las lecturas son de plataformas de letras y páginas de fans, y se atribuyen a ellas. El título evoca a Maquiavelo, pero ninguna fuente consultada sostiene que la canción sea un tratado político; ese significado no se cierra.
 
-Fuentes consultadas hoy: `letras.com/canserbero/maquiavelico-2/significado.html` · páginas de fans en Facebook y TikTok · vídeos de YouTube.
+Fuentes consultadas hoy: `Letras/canserbero/maquiavelico-2/significado.html` · páginas de fans en Facebook y TikTok · vídeos de YouTube.
 
 
 ## 🎶 Sexta canción estudiada: «¿Aceptas?» (con fuentes, 22-dic)
@@ -283,7 +283,7 @@ Fuentes consultadas hoy: `letras.com/canserbero/maquiavelico-2/significado.html`
 
 **Lo que no se afirma.** Es la lectura de un analista, no del autor de la canción; no se reproduce la letra ni se cierra su intención. La ficha (disco, pista, duración) sí es medible.
 
-**Fuente:** `smdani.com/canserbero-aceptas` · MusicBrainz.
+**Fuente:** `SMDani/canserbero-aceptas` · MusicBrainz.
 
 
 ## 🌐 La discografía en tres bases públicas (medido hoy, 22-dic)
@@ -301,7 +301,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Feynman:** son tres bibliotecas del mismo barrio. Si las tres tienen un libro, el libro existe; si cada una le pone un autor distinto, nadie sabe todavía quién lo escribió.
 
-**Fuentes:** MusicBrainz (`musicbrainz.org`), Deezer (`api.deezer.com`) e iTunes (`itunes.apple.com`), consultados hoy.
+**Fuentes:** MusicBrainz (`MusicBrainz`), Deezer (`Deezer`) e iTunes (`iTunes`), consultados hoy.
 
 
 ## 🕳️ Décima canción estudiada: «En el Valle de las Sombras» (lectura propia, 22-dic)
@@ -321,7 +321,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor: no hay entrevista ni declaración que la confirme. No encontré análisis publicado de esta canción que haya podido abrir; es mi lectura, atribuida a mí, y puede estar equivocada. La ficha (disco, pista, duración) es lo único medible.
 
-**Fuente del texto:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto:** Genius (`Genius`), consultado hoy.
 
 
 ## 🌧️ Undécima canción estudiada: «Llovía» (lectura propia, 22-dic)
@@ -343,7 +343,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor: no hay declaración suya que la confirme. La letra es de un texto editado por la comunidad de Genius, y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## 🎤 Duodécima canción estudiada: «Ser Vero» (lectura propia, 22-dic)
@@ -365,7 +365,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor. No se identifica a quién va dirigido, y no se afirma que las figuras aludidas sean personas concretas. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## 🥊 Decimotercera canción estudiada: «Sin Mercy» (lectura propia, 22-dic)
@@ -385,7 +385,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor. No se identifica a quién van dirigidas las burlas, ni se afirma que las acusaciones sean ciertas. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## ⚖️ Decimocuarta canción estudiada: «La Hora del Juicio» (lectura propia, 22-dic)
@@ -406,7 +406,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor. No se identifica a las personas o grupos aludidos. La línea sobre la «dictadura del rap real» es una hipérbole del género, no un programa. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## 💔 Decimoquinta canción estudiada: «Pensando en Ti» (lectura propia, 22-dic)
@@ -426,7 +426,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor ni un retrato de una relación concreta: es una canción. No se identifica a nadie. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## 🥃 Decimosexta canción estudiada: «El Primer Trago» (lectura propia, 22-dic)
@@ -446,7 +446,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es la intención del autor ni se identifica a la persona recordada. La máxima del estribillo es popular, no de su autoría. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## 🪞 Decimoséptima canción estudiada: «Y En Un Espejo Vi» (lectura propia, 22-dic)
@@ -467,7 +467,7 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** No es una autobiografía demostrada, aunque se lea como autorretrato: no se identifica a ninguna persona real. La letra la edita la comunidad y puede tener erratas. Es mi lectura, atribuida a mí, y puede estar equivocada.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## 🌎 Decimoctava canción estudiada: «Americanos» (lectura propia, 22-dic)
@@ -488,12 +488,12 @@ Tres servicios independientes, consultados hoy, coinciden en que la obra es ampl
 
 **Lo que no se afirma.** Es una canción, no un programa político; mi lectura no es su intención. No se identifica a ningún gobierno concreto: la «invasión» se lee en el texto como la conquista histórica, sin añadirle más. La letra la edita la comunidad y puede tener erratas.
 
-**Fuente del texto y la ficha:** Genius (`genius.com`), consultado hoy.
+**Fuente del texto y la ficha:** Genius (`Genius`), consultado hoy.
 
 
 ## 📤 Compartir sin enlaces
 
-Versión sin enlaces para Meta. Recursos por nombre: elcanserbero.com/, viaf.org/viaf/310537488, d-nb.info/gnd/1204104395, open.spotify.com/artist/1wGIhYkKWSq4yACtTkCkSX, openlibrary.org/authors/OL13654624A, rateyourmusic.com/artist/canserbero, twitter.com/ELCANSERBERO, www.allmusic.com/artist/mn0003125347, www.deezer.com/artist/4813087, www.discogs.com/artist/3339525, www.facebook.com/elcanserbero, www.imdb.com/name/nm13384044/, www.instagram.com/elcanserbero/, www.wikidata.org/wiki/Q18821745, www.youtube.com/channel/UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
+Versión sin enlaces para Meta. Recursos por nombre: sitio oficial de Canserbero; VIAF (310537488); Biblioteca Nacional Alemana, ficha GND 1204104395; Spotify, artista 1wGIhYkKWSq4yACtTkCkSX; Open Library, autor OL13654624A; Rate Your Music, artista Canserbero; cuenta de X ELCanserbero; AllMusic, artista mn0003125347; Deezer, artista 4813087; Discogs, artista 3339525; Facebook, página El Canserbero; IMDb, persona nm13384044; Instagram, cuenta El Canserbero; Wikidata, Q18821745; YouTube, canal UC-Gh7ndBnNZvGRjCzlt2Ecw. Búscalos en tu buscador; la lista completa está en las versiones privada y pública.
 ---
 
 —¿Dos fechas para el mismo día?

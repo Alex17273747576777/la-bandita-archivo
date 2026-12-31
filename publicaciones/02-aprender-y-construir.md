@@ -996,7 +996,7 @@ Y el hash es la huella de la caja entera: si cambia un tornillo, la huella cambi
 
 En la página de releases de un repo verás:
 
-- **Etiqueta (tag)**: `v2.8.9`.
+- **Etiqueta (tag)**: `v2.8.15` (ShinKu, release del 29-dic-2026): https://github.com/Harrys-HQ/ShinKu/releases/latest.
 - **Notas**: qué cambió (changelog).
 - **Archivos (assets)**: el APK, y a veces varios (por arquitectura: `arm64-v8a`, `universal`…), más ficheros de sumas (`SHA256SUMS.txt`) y firmas.
 - **Fecha**: cuándo se publicó.
@@ -1402,6 +1402,7 @@ Poder verificar por ti mismo: dejar de depender de que alguien te diga si algo e
 Los enlaces de esta pieza se irán añadiendo al mapa de recursos; cada uno se verifica hoy antes de entrar y se retira con nota cuando muera.
 
 - https://github.com/antigem/antigem.git (citado en el nivel 2 como ejemplo de clon)
+- https://github.com/Harrys-HQ/ShinKu/releases/latest (tag y fecha del ejemplo de release)
 
 ---
 
