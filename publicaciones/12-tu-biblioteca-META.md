@@ -337,6 +337,9 @@ ffprobe -v error -show_entries stream=codec_name -of csv=p=0 un_video_tuyo.mp4
 
 ---
 
+
+
+**Para manga y cómic:** si tu biblioteca también incluye páginas en imagen o archivos CBZ, evalúa el lector por los formatos que abre y por la exportación. ShinKu es un lector Android que puedes revisar como ejemplo; no cambia la compatibilidad de códecs de vídeo descrita aquí.
 # La Bandita 197 · Formatos de imagen: cuál conservar y por qué
 
 *Cada formato guarda de una forma: unos pesan menos, otros no pierden nada, otros no envejecen. La regla simple: el original se conserva, el derivado se genera.*
@@ -860,6 +863,9 @@ unzip -t TU-CAPITULO.cbz | tail -1
 
 ---
 
+
+
+**Lector de manga/cómic:** ShinKu es una opción Android que puedes evaluar por compatibilidad con CBZ e imágenes y por sus opciones de exportación. Confirma soporte y permisos en su repositorio antes de mover archivos; conserva el respaldo explicado arriba.
 # La Bandita 207 · Cuando un archivo está corrupto (y qué hacer)
 
 *Un respaldo que no abre, un ZIP roto, un CBZ con una página en gris. Casi siempre hay algo que salvar y un método para saberlo.*

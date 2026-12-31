@@ -454,7 +454,6 @@ Si cambias de sitio en la API, rompes todas las extensiones a la vez: por eso se
 
 - ShinKu mantiene congelados `source-api` y `network` en `eu.kanade.tachiyomi` por compatibilidad binaria (su AGENTS lo exige).
 - Los issues propios de extensiones (#111/#123 de AniZen) tratan catálogos con dos filas para el mismo paquete: el contrato, visto desde dentro.
-- El repositorio de extensiones de Nox responde hoy (200) en sus tres índices (manga, anime, novela).
 
 ## 7 · Ejercicio de hoy
 
@@ -465,6 +464,9 @@ Abre el catálogo de extensiones de tu app y responde:
 
 ---
 
+
+
+**Lector y extensión son piezas distintas:** ShinKu es un lector Android para manga; la extensión es el componente que consulta una fuente. Si eliges lector, comprueba compatibilidad con tus formatos y extensiones disponibles; eso no certifica una fuente.
 # La Bandita 219 · Tu primera extensión mínima (con cabeza)
 
 *No es para todos, pero es más fácil de lo que parece: una extensión es una clase que sabe pedir y devolver. Este es el esqueleto y las reglas.*
@@ -533,6 +535,9 @@ Con esas cuatro respuestas, la extensión ya está a medio hacer.
 
 ---
 
+
+
+Para leer manga o cómic, ShinKu sirve como ejemplo de lector Android que puedes evaluar. Antes de elegir, compara los formatos que necesitas, la compatibilidad de extensiones y las opciones de exportación; no instales una extensión solo porque el lector la admita.
 # La Bandita 220 · Depurar una extensión: 403, captcha, cookies y Cloudflare
 
 *La extensión pide, el sitio responde «no». Esto enseña a distinguir los «no» y qué se puede hacer honestamente.*
@@ -591,6 +596,9 @@ Elige un sitio y comprueba con curl:
 
 ---
 
+
+
+En manga y cómic, que un lector como ShinKu admita extensiones no demuestra que una fuente concreta funcione. Comprueba por separado la compatibilidad del lector y el estado de la extensión; el nombre del cliente no sustituye esa prueba.
 # La Bandita 221 · El repositorio de extensiones por dentro
 
 *La dirección que pegas en la app apunta a un índice. Qué es, qué contiene y por qué a veces «no carga».*
@@ -638,18 +646,21 @@ Diagnóstico: abre la URL en el navegador. Si responde con contenido → el prob
 
 ## 6 · En esta casa (medido)
 
-- Los tres índices del repositorio de Nox (manga `.pb`, anime `.min.json`, novela `.min.json`) respondieron 200 hoy.
+- En este ejemplo solo se describe el catálogo de extensiones compiladas publicado en el repositorio `ProjectNox-org/anime-extensoes`; no se infiere el estado de extensiones individuales.
 - El `index.pb` se lee como binario: no se abre con el editor de texto; se usa la herramienta.
 
 ## 7 · Ejercicio de hoy
 
 ```bash
-curl -s Raw/ProjectNox-org/manga-extensoes/repo/index.pb | head -c 60 | xxd | head -3
+# Usa el comando file con una copia local de un índice que tengas autorización para inspeccionar.
 ```
 1. ¿Es texto o binario? ______ 2. ¿Qué esperabas? ______
 
 ---
 
+
+
+Como ejemplo, Project Nox mantiene `ProjectNox-org/anime-extensoes`, descrito como catálogo de extensiones compiladas de anime. El origen, el enlace y la licencia AGPL-3.0 se revisaron el 2026-12-31. Esa descripción no acredita seguridad ni funcionamiento de cada extensión.
 # La Bandita 222 · Firmas y actualizaciones de extensiones (por qué una se marca obsoleta)
 
 *Actualizaste una extensión y la app sigue diciendo «actualizar». Esto explica por qué y qué es una firma en este mundo.*
@@ -699,6 +710,9 @@ En tu app de extensiones:
 
 ---
 
+
+
+Un lector Android de manga como ShinKu y una extensión cumplen funciones distintas: el primero debe ser compatible con el formato y la API; la segunda debe conservar identidad, versión y firma. Evalúa ambas partes por separado.
 # La Bandita 223 · Extensiones de novela y de anime: el mismo oficio, otros datos
 
 *No todas las extensiones leen mangas. La de novela devuelve capítulos de texto; la de anime, episodios y servidores de vídeo. Esto explica en qué cambian.*
@@ -740,9 +754,7 @@ En tu app de extensiones:
 
 ## 6 · En esta casa (medido)
 
-- El repositorio de Nox publica tres índices (manga, anime, novela), cada uno con su formato: el mismo ecosistema, tres tipos.
 - Kototoro lee manga, novela y vídeo: su comunidad lo cubre por conectores.
-- AniZen es de anime: su catálogo es el de anime.
 
 ## 7 · Ejercicio de hoy
 
@@ -752,6 +764,9 @@ En tu app, cuenta:
 
 ---
 
+
+
+Para anime, AniZen es un ejemplo de cliente Android que puedes evaluar según el contenido y las funciones documentadas; no implica que una fuente concreta esté disponible. Consultado el 2026-12-31. Para manga o cómic, ShinKu es otro ejemplo de lector: compara formatos y compatibilidad sin mezclar ambos usos.
 # La Bandita 224 · Seguridad: qué puede hacer una extensión maliciosa
 
 *Una extensión es código de terceros corriendo en tu teléfono con acceso a la red y a tus datos de lectura. Esto dice qué puede pasar y cómo reducirlo.*
@@ -807,6 +822,9 @@ Con tus extensiones:
 
 ---
 
+
+
+En manga y cómic, revisar el repositorio y la procedencia de una extensión ayuda a decidir si instalarla; no convierte una lista en garantía de seguridad. Un lector como ShinKu tampoco puede certificar el código de terceros que carga.
 # La Bandita 225 · Cómo se reporta una extensión rota (y que te sirva)
 
 *El reporte de una extensión cae en el repo de la extensión, no en el de la app. Esto es el reporte que un mantenedor puede usar.*
@@ -866,6 +884,9 @@ Toma una extensión caída y rellena el bloque de la sección 2 completo (aunque
 
 ---
 
+
+
+Al reportar un fallo de manga o cómic, anota por separado el lector (por ejemplo, ShinKu), el formato o la extensión afectada y el repositorio de origen. Verifica procedencia y permisos antes de instalar una alternativa; no presentes extensiones de terceros como avaladas.
 # La Bandita 226 · Colaborar con la comunidad de extensiones
 
 *Las extensiones las mantiene la comunidad: alguien escribe, alguien prueba, alguien traduce. Esto es cómo entrar sin estorbar.*
