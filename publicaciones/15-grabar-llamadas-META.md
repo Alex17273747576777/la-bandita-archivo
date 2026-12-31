@@ -1253,6 +1253,56 @@ ShizuCallRecorder (16-dic): repo público, GPL-3.0, push de hoy, su release con 
 
 Aplica las tres preguntas a una app que tengas instalada y anota el veredicto: instalar / dudar / no.
 
+---
+
+# La Bandita 293 · La lista de verificación final de la serie de grabación
+
+*Antes de dar por buena cualquier grabación (o cualquier herramienta): marca cada casilla. Es el cierre del oficio.*
+
+---
+
+## 1. Antes
+
+- [ ] ¿Avisé a quien voy a grabar?
+- [ ] ¿Sé si es legal en mi país? (parte 267)
+- [ ] ¿Tengo la app de una fuente oficial y firmada?
+- [ ] ¿Shizuku activo (si es esa vía) o altavoz preparado?
+- [ ] ¿Hay espacio libre?
+
+## 2. Durante
+
+- [ ] ¿El indicador de grabación está visible?
+- [ ] ¿La pantalla se mantiene?
+- [ ] ¿Duración razonable?
+
+## 3. Después
+
+- [ ] ¿El fichero existe?
+- [ ] ¿Se oye?
+- [ ] ¿Dónde está? (anótalo)
+- [ ] ¿Lo borro si no lo necesito?
+
+## 4. Si lo guardo
+
+- [ ] Carpeta segura (no compartida)
+- [ ] Cifrado si es sensible
+- [ ] Nombre con fecha
+- [ ] Borrado programado
+
+## 5 · Si lo comparto
+
+- [ ] ¿Tengo permiso de todos?
+- [ ] ¿Cifrado?
+- [ ] ¿Por el canal adecuado?
+
+## 6 · En esta casa (medido)
+
+La regla final: la grabación es un dato personal con voz; se trata como tal. Y lo que no se mide, se declara.
+
+## 7 · Ejercicio final
+
+Copia esta lista en tu libreta y márcala la próxima vez que grabes algo. Es la diferencia entre grabar y hacerlo bien.
+
 ## 🧾 Lo que se probó
 
 - Esta pieza se inicia el 2026-12-16; se mide con `wc -m` en cada parte.
@@ -1318,4 +1368,4 @@ Remate propio: la técnica se aprende en un día; el permiso se pide antes.
 
 #LaBandita #SoftwareLibre #publicacion #grabar #llamadas #consentimiento
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 294 · Apéndice de bolsillo: comandos y tablas d · # La Bandita 293 · La lista de verificación final de la seri. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 294 · Apéndice de bolsillo: comandos y tablas d. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
