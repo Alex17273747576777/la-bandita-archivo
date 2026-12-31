@@ -526,7 +526,7 @@ El criterio: al terminar la guía, el lector hace **algo** que antes no podía.
 
 - La guía de la bandita: 4 publicaciones, 38 partes, cada una medida con `wc -m` y validada con el molde (`validar_publicacion.py`, 13 comprobaciones).
 - Las reglas de la casa: 24 reglas obligatorias, cada una con el fallo real que la originó.
-- La regla de longitud: 40.000–62.000 por publicación, medido, no estimado.
+- La regla vigente (2026-12-31): pública y privada, 50.000–84.000 caracteres; META, 0–48.000. Se mide, no se estima.
 
 ## 7 · Ejercicio de hoy
 
@@ -744,7 +744,7 @@ Puedo ayudar con <doc/prueba> si sirve.
 
 - #305: hubo respuesta rápida del mantenedor; de ella salió un mejor diagnóstico.
 - #68: el mantenedor avisó de que volvería «la semana que viene»: se respetó su ritmo.
-- Los 87 issues abiertos de la cuenta: casi todos con 0–1 comentarios. Se revisan, no se spamean.
+- El censo de issues de la cuenta del 14-dic registró 87 abiertos y casi todos con 0–1 comentarios; no se volvió a contar esa cartera completa el 31-dic.
 
 ## 7 · Ejercicio de hoy
 
@@ -1082,7 +1082,7 @@ Cada uno de esos casos pide una auditoría distinta: no es lo mismo un lector de
 
 - la-bandita-archivo: 18.714 ficheros, 267 MB → registry y ARCHIVO-HISTORICO son datos; tools es el código.
 - antigem: 1.428 ficheros, 36 MB → 759 kt + 292 go + 123 md.
-- ShinKu: 2.245 ficheros, 71 MB → 1.541 kt.
+- ShinKu (árbol upstream, 2026-12-31): 2.350 ficheros, 62.661.328 bytes → 1.646 `.kt`.
 - Un clon incompleto se detectó comparando el número de ficheros con la API.
 
 ## 7 · Ejercicio de hoy
@@ -1219,18 +1219,18 @@ Remate propio: pedir bien es la mitad de recibir.
 **Nota del corte (14-dic):** cuarta publicación, abierta con las partes 35 y 36; crece hasta el rango de la casa.
 
 ## 🧪 Lo que se probó
-- `wc -m`: 40.010 caracteres (por debajo del mínimo nuevo de 50.000).
+- `wc -m` al 2026-12-31: 47.772 caracteres; dentro del rango aplicable a esta variante.
 - Su URL comprobada el 14-dic: 200.
 
 ## ⚖️ Veredicto
 Afirmable: los consejos vienen de casos de este ecosistema. Hipótesis: sirven en otras comunidades. No se sabe: si cada lector los aplica.
 
 ## 🕳️ Huecos declarados
-- Longitud por debajo del mínimo nuevo.
+- Longitud actual medida y dentro del rango aplicable.
 - No se han probado los consejos en un proyecto ajeno nuevo.
 
 ## 🔁 Actualización
-Medida el 14-dic-2026. Vigencia del dato: 30 días.
+Medida de nuevo el 2026-12-31. Vigencia de los datos cambiantes: 30 días.
 
 ---
 

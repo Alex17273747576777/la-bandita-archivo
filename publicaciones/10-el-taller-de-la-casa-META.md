@@ -125,7 +125,7 @@ El vigía es como un detective que no se fía del cartel «resuelto» pegado en 
 
 - El vigía usa `vigia_issues.py` con autoprueba (16 comprobaciones).
 - La regla: se cree al commit, no al estado del issue.
-- Un dato de hoy: ShinKu tiene 6 abiertos, AniZen 36 (22 propios), medido por API.
+- Conteo de issues abiertos consultado el 2026-12-31 por búsqueda de API (excluye PR): ShinKu 13 · AniZen 59.
 
 ## 7 · Ejercicio de hoy
 
@@ -336,19 +336,19 @@ Y promete: si alguna falla, no empiezo.
 
 ## 1 · El caso
 
-AniZen (salmanbappi), clonado hoy. 2.276 archivos, 30 MB, Kotlin.
+AniZen (salmanbappi), árbol upstream consultado el 2026-12-31: 2.591 archivos, 53.766.885 bytes; 1.603 `.kt` en total.
 
 ## 2 · Las 7 dimensiones, con su medición de hoy
 
 | Dimensión | Medición | Veredicto |
 |---|---|---|
-| 1 Arquitectura | 24 módulos (app, domain, data, core…) | sano, modular |
-| 2 Dependencias | 17 entradas en `libs.versions.toml` · Gradle 8.14.3 | normal |
+| 1 Arquitectura | 21 módulos incluidos en `settings.gradle.kts` | sano, modular |
+| 2 Dependencias | 72 bibliotecas, 15 versiones y 6 plugins en `libs.versions.toml` · Gradle 9.9.3 | normal |
 | 3 CI/CD | 6 workflows y **0 de 6 ejecutan pruebas** | bandera roja |
-| 4 Seguridad | 18 permisos, 0 secretos hardcodeados | aceptable |
+| 4 Seguridad | 23 declaraciones `uses-permission` en el manifest actual; secretos no recontados en esta pasada | dato parcial |
 | 5 Documentación | README, CONTRIBUTING, LICENSE, CHANGELOG | completo |
-| 6 Calidad | 1.220 `.kt` en main · 13 en test · 0 androidTest (~1 %) | bandera |
-| 7 Salud | push hoy, 39 issues abiertos, no archivado | vivo |
+| 6 Calidad | 1.508 `.kt` en `src/main` · 22 en `src/test` | conteo actual |
+| 7 Salud | 59 issues abiertos (búsqueda de issues; excluye PR), push en 2026-12-31 | vivo |
 
 ## 3 · El veredicto
 
@@ -369,7 +369,7 @@ Una auditoría buena termina con acciones concretas, no con adjetivos:
 
 ## 6 · Un control de honestidad
 
-Mi primer conteo dio «0 kt en main»: era mi `find` mal escrito. Se corrigió antes de anotar el veredicto: 1.220. Auditar incluye auditar tus propias mediciones.
+Mi primer conteo dio «0 kt en main»: era mi `find` mal escrito. En el árbol consultado el 2026-12-31 conté 1.508 `.kt` en `src/main`. Auditar incluye auditar tus propias mediciones.
 
 ---
 
@@ -391,7 +391,7 @@ Es el reloj que se atrasa: si no lo compruebas, crees que llegas tarde cuando va
 | `aapt2` «no responde» | no tiene `--version` | usar `aapt2 version` |
 | «Git 4 % del registro» (G2) | la compuerta contaba mal | arreglar la compuerta |
 | Flutter «se cuelga» | era contención de candado | medir sin otros procesos: 2,9 s |
-| «0 kt en main» en AniZen | `find` mal escrito | 1.220 medidos |
+| «0 kt en main» en AniZen | `find` mal escrito | 1.508 `.kt` en `src/main` al corte 2026-12-31 |
 | `NOASSERTION` = «sin licencia» | GitHub no la reconoce | leer el archivo |
 | C9 «la mejor ayuda posible» | español normal, no marketing | afinar el patrón |
 
@@ -940,7 +940,7 @@ Dos ficheros del mismo tamaño pueden ser distintos (un byte cambia todo). El sh
 
 - `entorno-de-herramientas-de-trabajo`: 4 modificados ocultos → subidos (commit `c93abeac`, 4 OK) → después 0.
 - `guia-bandita`: 1 modificado + 2 nuevos → subidos (`118ffc24`, 3 OK).
-- ShinKu local: 2.245 ficheros idénticos al remoto.
+- Árbol upstream de ShinKu consultado el 2026-12-31: 2.350 blobs (no se comparó una copia local en esta pasada).
 
 ## 5 · Las trampas
 
@@ -1199,7 +1199,7 @@ Firma tu último informe (aunque sea una nota para ti) con el certificado comple
 ## 5 · En esta casa (medido)
 
 - El plan de hoy: `plan.py` no resucita issues cerrados (autoprueba 13 comprobaciones).
-- Holt, AniZen tenía 36 abiertos y ShinKu 6, contado por API, no de memoria.
+- El censo anterior registró AniZen 36 abiertos y ShinKu 6; el corte por API del 2026-12-31 da AniZen 59 y ShinKu 13 (solo issues, sin PR).
 
 ## 6 · Ejercicio de hoy
 

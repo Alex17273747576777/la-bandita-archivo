@@ -169,7 +169,7 @@ elegir fuentes de juegos y descargas, y no creer un «arreglado» sin commit.
 
 > **Verificado el 2026-12-13 desde 0 %:** los comandos que enseña esta parte existen en el
 > entorno (`sha256sum`, `aapt2`, `apksigner`, `yt-dlp`, `ffmpeg`) y sus fuentes citadas
-> responden hoy (f-droid.org, github.com, itch.io → HTTP 200).
+> respondían el 2026-12-13 (f-droid.org, github.com, itch.io → HTTP 200).
 
 **Lo que viene en la siguiente parte de la guía:** el nivel 2, para quienes quieren adentrarse
 en programación e ingeniería de sistemas, con el mismo respeto y la misma claridad: instalar
@@ -1194,9 +1194,12 @@ Remate propio: si al terminar sabes comprobar algo que antes creías, la guía h
 
 ---
 
+
+**Revisión de vigencia (2026-12-31):** de los 41 destinos del rastreo, 40 respondieron HTTP 200; https://cloudhiker.net/ devolvió 403 y queda como inaccesible desde esta conexión, no como borrado. En el entorno están `sha256sum`, `aapt2`, `yt-dlp` y `ffmpeg`; `apksigner` no está disponible.
+
 **Nota del corte (14-dic):** esta pieza reúne las partes escritas del 12 al 14 de diciembre y sustituye al ensamblado anterior; las partes originales siguen en el taller.
 **Nota de revisión para Facebook (14-dic):** de los 44 enlaces de esta pieza, **7** se marcaron de riesgo para Facebook (fmhy.net y seis índices otaku): no se publican como enlace allí, sí en los grupos privados. Los otros 37 son publicables. El informe anotado está en el taller. En la publicación 05 no hay ninguno de riesgo.
-**Nota de verificación final (14-dic):** los comandos que enseña existen en este entorno y sus cifras se midieron; los enlaces externos se revisaron hoy (44/44 responden).
+**Nota de verificación final (14-dic):** los comandos y enlaces se comprobaron ese día; los 44 destinos respondieron entonces. Esa medición es histórica, no una comprobación de hoy.
 
 ## 🧪 Lo que se probó
 - `wc -m`: la publicación entera medida; el 14-dic dio 50.160 caracteres (rango 50.000–84.000).

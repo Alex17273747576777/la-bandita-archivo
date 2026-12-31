@@ -414,7 +414,7 @@ El `?` dice «puede ser null»; el compilador te obliga a manejarlo. En Java, es
 
 ## 6 · En esta casa (medido)
 
-- ShinKu tiene 1.541 ficheros `.kt`; AniZen 1.306. Todo ese código usa estas cuatro ideas.
+- Al corte del 2026-12-31, los árboles upstream contienen 1.646 `.kt` en ShinKu y 1.603 en AniZen. Todo ese código usa estas cuatro ideas.
 - Los nombres de paquetes importan para compatibilidad de extensiones (`eu.kanade.tachiyomi.source.*` congelado).
 
 ## 7 · Ejercicio de hoy
@@ -1399,7 +1399,7 @@ Nadie entiende una ciudad entera el primer día, y no hace falta.
 
 ## 5 · Un ejemplo, de la casa
 
-En ShinKu: `App.kt` (entrada) → `SyncManager` (datos) → `SyncPreferences` (ajustes) → `SyncTriggerOptions` (cuándo). Siguiendo cuatro ficheros se entiende la sincronización, sin leer 1.541.
+En ShinKu: `App.kt` (entrada) → `SyncManager` (datos) → `SyncPreferences` (ajustes) → `SyncTriggerOptions` (cuándo). Siguiendo cuatro ficheros se entiende la sincronización, sin leer los 1.646 `.kt` del árbol de ShinKu al corte del 2026-12-31.
 
 ## 6 · En esta casa (medido)
 

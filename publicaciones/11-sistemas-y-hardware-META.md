@@ -1045,7 +1045,7 @@ Buenas costumbres:
 
 ## 4 · En esta casa (medido)
 
-- Los permisos de Bluetooth/NFC aparecen en el manifest (AniZen: 18 permisos; se leen uno a uno).
+- Los permisos de Bluetooth/NFC aparecen en el manifest (AniZen: 23 declaraciones `uses-permission` en el manifest upstream consultado el 2026-12-31; se leen una a una).
 - La regla de privacidad: no se comparte lo que no se entiende.
 
 ## 5 · Ejercicio de hoy

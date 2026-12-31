@@ -396,7 +396,7 @@ Un buen informe las marca; uno malo las mezcla en la misma frase.
 
 ## 4 · En esta casa (medido)
 
-- El informe de la v1 decía «Gradle falta, Java 11»; la medición de hoy dio Gradle 9.6.1 y Java 21: un informe puede envejecer en horas.
+- El informe de la v1 decía «Gradle falta, Java 11»; la medición del 2026-12-31 dio Gradle 9.9.4 y OpenJDK 21.0.13.1: un informe puede envejecer en horas.
 - Una tabla de la casa dio «31 herramientas» y otra «33»; la cifra buena salió del comando (81+3).
 - El hueco «31 vs 33 no tiene acta» se declara: no se inventa la explicación.
 
@@ -452,7 +452,7 @@ Cada uno se escribe distinto. El tercero es el más valioso: «se buscó LICENSE
 
 ## 5 · En esta casa (medido)
 
-- La 06: 149 grabaciones declaradas, sin listar los títulos como si se hubieran revisado.
+- La 06: el 14-dic se anotaron 139 pistas, sin listar títulos como si se hubieran revisado; el endpoint de grabaciones devolvió HTTP 503 el 31-dic y el recuento actual queda sin verificar.
 - El #75 de ShinKu: 9 hallazgos con su línea, y las metas X6–X20 **no** prometidas: no se pudieron medir aquí.
 - Los respaldos: «no verificado al corte» con su motivo, en vez de un cero.
 
@@ -832,8 +832,8 @@ Un dato abierto es como el agua de una fuente pública: cualquiera puede llenar 
 
 ## 6 · En esta casa (medido)
 
-- Wikidata: la entidad Q18821745 (Canserbero) leída hoy: 39 propiedades, P570 con dos valores.
-- MusicBrainz: 25 agrupaciones y 149 grabaciones declaradas (hoy).
+- Wikidata: la entidad Q18821745 (Canserbero) leída hoy: 40 propiedades, P570 con dos valores (consulta JSON de Wikidata, 2026-12-31).
+- MusicBrainz: 25 agrupaciones confirmadas por la respuesta de release-groups; el endpoint de grabaciones devolvió HTTP 503, así que el total de grabaciones no se verifica en esta pasada (2026-12-31).
 - La API de GitHub: 13 repos de estado en ~20 s con la cuota calculada.
 
 ## 7 · Ejercicio de hoy
@@ -1058,7 +1058,7 @@ Tres formas, todas honestas, sin fórmulas.
 
 - Build de Gradle: intentos de 150–550 s; el daemon nunca arrancó: se declara el rango, no un número.
 - Flutter: 2,9 s medido (con `time`: 2,939).
-- Enlaces: 41/41 vivos al corte (cero incertidumbre en el conteo, fecha con hora).
+- Enlaces de la 01: 41/41 respondieron en el corte histórico del 15-dic; al revalidar el 31-dic, 40 respondieron HTTP 200 y un sitio devolvió 403 (resultado no concluyente sobre si sigue publicado).
 
 ## 6 · Ejercicio de hoy
 
@@ -1163,7 +1163,7 @@ Cada país tiene su ley; la idea es la misma: tú decides.
 
 ## 6 · En esta casa (medido)
 
-- AniZen: 18 permisos en su manifest (medido hoy), 0 secretos hardcodeados.
+- AniZen: 23 declaraciones `uses-permission` en el manifest upstream consultado el 2026-12-31; no se volvió a escanear el árbol entero para buscar secretos hardcodeados.
 - Los tokens de la casa viven con permisos 600 y carpetas 700; nunca se imprimen.
 - La política de Meta leída ayer: los datos de terceros no se reproducen en las piezas.
 

@@ -2,14 +2,14 @@
 
 Enlaces rápidos:
 • Cuerpo: publicación 03 (guia-bandita)
-• Fecha de la medición: 14 de diciembre de 2026
-• Validado con: herramientas/validar_publicacion.py (molde de 13 comprobaciones + mínimo)
+• Fecha de la medición: 31 de diciembre de 2026
+• Validado con: herramientas/validar_publicacion.py (molde de 13 comprobaciones; mínimo según plataforma del cuerpo)
 • Repositorio: Alex17273747576777/guia-bandita
 
 Lo que dicen los números del cuerpo:
-• Longitud medida: 40.478 caracteres (rango de la casa 45.000–62.000 · tope WhatsApp 63.000)
+• Cuerpo público asociado: 51.321 caracteres; comentario adjunto breve, sin mínimo de publicación
 • Partes incluidas: espejar contenido, ética de copiar, tiendas de apps, extensiones y repositorios, respaldos entre apps, rastreadores, privacidad, instalar al lado, pago o gratis, actualizar sin perder, comentarios modulares, una app no arranca
-• Casos medidos que cita: 18 permisos en el manifest de AniZen y 0 secretos hardcodeados · applicationId com.raen.kisara · app.anizen · ai.antigem
+• Casos medidos que cita: 23 declaraciones `uses-permission` en el manifest upstream de AniZen al 31-dic; secretos no reescaneados · applicationId com.raen.kisara · app.anizen · ai.antigem
 • Enlaces de la pieza: fmhy.net y f-droid.org, verificados
 
 Ninguno de estos datos se escribe aquí si no está en el cuerpo.

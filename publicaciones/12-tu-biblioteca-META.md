@@ -775,7 +775,7 @@ Antes de migrar:
 
 ## 2 · Los números de la casa
 
-- ShinKu: 1.541 `.kt`; AniZen: 1.220 en main; 39 issues de AniZen abiertos, 6 de ShinKu.
+- Al corte del 2026-12-31: ShinKu tiene 1.646 `.kt`; AniZen, 1.508 en `src/main` y 22 en `src/test`; búsquedas de issues abiertas (excluyen PR): AniZen 59, ShinKu 13.
 - Un respaldo grande puede agotar un heap de 512 MB (medido).
 - El decodificador de páginas trocea en bandas de ~4 MB (medido en el #75).
 
