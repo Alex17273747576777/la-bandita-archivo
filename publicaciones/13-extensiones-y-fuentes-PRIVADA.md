@@ -1077,7 +1077,7 @@ Se hace con cada extensión que importe.
 ## 6 · En esta casa (medido)
 
 - ShinKu congela `source-api` y `network` en `eu.kanade.tachiyomi` por compatibilidad binaria.
-- El catálogo de Nox tiene tres índices por tipo: cada app toma el suyo.
+- Al revisar el README del catálogo de anime de Nox el 2026-12-31, este enumera tres formatos de índice: `index.pb`, `index.json` e `index.min.json`; indica que los dos JSON se mantienen sincronizados para clientes legados.
 
 ## 7 · Ejercicio de hoy
 
@@ -1240,7 +1240,7 @@ El «?» es un hueco declarado: no se inventa.
 
 ## 4 · En esta casa (medido)
 
-- Los tres índices de Nox respondieron 200 hoy.
+- El 2026-12-31, los tres índices de anime de Nox (`index.pb`, `index.json` e `index.min.json`) respondieron HTTP 200.
 - El registro del espejo guarda los repos con su fecha de lectura.
 - Un repo que falla queda `parcial`, no se borra.
 
