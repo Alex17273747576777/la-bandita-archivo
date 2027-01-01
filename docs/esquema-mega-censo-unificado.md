@@ -118,7 +118,7 @@ Tras la limpieza autorizada de hoy (commits `5a7140591` y `1b07685ca`):
 | Bloque | Dónde queda | Desde dónde se retiró |
 |---|---|---|
 | Sección `## Cobertura de formatos de lectura y video: …` (y variantes `###` / `(enriquecimiento)`) | **0 ocurrencias en `publicaciones/`** (retiradas también la `25` L158 y las 3 variantes de `27-hikari` por orden del dueño del 2027-01-01) | 70 anexadas (`5a7140591`) + 4 secciones adicionales (`25` pública y `27-hikari` ×3) |
-| Encabezado `## Censo del Proyecto Nox` | **18 archivos conservados**: `13`, `22`, `24` (pública y PRIVADA = 6; en sus META se retiró/resumió el bloque duplicado para bajar de 48.000 caracteres), `17`, `23`, `25` (×3 variantes = 9) y `27-hikari` (×3 variantes intermedias = 3); el documento `25-censo-project-nox-espanol.md` es el censo en sí | 55 publicaciones no relacionadas (`1b07685ca`) + bloque duplicado en `13/22/24-META.md` |
+| Encabezado `## Censo del Proyecto Nox` | **16 archivos conservados**: `13` (pública y PRIVADA = 2), `22` y `24` (pública = 2; en sus META y `22/24`-PRIVADA se sustituyó el bloque redundante por enlace de una línea para respetar 48k/84k chars), `17`, `23`, `25` (×3 = 9) y `27-hikari` (×3 intermedias = 3); `25-censo-project-nox-espanol.md` es el censo en sí | 55 publicaciones no relacionadas (`1b07685ca`) + bloque redundante en `13/22/24-META` y `22/24-PRIVADA` |
 
 ---
 
@@ -255,7 +255,7 @@ solo con constancia escrita, sin reescribir este plan en silencio.*
   saber que no falta nada.
 - **Ejemplo:** la tabla §4.4 ya no dice «todas las piezas tienen Cobertura
   y Censo» (eso era el error), sino que registra 0 ocurrencias de Cobertura en
-  `publicaciones/` y exactamente los 18 archivos que conservan el encabezado Censo.
+  `publicaciones/` y exactamente los 16 archivos que conservan el encabezado Censo.
 - **Lo que aún no sé / preguntas:** ¿cuántas ramas sobran en GitLab de
   `la-bandita-archivo` (5 frente a 2 en GitHub) y quién las creó? ¿Hay
   repos privados en GitLab no visibles? Siguiente verificación: listado

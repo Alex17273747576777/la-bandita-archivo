@@ -512,17 +512,4 @@ Esta copia mantiene íntegra la sustancia de la edición pública de la pieza 22
 
 No se descargaron ni instalaron APKs, no se compilaron proyectos, no se ejecutó migración alguna entre lectores, no se levantaron Suwayomi-Server, SyncYomi ni LANraragi y no se realizaron conversiones con KCC. La presente copia privada y la adaptación para Meta se elaboraron en la continuación de la pieza 22 tras el checkpoint `f32bcec`, que rescató la edición pública escrita por la instancia anterior: aquella instancia quedó interrumpida por cuota antes de entregar las variantes, y la figura del mapa de la guía quedó corregida de trece a doce entradas por Jarvis en ese mismo rescate, como muestra el mapa vigente de doce secciones. La única corrección aplicada por esta continuación sobre la pública ya commiteada es puntual y verificable: donde decía «treinta y nueve fichas» ahora dice «cuarenta y cinco fichas», porque el conteo por script de las líneas de ficha, de los símbolos de estrella y de las URL vivas devuelve cuarenta y cinco en los tres casos; el cambio queda registrado en el informe del bloque y no altera ningún dato de repositorio.
 
-## Censo del Proyecto Nox — Extensiones en español
-
-**Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
-
-### Resumen global
-- Total en español, todos los índices de ProjectNox-org: manga **152** + anime **45** + novela **25** = **222**.
-- Dedicadas (.es.): manga 143, anime 45, novela 25 → **213**
-- Alcance general (.all.): manga 9, anime 0, novela 0 → **9**
-- Adulto (nsfw=1): manga 37, anime 10, novela 0 → **47**
-- Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
-- Idiomas de fuentes manga: es (155), en (7), pt-BR (5), fr (2), tr (1), ru (1), de (1), th (1). Anime: es (46). Novelas: Español (25).
-- Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
-
-Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
+Censo Nox (222 en español): ver `25-censo-project-nox-espanol.md`.
