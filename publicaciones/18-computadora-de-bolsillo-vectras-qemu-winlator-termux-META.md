@@ -341,17 +341,3 @@ Después de escoger, registra una sola pregunta: “¿puedo completar esta acci�
 
 Esta adaptación conserva la explicación de las cuatro herramientas, las dos ediciones de Vectras, releases, fechas, licencias, comparativa, recomendaciones, límites documentales, veredicto y respuestas frecuentes. Se retiraron enlaces web y los casos ampliados «quieres llevar una máquina de un teléfono a otro», «quieres usarlo sin conexión», «la batería es prioridad», «te ofrecen un APK por mensajería», «quieres compartir la máquina con otra persona», «el objetivo es jugar», «quieres montar un servidor», «se corta una descarga grande», «la app desaparece de una tienda o cambia de nombre», «la tarea se volvió más compleja que el aprendizaje», «el teléfono es compartido o prestado», «necesitas una decisión para un aula» y «te preguntan cuál es “la mejor”» para facilitar la publicación en Meta; no se sustituyeron los datos esenciales por un resumen. Para verificar cada referencia, consulta la edición pública con la lista de fuentes. El corte continúa siendo 31 de diciembre de 2026.
 
-## Censo del Proyecto Nox — Extensiones en español
-
-**Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
-
-### Resumen global
-- Total en español, todos los índices de ProjectNox-org: manga **152** + anime **45** + novela **25** = **222**.
-- Dedicadas (.es.): manga 143, anime 45, novela 25 → **213**
-- Alcance general (.all.): manga 9, anime 0, novela 0 → **9**
-- Adulto (nsfw=1): manga 37, anime 10, novela 0 → **47**
-- Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
-- Idiomas de fuentes manga: es (155), en (7), pt-BR (5), fr (2), tr (1), ru (1), de (1), th (1). Anime: es (46). Novelas: Español (25).
-- Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
-
-Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.

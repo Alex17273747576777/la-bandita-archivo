@@ -441,17 +441,3 @@ No se ejecutó ningún instalador, no se descargó ningún paquete, no se calcul
 
 No hubo correcciones de datos dentro de esta edición después de la primera pasada; el validador se usó para corregir el número de secciones del mapa y el estilo de preguntas frecuentes. Esa corrección editorial no cambia estados ni versiones de proyectos. Si el dueño pide corrección futura, debe añadirse fecha, motivo y cambio concreto en la publicación pública, en la privada y en Meta el mismo día.
 
-## Censo del Proyecto Nox — Extensiones en español
-
-**Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
-
-### Resumen global
-- Total en español, todos los índices de ProjectNox-org: manga **152** + anime **45** + novela **25** = **222**.
-- Dedicadas (.es.): manga 143, anime 45, novela 25 → **213**
-- Alcance general (.all.): manga 9, anime 0, novela 0 → **9**
-- Adulto (nsfw=1): manga 37, anime 10, novela 0 → **47**
-- Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
-- Idiomas de fuentes manga: es (155), en (7), pt-BR (5), fr (2), tr (1), ru (1), de (1), th (1). Anime: es (46). Novelas: Español (25).
-- Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
-
-Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.

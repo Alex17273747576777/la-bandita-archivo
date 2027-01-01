@@ -640,17 +640,3 @@ Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato 
 
 **Nota de recorte para Meta (2026-12-29):** esta versión se recortó al tope de la casa para Meta (48.000 caracteres; la plataforma cortó una entrada medida en ~49.166). Se omitieron partes enteras del cuerpo: ## 🪪 La ficha y los alias (medido hoy, 14-dic-2026) · ## 📀 La obra completa, tal como la fuente la declara · ## 🕯️ La muerte y sus dos fechas · ## 📦 Lo que una base de datos no guarda · ## 🎧 Playlist honesta · ## 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic) · ## 🕯️ Octava canción estudiada: «Perdiendo la fe» (con fuentes, 22-dic) · ## 🎹 Novena canción estudiada: «Tiempos de cambio» (con fuentes, 22-dic) · ## 🏘️ Decimonovena canción estudiada: «Un Día en el Barrio» (lectura propia, 28-dic-2026) · ## 🔰 Vigésima canción estudiada: «Prologo» (lectura propia, 28-dic-2026) · ## 👋 Vigésima primera canción estudiada: «Mucho gusto» (lectura propia, 28-dic-2026) · ## 🌴 Vigésima segunda canción estudiada: «Clima tropical» (lectura propia, 28-dic-2026) · ## 🌱 Vigésima tercera canción estudiada: «Vida» (lectura propia, 28-dic-2026) · ## 🔨 Vigésima cuarta canción estudiada: «Martillos y ruedas» (lectura propia, 28-dic-2026) · ## 💭 Vigésima quinta canción estudiada: «Hace falta soñar» (lectura propia, 28-dic-2026) · ## 🎼 Vigésima sexta canción estudiada: «Interludio» (lectura propia, 28-dic-2026) · ## 🌤️ Vigésima séptima canción estudiada: «Y la felicidad que» (lectura propia, 28-dic-2026) · ## ✊ Vigésima octava canción estudiada: «No justice» (lectura propia, 28-dic-2026) · ## 🤝 Vigésima novena canción estudiada: «Unetenos» (lectura propia, 28-dic-2026) · ## ❓ Trigésima canción estudiada: «Quien eres?» (lectura propia, 28-dic-2026) · ## 🧊 Trigésima primera canción estudiada: «Ley de hielo» (lectura propia, 28-dic-2026) · ## 🌇 Trigésima segunda canción estudiada: «Epilogo» (lectura propia, 28-dic-2026). El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 
-## Censo del Proyecto Nox — Extensiones en español
-
-**Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
-
-### Resumen global
-- Total en español, todos los índices de ProjectNox-org: manga **152** + anime **45** + novela **25** = **222**.
-- Dedicadas (.es.): manga 143, anime 45, novela 25 → **213**
-- Alcance general (.all.): manga 9, anime 0, novela 0 → **9**
-- Adulto (nsfw=1): manga 37, anime 10, novela 0 → **47**
-- Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
-- Idiomas de fuentes manga: es (155), en (7), pt-BR (5), fr (2), tr (1), ru (1), de (1), th (1). Anime: es (46). Novelas: Español (25).
-- Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
-
-Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.

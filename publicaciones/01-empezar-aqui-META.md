@@ -1078,17 +1078,3 @@ Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia d
 
 **Nota de recorte para Meta (15-dic; corregida 2027-01-01):** esta versión se recortó al tope medido de Meta (~49.166 caracteres). Omitidas: ## 8 · Las tres cosas que siempre puedes hacer tú · # La Bandita 14 · Qué NO es open source, con su ## 1 · La idea, con Feynman y ## 2 · Los cinco impostores más comunes (Impostor 1 a 5) · ## 3 · Las tres preguntas que siempre funcionan · ## 4 · Casos reales que enseñan · ## 5 · Lo que sí es open source (para contrastar) · ## 6 · Cuidado con el «open» de marketing · ## 7 · Ejercicio de 5 minutos. Se conserva el cierre completo; la íntegra está en pública y privada.
 
-## Censo del Proyecto Nox — Extensiones en español
-
-**Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
-
-### Resumen global
-- Total en español, todos los índices de ProjectNox-org: manga **152** + anime **45** + novela **25** = **222**.
-- Dedicadas (.es.): manga 143, anime 45, novela 25 → **213**
-- Alcance general (.all.): manga 9, anime 0, novela 0 → **9**
-- Adulto (nsfw=1): manga 37, anime 10, novela 0 → **47**
-- Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
-- Idiomas de fuentes manga: es (155), en (7), pt-BR (5), fr (2), tr (1), ru (1), de (1), th (1). Anime: es (46). Novelas: Español (25).
-- Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
-
-Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
