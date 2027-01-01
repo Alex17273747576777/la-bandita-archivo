@@ -2,7 +2,7 @@
 
 La Bandita · 31 de diciembre de 2026
 
-Adaptación para Meta: se mantienen el mapa, las siete familias, las cuarenta y cinco fichas con versión, fecha, estado y licencia, la tabla de familias, el plan de migración, el veredicto, los huecos declarados y las doce preguntas frecuentes. Se condensan con más fuerza los párrafos explicativos de método y de cada familia, las listas de roles y las notas de cada ficha; se acorta el detalle de lo que se probó y se omite la tabla rápida de estado y licencias por duplicar las fichas. No contiene URLs; busca cada fuente oficial por propietario y nombre de repositorio y verifica canal, firma y licencia antes de instalar.
+Adaptación para Meta: se mantienen el mapa, las siete familias, las cuarenta y cinco fichas con versión, fecha, estado y licencia, la tabla de familias, el plan de migración, el veredicto, los huecos declarados y las doce preguntas frecuentes. Se condensan con más fuerza los párrafos explicativos de método y de cada familia, las listas de roles y las notas de cada ficha; se acorta el detalle de lo que se probó y se omite la tabla rápida de estado y licencias por duplicar las fichas; en esta corrección al tope seguro de 48.000 caracteres se condensan además algunos párrafos de método, de «lo que se probó» y de preguntas frecuentes que repetían las fichas. No contiene URLs; busca cada fuente oficial por propietario y nombre de repositorio y verifica canal, firma y licencia antes de instalar.
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
@@ -22,13 +22,13 @@ Adaptación para Meta: se mantienen el mapa, las siete familias, las cuarenta y 
 
 Cuando un lector de manga, anime o novelas desaparece, rara vez desaparece una sola aplicación: se dispersa un barrio entero. Un repositorio se archiva, tres personas sacan forks con nombres parecidos, un servidor independiente resulta no ser un fork en absoluto, y una dirección vieja empieza a devolver error 404.
 
-Esta guía reconstruye el mapa genealógico completo de los lectores abiertos de manga, cómic, anime, novela ligera y puente a tinta electrónica al corte del **31 de diciembre de 2026**. Todos los repositorios vivos citados se consultaron ese mismo día mediante la API oficial de GitHub y lectura directa de sus archivos `README.md` y `LICENSE.md` cuando el detector automático devolvió ambigüedad o ausencia de licencia.
+Esta guía reconstruye el mapa genealógico completo de los lectores abiertos de manga, cómic, anime, novela ligera y puente a tinta electrónica al corte del **31 de diciembre de 2026**. Todos los repositorios vivos citados se consultaron ese día vía API oficial de GitHub y lectura directa de `README.md` y `LICENSE.md` cuando el detector devolvió ambigüedad o ausencia de licencia.
 
-El objetivo de esta publicación responde a la prueba básica de la casa: **qué ayuda a decidir mejor y qué pérdida evita**. Ayuda a distinguir con evidencia qué proyecto sigue recibiendo código y releases al cierre de 2026, qué parentesco está documentado en GitHub o en el propio README frente a lo que es mera inspiración o inferencia, y qué licencia real aplica (incluido el caso de la `Unabandon Public License` en Dartotsu, Dantotsu y ReDantotsu).
+El objetivo de esta publicación responde a la prueba básica de la casa: **qué ayuda a decidir mejor y qué pérdida evita**. Ayuda a distinguir qué proyecto sigue recibiendo código, qué parentesco está documentado frente a la mera inspiración y qué licencia real aplica (incluida la `Unabandon Public License` en Dartotsu, Dantotsu y ReDantotsu).
 
-Lo que NO encontrarás aquí son enlaces a sitios de lectura, listas de extensiones activas para descargar contenido, tutoriales para evadir bloqueos, APKs modificados ni promesas de que un repositorio seguirá vivo el año que viene. Este trabajo es estrictamente documental y estático: no se compilaron ni instalaron APKs, no se ejecutó ninguna migración real en teléfono, y no se promete vigilancia futura.
+Lo que NO encontrarás aquí son enlaces a sitios de lectura, listas de extensiones descargables, tutoriales para evadir bloqueos, APKs modificados ni promesas de futuro. Es trabajo documental y estático: no se compilaron ni instalaron APKs, no se ejecutó migración real ni se promete vigilancia.
 
-Esta pieza recoge y actualiza con verificación en vivo la temática de quince entradas históricas clasificadas como `SIN EQUIVALENTE` sobre sucesiones de lectores, la rama J2K, la rama SY/Komikku, la rama de anime puro, la cadena de Kotatsu, Miyorare, DropSauce/Chimahon/Kaisoku, las novelas ligeras y el puente hacia e-readers. Ninguna cifra antigua de estrellas, versiones o fechas fue arrastrada de aquellos borradores: cada dato proviene de la consulta directa realizada el 31 de diciembre de 2026.
+Esta pieza recoge con verificación en vivo quince entradas históricas `SIN EQUIVALENTE` (sucesiones de lectores, ramas J2K/SY/anime, cadena Kotatsu, DropSauce/Chimahon/Kaisoku, novelas y e-readers), sin arrastrar cifras antiguas: cada dato salió de la consulta del 31 de diciembre de 2026.
 
 ## Cómo leer un árbol de forks sin confundir parentesco con publicidad
 
@@ -37,8 +37,8 @@ En el mundo del software abierto se usa la palabra «fork» con mucha soltura, p
 ### Cuatro etiquetas que nunca conviene mezclar
 
 1. **Fork en el grafo de GitHub (linaje técnico verificable).** GitHub registra un campo `parent` cuando un repositorio se bifurca mediante el botón de fork de la plataforma.
-2. **Derivación declarada en el README (linaje documental sin grafo de fork).** Muchos proyectos nacen copiando el árbol de código en un repositorio nuevo o haciendo una reescritura progresiva, por lo que GitHub muestra `fork: false` aunque sí comparten raíz.
-3. **Software independiente compatible (misma interfaz, distinto motor).** Es el caso más malinterpretado del ecosistema. `Suwayomi/Suwayomi-Server` advierte en negrita en su README que es un programa independiente compatible con Mihon/Tachiyomi y que **no es un fork**.
+2. **Derivación declarada en el README (sin grafo de fork).** Muchos proyectos copian el árbol en un repo nuevo o lo reescriben, y GitHub muestra `fork: false` aunque compartan raíz.
+3. **Software independiente compatible (misma interfaz, distinto motor).** `Suwayomi/Suwayomi-Server` advierte en su README que es un programa independiente compatible con Mihon/Tachiyomi y que **no es un fork**.
 4. **Inspiración o afinidad de categoría (sin código compartido acreditado).** `LNReader/lnreader` explica que está «inspired by Tachiyomi».
 
 ### Archivado, detenido, prototipo y 404: cuatro silencios distintos
@@ -46,9 +46,9 @@ En el mundo del software abierto se usa la palabra «fork» con mucha soltura, p
 Cuando miras una ficha de GitHub antes de adoptar un lector, evita agrupar bajo «muerto» situaciones que implican decisiones muy distintas:
 
 - **Archivado (`archived: true`).** El propietario congeló el repositorio en modo solo lectura.
-- **Sin archivar, pero detenido o sin desarrollo activo.** El repositorio sigue abierto, pero no recibe código o su propia portada te manda a otro lado.
+- **Sin archivar, pero detenido.** Sigue abierto, sin recibir código o con la portada remitiendo a otro lado.
 - **Prototipo o herramienta experimental.** El proyecto se mueve, pero el propio autor advierte que no busca estabilidad de producción.
-- **HTTP 404 (ruta desaparecida o movida).** No siempre significa que el proyecto se haya extinguido: puede haber cambiado de dueño, haber sido borrado o haber sido renombrado por motivos legales o personales.
+- **HTTP 404 (ruta desaparecida o movida).** No siempre es extinción: puede ser cambio de dueño, borrado o renombrado por motivos legales o personales.
 
 ### Qué sí y qué no te dice un número de estrellas
 
@@ -305,11 +305,11 @@ Aunque dos apps compartan familia, sus copias de seguridad no siempre se leen ig
 
 El 31 de diciembre de 2026 se ejecutaron consultas directas y documentales mediante `gh api` (API pública autenticada de GitHub) sobre **48 repositorios candidatos** extraídos de la temática de quince entradas históricas del archivo, más **2 repositorios adicionales** encontrados al buscar sustitutos de una ruta 404 (`hanatsumi/rakuyomi` y `yuuki-kagura/rakuyomi_bridge`):
 
-- **Metadatos comprobados por API:** `full_name` (para detectar redirecciones o normalización de mayúsculas, como `LNReader/lnreader` → `lnreader/lnreader`), `stargazers_count`, `archived`, `fork`, `parent.full_name`, `pushed_at`, `license.spdx_id`, `description`, `releases/latest` y, si ese endpoint devolvió 404 o vacío, la lista de tags.
+- **Metadatos por API:** `full_name` (redirecciones o mayúsculas, p. ej. `LNReader/lnreader` → `lnreader/lnreader`), `stargazers_count`, `archived`, `fork`, `parent.full_name`, `pushed_at`, `license.spdx_id`, `description`, `releases/latest` y, si devolvió 404 o vacío, la lista de tags.
 - **Comprobación de rutas 404:** se confirmó respuesta HTTP 404 para `kodjodevf/mangayomi`, `tachibana-shin/rakuyomi` y `Zykrave/Nekoumy`, y se lanzó una búsqueda en la API de GitHub para localizar posibles ubicaciones alternativas sin suponer sucesores no confirmados.
 - **Lectura directa de archivos oficiales:** se leyeron cabeceras de `README.md` para avisos de cierre, redirecciones e inestabilidad declarada en proyectos clave.
 - **Verificación manual de licencias ambiguas:** ante `NOASSERTION` en `Dartotsu`, `Dantotsu` y `ReDantotsu` se leyó `LICENSE.md`, confirmando en los tres la `Unabandon Public License (UPL)`.
-- **Lo que NO se ejecutó:** no se descargaron ni instalaron APKs, no se realizaron builds, no se probaron extensiones ni conectores contra sitios web, no se verificaron firmas criptográficas de binarios, no se ejecutó ninguna migración real de bibliotecas y no se levantaron instancias de `Suwayomi-Server`, `SyncYomi` ni `LANraragi`.
+- **Lo que NO se ejecutó:** sin descargas ni instalación de APKs, sin builds, sin pruebas de extensiones contra sitios, sin verificación de firmas, sin migración real y sin levantar `Suwayomi-Server`, `SyncYomi` ni `LANraragi`.
 
 ### ⚖️ Veredicto
 
@@ -323,7 +323,7 @@ El 31 de diciembre de 2026 se ejecutaron consultas directas y documentales media
 - **Rutas 404 y forks menores no resueltos:** no existe confirmación oficial de un único sucesor para `kodjodevf/mangayomi` ni ubicación actual para `Zykrave/Nekoumy`.
 - **Proyectos secundarios citados en borradores antiguos:** algunas notas viejas nombraban clientes de escritorio, servidores de libros o utilidades (`Calibre`, `Kavita`, `Komga`, `Aidoku`, `Venera`, `Epigraph`, `Kodex` y otros) que merecen revisión dedicada en bloques futuros.
 - **Alcance legal y de contenido:** el texto solo transcribe licencias y avisos publicados por cada proyecto; no constituye asesoría legal (especialmente sobre la `Unabandon Public License` o sobre la legalidad de fuentes externas en cada país).
-- **Frontera con piezas hermanas:** el estado de `ShinKu`, `AniZen` y `Project Nox` se consulta en la Publicación 17; los catálogos de extensiones (`Keiyoushi`, `Yuzono`, `LNReader plugins`) en las Publicaciones 13 y 20; y la política de respaldo general en la Publicación 21.
+- **Frontera con piezas hermanas:** ShinKu/AniZen/Nox en la Publicación 17; catálogos de extensiones en las 13 y 20; respaldo general en la 21.
 
 ### 🔁 Actualización y vigencia
 
@@ -344,7 +344,7 @@ No. Aunque ejecuta extensiones compatibles con el ecosistema Mihon/Tachiyomi, su
 Son dos proyectos distintos. `andarcanum/Tadami-Aniyomi-fork` es un fork directo de Aniyomi bajo `Apache-2.0` que combina anime, manga y novelas (`v0.73-Rewind`, 27 de diciembre de 2026). En cambio, `tadamiorg/tadami` se presenta en su README como un prototipo de aprendizaje inspirado en Tachiyomi y no tiene archivo `LICENSE` en la raíz.
 
 **5. ¿`Kotatsu` desapareció por completo o se puede seguir usando?**
-El repositorio original `KotatsuApp/Kotatsu` está archivado desde noviembre de 2025 (`v9.4.1`) tras los avisos documentados en su README. Si ya lo tienes instalado, exporta tu biblioteca y evalúa migrar a una continuación mantenida como `Kotatsu-Redo`, `Futon` (si también lees novelas), `Usagi` o `Kototoro`, recordando que `Kototoro` cambió de licencia a `Apache-2.0`.
+`KotatsuApp/Kotatsu` está archivado desde noviembre de 2025 (`v9.4.1`). Si lo tienes instalado, exporta tu biblioteca y evalúa migrar a `Kotatsu-Redo`, `Futon`, `Usagi` o `Kototoro` (esta última con licencia `Apache-2.0`).
 
 **6. ¿Qué significa el aviso *vibecode* en `Kaisoku`?**
 Significa que el propio autor declara en la cabecera del README que el proyecto se mantiene con desarrollo asistido (*vibecode*) y advierte que no garantiza estabilidad completa. Es una señal sana de honestidad documental: puedes probarlo por curiosidad con datos desechables, pero no deberías depender de él como único archivo de tu biblioteca.
@@ -362,7 +362,7 @@ Es una licencia personalizada incluida en el archivo `LICENSE.md` de esos tres r
 No necesariamente. `SyncYomi` sincroniza progreso y biblioteca entre dispositivos compatibles, pero sincronizar no sustituye una copia externa con historial (como se explica en la Publicación 21). `Chimahon` es un cliente de lectura e inmersión: sigue necesitando exportaciones periódicas fuera del teléfono.
 
 **11. ¿Por qué `Hayai` tiene código reciente pero no aparece una release estable nueva?**
-El propio README de `HayaiApp/hayai` explica que no publicará una nueva release estable en el repositorio principal hasta completar sus verificaciones de migración, y que mientras tanto genera compilaciones *nightly* en un repositorio separado con identificador de aplicación distinto. Para uso diario prudente conviene esperar a una release estable o asumir los riesgos de una build de desarrollo.
+Su README dice que no publicará release estable nueva hasta completar sus verificaciones de migración y que mientras tanto genera *nightly* en un repo separado con otro identificador. Para uso diario, espera la estable o asume el riesgo de la build de desarrollo.
 
 **12. ¿Esta guía promete que las fuentes de manga, anime o novela funcionarán dentro de estas apps?**
 No. Ningún lector garantiza que un sitio remoto siga en línea, permita acceso o mantenga su estructura web.

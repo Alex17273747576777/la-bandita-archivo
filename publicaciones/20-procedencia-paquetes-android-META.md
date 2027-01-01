@@ -2,7 +2,7 @@
 
 La Bandita · 31 de diciembre de 2026
 
-Adaptación para Meta: se conserva el mapa del flujo, los proyectos elegidos, las fechas y licencias verificadas, las decisiones, los límites, el veredicto y las 12 FAQ. Se acortan ejemplos de diagnóstico y apéndices explicativos. Se retiraron todas las URLs completas; busca cada proyecto por su nombre y confirma que el resultado sea su página oficial antes de usarlo.
+Adaptación para Meta: se conserva el mapa del flujo, los proyectos elegidos, las fechas y licencias verificadas, las decisiones, los límites, el veredicto y las 12 FAQ. Se acortan ejemplos de diagnóstico y apéndices explicativos; tras la nota del corte, las doce notas del apéndice se conservan en una o dos frases por título, porque repetían el cuerpo de la guía. Se retiraron todas las URLs completas; busca cada proyecto por su nombre y confirma que el resultado sea su página oficial antes de usarlo.
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
@@ -288,48 +288,48 @@ Una app se puede instalar en un toque; la confianza se arma revisando cada mano 
 
 ### La fuente que anuncia un APK
 
-Una página de release puede enlazar un APK, un archivo comprimido, un bundle o varios paquetes divididos. Anota exactamente el nombre del asset y el commit al que pertenece. Si el README dice que la tienda genera el build, busca la acción o el manifiesto que declara esa ruta. Si falta esa conexión documental, registra el límite. No conviertas la fecha del asset en fecha del último cambio de código.
+Una página de release puede enlazar un APK, un comprimido, un bundle o paquetes divididos: anota el asset exacto y su commit; si falta la conexión documental con el código, registra el límite y no conviertas la fecha del asset en fecha del último cambio.
 
 ### La firma que Android recuerda
 
-Android usa el certificado de firma para decidir si un paquete puede actualizar una instalación existente. Si la firma cambia, la actualización puede fallar o requerir migración. El aviso del sistema es una protección útil, no un inconveniente que convenga esquivar. Antes de cambiar de tienda, identifica si la nueva distribución usa la firma original, una firma reproducible compartida o una firma propia.
+Android usa el certificado de firma para decidir si un paquete puede actualizar una instalación existente; si la firma cambia, la actualización puede fallar o exigir migración, y ese aviso es una protección, no un obstáculo que esquivar.
 
 ### La extensión que apunta a una web
 
-Un parser depende de la estructura y disponibilidad de la web que consulta. Una actualización del catálogo puede agregar un plugin mientras el sitio de destino ya bloquea las solicitudes. Eso no significa necesariamente que el repositorio esté caído. Comprueba de manera separada el manifest, el plugin, la versión del host y el sitio. No uses una sesión personal para probar una fuente cuyo operador no conoces.
+Un parser depende de la web que consulta: comprueba por separado manifiesto, plugin, versión del host y sitio, y no uses una sesión personal para probar una fuente cuyo operador no conoces.
 
 ### La versión de API y el host
 
-El número de API de extensión describe expectativas de interfaz entre el host y el complemento. Un host nuevo puede exigir una API que un lector antiguo no trae. Un complemento puede instalarse y luego fallar al abrir. Guarda ambos números y consulta la tabla de compatibilidad del equipo. Si esa tabla está ausente, dilo en vez de prometer compatibilidad por parecido de nombre.
+El número de API describe la interfaz host–complemento: guarda ambos números y consulta la tabla de compatibilidad del equipo; si falta, dilo en vez de prometer compatibilidad por parecido de nombre.
 
 ### La licencia de un índice
 
-La licencia del lector puede ser MIT, mientras su repo de plugins tiene otra licencia o no muestra ninguna. La licencia del host tampoco resuelve derechos de un script, icono, marca o contenido de terceros. Revisa el archivo del repositorio concreto y el alcance que dice cubrir. Si faltan avisos para una parte, no uses el nombre de la app como sustituto de una licencia.
+La licencia del lector no se traslada a su repo de plugins ni resuelve derechos de scripts, iconos, marcas o contenidos: revisa el archivo del repositorio concreto y su alcance declarado.
 
 ### La tienda que agrega fuentes
 
-Una tienda con repos configurables facilita explorar, pero la persona asume que cada URL añadida tiene un operador. Revisa la política de firma de índices y cualquier aviso de paquetes incompatibles o reempaquetados. Anota la fuente separada del nombre del cliente. Para quitar una fuente, usa los controles del propio cliente y comprueba si los paquetes ya instalados permanecen en el teléfono.
+Con repos configurables, cada URL añadida tiene un operador: anota la fuente por separado del nombre del cliente y, para quitarla, usa los controles del propio cliente comprobando si los paquetes ya instalados permanecen.
 
 ### El cartelero que recomienda
 
-Un directorio tipo awesome facilita encontrar proyectos y guías. Su valor es editorial y depende de quién revisa las entradas. Mira contribuciones, reglas, fecha y enlace upstream. Una entrada que permanece años no demuestra que el proyecto siga vivo. Abre el repositorio del software y verifica su release antes de descargar desde otro sitio.
+Un directorio tipo awesome es editorial, no una tienda: una entrada antigua no demuestra que el proyecto siga vivo; abre el upstream y verifica su release antes de descargar desde otro sitio.
 
 ### El gestor de módulos
 
-El gestor puede descargar un ZIP y mostrar una descripción, pero el módulo tiene su propio instalador y efectos. Busca scripts, archivos que modifica, compatibilidad, dependencias y método de desactivación. Asegúrate de distinguir la app gestora de la persona que publica el módulo. Un módulo listado en un catálogo no recibe automáticamente una revisión de seguridad del gestor.
+El gestor muestra y descarga el ZIP, pero el módulo tiene su propio instalador y efectos: busca scripts, archivos que modifica, compatibilidad, dependencias y método de desactivación.
 
 ### El changelog como evidencia
 
-Las notas de release son una fuente primaria para decir qué declara el proyecto que cambió. No prueban que el cambio funcione en todos los teléfonos. Formula: “la nota de la versión indica X”, y luego separa “no se probó aquí”. Esta forma sencilla mantiene el dato útil sin convertir el changelog en resultado de laboratorio.
+Las notas de release dicen qué declara el proyecto que cambió, no que funcione en todos los teléfonos: formula «la nota indica X» y separa «no se probó aquí».
 
 ### El repositorio sin release
 
-Algunos repos publican builds mediante branches y acciones, sin tags semánticos. En ese caso registra la rama, el commit o actualización observable, el manifest y la fecha de lectura. No inventes un número de versión mirando el conteo de commits. La falta de una release no significa automáticamente abandono, pero limita qué versión puede recomendarse.
+Si un repo publica por ramas y acciones, sin tags: registra rama, commit o actualización observable, manifiesto y fecha de lectura; no inventes una versión mirando el conteo de commits.
 
 ### El asset que no se puede confirmar
 
-Si no hay checksum firmado, certificado publicado o proceso de build documentado, la identidad del archivo queda menos verificable. Puedes describir lo que sí se ve en la página y dejar constancia de la ausencia. No uses un detector de malware como reemplazo de procedencia. La decisión puede ser esperar, elegir otro canal o continuar bajo un riesgo que el usuario comprenda.
+Sin checksum firmado, certificado publicado o build documentado, la identidad del archivo queda menos verificable: describe lo que sí se ve y deja constancia de la ausencia, sin usar un detector de malware como sustituto de la procedencia.
 
 ### El permiso amplio
 
-Una aplicación que solicita acceso a todos los archivos o privilegios del sistema debe explicar para qué. Compara el permiso solicitado con la función y la documentación. En root, el permiso de alto nivel permite acciones que la pantalla de la tienda no muestra. Si el efecto no está explicado, no lo adivines por la descripción del catálogo.
+Un permiso de todos los archivos o de sistema debe explicarse en función de la tarea; si el efecto no está explicado, no lo adivines por la descripción del catálogo.

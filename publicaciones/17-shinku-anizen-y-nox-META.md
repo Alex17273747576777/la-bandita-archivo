@@ -2,6 +2,8 @@
 
 La Bandita · 31 de diciembre de 2026
 
+Adaptación para Meta: se conservan el mapa, las tres fichas con versión, fecha y licencia, la comparativa, el tutorial, el veredicto, los huecos y las doce preguntas frecuentes. Tras la firma, los doce casos de evaluación y las ocho lentes de decisión se condensan a su párrafo propio más una nota común de registro, porque repetían tres párrafos idénticos en cada caso; el desarrollo completo queda en las variantes pública y privada. Sin URLs: busca cada proyecto por propietario y nombre y verifica canal, firma y licencia antes de instalar.
+
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
 ├── ShinKu: lector de manga y cómic
@@ -208,7 +210,7 @@ Para cada caso, registra el recurso de prueba, versión, resultado y límite. Si
 
 Cuando compartas una experiencia, incluye modelo de dispositivo, versión Android, versión exacta de la app, canal de instalación, fecha y tarea probada. Di si el caso usa archivo local o una fuente remota. Describe lo que ocurrió en términos observables: «el índice no cargó después de refrescar» es más útil que «el proyecto murió». No publiques información privada ni material con derechos sin permiso.
 
-Distingue entre reporte y recomendación. Un reporte cuenta un caso reproducible; una recomendación explica por qué ese caso se parece al tuyo y qué límites tiene. Una prueba en un equipo no habla por todos. Un README no equivale a prueba. Un número de estrellas no mide calidad, seguridad ni ajuste personal. Las cifras ★ son el conteo que mostraba la cabecera de cada repo al corte del 31-dic-2026; pueden variar y no miden calidad, seguridad ni ajuste personal.
+Distingue entre reporte y recomendación. Un reporte cuenta un caso reproducible; una recomendación explica por qué ese caso se parece al tuyo y qué límites tiene. Una prueba en un equipo no habla por todos. Un README no equivale a prueba. Un número de estrellas no mide calidad, seguridad ni ajuste personal. Las cifras de estrellas son el conteo que mostraba la cabecera de cada repo al corte del 31-dic-2026; pueden variar y no miden calidad, seguridad ni ajuste personal.
 
 Para una evaluación más fuerte, conviene repetir el mismo escenario en versiones estables consecutivas, conservar datos de prueba no sensibles y anotar cambios. En una app de lectura, compara apertura, navegación y restauración de una copia chica. En un cliente de video, compara reproducción local o autorizada y respuesta a interrupciones. En un catálogo, compara formatos admitidos y actualización del índice, sin inferir que cada extensión esté aprobada. Estos criterios orientan futuras pruebas, no se presentan como resultados de hoy.
 
@@ -298,182 +300,81 @@ Remate propio: cuando cada pieza tiene tarea, origen y límite, elegir deja de s
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **ShinKu**, pero la semejanza no sustituye una prueba. No hay catálogo obligatorio para abrir una imagen local. Antes de mover una colección, prueba una copia pequeña, confirma orden de páginas y conserva el original. La pregunta clave es si la biblioteca importa tus nombres y carpetas de manera comprensible.
 
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
-
 ### Caso de evaluación: Lector de fuentes remotas
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **ShinKu**, pero la semejanza no sustituye una prueba. El lector y la fuente son dos responsables distintos. Una página disponible hoy puede cambiar mañana; documenta dominio y condiciones de uso, limita datos y evita considerar la extensión como permiso sobre la obra.
-
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
 
 ### Caso de evaluación: Colección con respaldo
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **ShinKu**, pero la semejanza no sustituye una prueba. Un botón de exportar no demuestra una restauración correcta. Prepara una copia secundaria, confirma que el archivo abre y ensaya una restauración no crítica antes de depender de ella.
 
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
-
 ### Caso de evaluación: Lectura accesible
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **ShinKu**, pero la semejanza no sustituye una prueba. Observa tamaño de página, contraste, orientación, lectura vertical u horizontal y controles de navegación. Una descripción de funciones no responde si el gesto o la pantalla sirve a tus necesidades concretas.
-
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
 
 ### Caso de evaluación: Video local
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **AniZen**, pero la semejanza no sustituye una prueba. Prueba primero un archivo propio para separar calidad del reproductor y estabilidad de una página web. Registra subtítulos, pistas de audio, pausa, rotación y salida; no generalices de un códec a todos.
 
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
-
 ### Caso de evaluación: Video desde fuente autorizada
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **AniZen**, pero la semejanza no sustituye una prueba. Revisa quién sirve el medio, qué datos recibe y bajo qué términos se ofrece. Si el servidor redirige, el dominio final importa. No entregues cuenta o cookies por una instrucción que no puedas atribuir.
-
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
 
 ### Caso de evaluación: Cliente con catálogo
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **Project Nox**, pero la semejanza no sustituye una prueba. El índice ayuda a descubrir paquetes en una app compatible, pero la app debe interpretar el formato. Verifica el endpoint que copiaste y distingue que el índice cargue de que una extensión funcione.
 
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
-
 ### Caso de evaluación: Cliente sin soporte claro
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **Ninguno todavía**, pero la semejanza no sustituye una prueba. No adivines el formato ni instales varios paquetes para ver qué ocurre. Busca la documentación de compatibilidad del cliente y limita la prueba a un entorno sin datos sensibles.
-
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
 
 ### Caso de evaluación: Teléfono con poco espacio
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **Ninguno automáticamente**, pero la semejanza no sustituye una prueba. Mide almacenamiento y caché con tu propio caso. Una app puede descargar o guardar medios de manera distinta según ajustes; configura límites y limpia solo después de entender qué es temporal.
 
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
-
 ### Caso de evaluación: Uso comunitario
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **Ninguno como autoridad**, pero la semejanza no sustituye una prueba. Comparte fecha, versión, modelo y escenario; distingue error observado de causa supuesta. No publiques APK, credenciales, copias ni enlaces a material no autorizado para ilustrar una incidencia.
-
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
 
 ### Caso de evaluación: Actualización de cliente
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **La app que realmente usas**, pero la semejanza no sustituye una prueba. Anota origen, firma y versión antes de reemplazar. Conserva respaldo. Una actualización desde un canal distinto puede no ser intercambiable aunque el nombre de pantalla coincida.
 
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
-
 ### Caso de evaluación: Prueba de licencia
 
 Si tu situación se parece a este caso, la pieza que conviene mirar primero es **Pausa si no está clara**, pero la semejanza no sustituye una prueba. Lee el archivo LICENSE del repo y los avisos de terceros. Si la licencia no describe el componente que quieres reutilizar, pregunta por evidencia al mantenedor antes de redistribuir código o contenido.
-
-Antes de marcar «sirve», registra cuatro hechos: cuál fue el archivo o recurso de prueba, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera. Si no anotaste la versión, tu recuerdo puede mezclar una sesión con otra. Si el resultado dependió de internet, anota que la red fue parte de la condición; si usaste un archivo local, no lo presentes como validación de una fuente externa.
-
-Un resultado negativo también necesita contexto. «No cargó» puede significar formato no compatible, red ausente, fuente caída, configuración incorrecta o error del cliente. Repite una vez con un caso controlado antes de asignar causa. No repitas con credenciales, medios ajenos ni permisos más amplios solo para forzar un éxito.
-
-La salida práctica tiene tres opciones válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después. El objetivo no es alcanzar una instalación; es conservar una decisión que puedas explicar y revertir.
 
 ### Lente de decisión: Necesidad
 
 Escribe una sola acción que quieres completar. «Leer imágenes propias» es concreta; «quiero todo el anime» mezcla tareas y expectativas. Si no sabes describir la acción, aún no sabes qué capa necesitas.
 
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
-
 ### Lente de decisión: Confianza de origen
 
 Traza desde la página oficial hasta el archivo instalado y desde el cliente hasta el sitio externo. Las etiquetas, iconos y resultados de búsqueda no son verificación de identidad.
-
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
 
 ### Lente de decisión: Permisos y datos
 
 Compara lo que pide el sistema con la acción elegida. Si vas a abrir un archivo local, pregunta por qué sería necesario un acceso no relacionado. En video remoto, distingue tráfico al cliente de tráfico al servidor.
 
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
-
 ### Lente de decisión: Mantenimiento
 
 Busca releases y notas fechadas. Un repositorio activo puede cambiar rápido; uno quieto puede seguir funcionando o quedar abandonado. El calendario por sí solo no predice calidad.
-
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
 
 ### Lente de decisión: Reversibilidad
 
 Antes de cambiar tu biblioteca o agregar una extensión, averigua cómo volver atrás. Guarda copias y evita operaciones sobre lo único que tienes.
 
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
-
 ### Lente de decisión: Contenido y derechos
 
 Identifica obra, titular o permiso. Ninguna licencia de software resuelve la licencia de una obra. Si esa información falta, el resultado correcto es «no sé».
-
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
 
 ### Lente de decisión: Compatibilidad
 
 Comprueba la versión de Android, arquitectura y formato soportado para tu teléfono/cliente. No extrapoles compatibilidad de otro modelo ni de un fork con nombre parecido.
 
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
-
 ### Lente de decisión: Evidencia
 
 Separa README, changelog, revisión de código, build y prueba en dispositivo. Cada escalón responde una pregunta distinta; ninguno debe anunciarse como si fuera el siguiente.
+Nota común a todos los casos anteriores (antes de marcar «sirve»): registra cuatro hechos —qué recurso probaste, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera—; si usaste un archivo local, no lo presentes como validación de una fuente externa. Un resultado negativo («no cargó») puede deberse a formato, red, fuente caída, configuración o error del cliente: repite una vez con un caso controlado antes de asignar causa, sin credenciales ajenas ni permisos más amplios. Salidas válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después; el objetivo es conservar una decisión que puedas explicar y revertir.
 
-Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Project Nox, y permite la respuesta «no aplica». No fuerces una puntuación numérica cuando no tienes medición. Si dos elementos resuelven capas diferentes, el resultado no es una carrera; quizá encajen juntos, quizá uno baste, quizá ninguno.
-
-Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
+Nota común a todas las lentes anteriores: compara con la misma pregunta frente a ShinKu, AniZen y Project Nox, permite la respuesta «no aplica» y no fuerces una puntuación sin medición; anota también el coste oculto (tiempo de mantenimiento, datos, espacio, recuperación, riesgo de perder una copia y responsabilidad de revisar el origen).

@@ -236,13 +236,7 @@ La biblioteca no se pierde por el desastre: se pierde por lo pequeño sin hacer 
 
 ## 6 · Nota final de la serie
 
-Esta biblioteca no es solo una carpeta: es tu memoria de lectura, tus marcadores, tus años. Cuidarla es una tarea pequeña y repetida: un respaldo, una fecha, una prueba.
-
-Con eso, está a salvo de casi todo. Y si un día se pierde, la parte 217 tiene el plan de rescate: no borres, busca el respaldo, verifica los números y solo entonces decide.
-
-Y una última cosa: este documento no es el final, es el principio de una costumbre. La biblioteca que se cuida una vez al mes dura más que cualquier app que la lea, y la costumbre de cuidarla es lo único que viaja contigo cuando cambias de teléfono.
-
-Hoy, con esto, empieza.
+Es tu memoria de lectura: cuídala con un respaldo, una fecha y una prueba al mes; si un día se pierde, la parte 217 tiene el plan de rescate. Hoy, con esto, empieza: la costumbre de cuidarla es lo único que viaja contigo al cambiar de teléfono.
 
 ---
 
@@ -389,21 +383,10 @@ Simula el susto (en una copia):
 2. Borra un registro de prueba.
 3. Restaura del respaldo.
 4. Verifica que volvió.
-Ese simulacro, hecho hoy, vale por mil tranquilidades mañana.
 
 ## 9 · Preguntas del susto
 
-**¿Y si el respaldo también falla?**
-Prueba con uno anterior: los respaldos se corrompen a veces y por eso se guardan varios. Si ninguno abre, recupera la base de datos de la app (con ayuda de alguien técnico) antes de desinstalar.
-
-**¿La desinstalación arregla algo?**
-Casi nunca: borra los datos que quieres recuperar. Solo después de tener todo importado.
-
-**¿Cuánto tarda en recuperarse?**
-Un respaldo normal, minutos. Si la app se cierra al restaurar (memoria), trocea o usa otra versión.
-
-**¿Pierdo las descargas?**
-Depende: suelen vivir en otra carpeta. Respáldalas aparte antes de tocar nada.
+**¿Y si el respaldo también falla?** Prueba uno anterior; si ninguno abre, recupera la base de datos (con ayuda técnica) antes de desinstalar. **¿Desinstalar arregla algo?** Casi nunca: borra justo lo que quieres recuperar. **¿Cuánto tarda?** Minutos en un respaldo normal; si la app se cierra al restaurar, trocea o usa otra versión. **¿Pierdo las descargas?** Suelen vivir en otra carpeta: respáldalas aparte antes de tocar nada.
 
 ---
 
@@ -466,7 +449,7 @@ Abre el catálogo de extensiones de tu app y responde:
 
 
 
-**Lector y extensión son piezas distintas:** ShinKu es un lector Android para manga; la extensión es el componente que consulta una fuente. Si eliges lector, comprueba compatibilidad con tus formatos y extensiones disponibles; eso no certifica una fuente.
+**Lector y extensión son piezas distintas:** ShinKu es un lector de manga; la extensión consulta la fuente. Comprueba compatibilidad de formatos y extensiones; eso no certifica una fuente.
 # La Bandita 219 · Tu primera extensión mínima (con cabeza)
 
 *No es para todos, pero es más fácil de lo que parece: una extensión es una clase que sabe pedir y devolver. Este es el esqueleto y las reglas.*
@@ -494,7 +477,7 @@ class MiFuente : HttpSource() {
 }
 ```
 
-Cinco métodos: petición y parseo para cada cosa. El resto lo pone la clase base.
+Cinco métodos de petición y parseo; el resto lo pone la clase base.
 
 ## 3 · El ciclo de trabajo
 
@@ -531,13 +514,13 @@ Antes de escribir código: elige un sitio y anota:
 2. URL de detalle: ______
 3. Dónde están los capítulos en el HTML: ______
 4. Dónde las imágenes: ______
-Con esas cuatro respuestas, la extensión ya está a medio hacer.
+Con esas cuatro respuestas, ya está a medio hacer.
 
 ---
 
 
 
-Para leer manga o cómic, ShinKu sirve como ejemplo de lector Android que puedes evaluar. Antes de elegir, compara los formatos que necesitas, la compatibilidad de extensiones y las opciones de exportación; no instales una extensión solo porque el lector la admita.
+Para manga o cómic, ShinKu es un lector evaluable: compara formatos, compatibilidad y exportación; no instales una extensión solo porque el lector la admita.
 # La Bandita 220 · Depurar una extensión: 403, captcha, cookies y Cloudflare
 
 *La extensión pide, el sitio responde «no». Esto enseña a distinguir los «no» y qué se puede hacer honestamente.*
@@ -598,7 +581,7 @@ Elige un sitio y comprueba con curl:
 
 
 
-En manga y cómic, que un lector como ShinKu admita extensiones no demuestra que una fuente concreta funcione. Comprueba por separado la compatibilidad del lector y el estado de la extensión; el nombre del cliente no sustituye esa prueba.
+Que ShinKu admita extensiones no demuestra que una fuente funcione: comprueba lector y extensión por separado.
 # La Bandita 221 · El repositorio de extensiones por dentro
 
 *La dirección que pegas en la app apunta a un índice. Qué es, qué contiene y por qué a veces «no carga».*
@@ -660,7 +643,7 @@ Diagnóstico: abre la URL en el navegador. Si responde con contenido → el prob
 
 
 
-Como ejemplo, Project Nox mantiene `ProjectNox-org/anime-extensoes`, descrito como catálogo de extensiones compiladas de anime. El origen, el enlace y la licencia AGPL-3.0 se revisaron el 2026-12-31. Esa descripción no acredita seguridad ni funcionamiento de cada extensión.
+Project Nox mantiene `ProjectNox-org/anime-extensoes`, catálogo de extensiones de anime (AGPL-3.0, revisado el 2026-12-31); eso no acredita seguridad ni funcionamiento de cada extensión.
 # La Bandita 222 · Firmas y actualizaciones de extensiones (por qué una se marca obsoleta)
 
 *Actualizaste una extensión y la app sigue diciendo «actualizar». Esto explica por qué y qué es una firma en este mundo.*
@@ -712,7 +695,7 @@ En tu app de extensiones:
 
 
 
-Un lector Android de manga como ShinKu y una extensión cumplen funciones distintas: el primero debe ser compatible con el formato y la API; la segunda debe conservar identidad, versión y firma. Evalúa ambas partes por separado.
+Lector (ShinKu) y extensión cumplen funciones distintas: compatibilidad de formato/API en uno; identidad, versión y firma en otra. Evalúa ambas por separado.
 # La Bandita 223 · Extensiones de novela y de anime: el mismo oficio, otros datos
 
 *No todas las extensiones leen mangas. La de novela devuelve capítulos de texto; la de anime, episodios y servidores de vídeo. Esto explica en qué cambian.*
@@ -766,7 +749,7 @@ En tu app, cuenta:
 
 
 
-Para anime, AniZen es un ejemplo de cliente Android que puedes evaluar según el contenido y las funciones documentadas; no implica que una fuente concreta esté disponible. Consultado el 2026-12-31. Para manga o cómic, ShinKu es otro ejemplo de lector: compara formatos y compatibilidad sin mezclar ambos usos.
+Para anime, AniZen es un cliente evaluable (consultado el 2026-12-31) y no implica que una fuente esté disponible; para manga, ShinKu es otro ejemplo: no mezcles ambos usos.
 # La Bandita 224 · Seguridad: qué puede hacer una extensión maliciosa
 
 *Una extensión es código de terceros corriendo en tu teléfono con acceso a la red y a tus datos de lectura. Esto dice qué puede pasar y cómo reducirlo.*
@@ -824,7 +807,7 @@ Con tus extensiones:
 
 
 
-En manga y cómic, revisar el repositorio y la procedencia de una extensión ayuda a decidir si instalarla; no convierte una lista en garantía de seguridad. Un lector como ShinKu tampoco puede certificar el código de terceros que carga.
+Revisar repo y procedencia de una extensión ayuda a decidir; no la convierte en garantía, y un lector como ShinKu no certifica el código de terceros que carga.
 # La Bandita 225 · Cómo se reporta una extensión rota (y que te sirva)
 
 *El reporte de una extensión cae en el repo de la extensión, no en el de la app. Esto es el reporte que un mantenedor puede usar.*
@@ -886,7 +869,7 @@ Toma una extensión caída y rellena el bloque de la sección 2 completo (aunque
 
 
 
-Al reportar un fallo de manga o cómic, anota por separado el lector (por ejemplo, ShinKu), el formato o la extensión afectada y el repositorio de origen. Verifica procedencia y permisos antes de instalar una alternativa; no presentes extensiones de terceros como avaladas.
+Al reportar un fallo, anota lector (p. ej. ShinKu), extensión afectada y repo de origen; verifica procedencia y permisos antes de instalar una alternativa.
 # La Bandita 226 · Colaborar con la comunidad de extensiones
 
 *Las extensiones las mantiene la comunidad: alguien escribe, alguien prueba, alguien traduce. Esto es cómo entrar sin estorbar.*
@@ -1296,13 +1279,10 @@ Una extensión es un traductor: si el original cambia, se rompe; si el traductor
 
 ## 3 · En esta casa (medido)
 
-- La serie de extensiones quedó documentada con datos del 16-dic.
-- Los tres índices del ecosistema respondieron 200.
-- Las herramientas del taller miden los enlaces y los dominios.
+- Serie documentada con datos del 16-dic; los tres índices respondieron 200.
 
 ## 4 · Ejercicio final
 
-Escribe tu compromiso:
 «Esta semana revisaré mis extensiones: ______, y desinstalaré ______.»
 
 ## 🧾 Lo que se probó
@@ -1364,4 +1344,4 @@ Remate propio: entender la extensión es dejar de culpar a la app.
 
 #LaBandita #SoftwareLibre #publicacion #extensiones #fuentes #motor #contenido
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 234 · Glosario de las extensiones. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic; condensada el 31-dic-2026):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 234 · Glosario de las extensiones; se condensa la «Nota final de la serie» (parte 214) por repetir sus cinco mandamientos, se resumen en una frase las notas cruzadas sobre lector/extensión repetidas entre partes, las «Preguntas del susto» (parte 217) y el cierre de la parte 233. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.

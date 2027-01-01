@@ -1204,13 +1204,7 @@ La biblioteca no se pierde por el desastre: se pierde por lo pequeño sin hacer 
 
 ## 6 · Nota final de la serie
 
-Esta biblioteca no es solo una carpeta: es tu memoria de lectura, tus marcadores, tus años. Cuidarla es una tarea pequeña y repetida: un respaldo, una fecha, una prueba.
-
-Con eso, está a salvo de casi todo. Y si un día se pierde, la parte 217 tiene el plan de rescate: no borres, busca el respaldo, verifica los números y solo entonces decide.
-
-Y una última cosa: este documento no es el final, es el principio de una costumbre. La biblioteca que se cuida una vez al mes dura más que cualquier app que la lea, y la costumbre de cuidarla es lo único que viaja contigo cuando cambias de teléfono.
-
-Hoy, con esto, empieza.
+Es tu memoria de lectura: cuídala con un respaldo, una fecha y una prueba al mes; si un día se pierde, la parte 217 tiene el plan de rescate. Hoy, con esto, empieza: la costumbre de cuidarla es lo único que viaja contigo al cambiar de teléfono.
 
 ---
 
@@ -1335,4 +1329,4 @@ Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia d
 
 #LaBandita #SoftwareLibre #publicacion #biblioteca #siempre
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 217 · Emergencia: «mi biblioteca desapareció» · # La Bandita 216 · Elegir lector: los criterios finales. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (15-dic; condensada el 31-dic-2026):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 217 · Emergencia: «mi biblioteca desapareció» · # La Bandita 216 · Elegir lector: los criterios finales; y se condensa la «Nota final de la serie» (parte 214) por repetir sus cinco mandamientos. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
