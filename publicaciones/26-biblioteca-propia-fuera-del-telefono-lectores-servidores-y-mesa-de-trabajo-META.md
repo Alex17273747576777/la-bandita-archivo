@@ -300,6 +300,7 @@ Remate propio: quien nombra servidor, gestor y lector por separado ya ha empezad
 - (1-ene-2027) Del corte: versión, push, archivado, estrellas, licencia y descripción se consultaron por la API pública de cada repositorio el 1 de enero de 2027; las fechas de versión son las de la release reciente de cada casa cuando existe, y su ausencia se declara en la ficha.
 - (1-ene-2027) De las filas viejas: El estudio, La bodega, La lectura en tres pantallas, La mesa de trabajo, Libros, Los libros, La última puerta del catálogo y Las puertas del lector y las bibliotecas aportan el temario reconstruido; las cifras de esta pieza son del barrido de hoy.
 - (1-ene-2027) Pendiente declarado: el funcionamiento de cada programa en una máquina concreta, la convivencia de un servidor con la red de cada casa y la calidad de una traducción automática quedan sin verificar y se rehacen solo con prueba local sobre archivos propios.
+- (1-ene-2027) Nota de re-medida (pasada individual): `wc -m` = 46.367 caracteres en esta META (pública 51.620; PRIVADA 56.752), dentro de su límite de 48.000; la reverificación por API pública del 1-ene-2027 (24 repos) se conserva sin mezclar con esta constatación. Sin cambios de fichas en esta pasada; cada ficha caduca con el primer push posterior que cambie versión, licencia, archivado o descripción. Huecos: funcionamiento en máquina concreta, red doméstica y traducción automática sin verificar; Bokumi y Paperback sin licencia en su casa; Venera archivado.
 
 ### Caso de evaluación: servidor sin gestor
 
