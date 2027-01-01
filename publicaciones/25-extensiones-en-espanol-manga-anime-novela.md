@@ -155,13 +155,35 @@ El mapa de manga en español del día se lee por niveles, no por una sola cifra.
 
 Las fichas en prosa de esta sección son casos de trabajo elegidos para ejercitar cada regla: convergencia entre las dos sedes principales con y sin divergencia de versión, paquete que solo vive en una sede, paquete de alcance general con fuente en español y sede menor declarada. Los niveles que son completos y pequeños se fichan enteros: los cinco paquetes dedicados que viven en una sola sede principal y las dos candidatas de la sede menor. El resto queda contado por nivel en esta introducción y en el índice enlazado de cada sede.
 
-### Cobertura de formatos: manga, manhwa, manhua, doujinshi y comics
+### Cobertura de formatos de lectura y video: manga, manhwa, manhua, doujinshi, comics, novelas ligeras, novelas visuales, anime, donghua, series, películas, doramas, +18 (animado y real)
 
-Esta pieza cuenta paquetes en español, no formatos: el índice de cada sede declara idioma, no si la obra es manga japonés, manhwa coreano, manhua chino, doujinshi o comics de aficionados. La distinción se anota solo cuando el propio índice o el nombre de la fuente la declaran, con la misma vara que el tipo de fuente: **(manhua)** cuando el nombre del paquete trae el término —es el caso de SamuraiScan, cuyo paquete es `eu.kanade.tachiyomi.extension.es.manhuaonline` y es hoy la única candidata de la pieza con formato declarado por el nombre—, **(doujinshi)** para los paquetes de contenido adulto de aficionados como E‑Hentai y Hitomi, ya fichados en la sede menor con su marca de adulto, y **(manga)** como término genérico del que la pieza parte porque así titulan su catálogo las sedes. Los paquetes con nombres neutros —InManga, BarManga, AKAYA, LectorManga.lat, DragonTranslation.org, Miau Scan, SwordMangas— quedan con el formato sin declarar por el índice, y esa ausencia es un hueco declarado, no una afirmación de que solo publiquen manga japonés. Quien busque manhwa coreano debe saber que ningún paquete de esta pieza declara ese término en su nombre al corte de hoy. Los comics entran en esta cobertura: doujinshi son comics hechos por aficionados y los paquetes de imágenes como Mangas Sin Censura, Lector Hentai o los orígenes de imágenes de MangaDex quedan como formato sin declarar salvo lo que diga el índice.
+Esta pieza **cuenta paquetes en español por sede, no formatos**: el índice de cada sede declara idioma (o nombre de idioma), no el formato de la obra. La distinción de formato se anota **solo cuando el propio índice o el nombre del paquete/fuente la declaran**, con la misma vara que el tipo de fuente: es una anotación de esta casa, no una certificación.
 
-**Formato y procedencia, dos preguntas separadas.** La anotación de formato no certifica la región de la obra ni su autorización: un paquete puede traer manhua chino traducido por un fansub español y publicarse en una sede sin licencia. La pieza no mezcla las tres etiquetas en una sola columna: el formato se anota aparte del tipo de fuente y del contenido adulto, porque cada pregunta tiene su propia evidencia en el índice.
+| Categoría | ¿Qué cubre en esta pieza? | Dónde se ficha | Nota metodológica |
+|---|---|---|---|
+| **Manga** | Obras de historieta japonesa (shonen, seinen, shojo, josei, kodomo, 4-koma, etc.) | Tabla manga (público, META, PRIVADA) | Formato genérico del catálogo; se anota **(manga)** solo cuando el nombre del paquete lo sugiere o el índice lo declara. |
+| **Manhwa** | Historieta coreana (webtoon vertical, formato tradicional) | No declarado por ningún paquete en español al corte | Hueco: ningún paquete de la pieza declara *manhwa* en su nombre ni en `language`. Quien lo busque debe revisar la lista de fuentes de cada paquete. |
+| **Manhua** | Historieta china | SamuraiScan (`manhuaonline`) | Único caso con **(manhua)** explícito en el nombre del paquete. |
+| **Doujinshi** | Comics de aficionados, obras derivadas, fan-works (incl. adulto) | E-Hentai, Hitomi (sede menor Cursed) | Anotado **(doujinshi)** + contenido adulto declarado. No certifica autoría ni legalidad. |
+| **Comics** | Cómics occidentales, indie, formato página | Mangas Sin Censura, Lector Hentai, orígenes MangaDex | Sin declarar salvo lo que diga el índice; **doujinshi son comics de aficionados** por definición. |
+| **Novelas ligeras (LN)** | Texto fluido con ilustraciones, típicamente serializado | Tabla novelas (público, META, PRIVADA) | Índice LNReader no declara formato por plugin; se infiere del nombre del plugin. |
+| **Novelas visuales (VN)** | Texto + imágenes + decisiones (ren'ai, ADV, NVL) | No hay plugins específicos declarados en español | Hueco: ningún plugin de novela declara *visual novel* en su identificador. |
+| **Anime** | Animación japonesa (TV, OVA, ONA, película, especial) | Tabla anime (público, META, PRIVADA) | 45 paquetes dedicados `.es.` en Project Nox; formato implícito en `animeextension`. |
+| **Donghua** | Animación china | MundoDonghua | Anotado **(fansub)** por ser animación; índice no distingue donghua vs anime. |
+| **Series / Películas** | Video live-action, cine, TV general | Cine24h, CineCalidad, Cuevana, PelisPlusHD, etc. | Anotados **(agregador)** por ser video no-animado genérico. |
+| **Doramas** | Drama live-action asiático (K-drama, J-drama, C-drama) | AsiaLiveAction, Doramasflix, Doramasyt, EnNovelas, Pandrama | Anotados **(agregador)**; no hay fansub dedicado en la pieza. |
+| **+18 Animado** | Hentai, ecchi, animación adulta | Hentaijk, Hentaila, HentaiTk, Samato's Den, TioanimeH, VeoHentai | Anotados **(fansub)** + contenido adulto declarado. |
+| **+18 Real** | Video adulto live-action | LocoPelis, MhdFlix, Latanime (parcial) | Anotados **(agregador)** + contenido adulto declarado. |
+
+**Principios de esta casa:**
+1. **Formato ≠ procedencia ≠ autorización.** La anotación de formato (ej. *manhua*) no certifica la región de la obra ni su licencia. Un paquete puede traer manhua chino traducido por un fansub español y publicarse en una sede sin licencia.
+2. **Evidencia del índice.** Solo se anota lo que el índice declara (`language`, nombre de paquete, `content_type` si existe) o lo que el nombre del paquete/fuente hace explícito. La ausencia es un **hueco declarado**, no una afirmación negativa.
+3. **Separación de columnas.** El formato se anota aparte del **tipo de fuente** (oficial/fansub/scanlation/agregador) y del **contenido adulto**, porque cada pregunta tiene su propia evidencia en el índice.
+4. **Manhwa pendiente.** Al corte, **ningún paquete en español declara *manhwa* ni *webtoon coreano***. Quien lo busque debe inspeccionar la lista de fuentes de cada paquete o recurrir a lectores especializados (ej. Neko para MangaDex, que sí trae manhwa).
+5. **Novelas visuales.** El catálogo LNReader no distingue LN de VN en sus plugins; se ficha todo como novela ligera salvo que el nombre del plugin declare *visual novel* (ninguno lo hace hoy).
 
 ### Nivel dedicado en ambas sedes principales: convergencia con y sin divergencia
+
 
 **InManga** · paquete `eu.kanade.tachiyomi.extension.es.inmanga` · versión hoy: 1.6.3 en Project Nox y 1.6.3 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: InManga en ambas sedes **(oficial)** · notas: paquete dedicado en las dos sedes principales, contado una vez citando ambas; sin divergencia de versión hoy; contenido sin marca de adulto en Project Nox y advertencia literal de contenido seguro en Keiyoushi.
 
@@ -281,33 +303,33 @@ Tres filas de la tabla merecen frase propia porque ejercitan reglas distintas. *
 
 En novela, la sede citada por ficha es la oficial de LNReader y la marca es el nombre completo del idioma en el campo `lang`. Hoy hay 25 plugins con `lang == "Español"` de 394 en esa sede, y la sede espejo de Project Nox trae las mismas 25 entradas con los mismos identificadores y las mismas versiones: en español, las dos sedes son hoy la misma lista, y la diferencia de total —395 frente a 394— vive en un plugin en portugués que solo trae el espejo. El índice de plugins no trae campo de contenido en sus entradas, así que ninguna ficha de esta sección afirma ni niega contenido adulto: ese hueco se declara por ficha en grupo y se rehace solo si el formato lo publica.
 
-| Nombre citado | Identificador | Versión hoy | Marca | Tipo de fuente (casa) | Tipo de fuente (casa) |
-| --- | --- | --- | --- | --- | --- |
-| AllNovelRead | `allnovelread` | 1.2.12 | `Español` | (scanlation) | (scanlation) |
-| AnimesHoy12 | `AnimesHoy12` | 2.5.0 | `Español` | (fansub) | (fansub) |
-| Anslid | `anslid` | 2.5.0 | `Español` | (scanlation) | (scanlation) |
-| DevilNovels | `devilnovels` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
-| Hasu Translations | `HasuTL` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
-| LightNovelDaily | `lightnoveldaily` | 1.0.1 | `Español` | (agregador) | (agregador) |
-| MiraiK Novels | `miraiknovels` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
-| MTL Novel (ES) | `mtlnovel-es` | 1.1.4 | `Español` | (agregador) | (agregador) |
-| NOVA | `nova` | 1.1.1 | `Español` | (scanlation) | (scanlation) |
-| NovelaenEspanol | `novelaenespanol` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
-| NovelaLigera4Fan | `novelaligera4fan` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
-| Novelas Ligera | `novelasligera` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
-| Novelas MTL | `novelasmtl` | 1.0.1 | `Español` | (agregador) | (agregador) |
-| Novelas Topcur | `novelastopcur` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
-| Novels2 | `novels2` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
-| Novel Translations | `noveltranslations18` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
-| Novelyra | `novelyra` | 1.0.2 | `Español` | (scanlation) | (scanlation) |
-| Oasis Translations | `oasistranslations` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
-| Pancho Translations | `panchotranslations` | 2.5.0 | `Español` | (scanlation) | (scanlation) |
-| ReinoWuxia | `reinowuxia` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
-| SkyNovels | `skynovels` | 1.1.0 | `Español` | (scanlation) | (scanlation) |
-| TC & Sega | `TCSega` | 1.2.13 | `Español` | (scanlation) | (scanlation) |
-| Traducciones Amistosas | `traducciones` | 2.5.0 | `Español` | (scanlation) | (scanlation) |
-| TuNovelaLigera | `tunovelaligera` | 1.2.2 | `Español` | (scanlation) | (scanlation) |
-| Yuuki Tls | `yuukitls` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
+| Nombre citado | Identificador | Versión hoy | Marca | Tipo de fuente (casa) |
+| --- | --- | --- | --- | --- |
+| AllNovelRead | `allnovelread` | 1.2.12 | `Español` | (scanlation) |
+| AnimesHoy12 | `AnimesHoy12` | 2.5.0 | `Español` | (fansub) |
+| Anslid | `anslid` | 2.5.0 | `Español` | (scanlation) |
+| DevilNovels | `devilnovels` | 1.0.0 | `Español` | (scanlation) |
+| Hasu Translations | `HasuTL` | 1.0.0 | `Español` | (scanlation) |
+| LightNovelDaily | `lightnoveldaily` | 1.0.1 | `Español` | (agregador) |
+| MiraiK Novels | `miraiknovels` | 1.0.1 | `Español` | (scanlation) |
+| MTL Novel (ES) | `mtlnovel-es` | 1.1.4 | `Español` | (agregador) |
+| NOVA | `nova` | 1.1.1 | `Español` | (scanlation) |
+| NovelaenEspanol | `novelaenespanol` | 1.0.1 | `Español` | (scanlation) |
+| NovelaLigera4Fan | `novelaligera4fan` | 1.0.1 | `Español` | (scanlation) |
+| Novelas Ligera | `novelasligera` | 1.0.0 | `Español` | (scanlation) |
+| Novelas MTL | `novelasmtl` | 1.0.1 | `Español` | (agregador) |
+| Novelas Topcur | `novelastopcur` | 1.0.1 | `Español` | (scanlation) |
+| Novels2 | `novels2` | 1.0.1 | `Español` | (scanlation) |
+| Novel Translations | `noveltranslations18` | 1.0.1 | `Español` | (scanlation) |
+| Novelyra | `novelyra` | 1.0.2 | `Español` | (scanlation) |
+| Oasis Translations | `oasistranslations` | 1.0.0 | `Español` | (scanlation) |
+| Pancho Translations | `panchotranslations` | 2.5.0 | `Español` | (scanlation) |
+| ReinoWuxia | `reinowuxia` | 1.0.1 | `Español` | (scanlation) |
+| SkyNovels | `skynovels` | 1.1.0 | `Español` | (scanlation) |
+| TC & Sega | `TCSega` | 1.2.13 | `Español` | (scanlation) |
+| Traducciones Amistosas | `traducciones` | 2.5.0 | `Español` | (scanlation) |
+| TuNovelaLigera | `tunovelaligera` | 1.2.2 | `Español` | (scanlation) |
+| Yuuki Tls | `yuukitls` | 1.0.0 | `Español` | (scanlation) |
 
 **Tipo de fuente en novela (anotación de esta casa).** Entre paréntesis, tras cada identificador, se lee el tipo que la comunidad de lectores de novela atribuye a la fuente: **(scanlation)** cuando el sitio publica traducciones de novelas ligeras/web-novels al español hechas por aficionados; **(fansub)** cuando además reúne adaptaciones de anime o manga en texto; **(agregador)** cuando reúne enlaces a novelas de origen ajeno. El índice de plugins de LNReader no declara el tipo de cada fuente ni su licencia ni su procedencia, así que estas etiquetas son de esta casa y se aplican sobre el nombre del plugin, no sobre el contenido de cada script. Ninguna ficha certifica que la traducción esté autorizada ni que funcione contra su web origen; el campo de contenido del formato de novela no existe y se declara vacío por ficha en grupo.
 
