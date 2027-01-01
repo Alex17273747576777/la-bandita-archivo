@@ -379,6 +379,12 @@ Nota común a todos los casos anteriores (antes de marcar «sirve»): registra c
 
 Nota común a todas las lentes anteriores: compara con la misma pregunta frente a ShinKu, AniZen y Project Nox, permite la respuesta «no aplica» y no fuerces una puntuación sin medición; anota también el coste oculto (tiempo de mantenimiento, datos, espacio, recuperación, riesgo de perder una copia y responsabilidad de revisar el origen).
 
+## Notas al pie
+
+- (1-ene-2027) Re-medida: 47.239 caracteres en esta META; la pública mide 81.448. Corte documental del 31-dic-2026, sin instalación ni prueba en dispositivo.
+- (1-ene-2027) Tutorial: «Tutorial de evaluación en casa». Huecos: APK, firmas, comportamiento y extensiones individuales sin probar.
+- (1-ene-2027) Vigencia: reabrir cada ficha oficial antes de recomendar y fechar visiblemente cualquier corrección.
+
 ## Censo del Proyecto Nox — Extensiones en español
 
 **Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
