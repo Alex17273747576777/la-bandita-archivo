@@ -341,3 +341,9 @@ Después de escoger, registra una sola pregunta: “¿puedo completar esta acci�
 
 Esta adaptación conserva la explicación de las cuatro herramientas, las dos ediciones de Vectras, releases, fechas, licencias, comparativa, recomendaciones, límites documentales, veredicto y respuestas frecuentes. Se retiraron enlaces web y los casos ampliados «quieres llevar una máquina de un teléfono a otro», «quieres usarlo sin conexión», «la batería es prioridad», «te ofrecen un APK por mensajería», «quieres compartir la máquina con otra persona», «el objetivo es jugar», «quieres montar un servidor», «se corta una descarga grande», «la app desaparece de una tienda o cambia de nombre», «la tarea se volvió más compleja que el aprendizaje», «el teléfono es compartido o prestado», «necesitas una decisión para un aula» y «te preguntan cuál es “la mejor”» para facilitar la publicación en Meta; no se sustituyeron los datos esenciales por un resumen. Para verificar cada referencia, consulta la edición pública con la lista de fuentes. El corte continúa siendo 31 de diciembre de 2026.
 
+
+## Notas al pie
+
+- (1-ene-2027) Re-medida: 45.823 caracteres en esta META; la pública mide 53.893. Corte del 31-dic-2026, documental y sin builds, APK, máquinas virtuales ni instalaciones.
+- (1-ene-2027) Tutorial: «Hoja de registro para una prueba propia». Huecos: binarios/firmas y comportamiento en dispositivo sin probar.
+- (1-ene-2027) Vigencia: reabrir fuentes oficiales antes de instalar, pagar, actualizar o redistribuir; Termux si la beta pasa a estable y Vectras con sus dos ediciones separadas.
