@@ -1242,6 +1242,13 @@ Medida el 14-dic-2026. Vigencia del dato: 30 días.
 
 ---
 
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 51.322 caracteres (pública) — por encima del mínimo de 50.000 que «Lo que se probó» declaró no alcanzar (40.478 el 15-dic). El hueco histórico se conserva tal cual se escribió; esta nota constata el crecimiento posterior hasta superar el mínimo, sin reescribir aquella medición.
+- (1-ene-2027) Del método: el tutorial práctico de esta pieza es su sección 7, «Ejercicio de hoy», y el apéndice «cómo se verifica esta pieza» hace las veces de comprobación guiada; no se duplica con un encabezado Tutorial separado.
+- (1-ene-2027) De las variantes: la adaptación META (45.947 caracteres, dentro de su límite de 48.000) suma estas mismas notas en su forma abreviada.
+- (1-ene-2027) De la vigencia: 30 días desde el 14-dic-2026 (hasta el 2027-01-13).
+
 ## 📇 Índice de emojis
 
 Los emojis de esta pieza, en orden de aparición:
