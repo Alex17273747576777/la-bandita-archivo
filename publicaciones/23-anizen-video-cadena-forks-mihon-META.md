@@ -360,6 +360,12 @@ Antes de afirmar que un proyecto «viene de» otro, busca las dos evidencias pos
 Estable, preview y nightly no son tres nombres de lo mismo: son tres promesas distintas de frecuencia y riesgo. La línea estable publica con nota y etiqueta depurada; el preview publica a diario para quien quiera seguir el desarrollo asumiendo cambios sin consolidar; las nightly del tronco muestran el futuro antes de su retirada de formatos.
 Nota común a los casos anteriores: registra qué recurso probaste, qué versión exacta usaste, qué resultado viste y qué dato quedó fuera; conserva el original antes de migrar y no presentes una prueba local como validación de una fuente externa. Salidas válidas: seguir con la evaluación acotada, buscar una alternativa con procedencia más clara o dejarlo para después.
 
+## Notas al pie
+
+- (1-ene-2027) Re-medida: 45.877 caracteres en esta META; la pública mide 76.780. Corte documental del 31-dic-2026, sin compilar, instalar ni probar en dispositivo.
+- (1-ene-2027) Tutorial: «Tutorial de evaluación responsable en casa». Huecos: Ngen sin ficha completa, satélites de AniZen sin LICENSE en raíz y compatibilidad cruzada sin probar.
+- (1-ene-2027) Vigencia por capas: reabrir cada ficha oficial antes de recomendar; revisar si cambia una estable mayor, el respaldo de Mihon, un estado de la cadena o aparece una licencia satélite.
+
 ## Censo del Proyecto Nox — Extensiones en español
 
 **Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
