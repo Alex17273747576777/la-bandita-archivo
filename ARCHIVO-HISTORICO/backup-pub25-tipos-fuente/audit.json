@@ -1,0 +1,39 @@
+{
+  "ts": "2027-01-01T10:53:28.576188-04:00",
+  "script": "fix_pub25_tipos_fuente.py",
+  "script_version": "1.0",
+  "responsible": "Partícula-1 (Jarvis · misión Publicación 25)",
+  "files": {
+    "public": {
+      "file": "publicaciones/25-extensiones-en-espanol-manga-anime-novela.md",
+      "rows_touched": 70,
+      "sha256_before": "fb6b4d2119acd889367103d8ed8a369e1f14dd0e8c8df11a8fc166ce234ec1f4",
+      "sha256_after": "12086c3d085c855b06c7e16e4c17b0aab7591ad1740b993049955a6fec2c8021",
+      "changed": true
+    },
+    "meta": {
+      "file": "publicaciones/25-extensiones-en-espanol-manga-anime-novela-META.md",
+      "rows_touched": 73,
+      "sha256_before": "5e767b452d6d1951b398b49c77c4c4e4fffcbb87c25031a10970667ca62f7113",
+      "sha256_after": "dfd62306f767a00ee4c3b3dffd9a95916f34fc125c763800d882447e8b29e1d7",
+      "changed": true,
+      "rows_missing_type": 0
+    },
+    "privada": {
+      "file": "publicaciones/25-extensiones-en-espanol-manga-anime-novela-PRIVADA.md",
+      "rows_touched": 70,
+      "sha256_before": "dd062dd1cd9983fd8fc97ac04dacf19d58e0f43c75d7cdc095a30f2563ba544d",
+      "sha256_after": "9540ca373b545931f63e38b4bbdd8bffa2fec5113ae8714411335215512dd599",
+      "changed": true
+    }
+  },
+  "log": [
+    "25-extensiones-en-espanol-manga-anime-novela.md: header novela normalizado (6 cols)",
+    "25-extensiones-en-espanol-manga-anime-novela-META.md: celda duplicada corregida en fila 'Lector Hentai'",
+    "25-extensiones-en-espanol-manga-anime-novela-META.md: celda duplicada corregida en fila 'Lezhin'",
+    "25-extensiones-en-espanol-manga-anime-novela-META.md: celda duplicada corregida en fila 'Mangas Sin Censura'",
+    "25-extensiones-en-espanol-manga-anime-novela-META.md: header novela normalizado (4 cols)",
+    "25-extensiones-en-espanol-manga-anime-novela-PRIVADA.md: header anime normalizado (7 cols)",
+    "25-extensiones-en-espanol-manga-anime-novela-PRIVADA.md: header novela normalizado (5 cols)"
+  ]
+}

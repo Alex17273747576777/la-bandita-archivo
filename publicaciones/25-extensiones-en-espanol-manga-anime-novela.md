@@ -228,50 +228,50 @@ En anime, la sede citada por ficha es Project Nox, por la regla de un upstream c
 | Nombre citado | Paquete | Versión hoy en Project Nox | Marca | Fuente citada | Tipo de fuente | Contenido |
 |---|---|---|---|---|---|---|
 | Aniyomi: AnimeAv1 | `eu.kanade.tachiyomi.animeextension.es.animeav1` | 16.24 | `es` | AnimeAv1 | (fansub) | Sin marca de adulto |
-| Aniyomi: Animejl | `eu.kanade.tachiyomi.animeextension.es.animejl` | 16.41 | `es` | Animejl | Contenido adulto declarado |
-| Aniyomi: AnimeLatinoHD | `eu.kanade.tachiyomi.animeextension.es.animelatinohd` | 16.70 | `es` | AnimeLatinoHD | Sin marca de adulto |
-| Aniyomi: Animenix | `eu.kanade.tachiyomi.animeextension.es.animenix` | 16.40 | `es` | Animenix | Sin marca de adulto |
-| Aniyomi: AsiaLiveAction | `eu.kanade.tachiyomi.animeextension.es.asialiveaction` | 16.69 | `es` | AsiaLiveAction | Sin marca de adulto |
-| Aniyomi: az-animex | `eu.kanade.tachiyomi.animeextension.es.azanimex` | 16.8 | `es` | az-animex | Sin marca de adulto |
-| Aniyomi: BeatZ Anime | `eu.kanade.tachiyomi.animeextension.es.beatzanime` | 16.6 | `es` | BeatZ Anime | Sin marca de adulto |
-| Aniyomi: Cine24h | `eu.kanade.tachiyomi.animeextension.es.cine24h` | 16.41 | `es` | Cine24h | Sin marca de adulto |
-| Aniyomi: CineCalidad | `eu.kanade.tachiyomi.animeextension.es.cinecalidad` | 16.59 | `es` | CineCalidad | Sin marca de adulto |
-| Aniyomi: Cineplus123 | `eu.kanade.tachiyomi.animeextension.es.cineplus123` | 16.36 | `es` | Cineplus123 | Sin marca de adulto |
-| Aniyomi: Cuevana | `eu.kanade.tachiyomi.animeextension.es.cuevana` | 16.86 | `es` | Cuevana3Eu | Sin marca de adulto |
-| Aniyomi: DeTodoPeliculas | `eu.kanade.tachiyomi.animeextension.es.detodopeliculas` | 16.38 | `es` | DeTodo Peliculas | Sin marca de adulto |
-| Aniyomi: Doramasflix | `eu.kanade.tachiyomi.animeextension.es.doramasflix` | 16.73 | `es` | Doramasflix | Sin marca de adulto |
-| Aniyomi: Doramasyt | `eu.kanade.tachiyomi.animeextension.es.doramasyt` | 16.56 | `es` | Doramasyt | Sin marca de adulto |
-| Aniyomi: EnNovelas | `eu.kanade.tachiyomi.animeextension.es.ennovelas` | 16.32 | `es` | EnNovelas | Sin marca de adulto |
-| Aniyomi: FlixLatam | `eu.kanade.tachiyomi.animeextension.es.flixlatam` | 16.47 | `es` | FlixLatam | Sin marca de adulto |
-| Aniyomi: Gnula | `eu.kanade.tachiyomi.animeextension.es.gnula` | 16.70 | `es` | Gnula | Sin marca de adulto |
-| Aniyomi: Hackstore | `eu.kanade.tachiyomi.animeextension.es.hackstore` | 16.60 | `es` | Hackstore | Sin marca de adulto |
-| Aniyomi: Hentaijk | `eu.kanade.tachiyomi.animeextension.es.hentaijk` | 16.34 | `es` | Hentaijk | Contenido adulto declarado |
-| Aniyomi: Hentaila | `eu.kanade.tachiyomi.animeextension.es.hentaila` | 16.65 | `es` | Hentaila | Contenido adulto declarado |
-| Aniyomi: HentaiTk | `eu.kanade.tachiyomi.animeextension.es.hentaitk` | 16.42 | `es` | HentaiTk | Contenido adulto declarado |
-| Aniyomi: Jkanime | `eu.kanade.tachiyomi.animeextension.es.jkanime` | 16.74 | `es` | Jkanime | Sin marca de adulto |
-| Aniyomi: Katanime | `eu.kanade.tachiyomi.animeextension.es.katanime` | 16.40 | `es` | Katanime | Sin marca de adulto |
-| Aniyomi: LACartoons | `eu.kanade.tachiyomi.animeextension.es.lacartoons` | 16.41 | `es` | LACartoons | Sin marca de adulto |
-| Aniyomi: LaMovie | `eu.kanade.tachiyomi.animeextension.es.lamovie` | 16.48 | `es` | LaMovie | Sin marca de adulto |
-| Aniyomi: Latanime | `eu.kanade.tachiyomi.animeextension.es.latanime` | 16.64 | `es` | Latanime | Contenido adulto declarado |
-| Aniyomi: LegionAnime | `eu.kanade.tachiyomi.animeextension.es.legionanime` | 16.68 | `es` | LegionAnime | Sin marca de adulto |
-| Aniyomi: LocoPelis | `eu.kanade.tachiyomi.animeextension.es.locopelis` | 16.55 | `es` | LocoPelis | Contenido adulto declarado |
-| Aniyomi: MetroSeries | `eu.kanade.tachiyomi.animeextension.es.metroseries` | 16.49 | `es` | MetroSeries | Sin marca de adulto |
-| Aniyomi: MhdFlix | `eu.kanade.tachiyomi.animeextension.es.mhdflix` | 16.43 | `es` | MhdFlix | Contenido adulto declarado |
-| Aniyomi: MonosChinos | `eu.kanade.tachiyomi.animeextension.es.monoschinos` | 16.74 | `es` | MonosChinos | Sin marca de adulto |
-| Aniyomi: MundoDonghua | `eu.kanade.tachiyomi.animeextension.es.mundodonghua` | 16.63 | `es` | MundoDonghua | Sin marca de adulto |
-| Aniyomi: Pandrama | `eu.kanade.tachiyomi.animeextension.es.pandrama` | 16.21 | `es` | Pandrama | Sin marca de adulto |
-| Aniyomi: PelisForte | `eu.kanade.tachiyomi.animeextension.es.pelisforte` | 16.72 | `es` | PelisForte | Sin marca de adulto |
-| Aniyomi: PelisPlusHD | `eu.kanade.tachiyomi.animeextension.es.pelisplushd` | 16.115 | `es` | PelisPlusHD | Sin marca de adulto |
-| Aniyomi: PelisPlusPh | `eu.kanade.tachiyomi.animeextension.es.pelisplusph` | 16.116 | `es` | PelisPlusPh | Sin marca de adulto |
-| Aniyomi: Samato's Den: Videos | `eu.kanade.tachiyomi.animeextension.es.samatodenvideos` | 16.5 | `es` | Samato's Den: Videos | Contenido adulto declarado |
-| Aniyomi: SeriesKao | `eu.kanade.tachiyomi.animeextension.es.serieskao` | 16.44 | `es` | SeriesKao | Sin marca de adulto |
-| Aniyomi: SoloLatino | `eu.kanade.tachiyomi.animeextension.es.sololatino` | 16.45 | `es` | SoloLatino | Sin marca de adulto |
-| Aniyomi: TioanimeH | `eu.kanade.tachiyomi.animeextension.es.tioanimeh` | 16.50 | `es` | TioAnime, TioHentai | Contenido adulto declarado |
-| Aniyomi: VeoHentai | `eu.kanade.tachiyomi.animeextension.es.veohentai` | 16.3 | `es` | VeoHentai | Contenido adulto declarado |
-| Aniyomi: VerAni.me | `eu.kanade.tachiyomi.animeextension.es.veranime` | 16.22 | `es` | VerAni.me | Sin marca de adulto |
-| Aniyomi: VerAnimes | `eu.kanade.tachiyomi.animeextension.es.veranimes` | 16.39 | `es` | VerAnimes | Sin marca de adulto |
-| Aniyomi: VerPelisTop | `eu.kanade.tachiyomi.animeextension.es.verpelistop` | 16.30 | `es` | VerPelisTop | Sin marca de adulto |
-| Aniyomi: Zonaleros | `eu.kanade.tachiyomi.animeextension.es.zonaleros` | 16.38 | `es` | Zonaleros | Sin marca de adulto |
+| Aniyomi: Animejl | `eu.kanade.tachiyomi.animeextension.es.animejl` | 16.41 | `es` | Animejl | (fansub) | Contenido adulto declarado |
+| Aniyomi: AnimeLatinoHD | `eu.kanade.tachiyomi.animeextension.es.animelatinohd` | 16.70 | `es` | AnimeLatinoHD | (fansub) | Sin marca de adulto |
+| Aniyomi: Animenix | `eu.kanade.tachiyomi.animeextension.es.animenix` | 16.40 | `es` | Animenix | (fansub) | Sin marca de adulto |
+| Aniyomi: AsiaLiveAction | `eu.kanade.tachiyomi.animeextension.es.asialiveaction` | 16.69 | `es` | AsiaLiveAction | (agregador) | Sin marca de adulto |
+| Aniyomi: az-animex | `eu.kanade.tachiyomi.animeextension.es.azanimex` | 16.8 | `es` | az-animex | (fansub) | Sin marca de adulto |
+| Aniyomi: BeatZ Anime | `eu.kanade.tachiyomi.animeextension.es.beatzanime` | 16.6 | `es` | BeatZ Anime | (fansub) | Sin marca de adulto |
+| Aniyomi: Cine24h | `eu.kanade.tachiyomi.animeextension.es.cine24h` | 16.41 | `es` | Cine24h | (agregador) | Sin marca de adulto |
+| Aniyomi: CineCalidad | `eu.kanade.tachiyomi.animeextension.es.cinecalidad` | 16.59 | `es` | CineCalidad | (agregador) | Sin marca de adulto |
+| Aniyomi: Cineplus123 | `eu.kanade.tachiyomi.animeextension.es.cineplus123` | 16.36 | `es` | Cineplus123 | (agregador) | Sin marca de adulto |
+| Aniyomi: Cuevana | `eu.kanade.tachiyomi.animeextension.es.cuevana` | 16.86 | `es` | Cuevana3Eu | (agregador) | Sin marca de adulto |
+| Aniyomi: DeTodoPeliculas | `eu.kanade.tachiyomi.animeextension.es.detodopeliculas` | 16.38 | `es` | DeTodo Peliculas | (agregador) | Sin marca de adulto |
+| Aniyomi: Doramasflix | `eu.kanade.tachiyomi.animeextension.es.doramasflix` | 16.73 | `es` | Doramasflix | (agregador) | Sin marca de adulto |
+| Aniyomi: Doramasyt | `eu.kanade.tachiyomi.animeextension.es.doramasyt` | 16.56 | `es` | Doramasyt | (agregador) | Sin marca de adulto |
+| Aniyomi: EnNovelas | `eu.kanade.tachiyomi.animeextension.es.ennovelas` | 16.32 | `es` | EnNovelas | (agregador) | Sin marca de adulto |
+| Aniyomi: FlixLatam | `eu.kanade.tachiyomi.animeextension.es.flixlatam` | 16.47 | `es` | FlixLatam | (agregador) | Sin marca de adulto |
+| Aniyomi: Gnula | `eu.kanade.tachiyomi.animeextension.es.gnula` | 16.70 | `es` | Gnula | (agregador) | Sin marca de adulto |
+| Aniyomi: Hackstore | `eu.kanade.tachiyomi.animeextension.es.hackstore` | 16.60 | `es` | Hackstore | (agregador) | Sin marca de adulto |
+| Aniyomi: Hentaijk | `eu.kanade.tachiyomi.animeextension.es.hentaijk` | 16.34 | `es` | Hentaijk | (fansub) | Contenido adulto declarado |
+| Aniyomi: Hentaila | `eu.kanade.tachiyomi.animeextension.es.hentaila` | 16.65 | `es` | Hentaila | (fansub) | Contenido adulto declarado |
+| Aniyomi: HentaiTk | `eu.kanade.tachiyomi.animeextension.es.hentaitk` | 16.42 | `es` | HentaiTk | (fansub) | Contenido adulto declarado |
+| Aniyomi: Jkanime | `eu.kanade.tachiyomi.animeextension.es.jkanime` | 16.74 | `es` | Jkanime | (fansub) | Sin marca de adulto |
+| Aniyomi: Katanime | `eu.kanade.tachiyomi.animeextension.es.katanime` | 16.40 | `es` | Katanime | (fansub) | Sin marca de adulto |
+| Aniyomi: LACartoons | `eu.kanade.tachiyomi.animeextension.es.lacartoons` | 16.41 | `es` | LACartoons | (agregador) | Sin marca de adulto |
+| Aniyomi: LaMovie | `eu.kanade.tachiyomi.animeextension.es.lamovie` | 16.48 | `es` | LaMovie | (agregador) | Sin marca de adulto |
+| Aniyomi: Latanime | `eu.kanade.tachiyomi.animeextension.es.latanime` | 16.64 | `es` | Latanime | (fansub) | Contenido adulto declarado |
+| Aniyomi: LegionAnime | `eu.kanade.tachiyomi.animeextension.es.legionanime` | 16.68 | `es` | LegionAnime | (fansub) | Sin marca de adulto |
+| Aniyomi: LocoPelis | `eu.kanade.tachiyomi.animeextension.es.locopelis` | 16.55 | `es` | LocoPelis | (agregador) | Contenido adulto declarado |
+| Aniyomi: MetroSeries | `eu.kanade.tachiyomi.animeextension.es.metroseries` | 16.49 | `es` | MetroSeries | (agregador) | Sin marca de adulto |
+| Aniyomi: MhdFlix | `eu.kanade.tachiyomi.animeextension.es.mhdflix` | 16.43 | `es` | MhdFlix | (agregador) | Contenido adulto declarado |
+| Aniyomi: MonosChinos | `eu.kanade.tachiyomi.animeextension.es.monoschinos` | 16.74 | `es` | MonosChinos | (fansub) | Sin marca de adulto |
+| Aniyomi: MundoDonghua | `eu.kanade.tachiyomi.animeextension.es.mundodonghua` | 16.63 | `es` | MundoDonghua | (fansub) | Sin marca de adulto |
+| Aniyomi: Pandrama | `eu.kanade.tachiyomi.animeextension.es.pandrama` | 16.21 | `es` | Pandrama | (agregador) | Sin marca de adulto |
+| Aniyomi: PelisForte | `eu.kanade.tachiyomi.animeextension.es.pelisforte` | 16.72 | `es` | PelisForte | (agregador) | Sin marca de adulto |
+| Aniyomi: PelisPlusHD | `eu.kanade.tachiyomi.animeextension.es.pelisplushd` | 16.115 | `es` | PelisPlusHD | (agregador) | Sin marca de adulto |
+| Aniyomi: PelisPlusPh | `eu.kanade.tachiyomi.animeextension.es.pelisplusph` | 16.116 | `es` | PelisPlusPh | (agregador) | Sin marca de adulto |
+| Aniyomi: Samato's Den: Videos | `eu.kanade.tachiyomi.animeextension.es.samatodenvideos` | 16.5 | `es` | Samato's Den: Videos | (fansub) | Contenido adulto declarado |
+| Aniyomi: SeriesKao | `eu.kanade.tachiyomi.animeextension.es.serieskao` | 16.44 | `es` | SeriesKao | (agregador) | Sin marca de adulto |
+| Aniyomi: SoloLatino | `eu.kanade.tachiyomi.animeextension.es.sololatino` | 16.45 | `es` | SoloLatino | (agregador) | Sin marca de adulto |
+| Aniyomi: TioanimeH | `eu.kanade.tachiyomi.animeextension.es.tioanimeh` | 16.50 | `es` | TioAnime, TioHentai | (fansub) | Contenido adulto declarado |
+| Aniyomi: VeoHentai | `eu.kanade.tachiyomi.animeextension.es.veohentai` | 16.3 | `es` | VeoHentai | (fansub) | Contenido adulto declarado |
+| Aniyomi: VerAni.me | `eu.kanade.tachiyomi.animeextension.es.veranime` | 16.22 | `es` | VerAni.me | (fansub) | Sin marca de adulto |
+| Aniyomi: VerAnimes | `eu.kanade.tachiyomi.animeextension.es.veranimes` | 16.39 | `es` | VerAnimes | (fansub) | Sin marca de adulto |
+| Aniyomi: VerPelisTop | `eu.kanade.tachiyomi.animeextension.es.verpelistop` | 16.30 | `es` | VerPelisTop | (agregador) | Sin marca de adulto |
+| Aniyomi: Zonaleros | `eu.kanade.tachiyomi.animeextension.es.zonaleros` | 16.38 | `es` | Zonaleros | (agregador) | Sin marca de adulto |
 
 Tres filas de la tabla merecen frase propia porque ejercitan reglas distintas. **Aniyomi: AnimeAv1** es el ejemplo medido de la divergencia entre sedes: 16.24 en Project Nox frente a 16.14 en mojuru hoy, sin marca de adulto en ninguna de las dos; citar una sola versión sin sede sería el error que esta sección existe para evitar. **Aniyomi: Cuevana** trae la fuente citada con un nombre distinto del nombre del paquete —el paquete termina en `cuevana` y la fuente se cita como Cuevana3Eu— y ambas formas literales quedan en la tabla porque el índice no las iguala. **Aniyomi: TioanimeH** es el único paquete de la tabla con dos fuentes en español declaradas en la sede citada y trae además la marca de contenido adulto del índice.
 
@@ -281,33 +281,33 @@ Tres filas de la tabla merecen frase propia porque ejercitan reglas distintas. *
 
 En novela, la sede citada por ficha es la oficial de LNReader y la marca es el nombre completo del idioma en el campo `lang`. Hoy hay 25 plugins con `lang == "Español"` de 394 en esa sede, y la sede espejo de Project Nox trae las mismas 25 entradas con los mismos identificadores y las mismas versiones: en español, las dos sedes son hoy la misma lista, y la diferencia de total —395 frente a 394— vive en un plugin en portugués que solo trae el espejo. El índice de plugins no trae campo de contenido en sus entradas, así que ninguna ficha de esta sección afirma ni niega contenido adulto: ese hueco se declara por ficha en grupo y se rehace solo si el formato lo publica.
 
-| Nombre citado | Identificador | Versión hoy | Marca | Tipo de fuente (casa) |
-|---|---|---|---|---|
-| AllNovelRead | `allnovelread` | 1.2.12 | `Español` | (scanlation) |
-| AnimesHoy12 | `AnimesHoy12` | 2.5.0 | `Español` | (fansub) |
-| Anslid | `anslid` | 2.5.0 | `Español` | (scanlation) |
-| DevilNovels | `devilnovels` | 1.0.0 | `Español` | (scanlation) |
-| Hasu Translations | `HasuTL` | 1.0.0 | `Español` | (scanlation) |
-| LightNovelDaily | `lightnoveldaily` | 1.0.1 | `Español` | (agregador) |
-| MiraiK Novels | `miraiknovels` | 1.0.1 | `Español` | (scanlation) |
-| MTL Novel (ES) | `mtlnovel-es` | 1.1.4 | `Español` | (agregador) |
-| NOVA | `nova` | 1.1.1 | `Español` | (scanlation) |
-| NovelaenEspanol | `novelaenespanol` | 1.0.1 | `Español` | (scanlation) |
-| NovelaLigera4Fan | `novelaligera4fan` | 1.0.1 | `Español` | (scanlation) |
-| Novelas Ligera | `novelasligera` | 1.0.0 | `Español` | (scanlation) |
-| Novelas MTL | `novelasmtl` | 1.0.1 | `Español` | (agregador) |
-| Novelas Topcur | `novelastopcur` | 1.0.1 | `Español` | (scanlation) |
-| Novels2 | `novels2` | 1.0.1 | `Español` | (scanlation) |
-| Novel Translations | `noveltranslations18` | 1.0.1 | `Español` | (scanlation) |
-| Novelyra | `novelyra` | 1.0.2 | `Español` | (scanlation) |
-| Oasis Translations | `oasistranslations` | 1.0.0 | `Español` | (scanlation) |
-| Pancho Translations | `panchotranslations` | 2.5.0 | `Español` | (scanlation) |
-| ReinoWuxia | `reinowuxia` | 1.0.1 | `Español` | (scanlation) |
-| SkyNovels | `skynovels` | 1.1.0 | `Español` | (scanlation) |
-| TC & Sega | `TCSega` | 1.2.13 | `Español` | (scanlation) |
-| Traducciones Amistosas | `traducciones` | 2.5.0 | `Español` | (scanlation) |
-| TuNovelaLigera | `tunovelaligera` | 1.2.2 | `Español` | (scanlation) |
-| Yuuki Tls | `yuukitls` | 1.0.0 | `Español` | (scanlation) |
+| Nombre citado | Identificador | Versión hoy | Marca | Tipo de fuente (casa) | Tipo de fuente (casa) |
+| --- | --- | --- | --- | --- | --- |
+| AllNovelRead | `allnovelread` | 1.2.12 | `Español` | (scanlation) | (scanlation) |
+| AnimesHoy12 | `AnimesHoy12` | 2.5.0 | `Español` | (fansub) | (fansub) |
+| Anslid | `anslid` | 2.5.0 | `Español` | (scanlation) | (scanlation) |
+| DevilNovels | `devilnovels` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
+| Hasu Translations | `HasuTL` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
+| LightNovelDaily | `lightnoveldaily` | 1.0.1 | `Español` | (agregador) | (agregador) |
+| MiraiK Novels | `miraiknovels` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
+| MTL Novel (ES) | `mtlnovel-es` | 1.1.4 | `Español` | (agregador) | (agregador) |
+| NOVA | `nova` | 1.1.1 | `Español` | (scanlation) | (scanlation) |
+| NovelaenEspanol | `novelaenespanol` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
+| NovelaLigera4Fan | `novelaligera4fan` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
+| Novelas Ligera | `novelasligera` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
+| Novelas MTL | `novelasmtl` | 1.0.1 | `Español` | (agregador) | (agregador) |
+| Novelas Topcur | `novelastopcur` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
+| Novels2 | `novels2` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
+| Novel Translations | `noveltranslations18` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
+| Novelyra | `novelyra` | 1.0.2 | `Español` | (scanlation) | (scanlation) |
+| Oasis Translations | `oasistranslations` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
+| Pancho Translations | `panchotranslations` | 2.5.0 | `Español` | (scanlation) | (scanlation) |
+| ReinoWuxia | `reinowuxia` | 1.0.1 | `Español` | (scanlation) | (scanlation) |
+| SkyNovels | `skynovels` | 1.1.0 | `Español` | (scanlation) | (scanlation) |
+| TC & Sega | `TCSega` | 1.2.13 | `Español` | (scanlation) | (scanlation) |
+| Traducciones Amistosas | `traducciones` | 2.5.0 | `Español` | (scanlation) | (scanlation) |
+| TuNovelaLigera | `tunovelaligera` | 1.2.2 | `Español` | (scanlation) | (scanlation) |
+| Yuuki Tls | `yuukitls` | 1.0.0 | `Español` | (scanlation) | (scanlation) |
 
 **Tipo de fuente en novela (anotación de esta casa).** Entre paréntesis, tras cada identificador, se lee el tipo que la comunidad de lectores de novela atribuye a la fuente: **(scanlation)** cuando el sitio publica traducciones de novelas ligeras/web-novels al español hechas por aficionados; **(fansub)** cuando además reúne adaptaciones de anime o manga en texto; **(agregador)** cuando reúne enlaces a novelas de origen ajeno. El índice de plugins de LNReader no declara el tipo de cada fuente ni su licencia ni su procedencia, así que estas etiquetas son de esta casa y se aplican sobre el nombre del plugin, no sobre el contenido de cada script. Ninguna ficha certifica que la traducción esté autorizada ni que funcione contra su web origen; el campo de contenido del formato de novela no existe y se declara vacío por ficha en grupo.
 
