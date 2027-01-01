@@ -1327,7 +1327,7 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-#LaBandita #SoftwareLibre #publicacion #biblioteca #siempre
+#LaBandita #SoftwareLibre #TuBibliotecaDigital #LibrosYRecursos #ArchivoPersonal #EPUB #Calibre #GestionDelConocimiento #LecturaDigital #PreservacionDigital #BibliotecasLibres #DominioPublico #OrganizacionDeArchivos #CulturaDeLectura
 
 **Nota de recorte para Meta (15-dic; condensada el 31-dic-2026):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 217 · Emergencia: «mi biblioteca desapareció» · # La Bandita 216 · Elegir lector: los criterios finales; y se condensa la «Nota final de la serie» (parte 214) por repetir sus cinco mandamientos. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 

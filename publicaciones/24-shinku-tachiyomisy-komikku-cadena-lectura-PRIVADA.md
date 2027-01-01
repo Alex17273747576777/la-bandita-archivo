@@ -470,3 +470,5 @@ Antes de afirmar que un proyecto «viene de» otro, busca el distintivo de bifur
 No son tres nombres de lo mismo: ShinKu publica preview y estable en el mismo repositorio reteniendo el registro estable hasta la final; Komikku y TachiyomiSY separan el desarrollo en repositorios propios; varios renombrados publican nightly el día del corte. La primera prueba elige siempre el estable.
 
 Censo Nox (222 en español): ver `25-censo-project-nox-espanol.md`.
+
+#LaBandita #ShinKu #TachiyomiSY #Komikku #Mihon #LectoresDeManga #ManhwaYManhua

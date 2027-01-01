@@ -1150,3 +1150,5 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 - (1-ene-2027) Del método: el tutorial práctico es su sección «Ejercicio de hoy», y su comprobación propia es leer el árbol de licencias (SPDX) de cada repo antes de instalar ninguna app.
 - (1-ene-2027) De las variantes: la adaptación META queda en 47.756 caracteres, a 244 del límite de 48.000, y por eso no suma estas notas; su medida queda constatada aquí.
 - (1-ene-2027) De la vigencia: 30 días desde el 2026-12-31 (hasta el 2027-01-30); las cifras de estrellas caducan en semanas, como ya declara su «Actualización». Los huecos se mantienen: lista curada sin re-medir (cifras del 31-oct), sin prueba en TV ni reloj y sin auditoría de código.
+
+#LaBandita #SoftwareLibre #Shizuku #OmniShizuku #AndroidSinRoot #ADB #PermisosAvanzados #AutomatizacionAndroid #HerramientasAndroid #SistemasAndroid #CodigoAbierto #SeguridadAndroid #GuiasTecnicas #PowerUsersAndroid

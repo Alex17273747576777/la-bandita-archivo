@@ -171,3 +171,5 @@ Si compartes el vídeo quedándote solo con la franja superior («señal del des
 ### Lente de decisión: identificación visual frente a atribución completa
 
 Reconocer a Arthur Morgan por el sombrero y la canana no acredita la escena, el capítulo ni el autor del montaje. Esta casa ficha lo visible con su grado (identificado, probable, sin identificar) y deja el resto como hueco con nombre, en vez de rellenar créditos por parecido de estilo.
+
+#LaBandita #AnalisisDeVideo #CulturaDeVideojuegos #GodOfWarRagnarok #TheLastOfUs #AssassinsCreedIV #SilentHill2 #RedDeadRedemption2 #ReflexionPersonal #CuandoUnoCaeSeguimos #TranscripcionWhisper #LecturaCritica #NarrativaInteractiva #Perseverancia

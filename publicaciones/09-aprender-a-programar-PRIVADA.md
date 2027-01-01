@@ -1576,3 +1576,5 @@ Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia d
 
 **Nota de la versión privada (15-dic):** 1 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.
 
+
+#LaBandita #SoftwareLibre #AprenderAProgramar #ProgramacionDesdeCero #DesarrolloDeSoftware #LogicaDeProgramacion #Algoritmos #PythonRustC #BuenasPracticas #CarreraEnTecnologia #EducacionAbierta #ProyectosReales #DepuracionDeCodigo #Autoaprendizaje

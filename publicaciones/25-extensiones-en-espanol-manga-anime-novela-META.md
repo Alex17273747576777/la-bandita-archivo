@@ -240,3 +240,5 @@ Remate propio: quien sabe qué sede sostiene su lista y qué campo declara el id
 - Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
 
 Ver más detalles por extensión en `25-censo-project-nox-espanol.md`.
+
+#LaBandita #SoftwareLibre #ExtensionesEnEspanol #ProjectNox #Keiyoushi #LNReader #MangaEnEspanol #AnimeEnEspanol #NovelasLigeras #CensoDeExtensiones #TiposDeFuente #Android #CodigoAbierto #VerificacionDeIndices

@@ -446,3 +446,5 @@ Estable, preview y nightly no son tres nombres de lo mismo: son tres promesas di
 - Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
 
 Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
+
+#LaBandita #SoftwareLibre #AniZen #Aniyomi #Anikku #Animiru #ForksDeVideo #AnimeEnAndroid #StreamingAbierto #GenealogiaOpenSource #CodigoAbierto #ComparativaTecnica #Android #ExtensionesAnime

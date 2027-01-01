@@ -1464,3 +1464,5 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+
+#LaBandita #SoftwareLibre #AprenderYConstruir #DesarrolloMovil #CodigoAbierto #ProyectosLibres #ProgramacionEnEspanol #EducacionAbierta #HerramientasDeDesarrollo #CulturaMaker #DocumentacionAbierta #TecnologiaEducativa #GitYControlDeVersiones #AprendizajePractico

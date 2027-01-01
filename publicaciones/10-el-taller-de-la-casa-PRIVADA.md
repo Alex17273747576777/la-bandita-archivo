@@ -1419,3 +1419,5 @@ Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia d
 
 **Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.
 
+
+#LaBandita #SoftwareLibre #TallerDeHerramientas #AutomatizacionLocal #CLITools #ProductividadTecnica #ScriptsPropios #CodigoAbierto #DevTools #HerramientasDeTrabajo #FlujosDeTrabajo #ControlDeCalidad #ValidacionAutomatica #IngenieriaDeSoftware

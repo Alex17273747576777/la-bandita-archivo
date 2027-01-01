@@ -4,18 +4,14 @@ La Bandita · viernes 1 de enero de 2027
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
-├── Qué decide esta pieza y qué no decide
 ├── Hikari hoy: ficha, versiones y mantenimiento
 ├── Los ecosistemas que integra: Stremio, scrapers, CloudStream, SkyStream y Vega
 ├── Extensiones oficiales: repos .hiki y .cs3
 ├── Fuentes compatibles: mapa completo con conteos
 ├── La cadena de video: del tronco Mihon a AniZen y Hikari
 ├── Cómo elegir hoy: criterios, compatibilidad y riesgos
-├── Censo del Proyecto Nox (enriquecimiento)
 ├── Tutorial de evaluación responsable en casa
-├── 🧾 Lo que se probó
-├── ⚖️ Veredicto
-├── 🕳️ Huecos declarados
+├── 🧾 Lo que se probó, ⚖️ Veredicto y 🕳️ Huecos declarados
 ├── 🔁 Actualización y vigencia
 ├── ❓ Preguntas frecuentes
 └── 🔗 Enlaces y 🗒️ Notas al pie
@@ -237,6 +233,10 @@ Hikari es una propuesta de reproductor universal atractiva para quien ya vive en
 
 **¿Y el manga?** Las capturas del README muestran una pestaña Manga, pero el README no la describe como función y ningún plugin oficial declara tipo manga en sus `tvTypes`: queda declarado como hueco. Para leer manga, la pieza dedicada es la 24 (ShinKu).
 
+**¿Qué licencia publica Hikari?** En GitHub figura como «Other» (`NOASSERTION` en la API), no bajo una licencia SPDX cerrada; conviene comprobar el archivo `LICENSE` del repositorio antes de redistribuir o derivar código.
+
+**¿Consume Hikari extensiones de Project Nox?** No directamente: el censo de Project Nox (222 entradas en español en `25-censo-project-nox-espanol.md`) se enlaza únicamente como referencia del ecosistema vecino que usan AniZen y Aniyomi.
+
 ## 🔗 Enlaces
 
 - Repositorio: https://github.com/codegeasse1/hikari
@@ -281,3 +281,5 @@ La licencia «Other» de la aplicación y el derecho sobre lo que reproduce son 
 - **Banda:** la pieza está por debajo de la banda 50k–84k de la casa en sus tres variantes (≈33k caracteres): es una sola aplicación y su contenido verificable se agotó sin relleno; la compuerta de longitud queda en ROJO declarado solo por banda, como en el precedente de la 25 PRIVADA. Ensancharla con listas completas de plugins (205 nombres) se descartó por desproporción frente a la ficha.
 - **Pendiente:** la prueba de la app en un dispositivo concreto (instalación, reproducción y perfiles en vivo) sigue sin hacerse en las tres variantes y se declara como hueco en cada una; la búsqueda web general no estaba disponible en esta pasada (verificación por APIs de GitHub directas).
 
+
+#LaBandita #SoftwareLibre #Hikari #StreamingAndroid #CloudStream #StremioAddons #SkyStream #VegaProviders #ReproductorVideo #KotlinCompose #CodigoAbierto #AnalisisDeRepos #EvaluacionResponsable #Android

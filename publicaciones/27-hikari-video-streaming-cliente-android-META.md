@@ -235,6 +235,10 @@ Hikari es una propuesta de reproductor universal atractiva para quien ya vive en
 
 **¿Y el manga?** Las capturas del README muestran una pestaña Manga, pero el README no la describe como función y ningún plugin oficial declara tipo manga en sus `tvTypes`: queda declarado como hueco. Para leer manga, la pieza dedicada es la 24 (ShinKu).
 
+**¿Qué licencia publica Hikari?** En GitHub figura como «Other» (`NOASSERTION` en la API), no bajo una licencia SPDX cerrada; conviene comprobar el archivo `LICENSE` del repositorio antes de redistribuir o derivar código.
+
+**¿Consume Hikari extensiones de Project Nox?** No directamente: el censo de Project Nox (222 entradas en español en `25-censo-project-nox-espanol.md`) se enlaza únicamente como referencia del ecosistema vecino que usan AniZen y Aniyomi.
+
 ## 📤 Compartir sin enlaces
 
 Fuentes primarias del corte, por propietario y repositorio, sin direcciones: `codegeasse1/hikari` (repositorio y su página de releases), `codegeasse1/hikari-extensions`, `codegeasse1/codegeasse-cloudstream-repos`, `Zenda-Cross/vega-providers`; comunidades: `CodegeasseHikari` y `DiscussionHikari` en Telegram, `discord h8cDgZGY9p`, `r/HikariApp`; directorio comunitario contrastado: `miyomiorg/Miyomi`.
@@ -255,3 +259,5 @@ Remate propio: quien nombra reproductor, ecosistema y fuente por separado ya ha 
 - (1-ene-2027) De los conteos: los 205 plugins `.hiki` (154 `movie`, 47 `series,movie`, 4 `movie,tv`; familias `phisher-` 71, `cncverse-` 34) y los 34 proveedores `.cs3` son conteos propios de esa fecha sobre los `repo.json` públicos enlazados; caducan con el primer commit posterior de esos repos.
 - (1-ene-2027) Pendiente declarado: la prueba de la app en un dispositivo concreto queda para su pasada siguiente, sin darla por hecha; las tres variantes de esta pieza quedaron archivadas el 2027-01-01.
 
+
+#LaBandita #SoftwareLibre #Hikari #StreamingAndroid #CloudStream #StremioAddons #SkyStream #VegaProviders #ReproductorVideo #KotlinCompose #CodigoAbierto #AnalisisDeRepos #EvaluacionResponsable #Android

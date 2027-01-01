@@ -4,15 +4,13 @@ La Bandita · 1 de enero de 2027
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
-├── Qué decide esta pieza y qué no decide
 ├── La mini lista y la ficha de los nueve al corte
 ├── GeckoView: Omni, Zyphra, ModaFox, Latch, Candy y Ark
 ├── Chromium: Brave, Titanium y Aerium
 ├── Cómo leer una ficha sin confundir señales
 ├── Cómo elegir hoy: criterios, compatibilidad y riesgos
 ├── Tutorial de comprobación responsable en casa
-├── 🧾 Lo que se probó
-├── ⚖️ Veredicto
+├── 🧾 Lo que se probó y ⚖️ Veredicto
 ├── 🕳️ Huecos declarados
 ├── 🔁 Actualización y vigencia
 ├── ❓ Preguntas frecuentes
@@ -195,3 +193,5 @@ Si te llega la lista de nueve con sus descripciones ya hechas, la fila del cuade
 ### Lente de decisión: repo que existe frente a afirmación verificada
 
 Que un repositorio exista, publique y tenga su licencia no verifica cada función que se le atribuye en redes: Omni sin ML/Stealth en su README, Zyphra con extensiones declaradas sin verificar o Candy sin herramienta de referer con ese nombre son el mismo caso con tres disfraces. La evidencia manda sobre el titular, y el hueco se nombra con nombre propio.
+
+#LaBandita #SoftwareLibre #NavegadoresAndroid #GeckoView #Chromium #Brave #NavegadoresLibres #PrivacidadWeb #AdblockMovil #CodigoAbierto #SeguridadEnNavegacion #ComparativaNavegadores #AndroidAbierto #SoberaniaWeb

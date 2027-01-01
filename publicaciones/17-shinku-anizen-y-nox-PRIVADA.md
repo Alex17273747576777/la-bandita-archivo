@@ -636,3 +636,5 @@ Anota también el costo que no se ve en la primera pantalla: tiempo para mantene
 - Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
 
 Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
+
+#LaBandita #SoftwareLibre #ShinKu #AniZen #ProjectNox #LectoresDeManga #AppsDeAnime #Android #ExtensionesEnEspanol #CodigoAbierto #ForksMihon #VerificacionDeRepos #ComparativaApps #ComunidadOtakuLibre

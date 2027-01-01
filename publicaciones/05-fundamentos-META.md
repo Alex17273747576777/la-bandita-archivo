@@ -1158,7 +1158,7 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-#LaBandita #SoftwareLibre #publicacion #fundamentos #explicados
+#LaBandita #SoftwareLibre #FundamentosInformaticos #MetodoFeynman #APKsYPaquetes #PermisosAndroid
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 74 · Leer un JSON sin ser programador. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 

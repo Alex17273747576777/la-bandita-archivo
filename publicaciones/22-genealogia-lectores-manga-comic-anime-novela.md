@@ -495,3 +495,5 @@ Un fork vivo no hereda tu biblioteca por arte de magia: primero exportas tus lis
 - Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
 
 Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
+
+#LaBandita #SoftwareLibre #GenealogiaDeLectores #Tachiyomi #Mihon #Komikku #ShinKu #MangaYComic #AnimeYNovela #ForksOpenSource #HistoriaDeApps #Android #TrazabilidadDeRepos #LecturaDigital

@@ -1457,3 +1457,5 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+
+#LaBandita #SoftwareLibre #TuBibliotecaDigital #LibrosYRecursos #ArchivoPersonal #EPUB #Calibre #GestionDelConocimiento #LecturaDigital #PreservacionDigital #BibliotecasLibres #DominioPublico #OrganizacionDeArchivos #CulturaDeLectura

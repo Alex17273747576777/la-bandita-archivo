@@ -1394,3 +1394,5 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+
+#LaBandita #SoftwareLibre #DatosYVerdad #VerificacionDeDatos #FactChecking #PensamientoCritico #AlfabetizacionMediatica #FuentesPrimarias #PeriodismoDeDatos #EstadisticaClara #ContraLaDesinformacion #RigorDocumental #HuecosDeclarados #Transparencia

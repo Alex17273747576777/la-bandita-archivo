@@ -1366,7 +1366,7 @@ Remate propio: la técnica se aprende en un día; el permiso se pide antes.
 **Nota del corte (31-dic):** decimoquinta lista, re-hecha desde la pieza 12 del archivo, con los repos re-medidos hoy.
 **Nota de verificación final (31-dic):** las cifras de estrellas y licencias son de la API de hoy; lo legal es orientación general, no asesoría.
 
-#LaBandita #SoftwareLibre #publicacion #grabar #llamadas #consentimiento
+#LaBandita #SoftwareLibre #GrabarLlamadas #PrivacidadLegal #Consentimiento #AudioAndroid #GrabacionDeVoz #DerechosDigitales #LeyesDePrivacidad
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 294 · Apéndice de bolsillo: comandos y tablas d. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 

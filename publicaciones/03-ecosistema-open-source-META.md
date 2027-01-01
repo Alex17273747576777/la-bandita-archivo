@@ -1119,7 +1119,7 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-#LaBandita #SoftwareLibre #publicacion #ecosistema #source
+#LaBandita #SoftwareLibre #EcosistemaOpenSource #LicenciasLibres #ComunidadGitHub #CodigoAbierto #FDroid #DesarrolloColaborativo #EticaDigital #SoberaniaTecnologica #TransparenciaDeCodigo #ProyectosComunitarios #CulturaLibre #SoftwareEtico
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 68 · Metadatos: cómo una app organiza tu biblio · # La Bandita 67 · Imágenes: formatos y por qué una app se ci · ## 📎 Apéndice · cómo se verifica esta pieza. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 

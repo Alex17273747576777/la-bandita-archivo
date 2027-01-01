@@ -347,3 +347,5 @@ Esta adaptación conserva la explicación de las cuatro herramientas, las dos ed
 - (1-ene-2027) Re-medida: 45.823 caracteres en esta META; la pública mide 53.893. Corte del 31-dic-2026, documental y sin builds, APK, máquinas virtuales ni instalaciones.
 - (1-ene-2027) Tutorial: «Hoja de registro para una prueba propia». Huecos: binarios/firmas y comportamiento en dispositivo sin probar.
 - (1-ene-2027) Vigencia: reabrir fuentes oficiales antes de instalar, pagar, actualizar o redistribuir; Termux si la beta pasa a estable y Vectras con sus dos ediciones separadas.
+
+#LaBandita #SoftwareLibre #ComputadoraDeBolsillo #Termux #QEMU #VectrasVM #Winlator #LinuxEnAndroid #EmulacionAndroid #MaquinasVirtuales #DesarrolloEnMovil #AndroidAvanzado #CodigoAbierto #PortabilidadTotal

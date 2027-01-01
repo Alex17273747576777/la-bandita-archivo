@@ -1051,7 +1051,7 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 **Nota del corte (15-dic):** re-hecha desde la pieza 109 del archivo; todas las cifras de repos re-medidas hoy y los cambios declarados.
 **Nota pendiente (15-dic):** la lista curada se re-mide en la próxima pasada; su contenido no se ha verificado hoy.
 
-#LaBandita #SoftwareLibre #publicacion #shizuku #omnishizuku #puente #medido
+#LaBandita #SoftwareLibre #Shizuku #OmniShizuku #AndroidSinRoot #ADB #PermisosAvanzados #AutomatizacionAndroid #HerramientasAndroid #SistemasAndroid #CodigoAbierto #SeguridadAndroid #GuiasTecnicas #PowerUsersAndroid
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 91 · El futuro de la familia: qué observar en l. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 

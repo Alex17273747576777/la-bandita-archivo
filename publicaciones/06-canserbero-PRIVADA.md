@@ -923,3 +923,5 @@ Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato 
 
 **Nota de la versión privada (15-dic):** 14 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.
 
+
+#LaBandita #Canserbero #HipHopEnEspanol #RapLatinoamericano #MusicaYMemoria #VerificacionDeDatos #BiografiasVerificadas #CulturaUrbana #RapConsciente #FuentesPrimarias #HistoriaDelRap #ArchivoMusical #Venezuela #DocumentacionRigurosa

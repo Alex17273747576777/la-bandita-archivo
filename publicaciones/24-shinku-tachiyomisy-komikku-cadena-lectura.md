@@ -460,3 +460,5 @@ No son tres nombres de lo mismo: ShinKu publica preview y estable en el mismo re
 - Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
 
 Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
+
+#LaBandita #SoftwareLibre #ShinKu #TachiyomiSY #Komikku #Mihon #LectoresDeManga #ForksAndroid #ManhwaYManhua #ComicsDigitales #CodigoAbierto #ComparativaLectores #ActualizacionesEstables #PreservacionDeBiblioteca

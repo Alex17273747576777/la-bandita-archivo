@@ -314,3 +314,5 @@ Si solo lees en un ordenador y tus archivos ya están en casa, un lector de escr
 
 La licencia de un programa y el derecho sobre un libro son dos preguntas distintas. Responder una no responde la otra, y confundirlas convierte una mesa de trabajo lícita en una puerta falsa. Cada fila del cuaderno lleva las dos respuestas por separado.
 
+
+#LaBandita #SoftwareLibre #BibliotecaPropia #Autoalojamiento #SelfHosted #Kavita #Komga #CalibreWeb #ServidoresDeLectura #MesaDeTrabajo #RespaldoPersonal #LecturaMultiplataforma #PreservacionDigital #IndependenciaTecnologica

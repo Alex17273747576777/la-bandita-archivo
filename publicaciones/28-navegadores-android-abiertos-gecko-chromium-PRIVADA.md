@@ -4,15 +4,13 @@ La Bandita · viernes 1 de enero de 2027
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
-├── Qué decide esta pieza y qué no decide
 ├── La mini lista y la ficha de los nueve al corte
 ├── GeckoView: Omni, Zyphra, ModaFox, Latch, Candy y Ark
 ├── Chromium: Brave, Titanium y Aerium
 ├── Cómo leer una ficha sin confundir señales
 ├── Cómo elegir hoy: criterios, compatibilidad y riesgos
 ├── Tutorial de comprobación responsable en casa
-├── 🧾 Lo que se probó
-├── ⚖️ Veredicto
+├── 🧾 Lo que se probó y ⚖️ Veredicto
 ├── 🕳️ Huecos declarados
 ├── 🔁 Actualización y vigencia
 ├── ❓ Preguntas frecuentes
@@ -203,3 +201,5 @@ Que un repositorio exista, publique y tenga su licencia no verifica cada funció
 - **Correcciones al post original aportado:** no aparecen en los README consultados el ML en el dispositivo ni el modo Stealth de Omni; la sincronización de marcadores por ficheros locales de ModaFox; la «capa de cifrado para datos de formularios» de Latch tal cual (lo documentado es respaldo AES-GCM derivado de contraseña y estado de cuenta AES-256-GCM con Keystore); la herramienta de quitar referer de Candy con ese nombre; el modo «Focus» de Ark con ese nombre (sí hay ajuste por sitio en YouTube); el borrado automático de cookies y caché al cerrar pestaña incógnito de Aerium; y los componentes modulares de bloqueador/VPN/sandbox atribuidos a Titanium. Se declaran no verificados en esa fuente, no falsos en la app.
 - **Banda:** la versión pública mide 34.799 caracteres, por debajo de la banda 50.000–84.000 de la casa sin relleno: nueve fichas cortas y verificadas no dan para cincuenta mil honestos sin repetir catálogos de add-ons; la compuerta de longitud queda en ROJO declarado solo por banda, como en el precedente de la 27 PRIVADA. La META queda dentro de su límite de 48.000.
 - **Pendiente:** la prueba de cada navegador en un dispositivo real y la documentación de producto de Brave fuera de sus dos repos siguen sin hacerse y se declaran como huecos en las tres variantes. Esta pieza no lleva bloques universales ajenos a su tema (ni censo ni cobertura anexados): cada afirmación va con su repo, su fecha y su fuente de lectura.
+
+#LaBandita #SoftwareLibre #NavegadoresAndroid #GeckoView #Chromium #Brave #NavegadoresLibres #PrivacidadWeb #AdblockMovil #CodigoAbierto #SeguridadEnNavegacion #ComparativaNavegadores #AndroidAbierto #SoberaniaWeb

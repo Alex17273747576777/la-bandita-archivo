@@ -1280,3 +1280,5 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+
+#LaBandita #SoftwareLibre #FundamentosInformaticos #MetodoFeynman #APKsYPaquetes #PermisosAndroid #LicenciasOpenSource #SeguridadBasica #TecnologiaExplicada #AprenderDesdeCero #GuiaParaPrincipiantes #ConceptosClave #CulturaTecnica #PrivacidadAndroid

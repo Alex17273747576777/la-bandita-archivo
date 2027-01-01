@@ -920,3 +920,5 @@ Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato 
 
 **Nota del corte (22-dic):** ampliada hasta el mínimo de la casa con lecturas propias atribuidas; cada una con su fuente.
 
+
+#LaBandita #Canserbero #HipHopEnEspanol #RapLatinoamericano #MusicaYMemoria #VerificacionDeDatos #BiografiasVerificadas #CulturaUrbana #RapConsciente #FuentesPrimarias #HistoriaDelRap #ArchivoMusical #Venezuela #DocumentacionRigurosa

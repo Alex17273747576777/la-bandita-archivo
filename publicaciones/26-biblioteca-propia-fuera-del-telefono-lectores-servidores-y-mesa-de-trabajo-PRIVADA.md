@@ -386,3 +386,5 @@ Esta copia mantiene íntegra la sustancia de la edición pública de la pieza 26
 
 No se instaló lector, servidor, gestor ni herramienta de mesa alguna; no se abrió carpeta de libros o de cómic con estos programas, no se levantó servidor doméstico, no se tradujo página alguna y no se descargó capítulo ni libro desde sitio de origen. La presente copia privada se elaboró el 1 de enero de 2027 como derivación completa de la edición pública de la pieza 26, con este apéndice como único añadido sustantivo.
 
+
+#LaBandita #SoftwareLibre #BibliotecaPropia #Autoalojamiento #SelfHosted #Kavita #Komga #CalibreWeb #ServidoresDeLectura #MesaDeTrabajo #RespaldoPersonal #LecturaMultiplataforma #PreservacionDigital #IndependenciaTecnologica

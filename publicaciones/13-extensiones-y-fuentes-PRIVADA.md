@@ -1443,3 +1443,5 @@ Remate propio: entender la extensión es dejar de culpar a la app.
 - Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
 
 Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
+
+#LaBandita #SoftwareLibre #ExtensionesYFuentes #Mihon #Aniyomi #LNReader #CatalogosDeFuentes #LectoresDeManga #FuentesEnEspanol #CodigoAbierto #Android #VerificacionDeRepos #TiposDeFuente #EcosistemaDeLectura

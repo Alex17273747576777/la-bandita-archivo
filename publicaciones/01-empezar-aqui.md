@@ -1249,3 +1249,5 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+
+#LaBandita #SoftwareLibre #GuiaDeInicio #AndroidAbierto #FDroid #HerramientasLibres #PrivacidadDigital #SeguridadMovil #CodigoAbierto #TutorialesEnEspanol #AutonomiaDigital #TecnologiaConsciente #SinRastreadores #AlternativasLibres

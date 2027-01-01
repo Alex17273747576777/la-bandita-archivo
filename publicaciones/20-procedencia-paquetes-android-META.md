@@ -334,3 +334,5 @@ Sin checksum firmado, certificado publicado o build documentado, la identidad de
 
 Un permiso de todos los archivos o de sistema debe explicarse en función de la tarea; si el efecto no está explicado, no lo adivines por la descripción del catálogo.
 
+
+#LaBandita #SoftwareLibre
