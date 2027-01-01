@@ -1218,6 +1218,13 @@ Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con
 
 ---
 
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 52.914 caracteres en esta versión pública (52.900 en la re-medida del 31-dic declarada en «Lo que se probó»; la diferencia es crecimiento posterior de la propia pieza, no corrección del dato histórico).
+- (1-ene-2027) Del método: el tutorial práctico de esta pieza es su sección 7, «Ejercicio de 5 minutos»; no se duplica con un encabezado Tutorial separado.
+- (1-ene-2027) De las variantes: la adaptación META queda en 47.974 caracteres, a 26 del límite de 48.000, y por eso no suma estas notas; su medida queda constatada aquí.
+- (1-ene-2027) De la vigencia: 30 días desde el 14-dic-2026 (hasta el 2027-01-13); los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`, como ya declara «Actualización».
+
 ## 📇 Índice de emojis
 
 Los emojis de esta pieza, en orden de aparición:
