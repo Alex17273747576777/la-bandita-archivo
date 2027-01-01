@@ -261,7 +261,7 @@ Muchos lectores no terminan en la pantalla OLED del teléfono: quieren leer tomo
 
 ## Cómo elegir y migrar tu biblioteca sin perder capítulos ni progreso
 
-Con treinta y nueve fichas sobre la mesa, la tentación es coleccionar iconos en la pantalla de inicio. No hace falta. En la vida real casi todo el mundo resuelve su lectura con **una sola aplicación principal** (más un conversor o cliente de servidor si tiene e-reader o colección en casa). Este recorrido corto te ayuda a decidir con calma y a migrar sin quemar puentes:
+Con cuarenta y cinco fichas sobre la mesa, la tentación es coleccionar iconos en la pantalla de inicio. No hace falta. En la vida real casi todo el mundo resuelve su lectura con **una sola aplicación principal** (más un conversor o cliente de servidor si tiene e-reader o colección en casa). Este recorrido corto te ayuda a decidir con calma y a migrar sin quemar puentes:
 
 ### Paso 1 · Identifica qué estás leyendo realmente
 
