@@ -541,6 +541,10 @@ Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigenci
 ---
 
 
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 47.376 caracteres en esta adaptación META (la pública mide 78.825, idéntica a la declarada al cierre). Sin ejercicio propio: la re-medición guiada es re-consultar Wikidata/MusicBrainz como declara «Lo que se probó». Vigencia: 30 días desde el 14-dic-2026.
+
 ## 📇 Índice de emojis
 
 
