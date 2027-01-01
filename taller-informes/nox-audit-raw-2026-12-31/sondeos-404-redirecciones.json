@@ -1,0 +1,92 @@
+[
+ {
+  "probe": "mihonapp/extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "komikku-app/komikku-extensions",
+  "rc": 0,
+  "stdout": "{\"archived\":false,\"full_name\":\"yuzono/tachiyomi-extensions\",\"html_url\":\"https://github.com/yuzono/tachiyomi-extensions\",\"pushed_at\":\"2026-12-31T08:42:43Z\"}",
+  "stderr": "{\"archived\":false,\"full_name\":\"yuzono/tachiyomi-extensions\",\"html_url\":\"https://github.com/yuzono/tachiyomi-extensions\",\"pushed_at\":\"2026-12-31T08:42:43Z\"}"
+ },
+ {
+  "probe": "komikku-app/extensions",
+  "rc": 0,
+  "stdout": "{\"archived\":false,\"full_name\":\"cuong-tran/manga-repo\",\"html_url\":\"https://github.com/cuong-tran/manga-repo\",\"pushed_at\":\"2026-12-31T08:59:54Z\"}",
+  "stderr": "{\"archived\":false,\"full_name\":\"cuong-tran/manga-repo\",\"html_url\":\"https://github.com/cuong-tran/manga-repo\",\"pushed_at\":\"2026-12-31T08:59:54Z\"}"
+ },
+ {
+  "probe": "aniyomiorg/anime-extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "ProjectNox-org/anime-extensoes",
+  "rc": 0,
+  "stdout": "{\"archived\":false,\"full_name\":\"ProjectNox-org/anime-extensoes\",\"html_url\":\"https://github.com/ProjectNox-org/anime-extensoes\",\"pushed_at\":\"2026-12-30T13:24:56Z\"}",
+  "stderr": "{\"archived\":false,\"full_name\":\"ProjectNox-org/anime-extensoes\",\"html_url\":\"https://github.com/ProjectNox-org/anime-extensoes\",\"pushed_at\":\"2026-12-30T13:24:56Z\"}"
+ },
+ {
+  "probe": "ProjectNox-org/anime-extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "ProjectNox-org/manga-extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "tachiyomisyrang/TachiyomiSY",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "tachiyomisyrang/extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "LNReader/lnreader-extensions",
+  "rc": 0,
+  "stdout": "{\"archived\":false,\"full_name\":\"lnreader/lnreader-plugins\",\"html_url\":\"https://github.com/lnreader/lnreader-plugins\",\"pushed_at\":\"2026-12-30T18:07:01Z\"}",
+  "stderr": "{\"archived\":false,\"full_name\":\"lnreader/lnreader-plugins\",\"html_url\":\"https://github.com/lnreader/lnreader-plugins\",\"pushed_at\":\"2026-12-30T18:07:01Z\"}"
+ },
+ {
+  "probe": "keiyoushi/extensions-repo",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "salmanbappi/aniyomi-extensions-repo",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "yuzono/manga-extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "Suwayomi/extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}",
+  "stderr": "gh: Not Found (HTTP 404)\n{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/repos#get-a-repository\",\"status\":\"404\"}"
+ },
+ {
+  "probe": "yuzono/aniyomi-extensions",
+  "rc": 1,
+  "stdout": "{\"message\":\"Repository access blocked\",\"block\":{\"reason\":\"dmca\",\"created_at\":\"2026-02-05T18:38:17Z\",\"html_url\":\"https://github.com/github/dmca/blob/master/2026/02/2026-02-04-crunchyroll.md\"}}",
+  "stderr": "gh: Repository access blocked (HTTP 451)\n{\"message\":\"Repository access blocked\",\"block\":{\"reason\":\"dmca\",\"created_at\":\"2026-02-05T18:38:17Z\",\"html_url\":\"https://github.com/github/dmca/blob/master/2026/02/2026-02-04-crunchyroll.md\"}}"
+ }
+]
