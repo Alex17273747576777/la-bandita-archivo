@@ -1419,6 +1419,13 @@ Remate propio: entender la extensión es dejar de culpar a la app.
 
 **Nota del corte (16-dic):** decimotercera publicación, abierta; crece por partes hasta el rango de la casa.
 
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 53.381 caracteres (pública), dentro del rango de la casa; «Lo que se probó» midió por partes desde el 2026-12-16 sin dar un total de la pieza, y esta nota constata el total de hoy sin mezclar ambas cosas.
+- (1-ene-2027) Del método: el tutorial práctico de esta pieza es su «Ejercicio de hoy» por parte; y su criterio propio ya declarado en sus preguntas frecuentes: una extensión rota se reporta en el repositorio de la extensión, no en el de la app, con el sitio y el error exacto.
+- (1-ene-2027) De las variantes: la adaptación META mide hoy 48.828 caracteres y **supera su límite de 48.000 por 828**: es un hallazgo de esta re-medida que exige una reescritura abreviada propia de la META, no una pasada de notas; no se toca aquí y queda constatado.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-16 (hasta el 2027-01-15), con `wc -m` y molde en cada añadido, como ya manda su «Actualización».
+
 ## Censo del Proyecto Nox — Extensiones en español
 
 **Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
