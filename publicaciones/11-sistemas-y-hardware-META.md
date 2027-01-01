@@ -1359,6 +1359,10 @@ Remate propio: entender el sistema es dejar de culpar al teléfono.
 
 ---
 
+## Notas al pie
+
+- (1-ene-2027) Re-medida: `wc -m` = 47.551 caracteres en esta META (pública: 51.752). Tutorial: «Ejercicio de hoy» y el diagnóstico en 4 comandos de la parte de redes. Vigencia: 30 días desde el 2026-12-15.
+
 ## 📇 Índice de emojis
 
 Los emojis de esta pieza, en orden de aparición:
