@@ -15,6 +15,9 @@ Cierres de la guía y de la auditoría META, sincronizados en GitHub y GitLab.
 - **Auditoría META por pieza cerrada** (acta `583dede8e` y commits por pieza): las 38 variantes META revisadas una a una; 32 VERDE sin tocar y 6 corregidas solo en la declaración de su nota de recorte (01×2 `d5cdbaeee`/`654de30d0`, 03×2 `580fb9f59`/`f0eb8ecf7`, 18 `2abd068d5`, 20 `5a353823d`); todas ≤48000 caracteres y en verde con el validador oficial. Acta: `taller-informes/AUDITORIA-META-POR-PIEZA-2027-01-01.md`.
 - **Repo remoto `guia-bandita` eliminado**: GitHub lo borró el dueño el 2027-01-01; GitLab, en `deletion_scheduled-90889230` (purga en curso); copia local retirada. Su contenido publicado vive en `la-bandita-archivo` y el historial viejo, en la rama `guia-bandita-historial-2026-12-31`. Aclarado con addendum fechado en `README.md` y `MAPA-DEL-ARCHIVO.md`, sin reescribir actas ni informes históricos.
 
+- **Paso 12 cerrado (Fase B, pieza 25)** (acta `taller-informes/PASO-12-FASE-B-PIEZA-25-2027-01-01.md`): extensiones en español de manga, anime y novela en tres variantes; META de **47805 caracteres** con validador oficial en verde y sin dominios; pública y PRIVADA con compuerta de la casa en ROJO declarado solo por banda de longitud (M11), resto de criterios en verde; recontado de índices el 2027-01-01 con delta cero en los conteos titulares.
+- **META 21 alineada sin dominios**: la antigua ruta con dominio en la ficha de Syncthing-Fork se nombra ahora solo por propietario y repositorio; la pieza sigue en verde en el validador oficial.
+
 ---
 
 ## [3.1.0] — 2026-11-21

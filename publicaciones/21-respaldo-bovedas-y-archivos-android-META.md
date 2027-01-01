@@ -182,7 +182,7 @@ Ambos cifran del lado del cliente y corren principalmente en escritorio o servid
 
 **Syncthing-Android (oficial)** · 4.307 estrellas · versión 1.28.1 (2024-12-03) · push 2024-12-03 · licencia MPL-2.0 · nota: **archivado y discontinuado** (`archived: true`). El README abre con `# Discontinued` y explica la decisión de cesar el mantenimiento tras la versión de diciembre de 2024.
 
-**Syncthing-Fork** · 3.789 estrellas · versión v2.2.0.2 (2026-12-15) · push 2026-12-30 · licencia MPL-2.0 · nota: activo y sin archivar; sucesor práctico en Android para seguir las versiones `2.2.x` del motor Syncthing. La antigua URL `github.com/Catfriend1/syncthing-android` redirige hoy a `researchxxl/syncthing-android`.
+**Syncthing-Fork** · 3.789 estrellas · versión v2.2.0.2 (2026-12-15) · push 2026-12-30 · licencia MPL-2.0 · nota: activo y sin archivar; sucesor práctico en Android para seguir las versiones `2.2.x` del motor Syncthing. La antigua ruta `Catfriend1/syncthing-android` redirige hoy a `researchxxl/syncthing-android`.
 
 **restic** · 38.446 estrellas · versión v0.20.0 (2026-11-19) · push 2026-12-31 · licencia BSD-2-Clause · nota: activo y sin archivar; programa de respaldo rápido y cifrado orientado a línea de comandos, ideal para guardar en disco externo o servidor las carpetas que sincronizas desde Android.
 
