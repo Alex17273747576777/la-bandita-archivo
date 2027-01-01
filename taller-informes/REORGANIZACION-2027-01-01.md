@@ -94,7 +94,7 @@ duda se movió y se documentó, no se borró. Los 6 ficheros movidos no pertenec
 
 ## Referencias actualizadas
 
-3 ficheros editados, 7 entradas:
+3 ficheros editados, 5 entradas (2 + 2 + 1 sección), más la línea del índice regenerado:
 
 - `mapa-de-mudanzas.json`: +2 entradas de carpeta (las dos primeras filas de la tabla de movimientos).
 - `tools/referencias.py`: +2 entradas en la tabla de reserva `MUDANZAS` (misma tabla, para que el
