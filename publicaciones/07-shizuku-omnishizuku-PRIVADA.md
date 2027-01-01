@@ -1143,3 +1143,10 @@ Remate propio: el puente presta el paso; el criterio es tuyo.
 
 **Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.
 
+
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 50.912 caracteres (PRIVADA), dentro de banda; la medición declarada en «Lo que se probó» fue por API de GitHub de los 5 repos el 31-dic y extracción de la pieza vieja 109 (14.316 caracteres), no un `wc -m` de esta pieza: ambas constataciones se conservan sin mezclar.
+- (1-ene-2027) Del método: el tutorial práctico es su sección «Ejercicio de hoy», y su comprobación propia es leer el árbol de licencias (SPDX) de cada repo antes de instalar ninguna app.
+- (1-ene-2027) De las variantes: la adaptación META queda en 47.756 caracteres, a 244 del límite de 48.000, y por eso no suma estas notas; su medida queda constatada aquí.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-31 (hasta el 2027-01-30); las cifras de estrellas caducan en semanas, como ya declara su «Actualización». Los huecos se mantienen: lista curada sin re-medir (cifras del 31-oct), sin prueba en TV ni reloj y sin auditoría de código.
