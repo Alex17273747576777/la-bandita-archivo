@@ -26,7 +26,7 @@
 Cubre los dos repos propios con espejo GitHub+GitLab
 (`la-bandita-archivo`, `entorno-de-herramientas-de-trabajo`), los clones
 locales de terceros inventariados, las reglas vigentes completas y el
-estado verificado de las 75 publicaciones tras la limpieza Nox de hoy.
+estado verificado de los 88 archivos (29/29 publicaciones completas) tras la limpieza Nox de hoy.
 Limitaciones declaradas (esquema §13): sin Bitbucket/Azure/Jira/correo/
 vault en este entorno; GitLab mapeado por API pública (pueden faltar
 privados); auditoría por shell/git sin ejecutar ningún `.py` (Norma 1);
@@ -176,8 +176,8 @@ bloque Censo anexado retirado en 55 no relacionadas (770 líneas);
   inventario de la casa: qué hay, dónde está su copia, con qué reglas se
   toca y qué se quitó hoy por error ajeno.
 - **Ejemplo:** si mañana se pregunta «¿qué piezas conservan el Censo
-  Nox?», la respuesta verificada es la tabla del §5 (19 archivos
-  conservados), no la memoria de nadie.
+  Nox?», la respuesta verificada es la lista actualizada del 2027-01-01 (**16 archivos**
+  conservados, **0** ocurrencias de `Cobertura de formatos`, ver `docs/esquema-mega-censo-unificado.md` §4.4), no la memoria de nadie.
 - **Lo que aún no sé / preguntas:** las ramas ya están listadas con hash
   de ambos remotos (GitLab suma `backup/pre-sync-2026-12-27`, `gh-pages` y
   `mantenimiento-integridad-2026-11-10`); lo que falta es tu decisión de
