@@ -1,27 +1,25 @@
-# Mega-Documento Censado Unificado — La Bandita Archivo (v0.9 en consolidación)
+# Mega-Documento Censado Unificado — La Bandita Archivo (v1.0)
 
-> **Estado (2027-01-01):** documento en consolidación del Paso 4 del
-> Mega-Censo Unificado. Fuentes integradas y verificadas hoy: censo fase 1
-> de repos (45.973 tracked), mapeo de remotos Paso 2, esquema v1.0 (Paso 3,
-> commit `7845a5a81`), limpieza Nox (commits `5a7140591` y `1b07685ca`) e
-> informe de verificación del chat anterior. **Pendiente único para cerrar
-> v1.0:** el TSV completo de la auditoría Paso 1 de `la-bandita-archivo`
-> (en proceso en segundo plano por volumen; el de `entorno` ya está
-> cerrado con 634 archivos). El checksum SHA-256 definitivo se genera al
-> cerrar v1.0 y se registra en `SHA256SUMS`; no se publica checksum de
-> este borrador como si fuera el final.
+> **Estado (2027-01-01):** v1.0 cerrada en Paso 4. Fuentes integradas y
+> verificadas hoy: censo fase 1 de repos (45.973 tracked), mapeo de
+> remotos Paso 2, esquema v1.0 (Paso 3, commit `7845a5a81`), limpieza Nox
+> (commits `5a7140591` y `1b07685ca`), auditoría Paso 1 completa en ambos
+> repos (TSV archivados en `entorno-de-herramientas-de-trabajo/taller-informes/`)
+> e informe de verificación del chat anterior. El checksum SHA-256 de este
+> documento se registra en `docs/SHA256SUMS` y se verifica con
+> `sha256sum -c` desde la raíz del repo.
 
 ## 0. Metadatos
 
 | Campo | Valor |
 |---|---|
 | Título | Mega-Documento Censado Unificado — La Bandita Archivo |
-| Versión | v0.9 en consolidación (v1.0 tras cerrar el Paso 1) |
+| Versión | v1.0 (cierre del Paso 4, 2027-01-01) |
 | Fecha | 2027-01-01 |
 | Responsable | Manager Jarvis (directo; sin agentes externos con sesión utilizable hoy) |
 | Aprobador | Dueño |
 | Licencia | CC-BY-4.0 |
-| Checksum SHA-256 | Pendiente de cierre (Paso 4) |
+| Checksum SHA-256 | Registrado en `docs/SHA256SUMS` (verificado con `sha256sum -c` al cierre) |
 
 ## 1. Alcance y limitaciones
 
@@ -120,15 +118,27 @@ bloque Censo anexado retirado en 55 no relacionadas (770 líneas);
 
 ## 6. Auditoría Paso 1 (archivos por extensión)
 
-- `entorno-de-herramientas-de-trabajo`: **cerrada** —
-  `taller-informes/auditoria-paso1-entorno.tsv`, 634 archivos auditados
-  (635 líneas con encabezado) con ruta/tipo/tamaño/mtime/último
-  commit/banderas.
-- `la-bandita-archivo`: **en proceso en segundo plano** con el mismo
-  script (`taller-informes/auditoria-paso1.sh`); al terminar se archiva
-  su TSV y este apartado se rellena con #archivos, #duplicados (por
-  hash de contenido, pasada posterior) y bytes totales por extensión.
-  Hasta entonces no se declara el Paso 1 cerrado ni este documento v1.0.
+- `entorno-de-herramientas-de-trabajo`: **643 archivos, 19.894.295 bytes**
+  (md 415 · py 110 · json 55 · sh 31 · txt 25 · toml 5 · yml 2).
+  Banderas verificadas contra `git grep` crudo: `project_nox` 60, `tipo` 5,
+  `censo` 3, `cobertura` 2. Duplicados por SHA-256: 11 hashes ×2 rutas
+  (espejos internos del repo).
+- `la-bandita-archivo`: **19.321 archivos, 169.630.570 bytes**
+  (json 14.335 · md 4.578 · py 224 · txt 172 · sh 7 · yml 4 · toml 1).
+  Banderas en TSV: `project_nox` 116, `censo` 23, `cobertura` 6, `tipo` 27
+  (el crudo de «tipo de fuente» es 29: el merge perdió esa bandera en los
+  2 ficheros «Tratado Bandita» de 1,4/1,2 MB, delta documentado en el
+  resumen del Paso 1 en entorno). Duplicados por blob git: 1.041 hashes
+  en 2.283 rutas (119 con más de 2 copias), propios del archivo histórico.
+- TSV completos: `taller-informes/auditoria-paso1-entorno.tsv` y
+  `auditoria-paso1-la-bandita.tsv` en el repo de entorno, con el resumen
+  KPI y la cadena de incidencias del medidor (tabulación literal, glob de
+  bash, merge duplicado y timeout de 600 s) en
+  `taller-informes/auditoria-paso1-resumen.md`. Script: `auditoria-paso1.sh`
+  v2.1 (una pasada de git log + stat por lotes + un `git grep` por bandera,
+  sin Python). La fila de la pieza 27 quedó auditada a mitad de su
+  enriquecimiento (32.973 bytes, último commit `825f14292`): sus ediciones
+  posteriores del mismo día se constatan en su propio commit.
 
 ## 7. Trazabilidad (hashes verificados hoy)
 
@@ -145,15 +155,19 @@ bloque Censo anexado retirado en 55 no relacionadas (770 líneas);
 | Informe verificación + addendum | entorno | `45b3147`, `c3add97` |
 | Censo fase 1 + reglas universales | entorno | `c4e9245` |
 | Mapeo Paso 2 | entorno | `7666e9e` |
+| Enriquecimiento pieza 27 (pública) | la-bandita | `825f14292` |
+| Orden de repos propios (README addendum) | la-bandita | `e3e650fa4` |
+| Auditoría Paso 1 entorno + duplicados + ramas | entorno | `1d98d0f`, `9a4380a`, `8ae8e03`, `8147931` |
+| Cierre Paso 1 y v1.0 de este documento | ambos | este commit (ver `docs/SHA256SUMS`) |
 
 ## 8. KPIs y estado de pasos
 
 | Paso | Estado 2027-01-01 | KPI |
 |---|---|---|
-| 1 Auditoría | Entorno cerrado (634); la-bandita en proceso | #archivos, #duplicados, bytes (al cerrar) |
+| 1 Auditoría | Cerrado en ambos repos (643 + 19.321 archivos) | #archivos, #duplicados y bytes en el resumen del Paso 1 |
 | 2 Remotos | Cerrado | 13 GH + 3 GL visibles mapeados |
 | 3 Esquema | Cerrado (`7845a5a81`) | Esquema v1.0 operativo |
-| 4 Consolidación | Este documento v0.9; v1.0 + SHA-256 al cerrar Paso 1 | Documento íntegro, checksum verificado |
+| 4 Consolidación | Cerrado: este documento v1.0 + `SHA256SUMS` verificado | Documento íntegro, checksum verificado |
 | 5 Trimestral | Procedimiento documentado (esquema §12) | Primer ciclo: 2027-04-01 |
 
 ## 9. Plantilla Feynman
@@ -164,11 +178,14 @@ bloque Censo anexado retirado en 55 no relacionadas (770 líneas);
 - **Ejemplo:** si mañana se pregunta «¿qué piezas conservan el Censo
   Nox?», la respuesta verificada es la tabla del §5 (19 archivos
   conservados), no la memoria de nadie.
-- **Lo que aún no sé / preguntas:** ¿cuántas ramas sobran en GitLab de
-  este repo (5 vs 2)? ¿Hay repos privados en GitLab no mapeados? ¿Qué
-  contienen los 4 directorios locales sin git? Siguiente verificación:
-  cerrar el TSV de este repo, listar ramas por remoto y clasificar esos
-  directorios de primer nivel.
+- **Lo que aún no sé / preguntas:** las ramas ya están listadas con hash
+  de ambos remotos (GitLab suma `backup/pre-sync-2026-12-27`, `gh-pages` y
+  `mantenimiento-integridad-2026-11-10`); lo que falta es tu decisión de
+  conservarlas o alinearlas. Siguen sin saber: si hay repos privados en
+  GitLab no mapeados (hace falta `glab` autenticado tuyo) y por qué el
+  merge de la auditoría pierde una bandera en los 2 «Tratado» de >1 MB.
+  Siguiente verificación: primera revisión trimestral (2027-04-01) según
+  el esquema §12, o antes si cambian una norma o un remoto.
 - **Verificado así:** greps de verificación de la limpieza (2027-01-01),
   `mapeo-remotos-paso2.json` válido por `jq`, censo por `git ls-files`
   (45.973 tracked), commits pusheados a GitHub+GitLab citados en §7.
