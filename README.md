@@ -6,6 +6,8 @@
 
 **TL;DR —** desde el **15 de noviembre de 2026** este repositorio es una **casa de reglas y un archivo medido**; desde el **29 de noviembre de 2026** la serie de publicaciones está **reabierta con un canal vivo** (`es-dominicano`) y dos piezas escritas y en verde (02 y 03), la 02 publicada y la 03 lista. Las series viejas siguen retiradas y su ausencia está declarada. Todo lo que se declara aquí se comprueba con un comando: **21 compuertas, `fallos: NINGUNO`, 110 pruebas** y la integración continua en verde (`make verificar`). Con prisa: `make doctor`. A leer: `guia-maestra/`. A auditar: `ARQUITECTURA.md` y `REGLAS/INDICE-DE-REGLAS.md`.
 
+**Addendum del 2027-01-01 (cierres verificados; no reescribe el corte del 1-dic) —** el repositorio remoto `guia-bandita` ya no existe: GitHub lo borró el dueño el **2027-01-01** y GitLab lo tiene en `deletion_scheduled-90889230` (purga en curso), con su copia local retirada. Su contenido publicado vive en este repositorio, `la-bandita-archivo` (la carpeta `guia-bandita/` de aquí es la copia importada y conservada, no un repo vivo); el historial viejo quedó en la rama `guia-bandita-historial-2026-12-31`. La **META 16** quedó corregida y en verde: **47650 caracteres** en `cd9e94dfa` (partes 303-311 restauradas). La **auditoría del bloque B** quedó sincronizada en `cd7f51f4b` (`taller-informes/AUDITORIA-META-2027-01-01-bloque-B.md`), ya no solo en local.
+
 ---
 
 ## El retiro del 15 de noviembre y la reapertura del 29

@@ -177,6 +177,12 @@ La raíz bajó de 53 a 50 entradas y la memoria del repositorio vive en una sola
 
 **Diccionario de la raíz, en una tabla.** Vigente en la puerta: `publicaciones/` (serie viva, con sus META y PRIVADA), `00-MOLDE-MEJORADO.md` (molde único), README, Makefile y los ficheros de salud de comunidad. Ley: `CIMIENTOS/`, `CORAZON-LA-BANDITA.md`, `PROCESOS/`, `REGLAS/`, `corpus-la-bandita/` (manuales y traspasos fechados). Datos medidos: `registry/` (fichas), `catalogo/` (fichas por proyecto), `guia-maestra/` (la guía de 12 capítulos), `schemas/` (contrato de datos), `datos/` (dato operativo suelto), `attestations/` (sellos encadenados). Oficio: `tools/` (medir, sellar, comprobar), `tests/` (regresiones), `SKILLS/`, `ENTORNO-DE-TRABAJO/` y `mcp-labandita-registro/`. Publicación: `site/` (frontend generado desde las piezas) y `web/` (lo que sirve GitHub Pages), que no son lo mismo. Memoria: `ARCHIVO-HISTORICO/` (única carpeta de archivo de la raíz), `guia-bandita/` (importada el 2026-12-27 y conservada tal cual, con su copia byte-idéntica del molde), `Arena-Reimagined/` (etapa anterior, con su propio archivo), `docs/` (actas, censos y envíos) y `taller-informes/` (informes del taller).
 
+## Lo que cambió también el 1 de enero de 2027 (guía, META 16 y bloque B)
+
+Corrección hacia adelante, sin reescribir lo de arriba: la carpeta `guia-bandita/` de este repo sigue conservada tal cual (se importó el 2026-12-27), pero el **repositorio remoto** `guia-bandita` —que no es esta carpeta— ya no existe: GitHub lo borró el dueño el **2027-01-01** y GitLab lo tiene en `deletion_scheduled-90889230`, con la purga en curso; su copia local quedó retirada. El contenido publicado de la guía vive aquí, en `la-bandita-archivo`, y el historial viejo del repo borrado quedó en la rama `guia-bandita-historial-2026-12-31`.
+
+Del mismo día, ya cerrados y sincronizados en GitHub y GitLab: la **META 16** corregida a **47650 caracteres** en `cd9e94dfa` (partes 303-311 restauradas; ya no está corta) y el **informe de auditoría del bloque B** en `cd7f51f4b` (`taller-informes/AUDITORIA-META-2027-01-01-bloque-B.md`; ya no está solo en local).
+
 ## Deuda declarada
 
 - **Dos deudas congeladas** en `tools/baseline.json`: una pieza del histórico sin latido (G0) y cinco sin novedad medida (G13). Están a la vista y no crecen.

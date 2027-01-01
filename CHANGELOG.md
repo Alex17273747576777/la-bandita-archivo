@@ -6,6 +6,16 @@ Criterio de numeración, para que no sea arbitraria: **menor** cuando cambia una
 
 ---
 
+## [3.1.1] — 2027-01-01
+
+Cierres de la guía y de la auditoría META, sincronizados en GitHub y GitLab.
+
+- **META 16 corregida** (`cd9e94dfa`): partes 303-311 restauradas y ajuste a **47650 caracteres** (≤48000), validador oficial en verde; recorte declarado en su nota de adaptación.
+- **Auditoría del bloque B sincronizada** (`cd7f51f4b`): `taller-informes/AUDITORIA-META-2027-01-01-bloque-B.md` ya está en ambos remotos, no solo en local.
+- **Repo remoto `guia-bandita` eliminado**: GitHub lo borró el dueño el 2027-01-01; GitLab, en `deletion_scheduled-90889230` (purga en curso); copia local retirada. Su contenido publicado vive en `la-bandita-archivo` y el historial viejo, en la rama `guia-bandita-historial-2026-12-31`. Aclarado con addendum fechado en `README.md` y `MAPA-DEL-ARCHIVO.md`, sin reescribir actas ni informes históricos.
+
+---
+
 ## [3.1.0] — 2026-11-21
 
 Norma Feynman completa, integridad lógica SQL y reglas consolidadas de publicación y archivo.
