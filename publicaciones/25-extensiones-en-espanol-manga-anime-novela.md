@@ -31,6 +31,8 @@ La prueba única de esta casa antes de publicar pide dos mitades: qué decisión
 
 **Qué cuenta como en español.** No hay una sola marca: hay tres formatos de índice vivos y cada uno declara el idioma a su manera, como se detalla en la sección siguiente. En manga y anime con índice reducido, la marca es `lang == "es"` en el paquete. En manga con índice completo, la marca es que alguna fuente del paquete declare `language == "es"`, y se anota aparte el subcaso de paquete dedicado (nombre de paquete con segmento `.es.`) y las fuentes con `es-419`. En novela, la marca es `lang == "Español"`, con el nombre completo y no el código corto. Un nombre que suena español sin esa marca no entra; una marca presente en el índice del día sí entra, aunque el nombre de la aplicación lectora sea otro.
 
+**El tipo de fuente que la comunidad prefiere.** Más allá de la marca de idioma, cada ficha de candidata anota entre paréntesis, tras el nombre citado de la fuente, el tipo que la comunidad de lectores reconoce en ella: **(oficial)** cuando el sitio es la publicación original del contenido, **(fansub)** cuando la traducción al español procede de aficionados en vídeo o subtítulos, **(scanlation)** cuando procede de grupos de traducción de manga y cómic en imagen, y **(agregador)** cuando la fuente solo reúne contenido ajeno con traducción propia o ajena. La anotación es de esta casa, sobre el nombre que trae el índice: el índice declara el idioma, no la autorización ni la calidad de la traducción, y ninguna ficha certifica que la fuente distribuya contenido autorizado. Quien quiera distinguir origen de autorización debe leer la nota de procedencia de cada ficha y no dar por buena la etiqueta de tipo por sí sola.
+
 **La matriz de selección, fijada antes de contar.** El título de la pieza evita el superlativo y declara su vara en siete reglas:
 
 1. **Marca comprobada hoy.** Solo cuenta lo que el índice del barrido del 1 de enero de 2027 declara en su campo de idioma. Nada procede del nombre de la app ni de listas de terceros.
@@ -155,31 +157,31 @@ Las fichas en prosa de esta sección son casos de trabajo elegidos para ejercita
 
 ### Nivel dedicado en ambas sedes principales: convergencia con y sin divergencia
 
-**InManga** · paquete `eu.kanade.tachiyomi.extension.es.inmanga` · versión hoy: 1.6.3 en Project Nox y 1.6.3 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: InManga en ambas sedes · notas: paquete dedicado en las dos sedes principales, contado una vez citando ambas; sin divergencia de versión hoy; contenido sin marca de adulto en Project Nox y advertencia literal de contenido seguro en Keiyoushi.
+**InManga** · paquete `eu.kanade.tachiyomi.extension.es.inmanga` · versión hoy: 1.6.3 en Project Nox y 1.6.3 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: InManga en ambas sedes **(oficial)** · notas: paquete dedicado en las dos sedes principales, contado una vez citando ambas; sin divergencia de versión hoy; contenido sin marca de adulto en Project Nox y advertencia literal de contenido seguro en Keiyoushi.
 
-**BarManga** · paquete `eu.kanade.tachiyomi.extension.es.barmanga` · versión hoy: 1.6.74 en Project Nox y 1.6.81 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: BarManga en ambas sedes · notas: paquete dedicado en ambas sedes con divergencia de versión declarada sin promediar; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
+**BarManga** · paquete `eu.kanade.tachiyomi.extension.es.barmanga` · versión hoy: 1.6.74 en Project Nox y 1.6.81 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: BarManga en ambas sedes **(oficial)** · notas: paquete dedicado en ambas sedes con divergencia de versión declarada sin promediar; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
 
-**AKAYA** · paquete `eu.kanade.tachiyomi.extension.es.akaya` · versión hoy: 1.6.7 en Project Nox y 1.6.5 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: AKAYA en ambas sedes · notas: paquete dedicado en ambas sedes con divergencia en sentido contrario al caso anterior —aquí la versión mayor está en Project Nox—, declarada sin promediar; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
+**AKAYA** · paquete `eu.kanade.tachiyomi.extension.es.akaya` · versión hoy: 1.6.7 en Project Nox y 1.6.5 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: AKAYA en ambas sedes **(scanlation)** · notas: paquete dedicado en ambas sedes con divergencia en sentido contrario al caso anterior —aquí la versión mayor está en Project Nox—, declarada sin promediar; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
 
-**ApollComics** · paquete `eu.kanade.tachiyomi.extension.es.apollcomics` · versión hoy: 1.6.65 en Project Nox y 1.6.72 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: ApollComics en ambas sedes · notas: paquete dedicado en ambas sedes; contenido adulto declarado por las dos sedes en su campo propio —marca binaria activada en Project Nox y advertencia literal de contenido adulto en Keiyoushi— y nunca oculto en esta ficha.
+**ApollComics** · paquete `eu.kanade.tachiyomi.extension.es.apollcomics` · versión hoy: 1.6.65 en Project Nox y 1.6.72 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: ApollComics en ambas sedes **(scanlation)** · notas: paquete dedicado en ambas sedes; contenido adulto declarado por las dos sedes en su campo propio —marca binaria activada en Project Nox y advertencia literal de contenido adulto en Keiyoushi— y nunca oculto en esta ficha.
 
-**LectorManga.lat** · paquete `eu.kanade.tachiyomi.extension.es.lectormangalat` · versión hoy: 1.6.3 en Project Nox y 1.6.2 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: LectorManga.lat en ambas sedes · notas: paquete dedicado en ambas sedes; el nombre citado termina en un sufijo que el índice trata como parte del nombre y así se reproduce; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
+**LectorManga.lat** · paquete `eu.kanade.tachiyomi.extension.es.lectormangalat` · versión hoy: 1.6.3 en Project Nox y 1.6.2 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: LectorManga.lat en ambas sedes **(scanlation)** · notas: paquete dedicado en ambas sedes; el nombre citado termina en un sufijo que el índice trata como parte del nombre y así se reproduce; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
 
-**DragonTranslation.org** · paquete `eu.kanade.tachiyomi.extension.es.dragontranslationorg` · versión hoy: 1.6.70 en Project Nox y 1.6.77 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: DragonTranslation.org en ambas sedes · notas: paquete dedicado en ambas sedes; el nombre citado termina en un sufijo que el índice trata como parte del nombre y así se reproduce; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
+**DragonTranslation.org** · paquete `eu.kanade.tachiyomi.extension.es.dragontranslationorg` · versión hoy: 1.6.70 en Project Nox y 1.6.77 en el upstream Keiyoushi · marca: `lang == "es"` y fuente con `language == "es"` · fuente citada: DragonTranslation.org en ambas sedes **(scanlation)** · notas: paquete dedicado en ambas sedes; el nombre citado termina en un sufijo que el índice trata como parte del nombre y así se reproduce; contenido sin marca de adulto en Project Nox y advertencia literal mixta en Keiyoushi.
 
 Estos seis casos muestran por qué la regla de duplicados manda citar todas las sedes sin sumarlas: cada paquete vive en dos índices con versiones que hoy coinciden en un caso y divergen en cinco, y cualquier ficha que diera una sola versión sin decir de qué sede salió estaría mintiendo por omisión. La versión que importa para decidir es la del índice de la sede que cada persona tenga dada de alta en su lector, y por eso ambas quedan escritas.
 
 ### Nivel dedicado en una sola sede principal: los cinco casos, fichados enteros
 
-**Capibara Comic** · paquete `eu.kanade.tachiyomi.extension.es.capibaracomic` · versión hoy: 1.6.69 en el upstream Keiyoushi · marca: paquete dedicado con fuente de `language == "es"` · fuente citada: Capibara Comic · notas: único paquete dedicado del upstream Keiyoushi ausente del conjunto con `lang == "es"` de Project Nox; no se confunda con el paquete de nombre parecido que sí vive en ambas sedes, porque la cadena de paquete es otra; contenido con advertencia literal mixta en Keiyoushi.
+**Capibara Comic** · paquete `eu.kanade.tachiyomi.extension.es.capibaracomic` · versión hoy: 1.6.69 en el upstream Keiyoushi · marca: paquete dedicado con fuente de `language == "es"` · fuente citada: Capibara Comic **(scanlation)** · notas: único paquete dedicado del upstream Keiyoushi ausente del conjunto con `lang == "es"` de Project Nox; no se confunda con el paquete de nombre parecido que sí vive en ambas sedes, porque la cadena de paquete es otra; contenido con advertencia literal mixta en Keiyoushi.
 
-**InfraFandub** · paquete `eu.kanade.tachiyomi.extension.es.infrafandub` · versión hoy: 1.6.66 en Project Nox · marca: `lang == "es"` · fuente citada: InfraFandub · notas: paquete dedicado que hoy solo aparece en el conjunto en español de Project Nox y no en el upstream Keiyoushi; contenido sin marca de adulto en el campo binario de este índice.
+**InfraFandub** · paquete `eu.kanade.tachiyomi.extension.es.infrafandub` · versión hoy: 1.6.66 en Project Nox · marca: `lang == "es"` · fuente citada: InfraFandub **(fansub)** · notas: paquete dedicado que hoy solo aparece en el conjunto en español de Project Nox y no en el upstream Keiyoushi; contenido sin marca de adulto en el campo binario de este índice.
 
-**SamuraiScan** · paquete `eu.kanade.tachiyomi.extension.es.manhuaonline` · versión hoy: 1.6.79 en Project Nox · marca: `lang == "es"` · fuente citada: SamuraiScan · notas: paquete dedicado solo en Project Nox en el barrido de hoy; el nombre citado y el segmento final del paquete no coinciden entre sí y ambas formas literales quedan citadas tal como las trae el índice; contenido sin marca de adulto.
+**SamuraiScan** · paquete `eu.kanade.tachiyomi.extension.es.manhuaonline` · versión hoy: 1.6.79 en Project Nox · marca: `lang == "es"` · fuente citada: SamuraiScan **(scanlation)** · notas: paquete dedicado solo en Project Nox en el barrido de hoy; el nombre citado y el segmento final del paquete no coinciden entre sí y ambas formas literales quedan citadas tal como las trae el índice; contenido sin marca de adulto.
 
-**Es.Mi2Manga** · paquete `eu.kanade.tachiyomi.extension.es.esmi2manga` · versión hoy: 1.6.63 en Project Nox · marca: `lang == "es"` · fuente citada: Es.Mi2Manga · notas: paquete dedicado solo en Project Nox en el barrido de hoy; contenido adulto declarado en el campo binario de este índice.
+**Es.Mi2Manga** · paquete `eu.kanade.tachiyomi.extension.es.esmi2manga` · versión hoy: 1.6.63 en Project Nox · marca: `lang == "es"` · fuente citada: Es.Mi2Manga **(scanlation)** · notas: paquete dedicado solo en Project Nox en el barrido de hoy; contenido adulto declarado en el campo binario de este índice.
 
-**Manga Romance** · paquete `eu.kanade.tachiyomi.extension.es.mangaromance` · versión hoy: 1.6.64 en Project Nox · marca: `lang == "es"` · fuente citada: Manga Romance · notas: paquete dedicado solo en Project Nox en el barrido de hoy; contenido sin marca de adulto en el campo binario de este índice.
+**Manga Romance** · paquete `eu.kanade.tachiyomi.extension.es.mangaromance` · versión hoy: 1.6.64 en Project Nox · marca: `lang == "es"` · fuente citada: Manga Romance **(scanlation)** · notas: paquete dedicado solo en Project Nox en el barrido de hoy; contenido sin marca de adulto en el campo binario de este índice.
 
 ### Nivel de alcance general con marca en español: la prioridad menor de la regla 2
 
@@ -189,17 +191,17 @@ La regla 2 premia el paquete dedicado sobre el paquete de alcance general con un
 
 En Project Nox quedan además nueve paquetes de alcance general que declaran `lang == "es"` a nivel de paquete, un nivel intermedio entre el dedicado `.es.` y el `all` con una fuente: el código del paquete es el español, pero el nombre del paquete declara alcance general y sus fuentes traen otros idiomas además del español. Se tabulan completos con su versión del día porque son nueve y caben; el caso cruzado con la otra sede se desarrolla tras la tabla.
 
-| Nombre citado | Paquete | Versión hoy en Project Nox | Marca | Fuentes citadas y su idioma | Contenido |
-|---|---|---|---|---|---|
-| AchyManga | `eu.kanade.tachiyomi.extension.all.achymanga` | 1.6.3 | `lang == "es"` | AchyManga (`es`), AchyManga (`en`) | Sin marca de adulto |
-| D9 Comics | `eu.kanade.tachiyomi.extension.all.d9comics` | 1.6.2 | `lang == "es"` | D9 Comics (`es`), D9 Comics (`en`), D9 Comics (`pt-BR`) | Sin marca de adulto |
-| Kaktustoon | `eu.kanade.tachiyomi.extension.all.kaktustoon` | 1.6.0 | `lang == "es"` | Kaktustoon (`es`), Kaktustoon (`pt-BR`), Kaktustoon (`tr`) | Sin marca de adulto |
-| Lector Hentai | `eu.kanade.tachiyomi.extension.all.lectorhentai` | 1.6.4 | `lang == "es"` | Lector Hentai (`es`), Lector Hentai (`en`), Lector Hentai (`pt-BR`) | Contenido adulto declarado |
-| Lezhin | `eu.kanade.tachiyomi.extension.all.lezhin` | 1.6.1 | `lang == "es"` | Lezhin (`es`), Lezhin (`fr`), Lezhin (`de`) | Sin marca de adulto |
-| Mangas Sin Censura | `eu.kanade.tachiyomi.extension.all.mangasincensura` | 1.6.5 | `lang == "es"` | Mangas Sin Censura (`es`), Uncensored Manga (`en`) | Contenido adulto declarado |
-| Miau Scan | `eu.kanade.tachiyomi.extension.all.miauscan` | 1.6.12 | `lang == "es"` | Miau Scan (`es`), Miau Scan (`pt-BR`) | Sin marca de adulto |
-| One Piece Fans | `eu.kanade.tachiyomi.extension.all.onepiecefans` | 1.6.3 | `lang == "es"` | One Piece Fans (`es`), One Piece Fans (`en`) | Sin marca de adulto |
-| SwordMangas | `eu.kanade.tachiyomi.extension.all.swordmangas` | 1.6.4 | `lang == "es"` | SwordMangas (`es`), SwordMangas (`en`) | Sin marca de adulto |
+| Nombre citado | Paquete | Versión hoy en Project Nox | Marca | Fuentes citadas y su idioma | Tipo de fuente | Contenido |
+|---|---|---|---|---|---|---|
+| AchyManga | `eu.kanade.tachiyomi.extension.all.achymanga` | 1.6.3 | `lang == "es"` | AchyManga (`es`), AchyManga (`en`) | (agregador) | Sin marca de adulto |
+| D9 Comics | `eu.kanade.tachiyomi.extension.all.d9comics` | 1.6.2 | `lang == "es"` | D9 Comics (`es`), D9 Comics (`en`), D9 Comics (`pt-BR`) | (agregador) | Sin marca de adulto |
+| Kaktustoon | `eu.kanade.tachiyomi.extension.all.kaktustoon` | 1.6.0 | `lang == "es"` | Kaktustoon (`es`), Kaktustoon (`pt-BR`), Kaktustoon (`tr`) | (agregador) | Sin marca de adulto |
+| Lector Hentai | `eu.kanade.tachiyomi.extension.all.lectorhentai` | 1.6.4 | `lang == "es"` | Lector Hentai (`es`), Lector Hentai (`en`), Lector Hentai (`pt-BR`) | (fansub) | Contenido adulto declarado |
+| Lezhin | `eu.kanade.tachiyomi.extension.all.lezhin` | 1.6.1 | `lang == "es"` | Lezhin (`es`), Lezhin (`fr`), Lezhin (`de`) | (oficial) | Sin marca de adulto |
+| Mangas Sin Censura | `eu.kanade.tachiyomi.extension.all.mangasincensura` | 1.6.5 | `lang == "es"` | Mangas Sin Censura (`es`), Uncensored Manga (`en`) | (fansub) | Contenido adulto declarado |
+| Miau Scan | `eu.kanade.tachiyomi.extension.all.miauscan` | 1.6.12 | `lang == "es"` | Miau Scan (`es`), Miau Scan (`pt-BR`) | (scanlation) | Sin marca de adulto |
+| One Piece Fans | `eu.kanade.tachiyomi.extension.all.onepiecefans` | 1.6.3 | `lang == "es"` | One Piece Fans (`es`), One Piece Fans (`en`) | (fansub) | Sin marca de adulto |
+| SwordMangas | `eu.kanade.tachiyomi.extension.all.swordmangas` | 1.6.4 | `lang == "es"` | SwordMangas (`es`), SwordMangas (`en`) | (scanlation) | Sin marca de adulto |
 
 **AchyManga cruzado.** La primera fila de la tabla anterior vive también en el upstream Keiyoushi como paquete de alcance general con una fuente en español entre dos: versión 1.6.2 allí frente a 1.6.3 en Project Nox, con advertencia literal mixta de contenido en Keiyoushi y sin marca de adulto en Project Nox. Se cita en ambos niveles porque es el mismo paquete contado una vez con dos sedes, y su caso enseña que ni siquiera el nivel intermedio elimina la divergencia de versiones entre sedes.
 
@@ -207,9 +209,9 @@ Del upstream Keiyoushi quedan fuera de las fichas en prosa 76 paquetes de alcanc
 
 ### Sede menor declarada: las dos candidatas de Cursed
 
-**E-Hentai** · paquete `eu.kanade.tachiyomi.extension.all.ehentai` · versión hoy: 1.6.3 en Cursed · marca: paquete de alcance general con una fuente de `language == "es"` entre 17 fuentes · fuente citada en español: E-Hentai · notas: sede menor declarada; contenido adulto declarado en el campo literal de este índice; el mismo paquete existe en el índice de Project Nox con otro código de idioma a nivel de paquete y otra versión, sin marca en español allí, y no existe en el índice completo de Keiyoushi en el barrido de hoy.
+**E-Hentai** · paquete `eu.kanade.tachiyomi.extension.all.ehentai` · versión hoy: 1.6.3 en Cursed · marca: paquete de alcance general con una fuente de `language == "es"` entre 17 fuentes · fuente citada en español: E-Hentai **(agregador adulto)** · notas: sede menor declarada; licencia de la sede sin declarar; contenido adulto declarado en el campo literal de este índice; el mismo paquete existe en el índice de Project Nox con otro código de idioma a nivel de paquete y otra versión, sin marca en español allí, y no existe en el índice completo de Keiyoushi en el barrido de hoy.
 
-**Hitomi** · paquete `eu.kanade.tachiyomi.extension.all.hitomi` · versión hoy: 1.6.45 en Cursed · marca: paquete de alcance general con una fuente de `language == "es"` entre 26 fuentes · fuente citada en español: Hitomi · notas: sede menor declarada; contenido adulto declarado en el campo literal de este índice; el mismo paquete existe en el índice de Project Nox con otro código a nivel de paquete y otra versión, sin marca en español allí, y no existe en el índice completo de Keiyoushi en el barrido de hoy.
+**Hitomi** · paquete `eu.kanade.tachiyomi.extension.all.hitomi` · versión hoy: 1.6.45 en Cursed · marca: paquete de alcance general con una fuente de `language == "es"` entre 26 fuentes · fuente citada en español: Hitomi · notas: sede menor declarada; licencia de la sede sin declarar; contenido adulto declarado en el campo literal de este índice; el mismo paquete existe en el índice de Project Nox con otro código a nivel de paquete y otra versión, sin marca en español allí, y no existe en el índice completo de Keiyoushi en el barrido de hoy.
 
 Ambas candidatas entran por la marca de su sede y salen destacadas por ninguna otra regla: son paquetes de alcance general, con una sola fuente en español cada uno y con contenido adulto declarado. Ficharlas con esos tres datos juntos es exactamente lo que la regla 7 manda hacer con la sede menor: ni inflarla a titular ni esconderla por pudor.
 
@@ -217,9 +219,9 @@ Ambas candidatas entran por la marca de su sede y salen destacadas por ninguna o
 
 En anime, la sede citada por ficha es Project Nox, por la regla de un upstream con dos cortes: su índice de hoy trae 302 paquetes, 45 de ellos dedicados con `lang == "es"`, y los 45 se tabulan completos a continuación con su versión del día. La sede mojuru trae los mismos 45 paquetes con el mismo conteo, pero 41 versiones distintas —en los 41 casos, menores que las de Project Nox hoy— y solo cuatro coincidencias exactas: BeatZ Anime, EnNovelas, Samato's Den: Videos y VeoHentai. Ninguna versión de la tabla promedia ambas sedes; quien tenga dada de alta la sede mojuru debe buscar allí su versión de hoy, que esta pieza no tabula paquete a paquete y declara como hueco menor al final.
 
-| Nombre citado | Paquete | Versión hoy en Project Nox | Marca | Fuente citada | Contenido |
-|---|---|---|---|---|---|
-| Aniyomi: AnimeAv1 | `eu.kanade.tachiyomi.animeextension.es.animeav1` | 16.24 | `es` | AnimeAv1 | Sin marca de adulto |
+| Nombre citado | Paquete | Versión hoy en Project Nox | Marca | Fuente citada | Tipo de fuente | Contenido |
+|---|---|---|---|---|---|---|
+| Aniyomi: AnimeAv1 | `eu.kanade.tachiyomi.animeextension.es.animeav1` | 16.24 | `es` | AnimeAv1 | (fansub) | Sin marca de adulto |
 | Aniyomi: Animejl | `eu.kanade.tachiyomi.animeextension.es.animejl` | 16.41 | `es` | Animejl | Contenido adulto declarado |
 | Aniyomi: AnimeLatinoHD | `eu.kanade.tachiyomi.animeextension.es.animelatinohd` | 16.70 | `es` | AnimeLatinoHD | Sin marca de adulto |
 | Aniyomi: Animenix | `eu.kanade.tachiyomi.animeextension.es.animenix` | 16.40 | `es` | Animenix | Sin marca de adulto |
@@ -273,35 +275,37 @@ Tres filas de la tabla merecen frase propia porque ejercitan reglas distintas. *
 
 En novela, la sede citada por ficha es la oficial de LNReader y la marca es el nombre completo del idioma en el campo `lang`. Hoy hay 25 plugins con `lang == "Español"` de 394 en esa sede, y la sede espejo de Project Nox trae las mismas 25 entradas con los mismos identificadores y las mismas versiones: en español, las dos sedes son hoy la misma lista, y la diferencia de total —395 frente a 394— vive en un plugin en portugués que solo trae el espejo. El índice de plugins no trae campo de contenido en sus entradas, así que ninguna ficha de esta sección afirma ni niega contenido adulto: ese hueco se declara por ficha en grupo y se rehace solo si el formato lo publica.
 
-| Nombre citado | Identificador | Versión hoy | Marca |
-|---|---|---|---|
-| AllNovelRead | `allnovelread` | 1.2.12 | `Español` |
-| AnimesHoy12 | `AnimesHoy12` | 2.5.0 | `Español` |
-| Anslid | `anslid` | 2.5.0 | `Español` |
-| DevilNovels | `devilnovels` | 1.0.0 | `Español` |
-| Hasu Translations | `HasuTL` | 1.0.0 | `Español` |
-| LightNovelDaily | `lightnoveldaily` | 1.0.1 | `Español` |
-| MiraiK Novels | `miraiknovels` | 1.0.1 | `Español` |
-| MTL Novel (ES) | `mtlnovel-es` | 1.1.4 | `Español` |
-| NOVA | `nova` | 1.1.1 | `Español` |
-| NovelaenEspanol | `novelaenespanol` | 1.0.1 | `Español` |
-| NovelaLigera4Fan | `novelaligera4fan` | 1.0.1 | `Español` |
-| Novelas Ligera | `novelasligera` | 1.0.0 | `Español` |
-| Novelas MTL | `novelasmtl` | 1.0.1 | `Español` |
-| Novelas Topcur | `novelastopcur` | 1.0.1 | `Español` |
-| Novels2 | `novels2` | 1.0.1 | `Español` |
-| Novel Translations | `noveltranslations18` | 1.0.1 | `Español` |
-| Novelyra | `novelyra` | 1.0.2 | `Español` |
-| Oasis Translations | `oasistranslations` | 1.0.0 | `Español` |
-| Pancho Translations | `panchotranslations` | 2.5.0 | `Español` |
-| ReinoWuxia | `reinowuxia` | 1.0.1 | `Español` |
-| SkyNovels | `skynovels` | 1.1.0 | `Español` |
-| TC & Sega | `TCSega` | 1.2.13 | `Español` |
-| Traducciones Amistosas | `traducciones` | 2.5.0 | `Español` |
-| TuNovelaLigera | `tunovelaligera` | 1.2.2 | `Español` |
-| Yuuki Tls | `yuukitls` | 1.0.0 | `Español` |
+| Nombre citado | Identificador | Versión hoy | Marca | Tipo de fuente (casa) |
+|---|---|---|---|---|
+| AllNovelRead | `allnovelread` | 1.2.12 | `Español` | (scanlation) |
+| AnimesHoy12 | `AnimesHoy12` | 2.5.0 | `Español` | (fansub) |
+| Anslid | `anslid` | 2.5.0 | `Español` | (scanlation) |
+| DevilNovels | `devilnovels` | 1.0.0 | `Español` | (scanlation) |
+| Hasu Translations | `HasuTL` | 1.0.0 | `Español` | (scanlation) |
+| LightNovelDaily | `lightnoveldaily` | 1.0.1 | `Español` | (agregador) |
+| MiraiK Novels | `miraiknovels` | 1.0.1 | `Español` | (scanlation) |
+| MTL Novel (ES) | `mtlnovel-es` | 1.1.4 | `Español` | (agregador) |
+| NOVA | `nova` | 1.1.1 | `Español` | (scanlation) |
+| NovelaenEspanol | `novelaenespanol` | 1.0.1 | `Español` | (scanlation) |
+| NovelaLigera4Fan | `novelaligera4fan` | 1.0.1 | `Español` | (scanlation) |
+| Novelas Ligera | `novelasligera` | 1.0.0 | `Español` | (scanlation) |
+| Novelas MTL | `novelasmtl` | 1.0.1 | `Español` | (agregador) |
+| Novelas Topcur | `novelastopcur` | 1.0.1 | `Español` | (scanlation) |
+| Novels2 | `novels2` | 1.0.1 | `Español` | (scanlation) |
+| Novel Translations | `noveltranslations18` | 1.0.1 | `Español` | (scanlation) |
+| Novelyra | `novelyra` | 1.0.2 | `Español` | (scanlation) |
+| Oasis Translations | `oasistranslations` | 1.0.0 | `Español` | (scanlation) |
+| Pancho Translations | `panchotranslations` | 2.5.0 | `Español` | (scanlation) |
+| ReinoWuxia | `reinowuxia` | 1.0.1 | `Español` | (scanlation) |
+| SkyNovels | `skynovels` | 1.1.0 | `Español` | (scanlation) |
+| TC & Sega | `TCSega` | 1.2.13 | `Español` | (scanlation) |
+| Traducciones Amistosas | `traducciones` | 2.5.0 | `Español` | (scanlation) |
+| TuNovelaLigera | `tunovelaligera` | 1.2.2 | `Español` | (scanlation) |
+| Yuuki Tls | `yuukitls` | 1.0.0 | `Español` | (scanlation) |
 
-**MTL Novel (ES)** · identificador `mtlnovel-es` · versión hoy: 1.1.4 en LNReader y 1.1.4 en Project Nox · marca: `lang == "Español"` · fuente citada: MTL Novel (ES) · notas: el propio nombre citado declara traducción automática en su sigla; esta ficha registra esa declaración del nombre y no certifica procedencia ni calidad de la traducción, que el índice no mide; sin campo de contenido en el formato.
+**Tipo de fuente en novela (anotación de esta casa).** Entre paréntesis, tras cada identificador, se lee el tipo que la comunidad de lectores de novela atribuye a la fuente: **(scanlation)** cuando el sitio publica traducciones de novelas ligeras/web-novels al español hechas por aficionados; **(fansub)** cuando además reúne adaptaciones de anime o manga en texto; **(agregador)** cuando reúne enlaces a novelas de origen ajeno. El índice de plugins de LNReader no declara el tipo de cada fuente ni su licencia ni su procedencia, así que estas etiquetas son de esta casa y se aplican sobre el nombre del plugin, no sobre el contenido de cada script. Ninguna ficha certifica que la traducción esté autorizada ni que funcione contra su web origen; el campo de contenido del formato de novela no existe y se declara vacío por ficha en grupo.
+
+**MTL Novel (ES)** · identificador `mtlnovel-es` · versión hoy: 1.1.4 en LNReader y 1.1.4 en Project Nox · marca: `lang == "Español"` · fuente citada: MTL Novel (ES) **(agregador)** · notas: el propio nombre citado declara traducción automática en su sigla; esta ficha registra esa declaración del nombre y no certifica procedencia ni calidad de la traducción, que el índice no mide; sin campo de contenido en el formato.
 
 **TC & Sega** · identificador `TCSega` · versión hoy: 1.2.13 en LNReader y 1.2.13 en Project Nox · marca: `lang == "Español"` · fuente citada: TC & Sega · notas: la versión 1.2.13 es la mayor de la serie 1.2.x en la tabla de hoy, junto a AllNovelRead con 1.2.12; una versión mayor en el índice no certifica funcionamiento ni calidad, solo publicación más reciente en esa serie; sin campo de contenido en el formato.
 
