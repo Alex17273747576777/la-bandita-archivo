@@ -366,3 +366,9 @@ La música puede cambiar de puerta; guarda clara la ruta que sí controlas.
 
 **Nota del corte — 31-dic-2026:** fichas y estado se revisaron para esta fecha; las direcciones remotas requieren nueva comprobación antes de uso futuro.
 
+
+## Notas al pie
+
+- (1-ene-2027) Re-medida: 47.453 caracteres en esta META; la pública mide 53.972. Corte del 31-dic-2026, sin APK, builds, medición de audio ni pruebas en dispositivo.
+- (1-ene-2027) Tutorial: los cuatro caminos y «Elegir sin confundir servicio, cliente y catálogo». Huecos: calidad/consumo sin medir, radios y podcasts sin catalogar y sucesor de OuterTune sin verificar.
+- (1-ene-2027) Vigencia: reabrir releases y LICENSE exacta antes de instalar; fechar visiblemente cualquier cambio.

@@ -394,3 +394,11 @@ La música puede cambiar de puerta; guarda clara la ruta que sí controlas.
 
 **Nota del corte — 31-dic-2026:** fichas y estado se revisaron para esta fecha; las direcciones remotas requieren nueva comprobación antes de uso futuro.
 
+
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 53.972 caracteres (pública); la PRIVADA mide 64.634. El método ya declarado sigue siendo el corte documental del 31-dic-2026 sobre páginas oficiales, repositorios, releases, documentación y licencias, sin instalar APK, sin compilar, sin medir audio y sin pruebas en dispositivo.
+- (1-ene-2027) Del método: el tutorial práctico de esta pieza está en sus cuatro caminos para escuchar y en «Elegir sin confundir servicio, cliente y catálogo» con «Privacidad, licencias y copias»; no se duplica con un encabezado Tutorial separado.
+- (1-ene-2027) De los huecos: se mantienen los declarados sin cerrarlos desde esta nota —sin medir calidad subjetiva, volumen, consumo, latencia, temperatura, codecs ni estabilidad en hardware; sin confirmar región, cuenta o permisos de servicios remotos ni interpretar términos legales de una jurisdicción; firma del artefacto de AntennaPod en tienda sin verificar (release y licencia sí identificados); sucesor oficial de OuterTune y forks como sucesores sin verificar; radios, podcasts y fuentes sin catalogar porque sus URL cambian— y ninguna ruta promete disponibilidad después del corte.
+- (1-ene-2027) De las variantes: la adaptación META suma estas notas en forma abreviada (47.453 caracteres al medirla, dentro de su límite de 48.000).
+- (1-ene-2027) De la vigencia: las fechas de release y avisos de mantenimiento son hechos fechados, no estado permanente. Antes de instalar, vuelve a mirar la página oficial de releases, la LICENSE del commit o etiqueta concreta y los avisos del servicio remoto; si un cambio altera una recomendación, se registra qué cambió, cuándo y en qué fuente, sin sustituir la fecha sin nota visible.
