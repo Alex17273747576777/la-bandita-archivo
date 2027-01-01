@@ -1371,6 +1371,13 @@ Medida el 2026-12-15. Se amplía parte a parte; cada añadido se mide con `wc -m
 
 ---
 
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 51.596 caracteres (pública) — por encima del mínimo de 50.000; el «único rojo verdadero» que «Lo que se probó» declaraba era la longitud pendiente al medirla el 15-dic, y hoy ese rojo ya no aplica por el crecimiento de la pieza. Se conserva aquella medición tal cual; esta nota constata el estado actual.
+- (1-ene-2027) Del método: el tutorial práctico es su «Ejercicio final: tres titulares, tres reescrituras» (sección 9), apoyado en los «Ejercicio de hoy» de las partes; y su criterio propio, de sus preguntas frecuentes: un benchmark solo aplica a tu caso si midió tu mismo aparato, versión y escenario.
+- (1-ene-2027) De los huecos: se conservan los declarados al inicio (partes de tablas, fechas y estadística por escribir entonces; sin prueba con lectores reales) y no se cierran desde esta nota sin relectura completa de las partes añadidas después.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-01-13); cada añadido se mide con `wc -m` y se valida con el molde, como ya manda su «Actualización».
+
 ## 📇 Índice de emojis
 
 Los emojis de esta pieza, en orden de aparición:
