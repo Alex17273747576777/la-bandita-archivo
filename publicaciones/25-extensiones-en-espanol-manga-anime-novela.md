@@ -480,3 +480,17 @@ Un nombre que suena español no mueve ningún conteo de esta casa: mueve el camp
 
 Una dirección archivada o bloqueada puede ser un origen legítimo de la historia de un catálogo y, al mismo tiempo, una mala respuesta para decidir hoy. Nombra ambas cosas por separado —el origen con su fecha y el estado de hoy con su código— y la recomendación del momento saldrá sola del contraste.
 
+
+
+## Censo del Proyecto Nox — Extensiones en español
+
+**Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes) · **Responsable:** Partícula-1 (Jarvis · misión Publicación 25)
+
+### Resumen global
+- Total en español, todos los índices de ProjectNox-org: manga **152** + anime **45** + novela **25** = **222**.
+- Dedicadas (.es.): manga 143, anime 45, novela 25 → **213**
+- Alcance general (.all.): manga 9, anime 0, novela 0 → **9**
+- Adulto (nsfw=1): manga 37, anime 10, novela 0 → **47**
+- Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
+
+Ver más detalles por extensión en `25-censo-project-nox-espanol.md`.
