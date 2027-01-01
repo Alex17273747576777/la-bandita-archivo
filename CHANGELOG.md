@@ -12,6 +12,7 @@ Cierres de la guía y de la auditoría META, sincronizados en GitHub y GitLab.
 
 - **META 16 corregida** (`cd9e94dfa`): partes 303-311 restauradas y ajuste a **47650 caracteres** (≤48000), validador oficial en verde; recorte declarado en su nota de adaptación.
 - **Auditoría del bloque B sincronizada** (`cd7f51f4b`): `taller-informes/AUDITORIA-META-2027-01-01-bloque-B.md` ya está en ambos remotos, no solo en local.
+- **Auditoría META por pieza cerrada** (acta `583dede8e` y commits por pieza): las 38 variantes META revisadas una a una; 32 VERDE sin tocar y 6 corregidas solo en la declaración de su nota de recorte (01×2 `d5cdbaeee`/`654de30d0`, 03×2 `580fb9f59`/`f0eb8ecf7`, 18 `2abd068d5`, 20 `5a353823d`); todas ≤48000 caracteres y en verde con el validador oficial. Acta: `taller-informes/AUDITORIA-META-POR-PIEZA-2027-01-01.md`.
 - **Repo remoto `guia-bandita` eliminado**: GitHub lo borró el dueño el 2027-01-01; GitLab, en `deletion_scheduled-90889230` (purga en curso); copia local retirada. Su contenido publicado vive en `la-bandita-archivo` y el historial viejo, en la rama `guia-bandita-historial-2026-12-31`. Aclarado con addendum fechado en `README.md` y `MAPA-DEL-ARCHIVO.md`, sin reescribir actas ni informes históricos.
 
 ---
