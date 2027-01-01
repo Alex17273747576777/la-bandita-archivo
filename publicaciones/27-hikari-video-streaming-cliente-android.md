@@ -8,6 +8,7 @@ La Bandita · 1 de enero de 2027
 ├── Hikari hoy: ficha, versiones y mantenimiento
 ├── Los ecosistemas que integra: Stremio, scrapers, CloudStream, SkyStream y Vega
 ├── Extensiones oficiales: repos .hiki y .cs3
+├── Fuentes compatibles: mapa completo con conteos
 ├── La cadena de video: del tronco Mihon a AniZen y Hikari
 ├── Cómo elegir hoy: criterios, compatibilidad y riesgos
 ├── Cobertura de formatos de lectura y video (enriquecimiento)
@@ -105,9 +106,44 @@ Cómo se añade: pestaña Extensions → *Add Hikari repo* → pegar la URL del 
 
 `codegeasse-cloudstream-repos` publica su `repo.json` apuntando a una lista con **34 proveedores** al corte (entre ellos AniKageProvider, AnikotoProvider, Anime4iProvider, AnimeKhorProvider, AnimeXinProvider y AninekoProvider). La instalación es verificada por checksum y cada proveedor se puede instalar o desinstalar con un toque, persistiendo entre reinicios.
 
+## Fuentes compatibles: mapa completo más allá de los repos oficiales
+
+Que una fuente sea compatible con Hikari no lo declara esta pieza: lo declara el ecosistema que la publica. El mapa siguiente se contó y se contrastó el 1 de enero de 2027 contra los listados públicos enlazados (no contra documentación memorizada), y cada fila caduca con el primer cambio de su repo:
+
+| Ecosistema | Fuentes compatibles (conteo verificado al corte) | Dónde está la lista viva | Límite de esta ficha |
+|---|---|---|---|
+| `.hiki` oficiales de Hikari | **205 plugins**: 154 solo `movie`, 47 `series,movie`, 4 `movie,tv` | El `repo.json` del repo oficial `hikari-extensions` enlazado en §Enlaces | Sin idioma ni marca de adulto por plugin |
+| `.cs3` oficiales Codegeasse | **34 proveedores** | La lista `plugins.json` a la que apunta su `repo.json` enlazado | Instalación verificada por checksum, no catálogo de contenidos |
+| `.cs3` de comunidad (muestreo) | Repos públicos localizados por búsqueda en GitHub: `phisher98/cloudstream-extensions-phisher` (★592), `hexated/cloudstream-extensions-hexated` (★396), `NivinCNC/CNCVerse-Bridge` (★252, puente de extensiones CloudStream hacia Stremio y otras plataformas), `CakesTwix/cloudstream-extensions-uk` (★194), `ImZaw/cloudstream-extensions-arabic` (★86) y `HatsuneMikuUwU/AnimeX` (★47) | GitHub, búsqueda «cloudstream extensions» | Muestreo por actividad, no censo: cada repo es de su autor y puede morir sin aviso |
+| Vega | **74 entradas** en su `manifest.json` y **89 entradas** en su carpeta `providers/` (dos conteos distintos, ambos por API pública); existe además un `manifest-nsfw.json` separado | Repo `Zenda-Cross/vega-providers`; dentro de Hikari: Extensions → *Vega repos* | El manifesto no separa idiomas por proveedor en esta pasada |
+| Stremio | Sin conteo verificado por API en esta pasada: su catálogo vive en la web pública de addons y la ruta de datos probada devuelve la página HTML, no JSON | https://addons.strem.io y el repo `Stremio/stremio-addons` | Cada addon se juzga por su `manifest.json`; no hay lista curada de esta casa |
+| Scrapers universales | Sin lista posible: son reglas por sitio que escribe cada persona (plantilla trabajada en el README: modo HTML por selectores y modo JSON-API) | El propio README de Hikari, secciones de scrapers | Se rompen cuando el sitio cambia su marcado o su API |
+| SkyStream | **0 fuentes compatibles aún en Hikari** | Roadmap del README (etapa 3: *shims* pendientes) | Anunciado, no disponible |
+| Directorio comunitario Miyomi | Directorio de apps, extensiones y guías de manga/anime/novelas mantenido por la comunidad (categorías de software, extensiones compatibles con apps tipo Tachiyomi/Aniyomi/Dantotsu y guías); **Hikari no aparece como entrada en su código al corte** (búsqueda de «Hikari» en su repositorio: 0 resultados) | https://miyomi.app · `github.com/miyomiorg/Miyomi` | Recurso para contrastar el ecosistema; que una fuente figure allí no certifica compatibilidad con Hikari |
+
+La misma familia de proveedores aparece en dos ecosistemas a la vez (hay nombres `phisher-…` tanto en el repo `.hiki` oficial como en repos `.cs3` de comunidad): contarlos dos veces como si fueran dos casas distintas sería inflar el mapa. Por eso el conteo honesto es por ecosistema (205 / 34 / 74-89 / catálogo web), nunca sumado en un titular único.
+
 ## La cadena de video: del tronco Mihon a AniZen y Hikari
 
-La cadena que se ficha en la Publicación 23 sigue vigente al corte, y Hikari se sitúa frente a ella así:
+La cadena que se ficha en la Publicación 23 sigue vigente al corte, y Hikari se sitúa frente a ella así. Lista completa de predecesores reunidos de esa sección (con su evidencia y su estado al 31-dic-2026, tomados de la Publicación 23 sin duplicar sus fichas):
+
+| # | Predecesor | Qué es en la cadena | Parentesco y su evidencia | Licencia / estado (Pub. 23) |
+|---|---|---|---|---|
+| 1 | Tachiyomi | Lector original del que salen Mihon y la línea SY | Tronco retirado del que declaran partir Mihon y Aniyomi | Retirado |
+| 2 | Mihon | Tronco de lectura activo | Aniyomi declara basarse en Mihon | Apache-2.0 · v0.21.3 (2026-10-25) |
+| 3 | TachiyomiSY | Línea SY de lectura que sostiene la rama de video | Ficha en la Publicación 23 §Reconocimiento y en la 24 (ShinKu) | Apache-2.0 (línea SY) |
+| 4 | Komikku | Lector de manga de la organización `komikku-app` | Misma organización que Anikku; el tronco de lectura más frecuente al corte (Pub. 23) | Apache-2.0 |
+| 5 | ShinKu | Rama SY con nombre propio de esta casa | Ficha completa en la Publicación 24; reconocimiento en la 23 | Apache-2.0 |
+| 6 | Aniyomi | El puente: lectura y video en una sola app | Declarado en su README sobre Mihon; archivado en septiembre de 2026 | Apache-2.0 · v0.18.2.1 (2026-09-14) · archivado |
+| 7 | Animiru | Fork de video puro que cambió la licencia | Fork directo en grafo de Aniyomi; uno de los 2 respaldados por su página oficial | GPL-3.0 · v0.20.1.2 |
+| 8 | Anikku | Video dentro de la casa Komikku | Declarado en README sobre Aniyomi; AniZen lo acredita como fundación junto a Aniyomi | GPL-3.0 · v0.2.1 |
+| 9 | Animetail | Híbrido que mantuvo manga y video | Fork directo en grafo de Aniyomi; segundo respaldado oficial | Apache-2.0 · v0.20.4.0 (2026-08-05) |
+| 10 | Tadami | Fork directo que añadió novela al video | Fork directo en grafo de Aniyomi (no confundir con otro «Tadami» prototipo) | Apache-2.0 · v0.73-Rewind |
+| 11 | AniZen | Cliente de video declarado sobre Aniyomi y Anikku | Declarado en README; ficha completa en la Publicación 23 | Apache-2.0 · v1.2.1 |
+| 12 | SA-San49/AniZen | Fork en grafo de AniZen creado el 25-ago-2026 | Antecedente en grafo del renombre a Hikaru (rama `rebrand/hikaru` en su repo) | Apache-2.0 · releases sep-2026 |
+| 13 | Hikaru | Pariente cercano que adoptó el modelo de presentación (declarar base, licencia y créditos) | Declarado sobre Aniyomi y Anikku; vínculo operativo con AniZen inferido y documentado en la Pub. 23, no declarado por su portada | Apache-2.0 · v0.6.001 · `minSdk = 26` |
+
+Ninguno de los trece es padre de código de Hikari —su grafo no tiene campo `parent`—: son los predecesores de la **tarea** (un cliente de video sobre extensiones). Los predecesores **funcionales** de Hikari, lo que integra sin haberlo creado, quedan fichados en la sección de ecosistemas: Stremio (addons por URL), scrapers universales (reglas por sitio), CloudStream `.cs3`, SkyStream (anunciado) y Vega (módulos CommonJS embebidos). Confundir ambas listas —sumar ecosistemas como si fueran forks, o forks como si fueran fuentes— es exactamente el error de interpretación que esta pieza corrige.
 
 ### El tronco: Mihon (lectura)
 
@@ -151,14 +187,38 @@ Hikari interesa a quien ya usa varios ecosistemas y quiere una sola interfaz par
 
 El censo completo de extensiones en español de Project Nox (manga 152 · anime 45 · novela 25) vive en `25-censo-project-nox-espanol.md`. Hikari no consume extensiones de Project Nox directamente; el censo se enlaza aquí como referencia del ecosistema de video que sí usa AniZen y Aniyomi.
 
-## Tutorial de evaluación responsable en casa
+## Tutorial de evaluación responsable en casa: configuración por tipo de perfil
 
-1. Define la tarea: «quiero ver un video autorizado» o «quiero comparar ecosistemas».
-2. Instala solo desde la página de releases del repositorio citado.
-3. Anota versión, fecha y tipo de licencia (Hikari publica «Other», no una licencia SPDX cerrada).
-4. Prueba con un video local o una fuente cuya autorización ya conozcas.
-5. Revisa los registros de la app (Ajustes → Logs & diagnostics) si algo falla.
-6. Cierra la decisión con la frase completa: versión, fecha, fuente del paquete y qué quedó fuera sin comprobar.
+Antes de cualquier perfil, la comprobación de papel de siempre: define la tarea («quiero ver un video autorizado» o «quiero comparar ecosistemas»), instala solo desde la página de releases del repositorio citado, anota versión, fecha y tipo de licencia (Hikari publica «Other», no una licencia SPDX cerrada), y prueba primero con un video local o una fuente cuya autorización ya conozcas. En todas las rutas siguientes, *Extensions* es la pestaña de piezas de puzzle de la barra inferior; todo lo que se instala aparece al momento en Home y Search.
+
+### Perfil A — Solo lo oficial (los dos repos del propio Hikari)
+
+1. Extensions → *Add Hikari repo* → pega la URL del `repo.json` oficial `.hiki` (o el enlace corto `github.com/owner/repo`: la app encuentra el `repo.json` sola).
+2. Toca la tarjeta del repo y pulsa *Install* en una o dos extensiones concretas (por ejemplo, Anime4i o Anime del conteo de la sección de extensiones oficiales).
+3. Repite con *Add CloudStream repo* y la URL del `repo.json` `.cs3` oficial si quieres la segunda capa.
+4. Verificación: abre Home y Search; reproduce un contenido de cada capa instalada. Riesgo de configuración: bajo. Riesgo de contenido: el de cada proveedor elegido, no el de la app.
+
+### Perfil B — Anime por extensiones
+
+Parte del Perfil A y elige por `tvTypes`, no por el nombre: en el listado `.hiki` al corte, los de anime con serie y película son los `series,movie` (47 de 205; por ejemplo AniKoto v2 o Anime4i v2), y en el `.cs3` oficial hay 34 proveedores con varios de anime por nombre (AniKageProvider, AnikotoProvider, AnimeXinProvider…). Como el `repo.json` no declara idioma por plugin, la verificación es de oído: reproduce un primer episodio, anota el idioma real visto y la fecha, y solo entonces decides si esa fuente es «en español» para tu uso. El nombre del proveedor no es la evidencia.
+
+### Perfil C — Un addon de Stremio propio
+
+Extensions → *Add Stremio addon* → pega la URL del addon, que debe servir su `manifest.json`: sin manifiesto no hay alta, por muy buena que sea la dirección. Verifica en este orden: que el addon se anuncia, que su catálogo carga, que la búsqueda responde y que el stream trae cabeceras y subtítulos si los necesita. Cada addon es una fuente distinta; instalar tres no suma una sola confianza.
+
+### Perfil D — Tu propio scraper en modo HTML
+
+Extensions → *Add scraper* → pega tu JSON de reglas: `name` y `baseUrl`, `homeUrl`, `catalogs` (id, nombre, tipo `movie`/`series`), `search` con selectores (`item`, `title`, `href`, `poster`; `elemento@atributo` lee un atributo en vez del texto), `detail` (título, póster, sinopsis), `episodes` (URL, ítem, número, enlace) y `streams` (`video`, `m3u8` o `iframe`, seguido recursivamente). Pruébalo primero contra un sitio de contenido propio o autorizado y guarda tu JSON con su fecha: cuando el sitio cambie su marcado, el scraper se rompe y esa fecha es la que te dice desde cuándo.
+
+### Perfil E — Tu propio scraper en modo JSON-API (para SPA)
+
+Si el sitio es una aplicación de una sola página, su HTML viene vacío y hay que hablar con su API: añade el bloque `api` con `base`, `headers` (`Origin`, `Referer`, `User-Agent`, `Accept`: muchas APIs rechazan sin ellos), `catalogs`, rutas de home/búsqueda/detalle/episodios/streams, claves de respuesta (`searchResults`, `detailData`, `episodesItems`, `streamsSources`…), parámetros de paginación con máximo de páginas, idiomas a probar (`sub,dub`) y, si la API va tras Cloudflare, su `proxy` de respaldo. El README trae una configuración completa de enseñanza (JustAnime): úsala para entender la estructura campo a campo, no como fuente viva garantizada, porque la API de un sitio cambia sin avisar.
+
+### Perfil F — IPTV/M3U y Vega
+
+Para televisión en vivo: instala un proveedor M3U/IPTV del repo `.hiki` oficial (los hay con ese nombre en el listado) o tu propia lista como fuente del reproductor; no hay guía electrónica propia declarada, así que el canal se comprueba uno a uno. Para Vega: Extensions → *Vega repos* (el repo oficial ya viene cargado) → *Install* junto a un proveedor (el README cita AniKoto, 4KHDHub y Showbox como ejemplos); otro repo de Vega se añade pegando la URL de su `manifest.json` o el nombre corto `vega`. Los proveedores Vega son módulos CommonJS que la app ejecuta en un motor embebido.
+
+Cierre de cualquier perfil: si algo falla, la app guarda sus propios registros en el dispositivo (Ajustes → Logs & diagnostics: dos logs rotativos y un crash log con las últimas 300 líneas); comparte el fichero concreto en vez de una captura. Y cierra la decisión con la frase completa: versión, fecha, fuente del paquete instalada y qué quedó fuera sin comprobar.
 
 ## 🧾 Lo que se probó
 
@@ -218,6 +278,7 @@ Remate propio: quien nombra reproductor, ecosistema y fuente por separado ya ha 
 ## 🗒️ Notas al pie
 
 - (1-ene-2027) Del corte: la ficha de Hikari se releyó contra la API pública de GitHub por segunda vez el 1 de enero de 2027 (★259, 14 bifurcaciones, creada 2026-08-16, último push 2026-12-30, licencia NOASSERTION, 4 incidencias abiertas, rama `main`); el README completo se leyó en la misma pasada, incluidas sus secciones de extensiones oficiales, modos de scraper, roadmap y build.
+- (1-ene-2027) De la segunda pasada de completado: la lista de predecesores se reunió de la cadena ya fichada en la Publicación 23 (tabla de la cadena y reconocimiento de TachiyomiSY/Komikku/ShinKu) sin duplicar sus fichas; el tutorial por perfiles se escribió desde los pasos literales del README (pestaña Extensions, modos HTML y JSON-API, perfiles de repo); y el mapa de fuentes compatibles se contó el mismo día contra los `repo.json` públicos (205 `.hiki`, 34 `.cs3`), el manifiesto y el directorio de Vega (74 entradas declaradas; 89 en su carpeta de proveedores), la búsqueda pública de repos `.cs3` de comunidad y el directorio comunitario Miyomi (sin entrada de Hikari en su código al corte, verificado por búsqueda: 0 resultados). La búsqueda web general no estaba disponible en el entorno de esta pasada; toda fuente citada se verificó por API de GitHub el mismo día.
 - (1-ene-2027) De los conteos: los 205 plugins `.hiki` (154 `movie`, 47 `series,movie`, 4 `movie,tv`; familias `phisher-` 71, `cncverse-` 34) y los 34 proveedores `.cs3` son conteos propios de esa fecha sobre los `repo.json` públicos enlazados; caducan con el primer commit posterior de esos repos.
 - (1-ene-2027) Pendiente declarado: esta pieza existe hoy solo en versión pública; sus variantes META y PRIVADA, y la prueba de la app en un dispositivo concreto, quedan para su pasada individual siguiente, sin darlas por hechas.
 
