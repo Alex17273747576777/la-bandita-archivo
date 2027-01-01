@@ -832,6 +832,326 @@ La política cambia por versiones: se cita la FAQ con su fecha (hoy 17-dic). Lo 
 
 No se afirma nada sobre 2027 más allá de lo publicado: la expansión global está anunciada, sin fecha exacta.
 
+---
+
+# La Bandita 303 · Resumen de la verificación (una página)
+
+*Lo esencial de la 16, condensado para releer.*
+
+---
+
+## 1 · Los hechos
+
+- Rige desde el 30-sep-2026 en Brasil, Indonesia, Singapur y Tailandia; global en 2027.
+- Completa: 25 USD. Limitada: gratis, 50 dispositivos.
+- Android 8+ en dispositivos certificados, tiendas participantes.
+- ADB y ROM sin GMS: sin cambios. Flujo avanzado: una vez, 24 h, biometría.
+
+## 2 · Los matices
+
+- El sideloading no desaparece: se añaden pasos. Empresas gestionadas, exentas.
+- La identidad es el requisito para la distribución completa.
+
+## 3 · El debate, en dos líneas
+
+- Google: seguridad y responsabilidad (más malware en el sideloading).
+- Críticos (F-Droid, EFF, Keep Android Open): exclusión del software libre, posible censura, fricción.
+- Sin demostrar aún: el impacto final.
+
+## 4 · Tu acción, según quién seas
+
+- Tiendas: nada. Sideloadeas: flujo una vez o ADB. Desarrollador: registra. Empresa: canal gestionado. ROM propia: nada.
+
+## 5 · En esta casa (medido)
+
+Fuente oficial 2026-12-17; debate del borrador 28-jul, así marcado.
+
+---
+
+# La 304 · Detalles técnicos: verificador, servicios de Google y dispositivos
+
+*Cómo encaja la pieza en el sistema, sin ser ingeniero de Android.*
+
+---
+
+## 1 · Las piezas
+
+- **Android Developer Verifier**: vía Google Play services; comprueba instalaciones.
+- **Play services**: el paquete que Google actualiza en dispositivos certificados.
+- **La tienda**: entrega la app (Play u otras participantes).
+- **El APK**: paquete firmado del desarrollador.
+
+## 2 · El flujo técnico (simplificado)
+
+1. Descargas un APK.
+2. Se comprueba: firma + registro del desarrollador.
+3. Registrado: instala. Si no: bloqueo o flujo avanzado.
+4. El aviso de «no verificado» sigue visible aunque instales.
+
+## 3 · Qué NO se comprueba
+
+- El contenido, la calidad ni la seguridad real de la app.
+
+Solo firma y registro: no certifica que no sea malware, sino quién firma.
+
+## 4 · Por qué «dispositivo certificado»
+
+- Tiene servicios de Google (ahí vive el verificador); una ROM sin GMS no lo tiene y no aplica.
+- Certificado no significa actualizado: puede seguir certificado sin recibir novedades.
+
+## 5 · El detalle del formulario
+
+- Fase inicial: móviles y tablets en las regiones seleccionadas.
+- Otras formas (TV, reloj, coche): registrar recomendado; inicial solo móvil/tablet en esas regiones.
+
+## 6 · En esta casa (medido)
+
+De la FAQ oficial del 17-dic-2026 (entradas de 2025 y 2026).
+
+---
+
+# La 305 · Caso práctico: instalar un lector open source en un teléfono certificado
+
+*Instalar ShinKu desde GitHub en un teléfono certificado, con política o sin ella.*
+
+---
+
+## 1 · El caso
+
+Instalar ShinKu (GitHub) en un teléfono certificado: con política en mi región depende del registro; sin ella (hasta 2027) o con ADB, normal.
+
+## 2 · Los pasos
+
+1. Descarga el APK del release oficial (`arm64-v8a` suele ser el tuyo).
+2. Verifica (parte 101): paquete, firma, hash.
+3. Al instalar, si avisa «no verificado»: flujo avanzado (una vez, 24 h) o ADB (`adb install`).
+4. Abre la app y comprueba la versión.
+
+## 3 · Las decisiones
+
+| Situación | Decisión |
+|---|---|
+| Solo leo en el teléfono | flujo avanzado una vez |
+| Tengo PC | ADB |
+| Mi región no tiene la política aún | nada (por ahora) |
+| No quiero el aviso | no existe: siempre avisa |
+
+## 4 · Las trampas
+
+- Bajar el APK de un canal raro, instalar el x86_64 en un ARM (`Exec format error`) o saltarse la verificación de firma.
+- Desactivar el flujo después y que las actualizaciones fallen.
+
+## 5 · En esta casa (medido)
+
+ShinKu: open source (Apache-2.0), APKs por arquitectura; su memoria pide verificar builds. Le aplica la verificación como a cualquier app.
+
+## 6 · Ejercicio de hoy
+
+Con una app tuya: APK: ______ Firma: ______ Resultado: ______
+
+---
+
+# La 306 · Tu decisión, en tres preguntas
+
+*Qué hacer con esto, según tu caso.*
+
+---
+
+## 1 · Las tres preguntas
+
+1. ¿Sideloadeas? No → **no hagas nada**. Sí → sigue.
+2. ¿Puedes usar un PC con ADB? Sí → **ADB**. No → sigue.
+3. ¿Vale configurar el flujo una vez (24 h)? Sí → **flujo avanzado**. No → solo tiendas.
+
+## 2 · Si eres desarrollador
+
+1. ¿Distribuyes a desconocidos? → completa (25 USD) o limitada (50 dispositivos).
+2. ¿Tienes cuenta de Play? → registra desde ahí.
+3. ¿Tienes CI? → automatiza con las APIs.
+4. ¿Tu clave está segura? → si no, no habrá registro.
+
+## 3 · La tabla final
+
+| Eres | Haz |
+|---|---|
+| Usuario de tiendas | nada |
+| Sideloader | ADB o flujo (24 h) |
+| Desarrollador | registra paquetes |
+| Empresa | canal gestionado |
+| ROM propia | nada |
+
+## 4 · La regla de oro
+
+Decide una vez, documenta tu decisión y no la cambies por un titular.
+
+## 5 · En esta casa (medido)
+
+Sin hechos nuevos: los del 17-dic como decisión práctica.
+
+---
+
+# La 307 · Seguridad y libertad: cómo pensar el equilibrio (sin bandos)
+
+*Dos bienes reales en tensión; esto la ordena sin elegir bando.*
+
+---
+
+## 1 · La balanza, con Feynman
+
+- **Seguridad**: que nadie te estafe con una app falsa.
+- **Libertad**: instalar lo que quieras sin pedir permiso.
+
+Ninguno vale cero: solo seguridad no instalaría nada sin permiso; solo libertad, malware sin aviso. El debate: cuánto de cada uno y con qué mecanismo.
+
+## 2 · Qué dice cada lado (hechos)
+
+- **Google**: la verificación pone responsabilidad detrás de las apps; el sideloading sigue con pasos.
+- **Críticos**: la identidad obligatoria excluye a quien no la puede dar; controlar quién publica puede ser censura.
+- **Ambos coinciden**: el sideloading no desaparece, ADB sigue y las ROM sin GMS no se ven afectadas.
+
+## 3 · Cómo se evalúa un mecanismo (no una intención)
+
+1. ¿Resuelve el malware? → no del todo sabido. 2. ¿Coste? → medible: 24 h, 50 dispositivos, 25 USD. 3. ¿Alternativa más barata? → abierta (avisos vs. bloqueos). 4. ¿Reversible? → flujo del usuario; registro del desarrollador.
+
+## 4 · La trampa de los bandos
+
+- «Es el mal» no explica el malware de sideloading; «tiene razón» no explica el freno al software libre anónimo.
+- Lo mejor: qué dato falta para decidir → la lista de la 283.
+
+## 5 · En esta casa (medido)
+
+Sin partido: hechos fechados, posturas con origen, pregunta abierta con hueco declarado.
+
+---
+
+# La 308 · Otras plataformas: cómo lo hacen iOS, Windows y Linux
+
+*Comparar qué es normal. (Datos generales; manda cada documentación.)*
+
+---
+
+## 1 · iOS
+
+- Fuera de la App Store: cuenta de desarrollador o herramientas, con certificados que caducan.
+- La UE abrió tiendas alternativas con la ley de mercados digitales. Es el más restrictivo por defecto.
+
+## 2 · Windows
+
+- SmartScreen («Windows protegió tu PC») avisa; firmar reduce avisos.
+- Hay «ejecutar de todas formas», con confirmación.
+
+## 3 · macOS
+
+- Gatekeeper: aviso para apps no notarizadas; se permite en Ajustes, con paso manual.
+- Más fricción que Windows, menos que iOS.
+
+## 4 · Linux
+
+- Sin verificación central: tu distro (repos firmados); un binario suelto lo instalas tú.
+- El más libre por defecto, y el que más responsabilidad exige.
+
+## 5 · La comparación
+
+| Sistema | Por defecto | Para instalar algo externo |
+|---|---|---|
+| iOS | muy cerrado | cuenta de desarrollador o tienda alternativa (UE) |
+| Android (con política) | medio | flujo avanzado / ADB / registro |
+| Windows | aviso | «ejecutar de todas formas» |
+| macOS | aviso | ajuste manual |
+| Linux | abierto | tú decides |
+
+Android queda en medio: ni el más cerrado ni el más abierto.
+
+## 6 · En esta casa (medido)
+
+Detalle general y cambiante: se cita para comparar, no como ley.
+
+---
+
+# La 309 · Cierre de la verificación: lo que se puede afirmar hoy
+
+*El último resumen, con las fechas al lado y los huecos dichos.*
+
+---
+
+## 1 · Lo que se puede afirmar (17-dic-2026)
+
+- Rigen en 4 países desde el 30-sep-2026; global en 2027. Completa: 25 USD; limitada: 50 dispositivos, sin ID.
+- ADB y ROM sin servicios de Google, sin afectar. El flujo de 24 h es la vía del usuario.
+
+## 2 · Lo que es hipótesis
+
+- El impacto real en el software libre y si el flujo basta para el usuario normal.
+- El porcentaje de malware no verificado (la cifra de Google no tiene auditoría independiente).
+
+## 3 · Lo que no se sabe y no se inventa
+
+- Fechas exactas de la expansión 2027, evolución del coste y conclusiones de las investigaciones de competencia.
+
+## 4 · Las correcciones que hizo esta serie
+
+- El borrador del 28-jul daba la fecha como futura: hoy rige. Decía 20 dispositivos: hoy la FAQ dice 50. Cada corrección lleva fuente y fecha.
+
+## 5 · La frase final
+
+Una política no se juzga por el titular, sino por lo medido: qué bloquea, qué permite, a qué coste y qué falta.
+
+---
+
+# La 310 · Las fuentes de esta serie, explicadas una por una
+
+*Qué es cada fuente y cómo usarla, para verificar sin fiarte de mi palabra.*
+
+---
+
+## 1 · Las que leí hoy (17-dic-2026)
+
+**1 · Página oficial (`Developer/developer-verification`)**: programa, cronología y caminos; 30-sep ya pasada, global en 2027, cuentas y flujo. Es la que manda.
+
+**2 · FAQ oficial (`Developer/developer-verification/guides/faq`)**: preguntas fechadas; 25 USD, 50 dispositivos, ADB sin espera, exenciones y guía open source. Cada dato lleva «Last updated».
+
+**3 · Blog de Android Developers (jun-2026)**: anuncio de regiones desde el 30-sep; contexto de región y fecha.
+
+## 2 · Las que cito del borrador (28-jul) y NO re-abrí hoy
+
+- Jason Bayton (análisis empresarial); Technology y The Hacker News (reportes de la fecha); foro de F-Droid, la EFF y Keep Android Open (críticas).
+- Se citan sin reabrir hoy.
+
+## 3 · Cómo evalúo una fuente
+
+1. ¿Primaria (el proyecto) o secundaria (un medio)? 2. ¿Tiene fecha? 3. ¿Coincide con otra? 4. ¿Qué interesa a quien la escribe?
+
+## 4 · Por qué la fuente primaria manda
+
+Porque puede cambiar el hecho: un medio resume mal; la página oficial es lo que Google aplica (leída dos veces: página y FAQ, con fechas).
+
+## 5 · En esta casa (medido)
+
+Página y FAQ leídas hoy; debate, no re-abierto. Dato con origen se corrige; sin origen, se queda mal.
+
+---
+
+# La 311 · Una carta para quien mantiene una app
+
+*Para quien lee esto con su proyecto abierto: lo que importa, en orden.*
+
+---
+
+Si mantienes una app, la política te pide, sin ruido:
+
+1. **Decide**: completa (25 USD, todos) o limitada (gratis, 50 dispositivos): la de tu caso.
+2. **Registra** cada paquete con su clave de firma; sin clave no hay registro.
+3. **Guarda la clave** como el activo más valioso de tu proyecto.
+4. **Documenta** la decisión en el README: que tus usuarios sepan qué esperar.
+5. **Automatiza** si tienes CI: las APIs existen.
+6. **Sin pánico** con los titulares: el sideloading sigue, con pasos.
+
+Y lo principal: la confianza viene de la transparencia, no de la verificación. Un paquete registrado que miente sigue mintiendo: verifica quién firma, no si es bueno; eso lo decides tú. Proyecto pequeño sin identidad: quedan la limitada y el flujo de tus usuarios, fricción con alternativas, no el fin.
+
+Si te parece injusto, dilo donde se decide, con fecha y número: primero medir, después opinar. Orden sin herramienta que la mida no entra en el acta: mide qué te cambia y decide con eso. Si cambia la política, se vuelve a medir. Con eso queda dicha. Bien dicha.
+
+---
+
 ## 🧾 Lo que se probó
 
 - Leídas hoy (2026-12-17) la fuente primaria Developer/developer-verification y su FAQ Developer/developer-verification/guides/faq con las fechas de cada entrada.
@@ -902,4 +1222,4 @@ Remate propio: la puerta nueva no prohíbe entrar; cobra peaje en paciencia.
 
 #LaBandita #SoftwareLibre #publicacion #verificacion #desarrolladores #android #cambio #verdad
 
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 303 · Resumen de la verificación (una página). El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+**Nota de recorte para Meta (corregida 2027-01-01):** las partes 303-311, ausentes en la versión corta anterior, se restauran condensadas antes del cierre, con todos sus encabezados y datos (fechas, 25 USD, 50 dispositivos, cuentas, APIs y fuentes por nombre, sin URLs). Recorte declarado: la 310 se resume por fuente (nombres sin dominios) y la carta de la 311 a sus pasos y cierres; ajuste a ≤47900 car.: se condensan frases de 304-311 sin perder encabezados, fechas, 25 USD, 50 dispositivos, cuentas ni APIs, ni repetir matices de 276-302; el cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada de esta carpeta.
