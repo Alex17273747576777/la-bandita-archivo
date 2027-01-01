@@ -1448,3 +1448,10 @@ Remate propio: la técnica se aprende en un día; el permiso se pide antes.
 
 **Nota de la versión privada (15-dic):** 0 enlace(s) se citan por nombre por no ser fuente oficial; la lista completa está en la versión pública.
 
+
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 50.491 caracteres (PRIVADA), dentro del rango de la casa; las cifras de repos que cita «Lo que se probó» son de la API del 2026-12-31 (estrellas, licencia y último push), no de hoy, y caducan con su propia vigencia.
+- (1-ene-2027) Del método: el tutorial práctico es su «Ejercicio de hoy»; y su límite propio se mantiene: lo legal se da como orientación general, no como asesoría, y se prueba en el teléfono y el país de cada lector («Shizuku presta permisos de shell; no es root» es su afirmación central, no una garantía por aparato).
+- (1-ene-2027) De las variantes: la adaptación META queda en 47.927 caracteres, a 73 del límite de 48.000, y por eso no suma estas notas; su medida queda constatada aquí.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-31 (hasta el 2027-01-30); las cifras de repos se re-miden antes de re-publicar, como ya manda su «Actualización».
