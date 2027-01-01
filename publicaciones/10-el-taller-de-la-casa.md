@@ -1390,6 +1390,13 @@ Remate propio: un espejo que no miente vale más que un informe que promete.
 
 ---
 
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 51.773 caracteres (pública), dentro del rango de la casa; «Lo que se probó» midió al iniciar (2026-12-15, parte 138) y ejecutó el espejo con su autoprueba (12 comprobaciones, 0 fallos) y una pasada real de 13 repos, sin dar un total de la pieza: ambas constataciones se conservan sin mezclar.
+- (1-ene-2027) Del método: el tutorial práctico de esta pieza son sus «Ejercicio de hoy» por parte y su sección de instalación del taller en otro teléfono; una compuerta, en su propia definición, es una comprobación que detiene la línea si no pasa.
+- (1-ene-2027) De los huecos: al inicio faltaban el vigía, las compuertas y el acta, y hoy su propia introducción las explica como herramientas de la casa; aquel hueco se conserva como histórico y sigue en pie el de no haberse probado en otros aparatos.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-01-13), con medida por `wc -m` y molde en cada añadido, como ya manda su «Actualización».
+
 ## 📇 Índice de emojis
 
 Los emojis de esta pieza, en orden de aparición:

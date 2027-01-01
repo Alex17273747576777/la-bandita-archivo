@@ -1269,6 +1269,10 @@ Remate propio: un espejo que no miente vale más que un informe que promete.
 
 ---
 
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 47.224 caracteres en esta adaptación META, dentro de su límite de 48.000 (la pública mide hoy 51.773). Tutorial práctico: los «Ejercicio de hoy» por parte y la instalación del taller en otro teléfono. Vigencia: 30 días desde el 2026-12-15.
+
 ## 📇 Índice de emojis
 
 Los emojis de esta pieza, en orden de aparición:
