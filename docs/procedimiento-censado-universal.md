@@ -1,6 +1,10 @@
 # Procedimiento de Censado Universal — La Bandita Archivo
 
-> **Objeto:** Establecer un método normativo obligatorio para la realización de censos de extensiones y recursos en todas las publicaciones del proyecto La Bandita, garantizando coherencia metodológica, límites de tamaño, ausencia de URLs de sitios de lectura y trazabilidad completa. Este documento fusiona todas las anotaciones, reglas y resultados obtenidos hasta la fecha (publicaciones 25, 24, 23, 27, y los commits asociados) y aplica el método Feynman para su expansión al máximo detalle.
+> **Objeto:** Establecer un método normativo obligatorio para la realización de censos de extensiones y recursos en las publicaciones del proyecto La Bandita **a las que les corresponda por tema**, garantizando coherencia metodológica, límites de tamaño, ausencia de URLs de sitios de lectura y trazabilidad completa.
+>
+> **ACTUALIZACIÓN OBLIGATORIA (2027-01-01, orden expresa del dueño):**
+> 1. **PROHIBIDO anexar bloques universales («Cobertura de formatos de lectura y video» o «Censo del Proyecto Nox») a publicaciones no relacionadas o en exceso.** La nota `Cobertura de formatos de lectura y video` fue **eliminada por completo** de `publicaciones/` (0 ocurrencias; commits `5a7140591` y limpieza 2027-01-01 sobre `25` y `27-hikari`). El bloque `## Censo del Proyecto Nox` solo vive en las piezas relacionadas (18 archivos tras retirar el bloque duplicado de `13/22/24-META.md`) y nunca debe añadirse a piezas ajenas ni inflar una `-META.md` por encima de **48.000 caracteres**.
+> 2. **Prohibición de Python en entornos limitados (Norma Permanente 1, 2026-12-31):** las referencias históricas de este documento a `python3` / `censo_universal.py` / `build_censo.py` quedan **derogadas** para ejecución en entornos con recursos limitados; todo script operativo debe escribirse en **shell/awk/C/C++/Rust** ligeros sin bibliotecas externas (Norma 2).
 
 ---
 
@@ -35,7 +39,7 @@
    - Anime: es (46).
    - Novela: Español (25).
    - Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
-7. **Tabla “Cobertura de formatos de lectura y video”** (14 categorías) con principio metodológico: *la anotación de formato no certifica procedencia ni autorización; el dato procede del README cuando lo declara y, cuando no, se marca como hueco*.
+7. **Nota histórica — Tabla “Cobertura de formatos de lectura y video” (RETIRADA el 2027-01-01):** no debe insertarse en nuevas publicaciones ni al final de listas. Se conserva solo como referencia documental en el historial de Git.
 
 ### 2.2. Commit history relevante (resumen)
 
@@ -79,7 +83,7 @@
 | **3. Cálculo de estadísticas** | Contar `nsfw`, rangos de versión, distribución de idiomas `src_lang`, `sources/entry` min/max/promedio. | `collections.Counter`, `min`, `max`, `sum`. | Objeto `stats` con todos los números (ver sección 2.3). |
 | **4. Redacción del censo maestro** | Generar `25-censo-project-nox-espanol.md` (o análogo para cada publicación) con: resumen global, tablas por medio, categorización, datos adicionales. | Plantilla markdown (ver `gen_censo_md.py`). | Archivo `.md` ~27 k caracteres (para pub 25). |
 | **5. Bloque resumido** | Fragmento de ≤ 1 k caracteres que se inyecta al final de cada versión de publicación (pública, META, PRIVADA). Incluye los indicadores obligatorios (total, dedicado, general, nsfw, versiones, idiomas, fuentes/entrada). | Extracción del paso 3 + formato markdown. | Bloque de texto listo para `append`. |
-| **6. Inserción en ficheros** | Añadir al final de cada `.md` de la publicación (todas sus variantes) los dos bloques obligatorios: <br>• `## Censo del Proyecto Nox` <br>• `## Cobertura de formatos de lectura y video` (tabla de 14 renglones + principio metodológico). | `grep` para detectar si ya están presentes; si no, `cat ... >> archivo`. | Todas las piezas contienen ambos bloque (validado en sub‑agente). |
+| **6. Inserción selectiva (actualizado 2027-01-01)** | **NO** insertar bloques universales en todas las piezas ni añadir `Cobertura de formatos de lectura y video`. Solo referenciar `25-censo-project-nox-espanol.md` en piezas directamente relacionadas con extensiones Project Nox, respetando el tope META ≤ 48.000 caracteres (`wc -m`). | `git grep` + `wc -m`. | 0 bloques indebidos y 0 META > 48.000 caracteres. |
 | **7. Validación de límites** | Medir tamaño final con `wc -c`; asegurar que META ≤ 48 k, público/privada 50 k‑84 k. Si se supera, recortar el bloque resumido (eliminar algunas líneas de estadísticas secundarias, mantener las obligatorias). | `wc -c`. | Tamaños verificados (META 31 613 c, pública 81 342 c, privada 56 272 c). |
 | **8. Corrección de duplicados** | Buscar y eliminar columnas o encabezados duplicados (“Tipo de fuente (casa)” aparecido dos veces, “Nivel dedicado en ambas sedes principales” duplicado). | `grep -n`, `sed`. | Tree limpio, sin columnas repetidas. |
 | **9. Commit y push** | Commit firmado con mensaje `feat(...): …`; empujar a **GitHub** y **GitLab** `main`. | `git add`, `git commit -m "..."`, `git push github HEAD:main && git push gitlab HEAD:main`. | Historial versionado y backup remoto. |
@@ -95,12 +99,11 @@
 
 ## 4. Ejecución práctica (cómo aplicar a una nueva publicación)
 
-1. **Identificar los índices JSON** correspondientes al tema de la nueva publicación (manga, anime, novela, etc.).
-2. **Ejecutar** `python3 censo_universal.py --indices manga.json anime.json novel.json --ruta-salida ./publicaciones/`.
-3. **Revisar** que los bloques `## Censo del Proyecto Nox` y `## Cobertura de formatos de lectura y video` aparezcan al final de cada variante (pública, META, PRIVADA). Si ya existen, saltarse la inserción.
-4. **Verificar** `wc -c` en cada variante; si META > 48 k, recortar la tabla de formatos (quitar categorías no esenciales) o reducir el número de filas del censo.
-5. **Commit** con mensaje `feat(publicacionN): añade censo universal y cobertura de formatos`.
-6. **Push** a ambos remotos.
+1. **Identificar** si la publicación trata realmente de extensiones Project Nox (si no, **no** añadir ningún bloque ni referencia cruzada de censo).
+2. **Prohibido ejecutar Python en entornos limitados** (Norma 1): usar herramientas shell/awk/C/C++/Rust propias sin dependencias externas.
+3. **Revisar** que no exista ningún bloque `Cobertura de formatos de lectura y video` y que ninguna variante mezcle contenido de otra lista para rellenar.
+4. **Verificar** `wc -m` en cada variante (`-META.md` ≤ 48.000 caracteres); si una `-META.md` se pasa, condensar sin perder el cierre ni enlazar bloques redundantes.
+5. **Commit** descriptivo en español y **push** a **GitHub** y **GitLab** (`main`).
 
 *Automatización futura:* Se prevé crear un único script `censo_universal.py` que acepte la lista de índices y la carpeta de publicaciones, realizando todas las fases sin intervención manual, cumpliendo así el objetivo de “censos paralelos y universales”.
 

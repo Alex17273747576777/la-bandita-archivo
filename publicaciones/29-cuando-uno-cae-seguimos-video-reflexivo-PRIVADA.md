@@ -4,7 +4,6 @@ La Bandita · viernes 1 de enero de 2027
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
-├── Qué decide esta pieza y qué no decide
 ├── Ficha técnica del archivo analizado
 ├── Lo que se ve, clip a clip
 ├── Lo que se oye, línea a línea
@@ -14,7 +13,6 @@ La Bandita · viernes 1 de enero de 2027
 ├── 🧾 Lo que se probó
 ├── ⚖️ Veredicto
 ├── 🕳️ Huecos declarados
-├── 🔁 Actualización y vigencia
 ├── ❓ Preguntas frecuentes
 └── 🔗 Enlaces y 🗒️ Notas al pie
 
@@ -26,7 +24,7 @@ El sonido hace la mitad del trabajo. Dos modelos de transcripción automática (
 
 La idea central que ordena el montaje es sencilla y está en el contraste entre el texto de arriba y todo lo demás: a estos personajes no les llega ninguna señal luminosa. Les toca seguir. El vídeo no promete que la señal exista ni que el destino compense: pone rostros que han perdido algo al lado de una frase que se niega a tratar la caída como hipótesis («si») y la trata como fecha («cuando»). De eso trata esta pieza: qué se ve, qué se oye, quiénes son los que aparecen y por qué su presencia sostiene —o no sostiene— esa frase.
 
-## Qué decide esta pieza y qué no decide
+### Qué decide esta pieza y qué no decide
 
 Decide la lectura documental de este archivo concreto: su ficha técnica, la secuencia visible clip a clip con tiempos aproximados de extracción, las líneas de audio estables entre dos transcripciones automáticas y las que solo constan por subtítulo en pantalla, y la identificación visual de los personajes reconocibles en los frames. No decide ninguna afirmación religiosa ni metafísica: «señal», «destino» y «Dios» se tratan aquí como palabras del texto y del audio del vídeo, no como tesis que esta casa suscriba o refute. Tampoco certifica la autoría del montaje (el archivo trae un nombre de exportación de Facebook, sin créditos), ni la escena exacta de cada juego de la que sale cada clip, ni la trama completa de ninguna de esas obras: la identificación es visual y de personaje, con los límites declarados en Huecos.
 
@@ -122,7 +120,7 @@ El vídeo funciona porque hace exactamente lo que su rótulo niega: promete una 
 - **Sinopsis de las obras no reverificadas:** los arcos citados (duelo, búsqueda, redención) son el conocimiento público de esos personajes, no una relectura de fuentes en esta pasada; ninguna ficha de juego se presenta como verificada.
 - **Autoría y fuente del montaje desconocidas:** el archivo trae nombre de exportación de plataforma (`FB_VID_…`) sin créditos; no se afirma quién lo montó ni de qué publicación original procede.
 
-## 🔁 Actualización y vigencia
+### 🔁 Actualización y vigencia
 
 El artefacto analizado es fijo (un archivo de 52,46 segundos): su ficha no caduca con pushes porque no tiene repositorio. Lo que sí puede cambiar es cualquier identificación aquí declarada provisional (la pareja del juramento, la mujer de la barca, las escenas exactas): si una fuente primaria o una ficha verificada las nombra, la corrección se anota con su fecha en la sección que corresponda, sin reescribir esta lectura en silencio. Vigencia de esta ficha: la del archivo tal cual fue aportado el 2027-01-01; una reexportación distinta (otra duración, otro texto, otro orden de clips) es otro artefacto y se ficha de nuevo.
 
@@ -142,6 +140,9 @@ Porque el juramento sin miedo es una consigna, y con miedo confesado es una esce
 
 **¿El texto de arriba es del vídeo o lo añadió quien lo compartió?**
 Está incrustado en la imagen del archivo analizado (franja superior permanente en los diez frames extraídos), así que forma parte del artefacto tal como fue aportado; si otra copia lo trae distinto, es otra versión y se ficha aparte.
+
+**¿Se modificó el archivo original al extraer frames y audio?**
+No: todas las pasadas de `ffprobe`, `ffmpeg` y `whisper-cli` fueron de solo lectura sobre el adjunto original (3.858.468 bytes), escribiendo los derivados únicamente en el directorio temporal de trabajo.
 
 ## 🔗 Enlaces
 

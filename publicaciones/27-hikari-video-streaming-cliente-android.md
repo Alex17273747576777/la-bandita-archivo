@@ -11,7 +11,6 @@ La Bandita · 1 de enero de 2027
 ├── Fuentes compatibles: mapa completo con conteos
 ├── La cadena de video: del tronco Mihon a AniZen y Hikari
 ├── Cómo elegir hoy: criterios, compatibilidad y riesgos
-├── Cobertura de formatos de lectura y video (enriquecimiento)
 ├── Censo del Proyecto Nox (enriquecimiento)
 ├── Tutorial de evaluación responsable en casa
 ├── 🧾 Lo que se probó
@@ -166,22 +165,6 @@ El parentesco de Hikari con la cadena es, por tanto, **de tarea** (cliente de vi
 ## Cómo elegir hoy: criterios, compatibilidad y riesgos
 
 Hikari interesa a quien ya usa varios ecosistemas y quiere una sola interfaz para explorarlos. Quien busque el cliente con más recorrido en Android tiene a AniZen en la Publicación 23; quien lea manga tiene ShinKu en la Publicación 24. Para instalar Hikari, la recomendación es la de siempre: bajar el APK firmado de la página de releases del repositorio citado, anotar versión y fecha, y no encadenar actualizaciones sin leer la nota de cada una.
-
-## Cobertura de formatos de lectura y video (enriquecimiento)
-
-| Categoría | ¿Qué cubre en esta pieza? | Dónde se ficha | Nota metodológica |
-|---|---|---|---|
-| **Anime** | Animación japonesa (TV, OVA, ONA, película, especial) | Reproductor de video vía addons y scrapers | Sin lista de orígenes; depende del addon/scraper añadido. |
-| **Donghua** | Animación china | Reproductor de video vía addons y scrapers | Misma capa que anime; el índice no distingue. |
-| **Series / Películas** | Video live-action, cine, TV general | Stremio addons, scrapers, CloudStream | Anotados como agregadores del ecosistema, no como fuente propia. |
-| **Doramas** | Drama live-action asiático | Addons/scrapers de terceros | No hay fansub dedicado en la app. |
-| **+18 Animado** | Hentai, ecchi, animación adulta | Addons/scrapers de terceros | Hikari no declara control propio de contenido adulto. |
-| **+18 Real** | Video adulto live-action | Addons/scrapers de terceros | Ídem. |
-| **Manga / Cómic** | Páginas de lectura vía extensiones | Pestaña Manga en las capturas del README; ningún plugin oficial declara tipo manga en `tvTypes` (solo `movie`/`series`/`tv`) | La interfaz muestra la pestaña, pero el README no la describe como función al corte: queda como hueco declarado. El lector dedicado sigue siendo ShinKu (Pub. 24). |
-| **Novela** | Texto | No declarada en el README ni en los listados oficiales | Ídem: sin capítulo propio al corte. |
-| **IPTV / TV en vivo** | Canales y listas M3U vía proveedores | Proveedores M3U/IPTV dentro del repo oficial `.hiki` y pestaña IPTV en las capturas del README | El stream entra como cualquier otra fuente del reproductor; no hay guía electrónica propia declarada. |
-
-**Principios de esta casa:** la anotación de formato no certifica procedencia ni autorización; el dato procede del README cuando lo declara y, cuando no, se marca como hueco.
 
 ## Censo del Proyecto Nox (enriquecimiento)
 
