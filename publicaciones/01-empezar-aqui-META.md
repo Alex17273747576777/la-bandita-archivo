@@ -1074,7 +1074,7 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-#LaBandita #SoftwareLibre #GuiaDeInicio #AndroidAbierto #FDroid
+#LaBandita #SoftwareLibre #GuiaDeInicio #AndroidAbierto #FDroid #HerramientasLibres #PrivacidadDigital #SeguridadMovil #CodigoAbierto #TutorialesEnEspanol #AutonomiaDigital #TecnologiaConsciente #SinRastreadores #AlternativasLibres
 
-**Nota de recorte para Meta (15-dic; corregida 2027-01-01):** esta versión se recortó al tope medido de Meta (~49.166 caracteres). Omitidas: ## 8 · Las tres cosas que siempre puedes hacer tú · # La Bandita 14 · Qué NO es open source, con su ## 1 · La idea, con Feynman y ## 2 · Los cinco impostores más comunes (Impostor 1 a 5) · ## 3 · Las tres preguntas que siempre funcionan · ## 4 · Casos reales que enseñan · ## 5 · Lo que sí es open source (para contrastar) · ## 6 · Cuidado con el «open» de marketing · ## 7 · Ejercicio de 5 minutos. Se conserva el cierre completo; la íntegra está en pública y privada.
+**Nota de recorte para Meta (15-dic; corregida 2027-01-01):** condensada al límite de Meta (≤ 48.000 car.). Se omitieron: «## 8 · Las tres cosas…» y «# La Bandita 14 · Qué NO es open source». Cierre completo conservado; íntegra en pública y privada.
 
