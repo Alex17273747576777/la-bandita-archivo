@@ -1282,3 +1282,11 @@ Remate propio: la puerta nueva no prohíbe entrar; cobra peaje en paciencia.
 
 **Nota de verificación (31-dic):** se releyeron la página oficial y la FAQ. La FAQ indica actualización general el 2026-12-03 UTC; continúan publicados el inicio regional del 30-sep-2026, Android 8 (API 26)+, la cuenta limitada de hasta 50 dispositivos y la ampliación global en 2027.
 
+
+## Notas al pie
+
+- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 50.296 caracteres, dentro del rango de la casa; queda constatado sin mezclarlo con la verificación declarada en «Lo que se probó» (fuentes primarias releídas el 2026-12-31, con la FAQ en su actualización del 2026-12-03 UTC según su propia nota).
+- (1-ene-2027) Del método: el tutorial práctico es su «Ejercicio de hoy»; y su criterio propio de sus preguntas frecuentes: sin certificación de Google el verificador no corre en una ROM personalizada, y con ADB no hay verificación ni espera.
+- (1-ene-2027) De los huecos: se mantiene el declarado en su «Lo que se probó»: las fuentes del debate (F-Droid, EFF y Keep Android Open) no se re-abrieron en aquella pasada y se citan del borrador del 28-jul con esa aclaración; las dos correcciones de ese borrador (fecha ya vigente y 50 dispositivos en vez de 20) ya van integradas en el cuerpo.
+- (1-ene-2027) De las variantes: esta pieza existe hoy solo en versión pública (sin META ni PRIVADA en el repo al re-medirla); crearlas queda para su pasada siguiente, sin darlas por hechas.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-31 (hasta el 2027-01-30), y su próxima medición está fijada por la propia pieza: antes de la expansión global de 2027 o si cambia la FAQ.
