@@ -223,6 +223,11 @@ Remate propio: quien sabe qué sede sostiene su lista y qué campo declara el id
 **Nota del corte — 1 de enero de 2027:** versiones, estados, licencias y contadores se revisaron en las fuentes citadas entre las 07:10 y las 07:15 AST, con reconteo de esta variante a las 07:45 AST de ese día; ningún dato certifica su vigencia posterior.
 
 
+## 🗒️ Notas al pie
+
+- (1-ene-2027) Re-medida: 30.834 caracteres en esta META (la pública mide 79.840). Sin reapertura de índices en esta pasada; cada conteo caduca con el primer push posterior de su sede.
+- (1-ene-2027) Huecos: funcionamiento, firma y autorización sin verificar; grupos de manga contados sin ficha individual; scripts de novela no abiertos uno a uno.
+
 ## Censo del Proyecto Nox — Extensiones en español
 
 **Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes) · **Responsable:** Partícula-1 (Jarvis · misión Publicación 25)
