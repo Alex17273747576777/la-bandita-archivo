@@ -2,7 +2,7 @@
 
 La Bandita · 31 de diciembre de 2026
 
-Adaptación para Meta: se conserva el mapa del flujo, los proyectos elegidos, las fechas y licencias verificadas, las decisiones, los límites, el veredicto y las 12 FAQ. Se acortan ejemplos de diagnóstico y apéndices explicativos; tras la nota del corte, las doce notas del apéndice se conservan en una o dos frases por título, porque repetían el cuerpo de la guía. Se retiraron todas las URLs completas; busca cada proyecto por su nombre y confirma que el resultado sea su página oficial antes de usarlo.
+Adaptación para Meta: se conserva el mapa del flujo, los proyectos elegidos, las fechas y licencias verificadas, las decisiones, los límites, el veredicto y las 12 FAQ. Se acortan ejemplos y apéndices; se omiten los casos B a E («dos tiendas ofrecen el mismo nombre», «un plugin desaparece después de actualizar», «el módulo no inicia», «la release tiene un hash») y tres notas del apéndice («El índice que describe versiones», «El propietario que cambia», «La URL acortada»); las demás notas se conservan en una o dos frases por título. Se retiraron todas las URLs completas; busca cada proyecto por su nombre y confirma que el resultado sea su página oficial antes de usarlo.
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
