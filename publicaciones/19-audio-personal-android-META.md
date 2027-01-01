@@ -2,7 +2,7 @@
 
 La Bandita · 31 de diciembre de 2026
 
-Adaptación para Meta: se mantienen los proyectos, fechas de corte, licencias, estados, límites, recomendaciones, veredicto, huecos y FAQ. Se recortan casos de diagnóstico largos y ejemplos paso a paso. No contiene URLs; busca las fuentes oficiales por el nombre de cada proyecto y verifica el canal antes de instalar.
+Adaptación para Meta: se mantienen los proyectos, fechas de corte, licencias, estados, límites, recomendaciones, veredicto, huecos y FAQ. Se recortan casos largos y ejemplos paso a paso; las diez secciones de apéndice ausentes se restauran tras las FAQ condensadas, conservando datos, nombres, versiones y licencias y omitiendo repeticiones. No contiene URLs; busca las fuentes oficiales por el nombre de cada proyecto y verifica el canal antes de instalar.
 
 🗺️ Mapa de esta guía
 ├── ⚡ En una página
@@ -253,6 +253,95 @@ No lo medimos. El resultado depende de archivos o servicio, dispositivo, ruta de
 
 **¿Qué debo guardar antes de cambiar de app?**
 Conserva archivos originales, exporta listas y suscripciones si la app lo permite, respalda configuración siguiendo la guía oficial y verifica una restauración de prueba antes de borrar la instalación anterior.
+
+### Prueba doméstica de una biblioteca local
+
+Prepara una carpeta temporal con seis copias borrables —etiquetas completas, una incompleta, portada embebida, dos títulos parecidos— y guarda originales e inventario aparte. Anota permiso y directorio: el reproductor puede usar el selector de medios o pedir acceso amplio, y el permiso no revela qué sale por red (sin auditoría aquí); si sobra, elige la opción documentada de carpeta.
+
+Compara la app con un editor de metadatos: un artista en blanco puede ser la etiqueta, un índice viejo o el campo de agrupación («artista del álbum» y compilaciones no son universales); cambia una variable y reescanea. Exporta una lista pequeña e inspéctala fuera: rutas, URI de Android o identificadores remotos la atan a app o servicio. Restaura en carpeta o dispositivo aparte: cada ausencia es ruta rota, renombrado, referencia remota o permiso pendiente, y sin abrir lo restaurado no hay «respaldo exitoso», solo hipótesis.
+
+### Prueba de un servidor propio sin abrirlo de más
+
+Dentro de casa: identifica equipo servidor y usuario, usa cuenta de prueba sin administración en subcarpeta pequeña autorizada y anota versión de servidor (panel) y cliente (información), sin capturar red ni cuenta. Prueba navegar, reproducir y cerrar sesión; si falla, cambia una condición —Wi-Fi/datos, otra pista, cliente actualizado, cuenta sin filtro— y anota mensaje, hora y versiones. Que suene en casa no prueba la escucha sin red: el modo avión se ensaya con una copia, distinguiendo caché de descarga.
+
+El acceso remoto es aparte: la guía de Jellyfin cubre el servidor; proxy, DNS, cortafuegos y TLS dependen de tu casa. No abras puertos por tutoriales: entiende qué expones, cómo revertir y que un túnel es otro proveedor que mantener. Para otra persona, cuenta limitada aparte, revocación definida y comprobación de qué reproducciones quedan registradas y quién las lee. Host al día, copia fuera del servidor —no en el mismo disco— y restauración ensayada.
+
+### Qué significa una lista guardada
+
+«Lista» puede ser secuencia en la app, M3U, colección sincronizada de una cuenta, favoritos del servidor o relación de episodios: pregunta el tipo antes de moverla. Un export puede llevar solo títulos y rutas, sin audio; los identificadores remotos reimportan, pero un backend cambiado puede no resolverlos. Guarda el export fechado con la versión creadora, sin editar codificación ni separadores a ciegas; si exporta una carpeta, consérvala entera, e importa en perfil nuevo.
+
+«Sin conexión» es ambiguo: caché temporal, descarga sujeta a cuenta, copia para modo avión o archivo normal. Revisa dónde se guarda, cómo se borra y en qué condiciones; la etiqueta no decide derechos ni garantiza que sobreviva a limpiar datos o reinstalar.
+
+### Radio: reconocer una dirección temporal
+
+Botón web, dirección de flujo y enlace de directorio pueden ser tres destinos: testigo temporal en el botón, flujo que cambia si la emisora migra de proveedor. Anota página oficial y fecha, sin publicar credenciales ni parámetros privados. Si el sitio no ofrece la dirección para reproductores externos, no inventes la ruta desde su estructura; si exige autenticación, respeta el acceso documentado, y una URL suelta sin origen ni permisos no es fuente oficial. Aquí no se revisaron flujos ni se recomiendan listas de terceros.
+
+La emisión continua consume conexión y datos; el podcast descargado los ahorra solo si feed y productor permiten bajarlo. Guardar no es redistribuir: lo de pago o restringido se conserva según condiciones de su autor.
+
+### Podcast: seguir, bajar y recuperar suscripciones
+
+La suscripción apunta a un feed que describe episodios cambiantes. Exporta los feeds —OPML u otro formato de tu app— a una carpeta respaldada: reconstruyes qué seguías, no los archivos pasados ni el punto de escucha. Antes de cambiar importa pocas suscripciones de prueba y distingue «descargar automáticamente», «al suscribirse», «guardar una vez» y «mantener», con su retención. Si un episodio falla, anota si cambió el feed, si la descarga quedó incompleta o si Android retiró el almacenamiento; no borres datos antes de exportar y verificar rutas recuperables.
+
+El historial revela intereses —a veces salud, trabajo o política—: si sincronizas, averigua servicio y cuenta. «Abierto» no dice la telemetría de una build: exige evidencia de esa build y sus dependencias.
+
+### Tabla para registrar una prueba reversible
+
+| Campo | Qué anotar | Ejemplo neutral |
+|---|---|---|
+| Fecha y hora | cuándo observaste | 31-dic-2026, 18:00 |
+| App y canal | nombre y origen del instalador | release oficial |
+| Versión | número que muestra la app | dato leído, no recordado |
+| Dispositivo | modelo y Android, sin identificadores | teléfono de prueba |
+| Fuente | local, servidor, feed o catálogo | carpeta temporal autorizada |
+| Acción | pasos pequeños y repetibles | abrir carpeta, reproducir 30 s, pausar |
+| Resultado | lo visto, separado de la causa | pista aparece; al pausar no retoma |
+| Evidencia | captura recortada, log limpio o ruta de copia | imagen sin cuenta ni token |
+| Reversión | cómo volver atrás | quitar carpeta de ensayo y borrar copias |
+
+No publiques datos personales con esta tabla: busca `token`, `auth`, `cookie`, `email` e IP antes de adjuntar, y si no sabes qué contiene, no lo publiques entero.
+
+### Diagnóstico por síntomas sin saltar a conclusiones
+
+**Sin audio tras buscar.** Lista disponible y entrega fallida son cosas distintas: revisa aviso oficial del proyecto, conexión y estado del servicio, un ajuste por vez, sin concluir suspensión sin mensaje.
+
+**Reproduce y luego no encuentra el archivo.** Revisa ubicación, permiso y si se movió; una URI temporal de Android puede perderse al cambiar de carpeta. Prueba una copia con el selector antes de ampliar permisos.
+
+**La lista restaurada queda vacía.** Compara formato, rutas, identificadores y cuenta: pudo conservarse la estructura sin el contenido. Guarda el export y reintenta con pocos ítems.
+
+**En casa sí, desde fuera no.** Separa DNS, TLS, cortafuegos, proxy, móvil y cuenta; no publiques el panel para probar, y no abras un acceso que no sepas cerrar.
+
+**Radio en el navegador sí, en el reproductor no.** Suele ser dirección temporal, formato distinto o encabezados exigidos: vuelve a la página oficial.
+
+**El episodio aparece pero da error.** Mira la fecha del feed y si el archivo responde en la página del productor; guardar uno con permiso y probar sin datos separa streaming de descarga.
+
+**Android detiene la reproducción.** Anota versión, batería y acción: el segundo plano varía por fabricante. No desactives todas las protecciones: concede solo la excepción necesaria.
+
+**La actualización no instala encima.** No borres datos aún: comprueba firma compatible, canal y guía de migración, y exporta tu base antes de desinstalar.
+
+### Lectura del estado de un proyecto
+
+Una release es un evento fechado; un commit, una modificación; un issue, una conversación; una respuesta automática, no necesariamente una decisión humana. «Activo» pide releases o mantenimiento contextual; «detenido», el anuncio con su fecha; sin anuncio, «no confirmado». En un fork coteja dueño, commits (fecha y naturaleza), ramas, releases reproducibles, licencia conservada y relación declarada con el original: nombre parecido o genérico no lo hace oficial salvo que el original lo diga, y que el README invite a descargar no prueba que el binario sea su fuente.
+
+### Licencias: una lista de comprobación breve
+
+Lee el `LICENSE` de la etiqueta o commit pertinente, no solo la insignia del README: dependencias con avisos separados, términos añadidos por el distribuidor y marca o logotipo fuera del código. La licencia del software no autoriza copiar catálogos, letras, portadas ni grabaciones de terceros. Al cambiar de organización, comprueba si la licencia se mantiene, quién retiene el repo original y qué suma o firma tienen las releases; no atribuyas la licencia del conjunto a cada componente sin lista de dependencias. Redistribuir exige la licencia exacta; esto no es asesoría jurídica.
+
+Si no puedes asociar la licencia al artefacto, registra el hueco como «licencia no verificada para esta build»; y si el APK viene de otra fuente que un repo GPL, verifica el vínculo antes de llamarlo binario del proyecto.
+
+### Lista de salida antes de confiar una biblioteca
+
+- ¿Dónde viven los originales y hay copia independiente?
+- ¿Puedo exportar listas, suscripciones o configuración sin abrir la app?
+- ¿Probé restaurar en carpeta o perfil separado?
+- ¿Identifiqué fuente y canal de la build?
+- ¿La versión anotada es estable, beta o nightly?
+- ¿El servidor recibe solo permisos y cuentas necesarios?
+- ¿Puedo revocar accesos y cerrar conexiones externas?
+- ¿Sé qué contiene un registro antes de publicarlo?
+- ¿La licencia revisada es la del código/artefacto del que hablo?
+- ¿Sé qué depende de una API externa cambiante?
+
+Un «no» marca la pieza reversible que falta antes de confiar la única copia o una cuenta sensible; si la documentación no la resuelve, déjala abierta.
 
 ### Recomendación por situación, con límites
 
