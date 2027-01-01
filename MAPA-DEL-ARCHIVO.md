@@ -163,6 +163,20 @@ La pasada anterior ordenó; esta quitó lo que no servía. Se retiraron **once a
 
 Dos cosas que esta poda **no** hizo, y conviene que se sepan. No retiró `ENTREGA-La-Bandita-COMPLETA.zip`: aunque 454 de sus 456 entradas tienen gemelo en el árbol, las dos que faltan son su propio manifiesto interno, y eso lo convierte en archivo, no en residuo. Y no reescribió ni un acta fechada: `docs/ACTA-LIMPIEZA-2026-11-02.md` sigue diciendo lo que decía el 2 de noviembre, incluso donde ya no es cierto. Lo que cambió se cuenta en el documento de hoy.
 
+## Lo que se movió el 1 de enero de 2027 (reorganización de cimientos)
+
+Cimientos primero: no se movió nada de lo vigente (`publicaciones/`, `00-MOLDE-MEJORADO.md`, `guia-bandita/`) ni ninguna ruta de tests o validador. Solo se ordenó la memoria, con `git mv` y sin perder ficheros (20.379 antes y después, salvo el informe nuevo de la propia reorganización):
+
+| Qué | Cuántos | Dónde estaba | Dónde está ahora |
+|---|---|---|---|
+| Piezas reemplazadas del 4-nov | 3 | `_ARCHIVO-HISTORICO/_reemplazadas-2026-11-04/` | `ARCHIVO-HISTORICO/_reemplazadas-2026-11-04/` |
+| Rescate del workspace de la guía | 2 | `rescate-workspace-guia-bandita/` | `ARCHIVO-HISTORICO/rescate-workspace-guia-bandita/` |
+| Informe de variantes (31-dic) | 1 | raíz del repositorio | `taller-informes/INFORME-variantes-comentarios-2026-12-31.md` |
+
+La raíz bajó de 53 a 50 entradas y la memoria del repositorio vive en una sola carpeta, `ARCHIVO-HISTORICO/`; los `_ARCHIVO-HISTORICO/` de cada canal no se tocaron, porque son el archivo de cada canal. Las dos rutas viejas de carpeta quedaron registradas en `mapa-de-mudanzas.json` (con su copia de reserva en `tools/referencias.py`) para que `tools/referencias.py` siga traduciendo las citas históricas. El acta completa, con conteos y duplicados, es `taller-informes/REORGANIZACION-2027-01-01.md`.
+
+**Diccionario de la raíz, en una tabla.** Vigente en la puerta: `publicaciones/` (serie viva, con sus META y PRIVADA), `00-MOLDE-MEJORADO.md` (molde único), README, Makefile y los ficheros de salud de comunidad. Ley: `CIMIENTOS/`, `CORAZON-LA-BANDITA.md`, `PROCESOS/`, `REGLAS/`, `corpus-la-bandita/` (manuales y traspasos fechados). Datos medidos: `registry/` (fichas), `catalogo/` (fichas por proyecto), `guia-maestra/` (la guía de 12 capítulos), `schemas/` (contrato de datos), `datos/` (dato operativo suelto), `attestations/` (sellos encadenados). Oficio: `tools/` (medir, sellar, comprobar), `tests/` (regresiones), `SKILLS/`, `ENTORNO-DE-TRABAJO/` y `mcp-labandita-registro/`. Publicación: `site/` (frontend generado desde las piezas) y `web/` (lo que sirve GitHub Pages), que no son lo mismo. Memoria: `ARCHIVO-HISTORICO/` (única carpeta de archivo de la raíz), `guia-bandita/` (importada el 2026-12-27 y conservada tal cual, con su copia byte-idéntica del molde), `Arena-Reimagined/` (etapa anterior, con su propio archivo), `docs/` (actas, censos y envíos) y `taller-informes/` (informes del taller).
+
 ## Deuda declarada
 
 - **Dos deudas congeladas** en `tools/baseline.json`: una pieza del histórico sin latido (G0) y cinco sin novedad medida (G13). Están a la vista y no crecen.

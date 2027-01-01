@@ -38,6 +38,8 @@ MUDANZAS: dict[str, str] = {
     "Arena-Reimagined/_herramientas-casa/": "Arena-Reimagined/02-ARCHIVO/_etapas-anteriores/_herramientas-casa/",
     "Arena-Reimagined/_referencia/": "Arena-Reimagined/02-ARCHIVO/_etapas-anteriores/_referencia/",
     "_archivo-historico/": "ARCHIVO-HISTORICO/",
+    "_ARCHIVO-HISTORICO/_reemplazadas-2026-11-04/": "ARCHIVO-HISTORICO/_reemplazadas-2026-11-04/",
+    "rescate-workspace-guia-bandita/": "ARCHIVO-HISTORICO/rescate-workspace-guia-bandita/",
 }
 
 EXTENSIONES_TEXTO: tuple[str, ...] = (

@@ -362,7 +362,7 @@ Cada programa de `tools/` hace una cosa y la dice en la primera línea de su có
 | [`pulso.py`](../tools/pulso.py) | PULSO · mide repositorios en fuente primaria y escribe fichas con evidencia cruda. | 553 |
 | [`redacta.py`](../tools/redacta.py) | REDACTOR · arma una pieza de Facebook con los números puestos por código. | 324 |
 | [`reescribir_issues.py`](../tools/reescribir_issues.py) | REESCRIBIR ISSUES · aplica un plan de reescritura sobre issues propios. | 118 |
-| [`referencias.py`](../tools/referencias.py) | REFERENCIAS · comprueba que ninguna carpeta movida siga citada por su ruta vieja. | 241 |
+| [`referencias.py`](../tools/referencias.py) | REFERENCIAS · comprueba que ninguna carpeta movida siga citada por su ruta vieja. | 243 |
 | [`registro_construir.py`](../tools/registro_construir.py) | REGISTRO · construye las fichas JSON del activo vendible desde el censo medido. | 133 |
 | [`registro_sqlite.py`](../tools/registro_sqlite.py) | REGISTRO SQLITE · motor de registro basado en SQLite con exportación a JSON. | 317 |
 | [`remedir.py`](../tools/remedir.py) | REMEDIR · la habilidad que nace del error E01–E05 (docs/ERRORES.md). | 282 |
