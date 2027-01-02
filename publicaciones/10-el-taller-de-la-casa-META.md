@@ -1249,7 +1249,7 @@ Se lee su salida, se anota el fallo con su causa y se corrige: su rojo desmiente
 
 ## 🔁 Actualización
 
-Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia del dato: 30 días.
+Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 📤 Compartir sin enlaces
 

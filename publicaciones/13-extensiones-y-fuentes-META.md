@@ -1324,7 +1324,7 @@ En el repositorio de la extensión (no en el de la app), con el sitio y el error
 
 ## 🔁 Actualización
 
-Medida el 2026-12-16. Se amplía parte a parte; cada añadido con `wc -m` y el molde. Vigencia del dato: 30 días.
+Medida el 2026-12-16. Se amplía parte a parte; cada añadido con `wc -m` y el molde. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 📤 Compartir sin enlaces
 

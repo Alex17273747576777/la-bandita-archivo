@@ -536,7 +536,7 @@ Afirmable: las cifras y títulos de la tabla salen de la fuente hoy. Hipótesis:
 
 ## 🔁 Actualización
 
-Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días. Unificación editorial 2026-12-29: trío rehecho desde las copias existentes, sin datos nuevos.
+Medida el 2-ene-2027. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días. Unificación editorial 2026-12-29: trío rehecho desde las copias existentes, sin datos nuevos.
 
 ---
 

@@ -1144,7 +1144,7 @@ Hoy no cambia nada para quien usa tiendas oficiales. Si sideloadeas, decide si c
 
 ## 🔁 Actualización
 
-Medida el 2026-12-31. La próxima medición: antes de la expansión global (2027) o si cambia la FAQ. Vigencia del dato: 30 días.
+Medida el 2026-12-31. La próxima medición: antes de la expansión global (2027) o si cambia la FAQ. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 📤 Compartir sin enlaces
 

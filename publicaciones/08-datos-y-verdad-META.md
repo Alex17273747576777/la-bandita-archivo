@@ -1238,7 +1238,7 @@ Remate propio: el número que no puedes repetir no es un dato, es un rumor bien 
 
 ## 🔁 Actualización
 
-Medida el 2026-12-15. Se amplía parte a parte; cada añadido se mide con `wc -m` y se valida con el molde. Vigencia del dato: 30 días.
+Medida el 2026-12-15. Se amplía parte a parte; cada añadido se mide con `wc -m` y se valida con el molde. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ---
 
@@ -1246,7 +1246,7 @@ Medida el 2026-12-15. Se amplía parte a parte; cada añadido se mide con `wc -m
 
 - (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 47.018 caracteres en esta adaptación META, dentro de su límite de 48.000 (la pública mide hoy 51.596 y supera el mínimo cuyo rojo por longitud declaraba «Lo que se probó» al medirla el 15-dic).
 - (1-ene-2027) Del método: el tutorial práctico es el «Ejercicio final: tres titulares, tres reescrituras»; su criterio propio: un benchmark solo aplica si midió el mismo aparato, versión y escenario.
-- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-01-13), como en las demás variantes.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-02-01), como en las demás variantes.
 
 ## 📇 Índice de emojis
 

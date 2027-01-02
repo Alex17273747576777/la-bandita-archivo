@@ -1409,7 +1409,7 @@ Por eso la biblioteca se exporta: si no puedes sacar tus datos, no son tuyos.
 
 ## 🔁 Actualización
 
-Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia del dato: 30 días.
+Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 🔗 Enlaces
 
@@ -1438,7 +1438,7 @@ Remate propio: lo que no tiene copia no está guardado: está prestado.
 - (1-ene-2027) Del método: el tutorial práctico es su «Ejercicio de hoy» (capítulos descargados, probados en modo avión y respaldo hecho, antes del próximo viaje sin red), y su regla afirmada es la 3-2-1 con verificación por hash.
 - (1-ene-2027) De los huecos: al inicio faltaban las partes de verificación y mudanza y no se había probado con la colección real del lector; ambos se conservan como históricos y no se cierran desde esta nota sin relectura completa de las partes añadidas después.
 - (1-ene-2027) De las variantes: la adaptación META queda en 47.806 caracteres, a 194 del límite de 48.000, y por eso no suma estas notas; su medida queda constatada aquí.
-- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-01-13), con `wc -m` y molde en cada añadido, como ya manda su «Actualización».
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-02-01), con `wc -m` y molde en cada añadido, como ya manda su «Actualización».
 
 ## 📇 Índice de emojis
 

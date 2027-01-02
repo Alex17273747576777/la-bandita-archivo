@@ -1046,7 +1046,7 @@ Afirmable: los recursos y comandos de esta pieza están vivos y funcionan hoy. H
 - Los recursos de terceros pueden cambiar mañana: por eso se re-verifican cada sesión.
 
 ## 🔁 Actualización
-Medida el 14-dic-2026. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días.
+Medida el 2-ene-2027. Los enlaces se re-verifican al inicio de cada sesión con `retomar.sh`. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ---
 

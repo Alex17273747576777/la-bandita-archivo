@@ -1523,7 +1523,7 @@ Sí: documentación, pruebas manuales y reportes verificados (parte 18).
 
 ## 🔁 Actualización
 
-Medida el 2026-12-15. Se amplía parte a parte; cada añadido con `wc -m` y el molde. Vigencia del dato: 30 días.
+Medida el 2026-12-15. Se amplía parte a parte; cada añadido con `wc -m` y el molde. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 🔗 Enlaces
 
@@ -1550,7 +1550,7 @@ Remate propio: el primer programa no enseña a programar; el primer error entend
 - (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 51.729 caracteres (pública), dentro del rango de la casa; «Lo que se probó» declaraba la medida por partes sin dar un total, y esta nota constata el total de hoy sin mezclar ambas cosas.
 - (1-ene-2027) Del método: el tutorial práctico es su sección «Ejercicio de hoy». Por encabezados, la pieza ya contiene hoy «Con remoto (GitHub/GitLab)» y «El registro de depuración», aunque «Huecos declarados» se escribió cuando faltaban las partes de Git, pruebas y depuración: aquel hueco se conserva como histórico y esta nota constata lo que sí hay ahora; una sección propia de pruebas no se localizó por encabezado en esta pasada y ese hueco queda parcialmente vigente, sin cerrar desde aquí.
 - (1-ene-2027) De las variantes: la adaptación META queda en 47.809 caracteres, a 191 del límite de 48.000, y por eso no suma estas notas; su medida queda constatada aquí.
-- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-01-13); cada añadido con `wc -m` y el molde, como ya declara su «Actualización». Sin ruta completa seguida en un dispositivo real todavía, como declara su hueco.
+- (1-ene-2027) De la vigencia: 30 días desde el 2026-12-15 (hasta el 2027-02-01); cada añadido con `wc -m` y el molde, como ya declara su «Actualización». Sin ruta completa seguida en un dispositivo real todavía, como declara su hueco.
 
 ## 📇 Índice de emojis
 

@@ -1289,7 +1289,7 @@ Afirmable: los comandos y enlaces funcionan. Hipótesis: la ruta de aprendizaje 
 - No se ha seguido la ruta completa en un dispositivo real.
 
 ## 🔁 Actualización
-Medida el 14-dic-2026; se ampliará con partes nuevas. Vigencia del dato: 30 días.
+Medida el 2-ene-2027; se ampliará con partes nuevas. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ---
 

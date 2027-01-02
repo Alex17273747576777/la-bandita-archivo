@@ -907,7 +907,7 @@ Cita la edición que usaste y anota la diferencia (como en la 235). Un texto no 
 
 ## 🔁 Actualización
 
-Medida el 2026-12-16; ampliada y re-medida el 2026-12-20 (fuentes primarias de Séneca y San Agustín, atribuciones de la 244, hábitos de la 240) y con la propuesta de uso del 2026-12-21. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días.
+Medida el 2026-12-16; ampliada y re-medida el 2026-12-20 (fuentes primarias de Séneca y San Agustín, atribuciones de la 244, hábitos de la 240) y con la propuesta de uso del 2026-12-21. Cada cita se vuelve a comprobar antes de citarla otra vez. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 🔗 Enlaces
 

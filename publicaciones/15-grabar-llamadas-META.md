@@ -1344,7 +1344,7 @@ Guardarlas seguras o borrarlas: son datos personales.
 
 ## 🔁 Actualización
 
-Medida el 2026-12-31. Las cifras de repos se re-miden antes de re-publicar. Vigencia del dato: 30 días.
+Medida el 2026-12-31. Las cifras de repos se re-miden antes de re-publicar. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 📤 Compartir sin enlaces
 

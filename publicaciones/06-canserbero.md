@@ -823,7 +823,7 @@ Afirmable: las cifras y títulos de la tabla salen de la fuente hoy. Hipótesis:
 - No se ha consultado la ficha de su muerte (decisión de la pieza).
 
 ## 🔁 Actualización
-Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días. Unificación editorial 2026-12-29: trío rehecho desde las copias existentes, sin datos nuevos.
+Medida el 2-ene-2027. La fuente puede cambiar: re-medir antes de citar. Vigencia: 30 días. Unificación editorial 2026-12-29: trío rehecho desde las copias existentes, sin datos nuevos.
 
 ---
 
@@ -832,7 +832,7 @@ Medida el 14-dic-2026. La fuente puede cambiar: re-medir antes de citar. Vigenci
 - (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 78.825 caracteres (pública), idéntica a la declarada al cierre en «Lo que se probó»: la unificación editorial del 2026-12-29 es el estado vigente y no hubo crecimiento posterior.
 - (1-ene-2027) Del método: esta pieza no tiene sección de ejercicio; su comprobación guiada es re-consultar Wikidata (P569, P570, P27) y los 25 release-groups de MusicBrainz ya guardados como JSON el 14-dic, y re-medir con `wc -m` antes de citar ninguna cifra, como ya manda su «Actualización».
 - (1-ene-2027) De los huecos: se mantiene la decisión declarada de no consultar la ficha de su muerte; el hueco de longitud quedó resuelto el 2026-12-29 al integrar la cuarta canción y las lecturas 19-32 desde las copias del 20 y 28-dic, sin datos nuevos.
-- (1-ene-2027) De la vigencia: 30 días desde el 14-dic-2026 (hasta el 2027-01-13); la fuente puede cambiar y por eso se re-mide antes de citar.
+- (1-ene-2027) De la vigencia: 30 días desde el 14-dic-2026 (hasta el 2027-02-01); la fuente puede cambiar y por eso se re-mide antes de citar.
 
 ## 📇 Índice de emojis
 

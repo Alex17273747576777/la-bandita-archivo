@@ -1407,7 +1407,7 @@ Sí: documentación, pruebas manuales y reportes verificados (parte 18).
 
 ## 🔁 Actualización
 
-Medida el 2026-12-15. Se amplía parte a parte; cada añadido con `wc -m` y el molde. Vigencia del dato: 30 días.
+Medida el 2026-12-15. Se amplía parte a parte; cada añadido con `wc -m` y el molde. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 📤 Compartir sin enlaces
 

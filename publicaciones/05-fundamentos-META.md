@@ -1130,7 +1130,7 @@ Afirmable: los fundamentos explicados están medidos o citados de la casa. Hipó
 - No hay ejercicio ejecutado por un lector real todavía.
 
 ## 🔁 Actualización
-Medida el 14-dic-2026. Vigencia del dato: 30 días.
+Medida el 2-ene-2027. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ---
 

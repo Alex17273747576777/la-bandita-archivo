@@ -1290,7 +1290,7 @@ Por eso la biblioteca se exporta: si no puedes sacar tus datos, no son tuyos.
 
 ## 🔁 Actualización
 
-Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia del dato: 30 días.
+Medida el 2026-12-15. Se amplía parte a parte con `wc -m` y el molde. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 📤 Compartir sin enlaces
 

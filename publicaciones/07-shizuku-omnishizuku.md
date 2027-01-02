@@ -1111,7 +1111,7 @@ Sí: OmniShizuku https://github.com/krishna3163/OmniShizuku ★10→260 y Apache
 
 ## 🔁 Actualización
 
-Medida el **2026-12-31**. Se vuelve a medir la familia antes de citarla otra vez; las cifras de estrellas caducan en semanas. Vigencia del dato: 30 días.
+Medida el **2026-12-31**. Se vuelve a medir la familia antes de citarla otra vez; las cifras de estrellas caducan en semanas. Vigencia del dato: 30 días (hasta el 2027-02-01).
 
 ## 🔗 Enlaces
 
