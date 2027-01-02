@@ -1119,8 +1119,18 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
-#LaBandita #SoftwareLibre #EcosistemaOpenSource #LicenciasLibres #ComunidadGitHub #CodigoAbierto #FDroid #DesarrolloColaborativo #EticaDigital #SoberaniaTecnologica #TransparenciaDeCodigo #ProyectosComunitarios #CulturaLibre #SoftwareEtico
+## 3 · Licencias libres y soberanía tecnológica
+
+Una licencia libre no es solo un texto legal: es la garantía de que el código puede leerse, estudiarse, modificarse y redistribuirse sin pedir permiso. En el ecosistema de lectores de manga y anime Android, las licencias más comunes son GPL-3.0 (copyleft fuerte: las derivadas deben compartir la misma licencia), Apache-2.0 (permisiva, con patentes expresas) y MIT (permisiva mínima). La diferencia importa cuando una extensión se basa en otra: bajo GPL-3.0, quien modifica debe publicar su versión bajo los mismos términos; bajo MIT o Apache, puede cerrar el código si lo desea.
+
+La soberanía tecnológica significa controlar las herramientas que usas. Una app con código abierto pero sin comunidad que la mantenga no es soberana: es un código muerto. Una app con licencia restrictiva pero con comunidad activa tampoco lo es: no puedes repararla ni adaptarla. La combinación ganadora es código abierto + licencia libre + comunidad activa + releases verificables. Esta casa prioriza proyectos que cumplan las cuatro condiciones.
+
+## 4 · Cómo verificar una licencia sin instalar nada
+
+1. Abre el repositorio en GitHub.
+2. Busca el archivo `LICENSE` en la rama principal.
+3. Léelo: ¿dice GPL-3.0, Apache-2.0, MIT, o algo distinto?
+4. Si n#LaBandita #SoftwareLibre #EcosistemaOpenSource #LicenciasLibres #ComunidadGitHub #CodigoAbierto #FDroid #DesarrolloColaborativo #EticaDigital #SoberaniaTecnologica #TransparenciaDeCodigo #ProyectosComunitarios #CulturaLibre #SoftwareEtico
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 68 · Metadatos: cómo una app organiza tu biblio · # La Bandita 67 · Imágenes: formatos y por qué una app se ci · ## 📎 Apéndice · cómo se verifica esta pieza. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    

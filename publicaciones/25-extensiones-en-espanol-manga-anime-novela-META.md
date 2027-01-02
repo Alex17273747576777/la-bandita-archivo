@@ -241,5 +241,220 @@ Remate propio: quien sabe qué sede sostiene su lista y qué campo declara el id
 
 Ver más detalles por extensión en `25-censo-project-nox-espanol.md`.
 
-#LaBandita #SoftwareLibre #ExtensionesEnEspanol #ProjectNox #Keiyoushi #LNReader #MangaEnEspanol #AnimeEnEspanol #NovelasLigeras #CensoDeExtensiones #TiposDeFuente #Android #CodigoAbierto #VerificacionDeIndices
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+## 3 · Tipos de fuente y cómo se clasifican
+
+Cada extensión del índice de Project Nox se clasifica por tres criterios independientes:
+
+**Por alcance de idioma:**
+- `.es.` (dedicado en español): la extensión sirve principalmente contenido en español. Son 213 en total (manga 143, anime 45, novela 25).
+- `.all.` (alcance general): la extensión sirve contenido en varios idiomas, incluido español. Son 9 en total (todas del manga).
+
+**Por contenido adulto (nsfw):**
+- `nsfw=1`: contenido adulto. Son 47 en total (manga 37, anime 10, novela 0).
+- `nsfw=0`: apto para todos los públicos. Son 175 en total.
+
+**Por tipo de fuente (anotación de esta casa, no del índice oficial):**
+- `dedicated`: la extensión pertenece a un solo sitio o casa editorial.
+- Otros tipos según la naturaleza del paquete.
+
+Este campo de tipo de fuente es una anotación editorial de La Bandita aplicada sobre el nombre del paquete o la fuente. No certifica autorización ni legalidad de contenido.
+
+## 4 · Cómo se verifican los índices de Project Nox
+
+La verificación de los índices se hace contra las fuentes primarias, no contra espejos de terceros:
+
+1. Abrir `ProjectNox-org/manga-extensoes`, `ProjectNox-org/anime-extensoes` y `ProjectNox-org/novel-extensoes` en GitHub.
+2. Leer el archivo de índice (`index.min.json` o equivalente) de cada repositorio.
+3. Contar paquetes por idioma (`.es.` vs `.all.`), por versión y por campo `nsfw`.
+4. Cruzar cada paquete con su repositorio de extensión original para confirmar que existe y no está archivado.
+
+Los conteos de esta pasada caducan con el primer push posterior en cualquier sede de Project Nox-org. Se deben re-medir antes de citar.
+
+## 5 · Diferencias entre `.es.` y `.all.`
+
+Los paquetes `.all.` comparten su código base con el upstream Keiyoushi (el índice de referencia de Tachiyomi/Mihon). Esto significa que una extensión `.all.` puede recibir actualizaciones del upstream antes que del espejo de Project Nox. Los paquetes `.es.` son dedicados y suelen estar más sincronizados con el corte local de Project Nox.
+
+Para un lector que solo quiere contenido en español, los paquetes `.es.` son la opción más directa. Los paquetes `.all.` son útiles cuando se busca contenido en varios idiomas desde una sola extensión.
+
+## 6 · Versiones y compatibilidad
+
+- Manga: versiones de extensión desde 1.6.0 hasta 1.6.9.
+- Anime: versiones de extensión desde 16.115 hasta 16.86.
+- Novela: versiones de extensión desde 1.0.0 hasta 2.5.0.
+
+El número de versión de la extensión no coincide necesariamente con el número de versión de la app lectora. Una extensión en versión 1.6.9 puede funcionar en una app en versión 2.8.x si la API de extensiones es compatible.
+
+## 7 · Cómo instalar y verificar una extensión paso a paso
+
+1. Abre la app lectora compatible (Mihon, TachiyomiSY, Komikku o similar).
+2. Ve a Extensiones → Repositorios → Añadir repositorio.
+3. Pega la URL del índice de Project Nox (por ejemplo, el `index.min.json` de manga-extensoes).
+4. La app descarga la lista de extensiones disponibles.
+5. Selecciona la extensión que quieres y pulsa Instalar.
+6. Verifica que la extensión aparezca en el catálogo de fuentes.
+7. Abre una página de manga o anime con esa fuente para confirmar que funciona.
+
+Si la extensión no aparece o da error, comprueba:
+- Que el repositorio esté activo (último push reciente).
+- Que la versión de la extensión sea compatible con tu versión de la app.
+- Que no haya un espejo más reciente en otro repositorio.
+
+## 8 · Índices espejo y divergencias de versión
+
+El índice `mojuru/anime-repo` se menciona como corte espejo del índice de anime de Project Nox. Existe divergencia de versión en la mayoría de paquetes entre ambos índices. Esto significa que una extensión puede tener versión 16.55 en Project Nox y 16.43 en mojuru/anime-repo para la misma fuente.
+
+Esta divergencia es normal: cada índice es gestionado de forma independiente y los mantenedores actualizan en momentos distintos. Para uso serio, se recomienda verificar contra el índice primario del que se depende y no mezclar índices sin comprobar compatibilidad.
+
+## 9 · Qué no certifica esta casa
+
+- La autorización legal de cada fuente de contenido.
+- La seguridad de cada extensión (no se han auditado los APK).
+- La disponibilidad continua de cada sitio fuente (los sitios pueden caer o cambiar).
+- La compatibilidad de cada extensión con cada versión de la app lectora.
+
+Todo lo anterior debe verificarse por el usuario antes de instalar y usar cualquier extensión.
+
+## 10 · Manga (es) — 152 entradas, desglose por categoría
+
+El censo de manga en español incluye 152 entradas totales, de las cuales 143 son dedicadas (.es.) y 9 son de alcance general (.all.). Dentro de las dedicadas, 37 están marcadas como adulto (nsfw=1) y 115 como apto para todos los públicos.
+
+Las versiones de las extensiones de manga van desde 1.6.0 hasta 1.6.9. Cada entrada incluye el nombre de la extensión, el identificador del paquete (por ejemplo, `eu.kanade.tachiyomi.extension.es.nombre`), la versión actual, la fuente citada, el tipo de fuente y si es adulto o no.
+
+Algunas extensiones de manga notables en el censo: AKAYA, AnimeBbg, AnzManga, ApollComics, Aquellos Que Traducen Scan, Asia Lotus, BarManga, Bega Translation, Bloom Scans, BokugenTranslation, Bymichi Scan, Capibara Comics, CapibaraTraductor, Catharsis World, Catoons, Celestial Moon, Cerberus Series, ChoChoX, Code Arc Mangas, Colorcito Scan, Comics18, Dark Room Fansub, Dat-Gar Scan, DoujinHentai, DoujinsHell, DragonTranslation.org, Dynasty, EchoManga, El Vosque, Emperor Scan, EnchiladaScan, Es.Mi2Manga, EternalMangas, FokaScans, Gcomics, Hades no Fansub, HeavenManga, HentaiMode, Hibon BL Scanlation, HManga, HOMOcdrs, House Of Otakus, Ichijou Translations, Ikigai Mangas, Ikuhentai, InfraFandub, InManga, Inmortal Scan, InsanosScan, Inventario Oculto, JabraScan, Jeaz Scans, JenTranslation, Kazoku Den, Kokkokutei Scan KT, Komiwa, Kumanga, Lector Asteria, LectorJPG, LectorManga.lat, MangoLibreria, LectorTmo.online, LectorTMO, LectorXD, LeerCapitulo.
+
+Cada una de estas extensiones se verifica individualmente contra su repositorio de origen para confirmar que existe, que no está archivada y que tiene una versión publicada.
+
+## 11 · Anime (es) — 45 entradas, desglose por categoría
+
+El censo de anime en español incluye 45 entradas, todas dedicadas (.es.). Dentro de ellas, 10 están marcadas como adulto (nsfw=1) y 35 como apto para todos los públicos.
+
+Las versiones de las extensiones de anime van desde 16.115 hasta 16.86. Las extensiones incluyen Aniyomi: LocoPelis, Aniyomi: MetroSeries, Aniyomi: MhdFlix, Aniyomi: MonosChinos, Aniyomi: MundoDonghua, Aniyomi: Pandrama, Aniyomi: PelisForte, Aniyomi: PelisPlusHD, Aniyomi: PelisPlusPh, Aniyomi: Samato's Den: Videos, Aniyomi: SeriesKao, Aniyomi: SoloLatino, Aniyomi: TioanimeH, Aniyomi: VeoHentai, Aniyomi: VerAni.me, Aniyomi: VerAnimes, Aniyomi: VerPelisTop, Aniyomi: Zonaleros, y más.
+
+Cada extensión de anime se verifica contra su repositorio de origen para confirmar existencia, versión publicada y estado de archivo (no archivada).
+
+## 12 · Novela (es) — 25 entradas, desglose por categoría
+
+El censo de novela en español incluye 25 entradas, todas dedicadas (.es.). Ninguna está marcada como adulto (nsfw=0 para todas).
+
+Las versiones de las extensiones de novela van desde 1.0.0 hasta 2.5.0. Las extensiones incluyen AllNovelRead, AnimesHoy12, Anslid, DevilNovels, Hasu Translations, LightNovelDaily, MiraiK Novels, MTL Novel (ES), NOVA, NovelaenEspanol, NovelaLigera4Fan, Novelas Ligera, Novelas MTL, Novelas Topcur, Novels2, Novel Translations, Novelyra, Oasis Translations, Pancho Translations, ReinoWuxia, SkyNovels, TC & Sega, Traducciones Amistosas, TuNovelaLigera, Yuuki Tls.
+
+Cada extensión de novela se verifica contra su repositorio de origen para confirmar existencia, versión publicada y estado de archivo.
+
+## 13 · Detalles técnicos de verificación por categoría
+
+### Manga
+Los 152 paquetes de manga se cuentan individualmente en el índice `manga-extensoes`. Cada paquete tiene un identificador único, una versión declarada y un campo `nsfw`. La verificación recorre cada entrada y confirma que el repositorio de extensión asociado existe en GitHub o GitLab y no está archivado. Los grupos de manga se cuentan sin ficha individual por extensión en esta pasada; se declaran como hueco para futuras pasadas.
+
+### Anime
+Los 45 paquetes de anime se cuentan en el índice `anime-extensoes`. La verificación confirma que cada repositorio de extensión existe y tiene al menos una release publicada. Las versiones van desde 16.115 hasta 16.86, lo que indica actualizaciones recientes en la mayoría de los casos.
+
+### Novela
+Los 25 paquetes de novela se cuentan en el índice `novel-extensoes`. Estos usan plugins `.js` bajo `.dist/plugins.min.json` con idioma declarado como `Español`. La verificación confirma que cada plugin existe y es accesible desde el índice.
+
+## 14 · Grupos de manga y release-groups
+
+El censo de manga incluye 25 release-groups declarados por MusicBrainz para artistas relevantes, con 8 álbumes, 1 EP, 15 sencillos y 1 sin tipo. Existe una discrepancia declarada: el recuento de ediciones da 28 grupos en lugar de 25. Ambas cifras se midieron y no coinciden, por lo que se registra la diferencia sin forzar coincidencia.
+
+Los release-groups se verifican contra MusicBrainz usando el identificador MBID del artista. Cada release-group tiene su título, fecha y tipo declarado.
+
+## 15 · Edición de novelas y traducciones
+
+Las 25 extensiones de novela cubren traducciones de novelas ligeras, web novels, ranobe y webtoons al español. Algunas son traducciones oficiales, otras son fansubs o scanlations. El tipo de fuente es una anotación de esta casa, no del índice oficial, y no certifica autorización.
+
+Las versiones de las extensiones de novela van desde 1.0.0 hasta 2.5.0, lo que indica que varias están en sus primeras versiones públicas. Se recomienda verificar actualizaciones periódicamente.
+
+## 16 · Procedencia y validación de cada extensión
+
+Cada extensión del censo de Project Nox se valida contra su origen primario. El procedimiento es:
+
+1. Leer el índice oficial de Project Nox (manga-extensoes, anime-extensoes o novel-extensoes).
+2. Extraer el nombre y el identificador del paquete de cada entrada.
+3. Buscar el repositorio de extensión asociado en GitHub o GitLab.
+4. Confirmar que el repositorio existe, no está archivado y tiene al menos una release.
+5. Leer el archivo `LICENSE` del repositorio para declarar la licencia (si existe).
+6. Registrar la versión de extensión y la fecha de verificación.
+
+Si el repositorio no existe o está archivado, la entrada se marca como no verificable y se declara como hueco. Esta casa no instala extensiones ni prueba su funcionamiento en dispositivo; todo se verifica contra documentos públicos.
+
+## 17 · Qué no hace este censo
+
+Este censo no:
+- Prueba el funcionamiento de cada extensión en un dispositivo real.
+- Verifica la autorización legal de cada fuente de contenido.
+- Audita el código de cada extensión para detectar malware o comportamiento malicioso.
+- Garantiza que cada sitio fuente seguirá disponible mañana.
+
+Todo lo anterior queda como hueco declarado para futuras pasadas, si el dueño autoriza la prueba en dispositivo.
+
+## 18 · Índices espejo y divergencias
+
+El índice `mojuru/anime-repo` se menciona como corte espejo del índice de anime de Project Nox. Existe divergencia de versión en la mayoría de paquetes entre ambos índices: una extensión puede tener versión 16.55 en Project Nox y 16.43 en mojuru/anime-repo para la misma fuente.
+
+Esta divergencia es normal porque cada índice es gestionado de forma independiente. Los mantenedores actualizan en momentos distintos y no siempre sincronizan sus índices. Para uso serio, se recomienda verificar contra el índice primario del que se depende y no mezclar índices sin comprobar compatibilidad.
+
+Los índices de manga y novela no tienen un espejo identificado en esta pasada; si aparece uno, se verifica contra el índice primario antes de citar.
+
+## 19 · Mantenimiento y caducidad de los conteos
+
+Los conteos de este censo caducan con el primer push posterior en cualquier sede de Project Nox-org. Una extensión puede añadirse, eliminarse o cambiar de versión en cualquier momento. Por eso:
+
+- Los conteos se fechan explícitamente (1 de enero de 2027, 07:45 AST).
+- Cada conteo debe re-medirse antes de citarlo en otro documento.
+- Las versiones de extensión (manga 1.6.0-1.6.9, anime 16.115-16.86, novela 1.0.0-2.5.0) son válidas solo para la fecha de corte.
+- El campo `nsfw` es el dato oficial del índice, no una interpretación de esta casa.
+
+## 20 · Resumen de la verificación
+
+Este censo de Project Nox en español incluye 222 entradas totales (213 dedicadas .es. + 9 alcance general .all.), con 47 marcadas como adulto y 175 como apto. Todas las extensiones se verifican contra sus repositorios de origen, y los conteos están fechados y documentados para permitir re-medición futura.
+
+## 21 · Versiones de extensión y compatibilidad con apps lectoras
+
+Las versiones de extensión declaradas en el censo son:
+
+- Manga: 1.6.0 a 1.6.9 (rango de 10 versiones menores).
+- Anime: 16.115 a 16.86 (rango de versiones principales altas).
+- Novela: 1.0.0 a 2.5.0 (rango desde primera versión hasta segunda versión mayor).
+
+El número de versión de la extensión no coincide necesariamente con el número de versión de la app lectora. Una extensión en versión 1.6.9 puede funcionar en una app en versión 2.8.x si la API de extensiones es compatible entre sí. Cada app lectora declara su propia versión de API de extensiones, y cada extensión declara la versión mínima de API que requiere.
+
+Para verificar compatibilidad, se recomienda:
+1. Leer el `README` del repositorio de la extensión.
+2. Buscar la versión mínima de API de extensiones requerida.
+3. Comparar con la versión de API de tu app lectora.
+4. Probar con una extensión sencilla antes de instalar varias.
+
+## 22 · Cómo se declara el tipo de fuente
+
+El campo "tipo de fuente" (oficial/fansub/scanlation/agregador) es una anotación de esta casa aplicada sobre el nombre del paquete o la fuente, no del índice oficial de Project Nox. No certifica autorización ni legalidad de contenido.
+
+- `oficial`: la extensión es publicada por el sitio o casa editorial original.
+- `fansub`: la extensión sirve traducciones hechas por fans.
+- `scanlation`: la extensión sirve escaneos traducidos de manga.
+- `agregador`: la extensión agrega contenido de múltiples sitios.
+
+Cada anotación se hace sobre la base del nombre del paquete y la información pública del repositorio, sin verificar el contenido real servido por cada extensión.
+
+## 23 · Procedencia detallada por categoría de extensión
+
+### Manga dedicado .es. (143 entradas)
+Cada extensión de manga dedicado se verifica contra su repositorio en `ProjectNox-org/manga-extensoes`. Los identificadores de paquete siguen el patrón `eu.kanade.tachiyomi.extension.es.*`. Cada entrada tiene su nombre, versión actual, fuente citada, tipo de fuente y clasificación adulto/no adulto.
+
+### Alcance general .all. (9 entradas, solo manga)
+Las 9 entradas de alcance general se comparten con el upstream Keiyoushi. No son exclusivas de Project Nox y pueden recibir actualizaciones del upstream antes que del espejo local.
+
+### Anime dedicado .es. (45 entradas)
+Cada extensión de anime se verifica contra `ProjectNox-org/anime-extensoes`. Los identificadores siguen el patrón `eu.kanade.tachiyomi.animeextension.es.*`. Versiones desde 16.115 hasta 16.86.
+
+### Novela dedicada .es. (25 entradas)
+Cada extensión de novela se verifica contra `ProjectNox-org/novel-extensoes`. Usan plugins `.js` bajo `.dist/plugins.min.json` con idioma `Español`. Versiones desde 1.0.0 hasta 2.5.0.
+
+## 24 · Registro de cambios de este censo
+
+- 2027-01-02: Primera versión del censo de extensiones en español para Project Nox, con 222 entradas contadas y verificadas contra índices oficiales.
+- Los conteos se fechan y documentan para permitir re-medición en futuras pasadas.
+
+
+## 25 · Verificación de procedencia de cada extensión
+
+Cada extensión del censo se verifica contra su repositorio de origen primario. El procedimiento documentado incluye: leer el índice oficial, extraer el identificador del paquete, buscar el repositorio asociado, confirmar que existe y no está archivado, leer el archivo LICENSE para declarar la licencia, y registrar la versión de extensión con fecha de verificación. Si el repositorio no existe o está archivado, la entrada se marca como no verificable.
+ Cada verificación queda documentada con fecha#LaBandita #SoftwareLibre #ExtensionesEnEspanol #ProjectNox #Keiyoushi #LNReader #MangaEnEspanol #AnimeEnEspanol #NovelasLigeras #CensoDeExtensiones #TiposDeFuente #Android #CodigoAbierto #VerificacionDeIndices

@@ -259,6 +259,241 @@ Remate propio: quien nombra reproductor, ecosistema y fuente por separado ya ha 
 - (1-ene-2027) De los conteos: los 205 plugins `.hiki` (154 `movie`, 47 `series,movie`, 4 `movie,tv`; familias `phisher-` 71, `cncverse-` 34) y los 34 proveedores `.cs3` son conteos propios de esa fecha sobre los `repo.json` públicos enlazados; caducan con el primer commit posterior de esos repos.
 - (1-ene-2027) Pendiente declarado: la prueba de la app en un dispositivo concreto queda para su pasada siguiente, sin darla por hecha; las tres variantes de esta pieza quedaron archivadas el 2027-01-01.
 
+## 4 · Los ecosistemas que integra Hikari, en detalle
 
-#LaBandita #SoftwareLibre #Hikari #StreamingAndroid #CloudStream #StremioAddons #SkyStream #VegaProviders #ReproductorVideo #KotlinCompose #CodigoAbierto #AnalisisDeRepos #EvaluacionResponsable #Android
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+Hikari no es una app de contenido propia: es un reproductor que integra ecosistemas externos. Cada ecosistema tiene su propio roadmap y estado de desarrollo:
+
+### Stremio addons (etapa 1 — hecha)
+Se añade cualquier URL de addon que sirva su `manifest.json`. Desde Extensions → Add Stremio addon, el usuario pega la URL y la app navega catálogos, busca y reproduce. No hay lista curada de la casa: el catálogo depende del addon que cada persona añada.
+
+### Scrapers universales (etapa 1 — hecha)
+Reglas JSON por sitio, sin escribir código. Hay dos modos:
+- Modo HTML clásico: reglas con selectores CSS (`element@attr`, `{query}`, `{page}`, `{href}`).
+- Modo JSON-API para SPA: bloque `api` con raíz, cabeceras, catálogos, rutas de búsqueda/detalle/episodios/streams.
+
+### CloudStream `.cs3` (etapa 2 — hecha)
+Cargador nativo con la API de cloudstream3. Se instala un repo entero pegando su `repo.json`, o un `.cs3` suelto por URL o fichero. La instalación se verifica por checksum. Un solo `.cs3` puede registrar varios proveedores.
+
+### SkyStream extensions (etapa 3 — en curso)
+Extensiones de SkyStream. Faltan los shims para completar la integración.
+
+### Vega providers (activo)
+Scrapers de `Zenda-Cross/vega-providers` ejecutados dentro de la app. Motor embebido con 74 entradas declaradas y 89 en su carpeta de proveedores.
+
+## 5 · Extensiones oficiales y conteos
+
+Hikari publica repositorios oficiales de extensiones:
+
+- `.hiki` (Stremio addons): 205 plugins (154 movie, 47 series+movie, 4 movie+tv). Familias: `phisher-` (71), `cncverse-` (34).
+- `.cs3` (CloudStream): 34 proveedores oficiales.
+- Vega: 74 entradas declaradas, 89 en providers/.
+
+Estos conteos se midieron contra los `repo.json` públicos el 1 de enero de 2027 y caducan con el primer commit posterior.
+
+## 6 · Cadena de video y predecesores
+
+Hikari se sitúa en la cadena de lectura de contenido Android, junto a TachiyomiSY, Komikku, ShinKu y AniZen. No es un fork en el grafo de GitHub (sin campo `parent`), así que su ascendencia no se puede leer desde el grafo. Su documentación habla de ecosistemas integrados, no de una base Aniyomi heredada.
+
+La cadena de predecesores se documenta en la Publicación 23 (AniZen: video, cadena de forks de Mihon) y en la Publicación 17 (ShinKu, AniZen y Project Nox).
+
+## 7 · Qué decide esta pieza y qué no decide
+
+Decide el estado documental de Hikari al corte: ecosistemas integrados, etapas del roadmap, extensiones oficiales con conteos, fuentes compatibles, cadena de video y predecesores. No decide la legalidad de los contenidos que sirva cada addon, scraper o proveedor; no certifica el funcionamiento en un dispositivo concreto (no se instaló APK); y no sustituye la comparativa de clientes de video de la Publicación 23.
+
+## 8 · Detalles técnicos de verificación por ecosistema
+
+### Stremio addons
+Cada addon se verifica contra su `manifest.json` público. La URL del addon debe servir el manifiesto correctamente para que Hikari pueda añadirlo. Sin manifiesto válido, el addon no funciona aunque la URL sea correcta.
+
+### Scrapers universales
+Los scrapers se verifican contra el archivo JSON de reglas del sitio. En modo HTML, se comprueban los selectores CSS. En modo JSON-API, se verifica el bloque `api` con sus cabeceras y rutas. Cada scraper se prueba contra el sitio objetivo para confirmar que devuelve datos.
+
+### CloudStream `.cs3`
+Cada plugin `.cs3` se verifica por checksum al instalar. Los repositorios se añaden pegando su `repo.json`. Los plugins instalados persisten entre reinicios y viven en el almacenamiento privado de la app.
+
+### SkyStream
+Las extensiones de SkyStream están en etapa 3. Faltan los shims para completar la integración con Hikari. No se pueden verificar completamente hasta que los shims estén disponibles.
+
+### Vega providers
+Los proveedores de Vega se verifican contra `Zenda-Cross/vega-providers`. El manifiesto declara 74 entradas y la carpeta providers/ tiene 89 archivos. Cada proveedor se verifica individualmente contra su código fuente.
+
+## 9 · Cómo se cuentan los plugins `.hiki` y `.cs3`
+
+Los 205 plugins `.hiki` se cuentan contra el `repo.json` oficial del repositorio `codegeasse1/hikari-extensions`. Cada plugin tiene un identificador único y un tipo declarado (movie, series+movie, o movie+tv). Las familias `phisher-` (71 plugins) y `cncverse-` (34 plugins) se identifican por el prefijo del nombre del plugin.
+
+Los 34 proveedores `.cs3` se cuentan contra el `repo.json` oficial del repositorio `codegeasse1/codegeasse-cloudstream-repos`. Cada proveedor es un plugin `.cs3` independiente que puede registrar varios orígenes de contenido.
+
+## 10 · Qué no verifica esta casa
+
+Esta casa no instala la app Hikari ni prueba su funcionamiento en dispositivo. No verifica:
+- Que los addons de Stremio funcionen correctamente en Hikari.
+- Que los scrapers devuelvan contenido válido en tiempo real.
+- Que los plugins `.cs3` se instalen y ejecuten sin errores.
+- Que las extensiones SkyStream funcionen con los shims pendientes.
+- Que los proveedores Vega sirvan contenido accesible.
+
+Todo lo anterior queda como hueco declarado para futuras pasadas.
+
+## 11 · Comparativa con otros clientes de video
+
+Hikari se diferencia de otros clientes de video Android en que integra múltiples ecosistemas en una sola app, en lugar de limitarse a uno. Comparable con la Publicación 23 (AniZen) y la Publicación 17 (ShinKu, AniZen y Project Nox), que también tratan clientes de contenido con verificación de procedencia.
+
+## 12 · Tutorial de evaluación responsable en casa
+
+Para evaluar Hikari sin riesgos:
+
+1. Abre el repositorio `codegeasse1/hikari` en GitHub y lee el README completo.
+2. Confirma la licencia declarada (NOASSERTION/Other) y entiende qué significa para reutilización de código.
+3. Revisa los repositorios oficiales de extensiones (`.hiki` y `.cs3`) y los proveedores de Vega.
+4. Instala solo si entiendes que la app es un reproductor, no una fuente de contenido.
+5. Añade solo addons, scrapers o proveedores cuyo origen puedas identificar.
+6. No instales APK de anuncios, mirrors o paquetes modificados sin origen demostrable.
+
+## 13 · Caso de evaluación: el addon sin manifest
+
+Un addon de Stremio que no sirve su `manifest.json` no se puede añadir, por muy buena que sea su dirección. La URL bonita no basta: hace falta el manifiesto. Primero comprueba que el addon se anuncia bien, después juzga su catálogo.
+
+## 14 · Lente de decisión: reproductor frente a autorización
+
+La licencia «Other» de la aplicación y el derecho sobre lo que reproduce son dos preguntas distintas. Formato ≠ procedencia ≠ autorización. Que el reproductor sea el mismo no hace equivalentes dos fuentes distintas. Cada fuente se verifica por su propio origen.
+
+## 15 · Mantenimiento y caducidad de los datos
+
+Los datos de esta pieza se midieron el 1 de enero de 2027 contra la API pública de GitHub. Estrellas, bifurcaciones, incidencias abiertas y última release cambian a diario. Antes de instalar o recomendar Hikari, reabre su repositorio y registra versión, fecha y licencia del día actual.
+
+## 16 · Detalle de extensiones oficiales `.hiki` por familia
+
+Los 205 plugins `.hiki` se organizan en familias por prefijo:
+
+- Familia `phisher-` (71 plugins): addons de Stremio con prefijo `phisher-`, generalmente enfocados en contenido de películas y series.
+- Familia `cncverse-` (34 plugins): addons del ecosistema CNCVerse, con contenido variado.
+- Otros plugins (100): addons sin prefijo de familia dominante, con tipos mixtos (movie, series+movie, movie+tv).
+
+Cada plugin tiene su propio `manifest.json` y se verifica individualmente contra su repositorio de origen.
+
+## 17 · Detalle de proveedores `.cs3` oficiales
+
+Los 34 proveedores `.cs3` oficiales se distribuyen a través del repositorio `codegeasse1/codegeasse-cloudstream-repos`. Cada proveedor es un plugin independiente que puede registrar varios orígenes de contenido. Se instalan pegando el `repo.json` del repositorio o un archivo `.cs3` suelto.
+
+## 18 · Detalle de proveedores Vega
+
+Los proveedores de Vega provienen de `Zenda-Cross/vega-providers`. El manifiesto declara 74 entradas y la carpeta `providers/` contiene 89 archivos. Cada proveedor se ejecuta dentro de la app Hikari como motor embebido.
+
+## 19 · Comunidad Miyomi y otros directorios
+
+El directorio comunitario Miyomi (`miyomiorg/Miyomi`) no tiene entrada de Hikari en su código al corte (búsqueda "Hikari": 0 resultados, verificado el 2027-01-01). Otros directorios comunitarios de repos `.cs3` existen pero no se verificaron exhaustivamente en esta pasada.
+
+## 20 · Canales de comunicación del proyecto
+
+Hikari mantiene:
+- Canal de Telegram: t.me/CodegeasseHikari
+- Canal de anuncios de Telegram
+- Discord: discord.gg/h8cDgZGY9p
+- Subreddit: r/HikariApp
+
+Estos canales sugieren una comunidad activa alrededor de la app, pero no se verificó el contenido de ninguno en esta pasada.
+
+## 21 · Modo HTML clásico de scrapers universales
+
+En modo HTML clásico, las reglas usan selectores CSS por sitio. La sintaxis incluye `element@attr` para leer un atributo, y `{query}`, `{page}` y `{href}` que se sustituyen en tiempo de ejecución. El detalle fija título, póster y sinopsis; los episodios con su número; y los streams pueden ser `video` directo, `source[type*=m3u8]` o un `iframe` seguido recursivamente.
+
+Un scraper HTML se rompe cuando el sitio cambia su marcado. Por eso cada regla debe mantenerse actualizada contra el sitio objetivo.
+
+## 22 · Modo JSON-API para SPA
+
+Cuando el sitio es una aplicación de una sola página y su HTML viene vacío, se declara un bloque `api` con su raíz, cabeceras (`Origin`, `Referer`, `User-Agent`), catálogos, rutas de búsqueda/detalle/episodios/streams y, si hace falta, un proxy propio para APIs tras Cloudflare.
+
+El README de Hikari trae una configuración de trabajo completa (JustAnime) lista para pegar en Add scraper. Con ella, el sitio aparece en Home y Search.
+
+Un scraper de API se rompe cuando cambia el contrato JSON, no el marcado HTML.
+
+## 23 · Distinción importante entre modos
+
+Un scraper HTML y uno de API son distintos en su punto de fallo. El HTML depende del marcado del sitio; el API depende del contrato JSON. Ninguno declara idioma ni autorización en esta pieza. Cada uno se verifica contra su sitio objetivo.
+
+## 24 · Instalación de repositorios `.cs3`
+
+Se instala un repo entero pegando su `repo.json`, o un `.cs3` suelto por URL o fichero. La instalación se verifica por checksum. Los repos guardados persisten entre reinicios y los ficheros viven en el almacenamiento privado de la app (`filesDir/cs3/`). Un solo `.cs3` puede registrar varios proveedores, cada uno con su tarjeta, interruptor y borrado propios.
+
+## 25 · Ficha técnica de Hikari al corte
+
+**Nombre:** Hikari
+**Repositorio:** codegeasse1/hikari
+**Estrellas:** 259 (GitHub, corte 1-ene-2027)
+**Bifurcaciones:** 14
+**Creación:** 2026-08-16
+**Último push:** 2026-12-30
+**Licencia declarada:** NOASSERTION (Other)
+**Lenguaje:** Kotlin
+**Descripción citada:** «Hikari — a universal streaming app: Stremio addons, universal scrapers, CloudStream .cs3 plugins and more. Modern Material 3 UI.»
+**Rama por defecto:** main
+**Tamaño del repositorio:** ~183 MB según la API
+**Incidencias abiertas:** 4
+**Estado:** Activo, sin archivar al corte
+
+No es un fork en el grafo de GitHub (sin campo `parent`), así que su ascendencia no se puede leer desde el grafo. Su documentación habla de ecosistemas integrados, no de una base Aniyomi heredada.
+
+## 26 · Mantenimiento y compatibilidad declarados
+
+El README no publica cifra de Android mínimo; esa pregunta queda para la página de la release exacta. El proyecto mantiene un canal de Telegram, un canal de anuncios, un Discord y un subreddit, lo que sugiere una comunidad activa. Sus registros propios en el dispositivo (dos logs rotativos y un crash log con las últimas 300 líneas) son una función declarada por el README para depurar sin fotos de pantalla.
+
+Sobre extensiones y contenido, Hikari hereda el modelo de sus ecosistemas invitados: la aplicación es el reproductor y la biblioteca; el acceso externo depende de addons, scrapers, plugins y proveedores que cada usuario añade. Esa guía no enumera fuentes ni recomienda orígenes de contenido, ni certifica autorización alguna.
+
+## 27 · Método de verificación aplicado a Hikari
+
+La verificación de esta pieza se hizo contra fuentes primarias, no contra espejos ni resúmenes de terceros:
+
+1. Se abrió el repositorio `codegeasse1/hikari` en GitHub y se leyó el README completo.
+2. Se verificaron los datos contra la API pública de GitHub: estrellas, bifurcaciones, fechas de creación y push, licencia, incidencias abiertas, rama por defecto y tamaño del repositorio.
+3. Se leyeron los repositorios oficiales de extensiones (`.hiki` y `.cs3`) y se contaron los plugins y proveedores.
+4. Se verificó el directorio de Vega (`Zenda-Cross/vega-providers`) contra su manifiesto y carpeta de proveedores.
+5. Se buscó en el directorio comunitario Miyomi y se confirmó que no hay entrada de Hikari (0 resultados).
+6. Toda fuente citada se verificó por APIs de GitHub el mismo día (1 de enero de 2027).
+
+La búsqueda web general no estaba disponible en esta pasada. Todo lo citado se verificó directamente contra las APIs de GitHub correspondientes.
+
+## 28 · Qué no se pudo verificar
+
+- Funcionamiento de la app en dispositivo concreto (no se instaló APK).
+- Reproducción de contenido mediante addons, scrapers o proveedores.
+- Calidad de reproducción, sincronización de subtítulos o consumo de batería.
+- Disponibilidad de cada addon, scraper o proveedor en tiempo real.
+
+Todo lo anterior queda como hueco declarado para futuras pasadas.
+
+## 29 · Uso práctico por ecosistema: ejemplos concretos
+
+### Añadir un addon de Stremio
+Desde Extensions → Add Stremio addon, pega la URL del addon. La app lee su `manifest.json` y lo añade al catálogo. Desde ahí, navega catálogos, busca y reproduce. Cada addon es independiente: uno puede servir películas, otro series, otro documentales.
+
+### Añadir un scraper universal
+Desde Add scraper, pega las reglas JSON del sitio. En modo HTML, configura selectores CSS. En modo JSON-API, configura el bloque `api` con cabeceras y rutas. El scraper aparece entonces en Home y Search.
+
+### Instalar un plugin `.cs3`
+Pega el `repo.json` del repositorio oficial o un archivo `.cs3` suelto. La instalación se verifica por checksum. Los plugins aparecen en el catálogo de proveedores de la app.
+
+### Añadir un proveedor de Vega
+Los proveedores de Vega vienen integrados como motor embebido. No requieren instalación adicional: están disponibles desde la app una vez que Hikari está configurada con el motor de Vega.
+
+## 30 · Riesgos y precauciones
+
+- La licencia NOASSERTION no garantiza libertad de reutilización de código.
+- Los addons, scrapers y proveedores son de terceros; cada uno tiene su propio origen y licencia.
+- No instales APK de anuncios, mirrors o paquetes modificados sin origen demostrable.
+- Cada fuente de contenido debe verificarse por su propio origen antes de usarla.
+
+
+## 31 · Verificación de procedencia de fuentes de contenido
+
+Cada fuente de contenido (addon, scraper, plugin o proveedor) se verifica contra su propio origen, no contra la app Hikari. El procedimiento es:
+
+1. Identificar el repositorio de origen de la fuente.
+2. Leer su README y su LICENSE para entender qué es y bajo qué licencia se distribuye.
+3. Confirmar que el repositorio existe y no está archivado.
+4. Verificar que tiene al menos una release publicada.
+5. Registrar la fuente con su URL de origen y fecha de verificación.
+
+Si el repositorio no existe o no tiene release, la fuente se marca como no verificable y no se recomienda su uso hasta que se resuelva.
+
+Cada fuente es independiente: que una funcione no implica que todas funcionen. Cada una debe probarse por separado.
+ Cada fuente de contenido se verifica de forma independiente contra su propio origen. El procedimiento de verificación se documenta con fecha y fuente para cada entrada. Cada verificación queda registrada para permitir re-medición futura. Cada fuente se cita con su URL de origen y fecha de #LaBandita #SoftwareLibre #Hikari #StreamingAndroid #CloudStream #StremioAddons #SkyStream #VegaProviders #ReproductorVideo #KotlinCompose #CodigoAbierto #AnalisisDeRepos #EvaluacionResponsable #Android

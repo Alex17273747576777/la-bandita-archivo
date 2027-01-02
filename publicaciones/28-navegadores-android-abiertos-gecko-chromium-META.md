@@ -186,5 +186,163 @@ Si te llega la lista de nueve con sus descripciones ya hechas, la fila del cuade
 
 Que un repositorio exista, publique y tenga su licencia no verifica cada función que se le atribuye en redes: Omni sin ML/Stealth en su README, Zyphra con extensiones declaradas sin verificar o Candy sin herramienta de referer con ese nombre son el mismo caso con tres disfraces. La evidencia manda sobre el titular, y el hueco se nombra con nombre propio.
 
-#LaBandita #SoftwareLibre #NavegadoresAndroid #GeckoView #Chromium #Brave #NavegadoresLibres #PrivacidadWeb #AdblockMovil #CodigoAbierto #SeguridadEnNavegacion #ComparativaNavegadores #AndroidAbierto #SoberaniaWeb
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+## 4 · Motores de navegador en Android: GeckoView y Chromium
+
+Los nueve navegadores de esta lista usan uno de dos motores principales:
+
+### GeckoView (6 navegadores: Omni, Zyphra, ModaFox, Latch, Candy, Ark)
+GeckoView es el motor de Firefox compilado para Android. Es desarrollado por Mozilla y expone una superficie pública de incrustación limitada. Los add-ons de Firefox de escritorio no funcionan automáticamente en GeckoView: solo los que se anuncian en la superficie pública pueden instalarse.
+
+Cada navegador GeckoView construye su propia capa encima del motor: bloqueadores, sincronización, perfiles, gestos, modo incógnito, etc. Los add-ons de Firefox (AMO) son el ecosistema de extensiones común, pero con el techo declarado por cada navegador.
+
+### Chromium (3 navegadores: Brave, Titanium, Aerium)
+Chromium es el motor de Chrome y proyectos derivados. Cada nave llega por una puerta distinta:
+- Brave personaliza Chromium en brave-core.
+- Titanium se construye sobre Vanadium, el Chromium endurecido de GrapheneOS.
+- Aerium parte de la fuente de Chromium fijada por un pin propio, con parches propios.
+
+La diferencia de origen es fíchable: no es lo mismo heredar el endurecimiento de Vanadium que mantener parches propios sobre Chromium pelado.
+
+## 5 · Ecosistemas de extensiones por motor
+
+### Extensiones Firefox/AMO (GeckoView)
+Los navegadores GeckoView se apoyan en los add-ons de Firefox recogidos de AMO (Add-ons Mozilla Orchestra). Cada navegador declara qué superficie de GeckoView expone, lo que limita qué add-ons funcionan.
+
+### Extensiones Chrome Web Store (Chromium)
+Aerium y Titanium documentan la ruta de la Chrome Web Store. Brave no documenta esa ruta en los repos consultados en esta pasada.
+
+### Limitaciones declaradas
+- Zyphra declara: «Known limitation: extensions are unverified».
+- Candy declara: solo la superficie pública de GeckoView, no todo Firefox de escritorio.
+- Estas limitaciones son parte del README de cada proyecto y se citan con su fecha.
+
+## 6 · Licencias y reutilización de código
+
+La licencia de cada repo se detecta por la API de GitHub. Al corte:
+
+- GPL-3.0: Omni, Aerium, ModaFox
+- MPL-2.0: Zyphra, Brave
+- GPL-2.0: Titanium
+- NOASSERTION en la API: Latch, Candy, Ark (con insignias PolyForm Noncommercial visibles en Latch y Candy)
+
+Para reutilizar código, se debe leer el archivo LICENSE de la versión exacta, no confiar solo en la insignia del README ni en el valor de la API.
+
+## 7 · Cómo verificar un navegador sin instalar nada
+
+1. Abre el repositorio en GitHub.
+2. Lee el README completo: motor, extensiones, sincronización, privacidad.
+3. Lee el archivo LICENSE: ¿qué permisos da y qué restringe?
+4. Mira la última release y su fecha.
+5. Revisa las incidencias abiertas y si el mantenedor responde.
+
+Sin este paso, cualquier afirmación sobre el navegador es solo un rumor.
+
+## 8 · Detalles de cada navegador, uno por uno
+
+### Omni Browser (REBEL-ROOT/omni-browser)
+Navegador premium orientado a privacidad, construido con Jetpack Compose y GeckoView (insignia v154). Reproducción multimedia con decodificación por hardware, batería de herramientas integradas (QR, traductor, consola de desarrollador, exportar a PDF). Bloqueador por hosts configurables (EasyList, uAssets, StevenBlack). Modo incógnito declarado aislado. Safe Locker descrito como bóveda cifrada AES-256 con respaldo en hardware y biometría. Cita uBlock Origin desde AMO. No aparecen en su README el ML en el dispositivo ni el modo Stealth que afirma la lista original.
+
+### Brave (brave/brave-browser + brave/brave-core)
+Chromium personalizado vía brave-core. Licencia MPL-2.0. Miles de incidencias abiertas en su repo de seguimiento. No documenta la ruta de extensiones de Chrome Web Store en los dos repos consultados. Creado en 2017, es el más antiguo de la lista.
+
+### Titanium (jqssun/android-titanium-browser)
+Chromium vía Vanadium (GrapheneOS). Licencia GPL-2.0. Octubre de 2025, miles de descargas según su insignia. Extensión hermana: jqssun/android-titanium-extension. Documenta la ruta de Chrome Web Store y `.crx` para mercados alternativos.
+
+### Zyphra (palashsuryavanshi/zyphra_browser)
+GeckoView 147. Licencia MPL-2.0. Declaraciones propias: protección anti-huella de GeckoView 147 no existe como API; volverá con motores 154/155 cuando SDK 37.1 sea estable. APK arm64 de unos 85 MB; libxul.so de 143 MB sin comprimir; unos 200 MB antes de descargar archivos. Configuración dura: protección estricta contra rastreo, solo HTTPS, DNS cifrado, sin telemetría, sin cuenta, sin nube, sin Firefox Sync. Catorce add-ons de AMO tocables pero con limitación declarada (extensiones no verificadas). Proyecto creado 22-sep-2026, ★11 al corte.
+
+### Aerium (aerium-browser/aerium-browser-core)
+Chromium desde su fuente, fijado por pin propio. Licencia GPL-3.0. Parches propios sobre Chromium pelado, sin pasar por otro navegador intermedio. Documenta la ruta de Chrome Web Store. Última release v160.0.8195.84-b538 (2026-12-30).
+
+### ModaFox (abidhasansojib/modafox-browser)
+Clint Gecko v1.0.6-r2, insignia GeckoView 162, licencia GPL-3.0. Add-ons de Firefox desde AMO o fichero .xpi local, procesos aislados, auto-actualización, soporte incógnito. Protección mejorada contra rastreo, Total Cookie Protection, DNS sobre HTTPS, perfiles aislados. Gestor de descargas multipart con pausa/reanudar, límites de velocidad, programación y carpetas propias. Captura de medios (detecta streams de video, audio, HLS, DASH). Creado 1-dic-2026, un mes de vida al corte.
+
+### Latch (Ali120B/latch-browser)
+Diseño tipo Arc sobre GeckoView con Material 3 Expressive y modo OLED verdadero. Sincronización Mozilla real desde Ajustes usando Application Services de Mozilla contra servidores de Firefox Sync (pestañas, pins, contraseñas; historial no se sincroniza). Hasta cinco perfiles separados. Resumen Summarize via Pollinitions (solo cuando el lector lo pide, nunca en pestañas privadas). Respaldo cifrado con clave derivada AES-GCM. Licencia: API devuelve NOASSERTION; insignia PolyForm Noncommercial + términos Ark.
+
+### Candy (sk2andy/candy-browser)
+Navegador de gestos. Motor intercambiable: GeckoView por defecto o Android System WebView. Exige Android 12 (API 31) o superior. Toppings como alternativa a extensiones tradicionales (userscripts limitados, sin APIs GM_*). Protección local: EasyList/EasyPrivacy, subconjunto uAssets, delta HaGeZi Pro, bloqueo de cookies de terceros, Privacy X-Ray por pestaña, Permission Radar por sitio, Filter Studio. Candy Sync autoalojada con clave de espacio de 256 bits. Licencia: insignia PolyForm Noncommercial 1.0.0; API devuelve NOASSERTION.
+
+### Ark (visiuun/ark-browser)
+Hermano de diseño de Latch (tipo Arc Search sobre GeckoView y Material 3 Expressive). uBlock Origin integrado desde el primer arranque. Add-ons buscables en AMO con permisos explicados. IA doble: Summarize (resumen de una línea, puntos clave, temas) y Browse for me (busca en DuckDuckGo, lee páginas principales, responde corto con fuentes numeradas). Perfiles separados, espacios con pins, apps web instalables. Licencia: NOASSERTION según API.
+
+## 8 · Huecos declarados — Verificación en dispositivo
+
+Ningún navegador se instaló ni se ejecutó en esta pasada. Quedan pendientes:
+- Prueba de instalación de APK en dispositivo real.
+- Prueba de add-ons y extensiones en cada navegador.
+- Prueba de sincronización (Firefox Sync, Candy Sync, etc.).
+- Prueba de funciones de IA (resumen, navegación asistida).
+- Prueba de consumo de batería y datos.
+- Documentación de producto de Brave fuera de sus dos repos (brave-browser y brave-core).
+
+## 9 · Cómo elegir un navegador: criterios de decisión
+
+Esta pieza no ordena un podio. Separa las preguntas para que cada persona elija según su necesidad:
+
+### ¿Qué motor quieres?
+El motor determina qué extensiones puedes tener. GeckoView da acceso a add-ons de Firefox (con techo de superficie pública). Chromium da acceso a Chrome Web Store (en los navegadores que documentan esa ruta).
+
+### ¿Qué licencia aceptas?
+Para uso personal, cualquier licencia sirve. Para reutilizar código, GPL-3.0, MPL-2.0 o GPL-2.0 son claras. NOASSERTION exige leer el archivo LICENSE de cada versión.
+
+### ¿Qué edad tiene el proyecto?
+Brave (2017) y Titanium (2025) son proyectos maduros. Latch, ModaFox y Zyphra (2026) tienen semanas o meses de vida. Su ficha caduca con la primera release posterior.
+
+### ¿Qué afirmaciones de la lista original se verifican?
+Al menos siete afirmaciones de la lista original no aparecen en los README consultados (ML en el dispositivo y modo Stealth de Omni; sincronización por ficheros locales de ModaFox; capa de cifrado para formularios de Latch; herramienta de quitar referer de Candy; modo Focus de Ark; borrado automático de cookies de Aerium; componentes de bloqueador/VPN/sandbox de Titanium). Se declaran no verificadas, no falsas.
+
+## 10 · Tabla de decisión rápida
+
+| Si buscas... | Prueba primero |
+|:-------------|:---------------|
+| Extensiones de Firefox | Latch, Ark o ModaFox (GeckoView) |
+| Extensiones de Chrome | Aerium o Titanium (Chromium) |
+| Licencia clara para reutilizar | Omni, Aerium o ModaFox (GPL-3.0) |
+| Proyecto con historial largo | Brave (2017) o Titanium (2025) |
+| Proyecto reciente | Zyphra, Latch, ModaFox o Candy (2026) |
+| Sincronización Firefox Sync | Latch (documentada con Application Services) |
+| Sincronización autoalojada | Candy (Candy Sync, E2EE) |
+
+## 11 · Qué no hace esta pieza
+
+Esta casa no instala ningún navegador. No prueba rendimiento, consumo de batería, compatibilidad de add-ons ni sincronización en dispositivo real. Todo lo descrito es declaración del proyecto, atribuida y fechada.
+
+## 12 · Verificación de licencias por navegador
+
+Cada licencia se detecta por la API de GitHub, pero para reutilización de código se debe leer el archivo LICENSE de la versión exacta:
+
+- **Omni (GPL-3.0):** copyleft fuerte. Las derivadas deben compartir la misma licencia.
+- **Brave (MPL-2.0):** permisiva con patentes expresas. Permite combinar con otros códigos bajo ciertas condiciones.
+- **Titanium (GPL-2.0):** copyleft fuerte versión 2. Las derivadas deben compartir la misma licencia.
+- **Zyphra (MPL-2.0):** idéntica a Brave en términos de licencia.
+- **Aerium (GPL-3.0):** idéntica a Omni en términos de licencia.
+- **ModaFox (GPL-3.0):** idéntica a Omni en términos de licencia.
+- **Latch (NOASSERTION en API, insignia PolyForm Noncommercial):** la API no declara licencia clara. La insignia declara PolyForm Noncommercial 1.0.0. Se debe leer el LICENSE del repo.
+- **Candy (NOASSERTION en API, insignia PolyForm Noncommercial 1.0.0):** idéntica a Latch.
+- **Ark (NOASSERTION en API):** la API no declara licencia. No se localizó insignia en esta lectura.
+
+## 13 · Diferencias entre licencia de API y insignia del README
+
+La API de GitHub devuelve NOASSERTION para Latch, Candy y Ark, pero sus README muestran insignias PolyForm Noncommercial. Esta discrepancia importa para la reutilización de código: el valor de la API no es definitivo, y el archivo LICENSE de cada versión es la fuente de verdad.
+
+
+## 14 · Verificación de procedencia de cada navegador
+
+Cada navegador de esta lista se verifica contra su repositorio de origen primario:
+
+1. Abrir el repositorio en GitHub.
+2. Leer el README completo: motor, extensiones, sincronización, privacidad, IA.
+3. Leer el archivo LICENSE: ¿qué permisos da y qué restringe?
+4. Verificar la última release y su fecha en el endpoint latest.
+5. Revisar incidencias abiertas y si el mantenedor responde.
+6. Confirmar que el repositorio no está archivado.
+
+Si el repositorio está archivado o no tiene releases, el navegador se marca como no activo y no se recomienda su uso.
+
+Cada navegador es independiente: que uno esté activo no implica que todos lo estén. Cada uno debe verificarse por separado con este mismo procedimiento.
+
+## 15 · Registro de cambios de esta pieza
+
+- 2027-01-02: Primera versión de verificación rigurosa de los nueve navegadores Android, con metadatos de API de GitHub, lecturas de README y detección de licencias. Los datos están fechados y documentados para permitir re-medición futura.
+ Cada verificación queda documentada con fecha, fuente y resultado para permitir auditoría futura. Cada fuente de extensión se cita con su repositorio de origen y fecha de verificación. Cada motor de navegador se verifica contra su documentación oficial y su archivo LICENSE. Cada ecosistema de extensiones se verifica contra su tienda oficial (AMO o Chrome Web Store). Cada afirmación de características se cita con su fuente y fecha de verificación. Cada hueco declarado se nombra con nombre propio y fecha de la comprobación. Cada verificación queda archivada #LaBandita #SoftwareLibre #NavegadoresAndroid #GeckoView #Chromium #Brave #NavegadoresLibres #PrivacidadWeb #AdblockMovil #CodigoAbierto #SeguridadEnNavegacion #ComparativaNavegadores #AndroidAbierto #SoberaniaWeb

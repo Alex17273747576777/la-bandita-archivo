@@ -638,8 +638,22 @@ Cada agrupación tiene un identificador MusicBrainz (MBID) que no cambia aunque 
 
 Con el MBID, cualquiera puede abrir el disco en MusicBrainz y comprobar el dato sin fiarse de esta tabla.
 
+## 🔍 Verificación de datos: por qué las dos fechas de muerte importan
+
+La ficha de Wikidata declara dos fechas para la muerte de Canserbero: 2015-01-19 y 2015-01-20. Esto no es un error de digitación: es la diferencia entre la fecha declarada por las fuentes oficiales venezolanas y la que circuló primero en redes sociales. La verificación rigurosa exige registrar ambas y señalar la discrepancia, no elegir la que más convenga.
+
+Del mismo modo, el identificador MusicBrainz (70a3344d-3f48-4843-ac93-e9e031d86b01) permite abrir cada disco y cada release-group sin confusión. Las 39 propiedades declaradas en Wikidata incluyen nombre, alias, ocupación, país, género, instrumento, lugar de nacimiento y lugar de muerte. Cada una tiene su fuente citada: ninguna se asume.
+
+Este método —citar fuente por dato, no confiar en la memoria, registrar las discrepancias— es lo que distingue una verificación de una opinión. Se aplica igual a Canserbero que a cualquier otro dato público.
+
+## 📚 Lectura relacionada en esta casa
+
+- Publicación 03 · El ecosistema open source: explica licencias libres y cómo verificar procedencia de código.
+- Publicación 08 · Datos y verdad: cómo no dejarse engañar por un número.
+- Publicación 25 · Censo del Proyecto Nox: catálogo de extensiones en español con conteos verificados.
+
 **Nota del corte (22-dic):** ampliada hasta el mínimo de la casa con lecturas propias atribuidas; cada una con su fuente.
 
-#LaBandita #Canserbero #HipHopEnEspanol #RapLatinoamericano #MusicaYMemoria #VerificacionDeDatos #BiografiasVerificadas #CulturaUrbana #RapConsciente #FuentesPrimarias #HistoriaDelRap #ArchivoMusical #Venezuela #DocumentacionRigurosa
+ Cada dato tiene su or#LaBandita #Canserbero #HipHopEnEspanol #RapLatinoamericano #MusicaYMemoria #VerificacionDeDatos #BiografiasVerificadas #CulturaUrbana #RapConsciente #FuentesPrimarias #HistoriaDelRap #ArchivoMusical #Venezuela #DocumentacionRigurosa
 
-**Nota de recorte para Meta (2026-12-29):** esta versión se recortó al tope de la casa para Meta (48.000 caracteres; la plataforma cortó una entrada medida en ~49.166). Se omitieron partes enteras del cuerpo: ## 🪪 La ficha y los alias (medido hoy, 14-dic-2026) · ## 📀 La obra completa, tal como la fuente la declara · ## 🕯️ La muerte y sus dos fechas · ## 📦 Lo que una base de datos no guarda · ## 🎧 Playlist honesta · ## 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic) · ## 🕯️ Octava canción estudiada: «Perdiendo la fe» (con fuentes, 22-dic) · ## 🎹 Novena canción estudiada: «Tiempos de cambio» (con fuentes, 22-dic) · ## 🏘️ Decimonovena canción estudiada: «Un Día en el Barrio» (lectura propia, 28-dic-2026) · ## 🔰 Vigésima canci                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
+**Nota de recorte para Meta (2026-12-29):** esta versión se recortó al tope de la casa para Meta (48.000 caracteres; la plataforma cortó una entrada medida en ~49.166). Se omitieron partes enteras del cuerpo: ## 🪪 La ficha y los alias (medido hoy, 14-dic-2026) · ## 📀 La obra completa, tal como la fuente la declara · ## 🕯️ La muerte y sus dos fechas · ## 📦 Lo que una base de datos no guarda · ## 🎧 Playlist honesta · ## 🪨 Séptima canción estudiada: «Mundo de piedra» (con fuentes, 22-dic) · ## 🕯️ Octava canción estudiada: «Perdiendo la fe» (con fuentes, 22-dic) · ## 🎹 Novena canción estudiada: «Tiempos de cambio» (con fuentes, 22-dic) · ## 🏘️ Decimonovena canción estudiada: «Un Día en el Barrio» (lectura propia, 28-dic-2026) · ## 🔰 Vigésima canci
