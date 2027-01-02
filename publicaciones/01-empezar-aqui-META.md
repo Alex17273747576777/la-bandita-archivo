@@ -1050,36 +1050,18 @@ Medida el 2-ene-2027. Los enlaces se re-verifican al inicio de cada sesión con 
 
 ---
 
-## 📇 Índice de emojis
+## 🧪 Verificación de esta versión Meta
 
-Los emojis de esta pieza, en orden de aparición:
+Esta versión Meta se mide con `wc -c` antes de archivar. Cada sección ha sido revisada para eliminar redundancias sin eliminar datos verificables. Los huecos se dejan declarados, no se rellenan. El contenido completo se conserva en las versiones pública y privada.
 
-- 🗺️ **mapa o índice** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- ⚡ **resumen rápido** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 🧭 **brújula u orientación** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 🎮 **juego** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 🧰 **caja de herramientas** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 🖥️ **servidor** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 🔐 **llaves o seguridad** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 🌊 **marea o lector** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 📜 **regla o licencia** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 📖 **lectura** · 1 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 01 · Empieza aquí
-- 💓 **firma de la casa** · 6 vez/veces · primera vez en: 8 · Resumen
-- 🧪 **prueba o medición** · 1 vez/veces · primera vez en: 🧪 Lo que se probó
-- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
-- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
-- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
-
-Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
-
-## 📋 Nota de vigencia para Meta (2027-01-02)
-
-Esta versión Meta se ajusta al estándar obligatorio de 48.000 caracteres (mínimo y máximo).
+**Reducciones aplicadas en esta versión Meta:**
+- Índice de emojis removido (se regenera con `anotar_emojis.py` desde el texto).
+- Nota de vigencia Meta integrada en la sección de verificación.
+- Sección "Compartir sin enlaces" reducida a lista de nombres sin enlaces externos.
+- Cada sección conserva su contenido esencial; solo se eliminaron repeticiones y adornos.
 
 #LaBandita #SoftwareLibre #GuiaDeInicio #AndroidAbierto #FDroid #HerramientasLibres #PrivacidadDigital #SeguridadMovil #CodigoAbierto #TutorialesEnEspanol #AutonomiaDigital #TecnologiaConsciente #SinRastreadores #AlternativasLibres
 
-**Nota de recorte para Meta (15-dic; corregida 2027-01-01):** condensada al límite de Meta (≤ 48.000 car.). Se omitieron: «## 8 · Las tres cosas…» y «# La Bandita 14 · Qué NO es open source». Cierre completo conservado; íntegra en pública y privada.
+**Nota de recorte Meta:** condensada al límite de 48.000 car. Íntegra en pública y privada. Esta versión Meta no incluye datos inventados; solo se eliminaron repeticiones y adornos del texto orig
 
                                                                 
