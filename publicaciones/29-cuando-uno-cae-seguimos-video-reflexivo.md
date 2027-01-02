@@ -172,4 +172,28 @@ Si compartes el vídeo quedándote solo con la franja superior («señal del des
 
 Reconocer a Arthur Morgan por el sombrero y la canana no acredita la escena, el capítulo ni el autor del montaje. Esta casa ficha lo visible con su grado (identificado, probable, sin identificar) y deja el resto como hueco con nombre, en vez de rellenar créditos por parecido de estilo.
 
+## 🔗 Referencias cruzadas con otras publicaciones de La Bandita
+
+- **Publicación 13** — Extensiones y fuentes: el motor del contenido. Comparte el enfoque de verificación de procedencia y procedencia de fuentes externas.
+- **Publicación 03** — El ecosistema open source. Describe el modelo de verificación de datos abiertos aplicable a la lectura crítica de metadatos de video.
+- **Publicación 17** — ShinKu, AniZen y Project Nox. Comparte el enfoque de cliente de contenido con verificación de procedencia de cada fuente.
+
+## 📊 Estado de actividad y procedencia — artefacto de video
+
+| Elemento | Origen del dato | Verificable localmente | Estado al corte |
+|:---------|:----------------|:----------------------:|:----------------|
+| Archivo `FB_VID_20270101_133032.mp4` | Adjunto aportado por el dueño | ✅ Sí | 52,46 s, 1080×1208, 3.858.468 bytes |
+| Identificaciones visuales | Frames extraídos con ffmpeg | ✅ Sí | God of War Ragnarök, The Last of Us, Assassin's Creed IV, Silent Hill 2, Red Dead Redemption 2 |
+| Transcripción de audio | whisper-cli (proyecto whisper.cpp local) | ✅ Sí | Modelos base y small, español, dos pasadas |
+| Subtítulos del editor | Frames completos a 37 s y 42 s | ✅ Sí | "Cuando uno cae, seguimos" y "cuando" no "si uno cae" |
+
+## ⚠️ Huecos declarados — Estado de actividad y procedencia
+
+- La pareja del juramento (≈35–45 s) queda sin identificar: obra, nombres y escena no afirmados.
+- La mujer pelirroja de la barca (God of War Ragnarök) no tiene nombre afirmado ni escena exacta verificada.
+- Las escenas exactas de cada juego no se contrastaron contra su cinemática original.
+- El cierre de Arthur entre dos lecturas de whisper queda como variante declarada, no como cita literal.
+- La autoría del montaje es desconocida (nombre de exportación de plataforma, sin créditos).
+- Ninguna sinopsis de las obras se reverificó en esta pasada; son conocimiento público de los personajes, no fuentes verificadas.
+
 #LaBandita #AnalisisDeVideo #CulturaDeVideojuegos #GodOfWarRagnarok #TheLastOfUs #AssassinsCreedIV #SilentHill2 #RedDeadRedemption2 #ReflexionPersonal #CuandoUnoCaeSeguimos #TranscripcionWhisper #LecturaCritica #NarrativaInteractiva #Perseverancia

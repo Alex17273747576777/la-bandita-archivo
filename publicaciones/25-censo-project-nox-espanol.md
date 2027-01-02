@@ -254,3 +254,29 @@
 - Manga dedicado .es. vive en `ProjectNox-org/manga-extensoes`; las candidatas de alcance general .all. se comparten con el upstream Keiyoushi.
 - Anime dedicado .es. vive en `ProjectNox-org/anime-extensoes`; mojuru/anime-repo es el corte espejo con divergencia de versión en la mayoría de paquetes.
 - Novela dedicada .es. vive en `ProjectNox-org/novel-extensoes` (plugins `.js` bajo `.dist/plugins.min.json`, idioma `Español`).
+
+## 🔗 Referencias cruzadas con otras publicaciones de La Bandita
+
+- **Publicación 17** — ShinKu, AniZen y Project Nox: catálogo publicado. Describe Project Nox como un catálogo de fuentes para clientes compatibles, no como reproductor ni biblioteca de capítulos. Ver esta pieza para la ficha de ShinKu y AniZen junto al alcance de Nox.
+- **Publicación 24** — ShinKu: TachiyomiSY, Komikku y cadena de lectura. Documenta el linaje Mihon/Komikmu/TachiyomiSY del que Project Nox hereda su arquitectura de extensiones.
+- **Publicación 03** — El ecosistema open source. Explica el modelo de forks y predecesores en repositorios de software libre aplicable a Project Nox como fork de la familia Mihon.
+
+## 📊 Estado de actividad y procedencia del censo
+
+| Elemento | Origen del dato | Verificable localmente | Estado al corte |
+|:---------|:----------------|:----------------------:|:----------------|
+| Índices ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes) | Índices del día de ProjectNox-org | ✅ Sí (API pública) | Activo al 1-ene-2027 |
+| Paquetes `.es.` dedicados | `ProjectNox-org/manga-extensoes`, `/anime-extensoes`, `/novel-extensoes` | ✅ Sí | Activos |
+| Paquetes `.all.` alcance general | Compartidos con upstream Keiyoushi | ⚠️ Parcial (upstream externo) | Activos |
+| manga-extensoes (152 entradas, 143 .es. + 9 .all.) | Índice ProjectNox-org | ✅ Sí | 37 adulto (nsfw=1), 115 apto |
+| anime-extensoes (45 entradas, 45 .es.) | Índice ProjectNox-org | ✅ Sí | 10 adulto (nsfw=1), 35 apto |
+| novel-extensoes (25 entradas, 25 .es.) | Índice ProjectNox-org | ✅ Sí | 0 adulto, 25 apto |
+| mojuru/anime-repo (corte espejo) | Referencia documental | ⚠️ Parcial (divergencia de versión) | Espejo, no fuente primaria |
+| Versiones manga 1.6.0–1.6.9, anime 16.115–16.86, novela 1.0.0–2.5.0 | Índices de paquetes | ✅ Sí | Vigentes al corte |
+
+## ⚠️ Huecos declarados — Estado de actividad
+
+- Los conteos de paquetes caducan con el primer commit posterior en cada índice de ProjectNox-org.
+- La divergencia de versión entre mojuru/anime-repo y ProjectNox-org/anime-extensoes no se cuantificó por paquete en esta pasada.
+- El campo `nsfw` del índice es el dato oficial; esta casa no interpreta ni verifica el contenido adulto de cada fuente.
+- El tipo de fuente (oficial/fansub/scanlation/agregador) es una anotación de esta casa, no certifica autorización.

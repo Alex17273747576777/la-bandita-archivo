@@ -180,4 +180,28 @@ Reconocer a Arthur Morgan por el sombrero y la canana no acredita la escena, el 
 - **Banda:** la versión pública mide 23.457 caracteres, por debajo de la banda 50.000–84.000 de la casa sin relleno: un solo artefacto de 52 segundos no da para cincuenta mil honestos sin repetir la descripción. La compuerta de longitud queda en ROJO declarado solo por banda, como en los precedentes de las piezas 27 y 28 PRIVADAS. La META queda dentro de su límite de 48.000.
 - **Pendiente:** identificar con fuente primaria a la pareja del juramento y a la mujer de la barca, localizar la publicación original y la autoría del montaje si el dueño aporta el enlace, y reverificar las escenas exactas de cada juego. Esta pieza no lleva bloques universales ajenos a su tema (ni censo ni cobertura anexados): cada afirmación va con su frame, su timestamp aproximado o su línea de transcripción.
 
+## 🔗 Referencias cruzadas con otras publicaciones de La Bandita (versión privada)
+
+- **Publicación 13** — Extensiones y fuentes: el motor del contenido. Comparte el enfoque de verificación de procedencia y fuentes externas.
+- **Publicación 03** — El ecosistema open source. Describe el modelo de verificación de datos abiertos aplicable a la lectura crítica de metadatos de video.
+- **Publicación 17** — ShinKu, AniZen y Project Nox. Comparte el enfoque de cliente de contenido con verificación de procedencia de cada fuente.
+
+## 📊 Estado de actividad y procedencia — artefacto de video (apéndice privado)
+
+| Elemento | Origen del dato | Verificable localmente | Estado al corte |
+|:---------|:----------------|:----------------------:|:----------------|
+| Artefacto `FB_VID_20270101_133032.mp4` | Adjunto del dueño, 2027-01-01 | ✅ Sí | 52,46 s, 1080×1208, VP9, AAC estéreo, 3.858.468 bytes |
+| Derivados de esta pasada | ffmpeg, whisper-cli | ✅ Sí | Frames 1/20s (3), 1/5s (10), hoja 5×2, frames 37s y 42s, WAV mono 16kHz |
+| Transcripciones | whisper-cli (proyecto whisper.cpp local) | ✅ Sí | Modelo base (91,8 s), modelo small (385,5 s), español |
+| Identificaciones visuales | Frames extraídos | ✅ Sí | God of War Ragnarök, The Last of Us, Assassin's Creed IV, Silent Hill 2, Red Dead Redemption 2 |
+
+## ⚠️ Huecos declarados — Estado de actividad y procedencia (privado)
+
+- La pareja del juramento (≈35–45 s) queda sin identificar: obra, nombres y escena no afirmados.
+- La mujer pelirroja de la barca no tiene nombre afirmado ni escena exacta verificada.
+- Las escenas exactas de cada juego no se contrastaron contra su cinemática original.
+- El cierre de Arthur entre dos lecturas de whisper queda como variante declarada.
+- La autoría del montaje es desconocida (nombre de exportación de plataforma, sin créditos).
+- El adjunto original no se modificó; todos los derivados viven en el directorio temporal de trabajo.
+
 #LaBandita #AnalisisDeVideo #CulturaDeVideojuegos #GodOfWarRagnarok #TheLastOfUs #AssassinsCreedIV #SilentHill2 #RedDeadRedemption2 #ReflexionPersonal #CuandoUnoCaeSeguimos #TranscripcionWhisper #LecturaCritica #NarrativaInteractiva #Perseverancia

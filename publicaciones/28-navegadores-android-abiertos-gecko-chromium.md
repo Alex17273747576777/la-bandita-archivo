@@ -194,4 +194,31 @@ Si te llega la lista de nueve con sus descripciones ya hechas, la fila del cuade
 
 Que un repositorio exista, publique y tenga su licencia no verifica cada función que se le atribuye en redes: Omni sin ML/Stealth en su README, Zyphra con extensiones declaradas sin verificar o Candy sin herramienta de referer con ese nombre son el mismo caso con tres disfraces. La evidencia manda sobre el titular, y el hueco se nombra con nombre propio.
 
+## 🔗 Referencias cruzadas con otras publicaciones de La Bandita
+
+- **Publicación 13** — Extensiones y fuentes: el motor del contenido. Explica la API de extensiones y la compatibilidad entre apps, aplicable a los navegadores GeckoView que usan add-ons de Firefox (AMO).
+- **Publicación 03** — El ecosistema open source. Describe el modelo de forks y predecesores en repositorios de software libre; útil para entender la relación Brave→Chromium, Titanium→Vanadium y Aerium→Chromium directo.
+- **Publicación 17** — ShinKu, AniZen y Project Nox: manga, anime y catálogo. Comparable en enfoque: cliente de contenido con fuentes externas y verificación de procedencia.
+
+## 📊 Estado de actividad y procedencia — los nueve navegadores
+
+| Navegador | Origen / Predecesor declarado | Motor verificado | Verificable localmente | Estado de actividad |
+|:----------|:------------------------------|:-----------------|:----------------------:|:--------------------|
+| Omni Browser | Independiente (no es fork en grafo de GitHub) | GeckoView v154 | ✅ Sí | Activo al 1-ene-2027 |
+| Brave | Chromium (brave-core) | Chromium personalizado | ✅ Sí | Activo, miles de incidencias |
+| Titanium | Vanadium (GrapheneOS) | Chromium vía Vanadium | ✅ Sí | Activo, octubre 2025 |
+| Zyphra | Independiente | GeckoView 147 | ✅ Sí | Activo, septiembre 2026 |
+| Aerium | Chromium (fuente directa, pin propio) | Chromium desde fuente | ✅ Sí | Activo, diciembre 2026 |
+| ModaFox | Clint Gecko (v1.0.6-r2) | GeckoView 162 | ✅ Sí | Activo, diciembre 2026 |
+| Latch | Independiente (diseño tipo Arc) | GeckoView (Firefox) | ✅ Sí | Activo, diciembre 2026 |
+| Candy | Independiente | GeckoView o WebView | ✅ Sí | Activo, diciembre 2026 |
+| Ark | Independiente (hermano de diseño de Latch) | GeckoView (Firefox) | ✅ Sí | Activo, diciembre 2026 |
+
+## ⚠️ Huecos declarados — Estado de actividad y procedencia
+
+- Ninguno de los nueve es un fork con campo `parent` en el grafo de GitHub verificable en esta pasada; las relaciones de predecesor (Chromium, Vanadium, Clint Gecko) se declaran desde sus README, no desde el grafo de forks de GitHub.
+- Las afirmaciones de la lista original no localizadas en los README consultados se declaran no verificadas en esa fuente, no falsas en la app (siete afirmaciones enumeradas en Veredicto y Huecos).
+- Las licencias NOASSERTION en la API (Latch, Candy, Ark) exigen leer el archivo LICENSE de cada proyecto para reutilización de código.
+- Ningún APK se descargó ni instaló; la compatibilidad real en dispositivo queda pendiente.
+
 #LaBandita #SoftwareLibre #NavegadoresAndroid #GeckoView #Chromium #Brave #NavegadoresLibres #PrivacidadWeb #AdblockMovil #CodigoAbierto #SeguridadEnNavegacion #ComparativaNavegadores #AndroidAbierto #SoberaniaWeb

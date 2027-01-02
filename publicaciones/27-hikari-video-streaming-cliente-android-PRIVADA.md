@@ -282,4 +282,29 @@ La licencia «Other» de la aplicación y el derecho sobre lo que reproduce son 
 - **Pendiente:** la prueba de la app en un dispositivo concreto (instalación, reproducción y perfiles en vivo) sigue sin hacerse en las tres variantes y se declara como hueco en cada una; la búsqueda web general no estaba disponible en esta pasada (verificación por APIs de GitHub directas).
 
 
+## 🔗 Referencias cruzadas con otras publicaciones de La Bandita (versión privada)
+
+- **Publicación 23** — AniZen: video, cadena de forks de Mihon. Describe la cadena de lectura Mihon/TachiyomiSY/Komikku/ShinKu a la que Hikari se sitúa sin inventar parentesco de código.
+- **Publicación 17** — ShinKu, AniZen y Project Nox: manga, anime y catálogo. Comparable en enfoque: cliente de contenido con ecosistemas externos y verificación de procedencia.
+- **Publicación 28** — Navegadores abiertos para Android. Comparte el enfoque de verificación por API de GitHub y lectura de README.
+
+## 📊 Estado de actividad y procedencia — Hikari (apéndice privado)
+
+| Elemento | Origen del dato | Verificable localmente | Estado al corte |
+|:---------|:----------------|:----------------------:|:----------------|
+| Ficha API `codegeasse1/hikari` | GitHub API, 2027-01-01 | ✅ Sí | ★259, 14 forks, NOASSERTION, 4 incidencias, rama `main` |
+| Conteos `.hiki` propios | `repo.json` oficial | ✅ Sí | 205 plugins (movie 154, series+movie 47, movie+tv 4) |
+| Familias plugins | `phisher-` 71, `cncverse-` 34 | ✅ Sí | Conteos de esta pasada |
+| Proveedores `.cs3` oficiales | `codegeasse1/cloudstream-repos` | ✅ Sí | 34 proveedores |
+| Vega | `Zenda-Cross/vega-providers` | ✅ Sí | 74 entradas declaradas, 89 en providers/ |
+| Miyomi directorio | `miyomiorg/Miyomi` | ✅ Sí | Sin entrada de Hikari (0 resultados) |
+| Repos `.cs3` comunidad | Búsqueda pública | ⚠️ Parcial | phisher98 ★592, hexated ★396, CNCVerse-Bridge ★252, CakesTwix ★194, ImZaw ★86, AnimeX ★47 |
+
+## ⚠️ Huecos declarados — Estado de actividad y procedencia (privado)
+
+- Hikari no es un fork en el grafo de GitHub (sin campo `parent`); ascendencia no verificable desde el grafo.
+- La búsqueda web general no estaba disponible en esta pasada; verificación solo por APIs de GitHub directas.
+- La prueba de la app en un dispositivo concreto no se ha hecho; declarada como hueco en las tres variantes.
+- Los conteos caducan con el primer commit posterior de los repos enlazados.
+
 #LaBandita #SoftwareLibre #Hikari #StreamingAndroid #CloudStream #StremioAddons #SkyStream #VegaProviders #ReproductorVideo #KotlinCompose #CodigoAbierto #AnalisisDeRepos #EvaluacionResponsable #Android

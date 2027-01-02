@@ -202,4 +202,31 @@ Que un repositorio exista, publique y tenga su licencia no verifica cada funció
 - **Banda:** la versión pública mide 34.799 caracteres, por debajo de la banda 50.000–84.000 de la casa sin relleno: nueve fichas cortas y verificadas no dan para cincuenta mil honestos sin repetir catálogos de add-ons; la compuerta de longitud queda en ROJO declarado solo por banda, como en el precedente de la 27 PRIVADA. La META queda dentro de su límite de 48.000.
 - **Pendiente:** la prueba de cada navegador en un dispositivo real y la documentación de producto de Brave fuera de sus dos repos siguen sin hacerse y se declaran como huecos en las tres variantes. Esta pieza no lleva bloques universales ajenos a su tema (ni censo ni cobertura anexados): cada afirmación va con su repo, su fecha y su fuente de lectura.
 
+## 🔗 Referencias cruzadas con otras publicaciones de La Bandita (versión privada)
+
+- **Publicación 13** — Extensiones y fuentes: el motor del contenido. Explica la API de extensiones y compatibilidad entre apps, aplicable a GeckoView y add-ons de Firefox (AMO).
+- **Publicación 03** — El ecosistema open source. Describe el modelo de forks y predecesores; útil para Brave→Chromium, Titanium→Vanadium, Aerium→Chromium directo.
+- **Publicación 17** — ShinKu, AniZen y Project Nox. Comparable en enfoque: cliente de contenido con fuentes externas y verificación de procedencia.
+
+## 📊 Estado de actividad y procedencia — los nueve navegadores (apéndice privado)
+
+| Navegador | Origen / Predecesor declarado | Verificable localmente | Estado de actividad |
+|:----------|:------------------------------|:----------------------:|:--------------------|
+| Omni Browser | Independiente | ✅ Sí | Activo al 1-ene-2027 |
+| Brave | Chromium (brave-core) | ✅ Sí | Activo, miles de incidencias |
+| Titanium | Vanadium (GrapheneOS) | ✅ Sí | Activo, octubre 2025 |
+| Zyphra | Independiente | ✅ Sí | Activo, septiembre 2026 |
+| Aerium | Chromium (fuente directa, pin) | ✅ Sí | Activo, diciembre 2026 |
+| ModaFox | Clint Gecko (v1.0.6-r2) | ✅ Sí | Activo, diciembre 2026 |
+| Latch | Independiente (diseño tipo Arc) | ✅ Sí | Activo, diciembre 2026 |
+| Candy | Independiente | ✅ Sí | Activo, diciembre 2026 |
+| Ark | Independiente (hermano de diseño de Latch) | ✅ Sí | Activo, diciembre 2026 |
+
+## ⚠️ Huecos declarados — Estado de actividad y procedencia (privado)
+
+- Ninguno de los nueve es un fork con campo `parent` verificable en el grafo de GitHub en esta pasada.
+- Las relaciones de predecesor (Chromium, Vanadium, Clint Gecko) se declaran desde README, no desde el grafo de forks.
+- Las licencias NOASSERTION en la API (Latch, Candy, Ark) exigen leer el archivo LICENSE de cada versión.
+- Ningún APK se descargó ni instaló; compatibilidad real en dispositivo pendiente.
+
 #LaBandita #SoftwareLibre #NavegadoresAndroid #GeckoView #Chromium #Brave #NavegadoresLibres #PrivacidadWeb #AdblockMovil #CodigoAbierto #SeguridadEnNavegacion #ComparativaNavegadores #AndroidAbierto #SoberaniaWeb

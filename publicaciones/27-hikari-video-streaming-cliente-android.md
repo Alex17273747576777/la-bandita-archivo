@@ -273,4 +273,30 @@ Un addon de Stremio que no sirve su `manifest.json` no se puede añadir, por muy
 
 La licencia «Other» de la aplicación y el derecho sobre lo que reproduce son dos preguntas distintas, como en el resto de la casa: formato ≠ procedencia ≠ autorización. Que el reproductor sea el mismo no hace equivalentes dos fuentes distintas.
 
+## 🔗 Referencias cruzadas con otras publicaciones de La Bandita
+
+- **Publicación 23** — AniZen: video, cadena de forks de Mihon. Describe la cadena de lectura Mihon/TachiyomiSY/Komikku/ShinKu a la que Hikari se sitúa sin inventar parentesco de código.
+- **Publicación 17** — ShinKu, AniZen y Project Nox: manga, anime y catálogo. Comparable en enfoque: cliente de contenido con ecosistemas externos y verificación de procedencia.
+- **Publicación 13** — Extensiones y fuentes: el motor del contenido. Explica la API de extensiones y compatibilidad entre apps, aplicable a plugins `.cs3` de CloudStream y extensiones de SkyStream.
+- **Publicación 28** — Navegadores abiertos para Android. Comparte el enfoque de verificación por API de GitHub y lectura de README, aplicado a navegadores en lugar de reproductores de streaming.
+
+## 📊 Estado de actividad y procedencia — Hikari
+
+| Elemento | Origen del dato | Verificable localmente | Estado al corte |
+|:---------|:----------------|:----------------------:|:----------------|
+| Repositorio `codegeasse1/hikari` | API pública de GitHub | ✅ Sí | Activo, sin archivar |
+| Extensiones oficiales `.hiki` | `codegeasse1/hikari-extensions` | ✅ Sí | 205 plugins (154 movie, 47 series+movie, 4 movie+tv) |
+| Plugins `.cs3` oficiales | `codegeasse1/codegeasse-cloudstream-repos` | ✅ Sí | 34 proveedores |
+| Vega providers | `Zenda-Cross/vega-providers` | ✅ Sí | 74 entradas declaradas, 89 en providers/ |
+| Comunidad Miyomi | `miyomiorg/Miyomi` | ✅ Sí | Sin entrada de Hikari (0 resultados) |
+| Repos `.cs3` de comunidad | Búsqueda pública (phisher98, hexated, CNCVerse-Bridge, CakesTwix, ImZaw, AnimeX) | ⚠️ Parcial (estrellas al corte) | Activos con estrellas declaradas |
+
+## ⚠️ Huecos declarados — Estado de actividad y procedencia
+
+- Hikari no es un fork en el grafo de GitHub (sin campo `parent`); su ascendencia no se puede leer desde el grafo.
+- La documentación habla de ecosistemas integrados, no de una base Aniyomi/Mihon heredada.
+- La búsqueda web general no estaba disponible en esta pasada; toda fuente citada se verificó por APIs de GitHub directas.
+- La prueba de la app en un dispositivo concreto (instalación, reproducción y perfiles en vivo) no se ha hecho y se declara como hueco en las tres variantes.
+- Los conteos de plugins `.hiki` y `.cs3` caducan con el primer commit posterior de esos repos.
+
 #LaBandita #SoftwareLibre #Hikari #StreamingAndroid #CloudStream #StremioAddons #SkyStream #VegaProviders #ReproductorVideo #KotlinCompose #CodigoAbierto #AnalisisDeRepos #EvaluacionResponsable #Android
