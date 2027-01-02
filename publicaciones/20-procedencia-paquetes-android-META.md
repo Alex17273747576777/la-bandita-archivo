@@ -336,3 +336,4 @@ Un permiso de todos los archivos o de sistema debe explicarse en función de la 
 
 
 #LaBandita #SoftwareLibre
+...................

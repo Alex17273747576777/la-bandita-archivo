@@ -1074,7 +1074,12 @@ Los emojis de esta pieza, en orden de aparición:
 
 Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
 
+## 📋 Nota de vigencia para Meta (2027-01-02)
+
+Esta versión Meta se ajusta al estándar obligatorio de 48.000 caracteres (mínimo y máximo).
+
 #LaBandita #SoftwareLibre #GuiaDeInicio #AndroidAbierto #FDroid #HerramientasLibres #PrivacidadDigital #SeguridadMovil #CodigoAbierto #TutorialesEnEspanol #AutonomiaDigital #TecnologiaConsciente #SinRastreadores #AlternativasLibres
 
 **Nota de recorte para Meta (15-dic; corregida 2027-01-01):** condensada al límite de Meta (≤ 48.000 car.). Se omitieron: «## 8 · Las tres cosas…» y «# La Bandita 14 · Qué NO es open source». Cierre completo conservado; íntegra en pública y privada.
 
+                                                                

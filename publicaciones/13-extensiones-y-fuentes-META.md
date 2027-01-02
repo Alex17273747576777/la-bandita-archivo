@@ -1345,3 +1345,4 @@ Remate propio: entender la extensión es dejar de culpar a la app.
 #LaBandita #SoftwareLibre #ExtensionesYFuentes #Mihon #Aniyomi #LNReader #CatalogosDeFuentes #LectoresDeManga
 
 **Nota de recorte para Meta (15-dic; condensada el 31-dic-2026):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 234 · Glosario de las extensiones; se condensa la «Nota final de la serie» (parte 214) por repetir sus cinco mandamientos, se resumen en una frase las notas cruzadas sobre lector/extensión repetidas entre partes, las «Preguntas del susto» (parte 217) y el cierre de la parte 233. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
+.

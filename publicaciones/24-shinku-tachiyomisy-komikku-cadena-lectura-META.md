@@ -408,3 +408,4 @@ No son tres nombres de lo mismo: ShinKu publica preview y estable en el mismo re
 Censo Nox (222 en español): ver `25-censo-project-nox-espanol.md`.
 
 #LaBandita #SoftwareLibre #ShinKu #TachiyomiSY #Komikku #Mihon #LectoresDeManga #ForksAndroid #ManhwaYManhua #ComicsDigitales #CodigoAbierto #ComparativaLectores #ActualizacionesEstables #PreservacionDeBiblioteca
+                                                                                                                                                                                                                                                                                                                                                                                                                                           

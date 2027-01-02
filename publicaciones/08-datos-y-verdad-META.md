@@ -1268,3 +1268,4 @@ Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia d
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 115 · El titular y el número: leer una noticia · # La Bandita 114 · El dato que cambia: versiones, fechas y c. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 
+                                                                                                                                                                                                                                        

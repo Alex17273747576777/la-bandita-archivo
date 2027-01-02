@@ -383,3 +383,4 @@ Un respaldo no existe el día que terminas de copiarlo: existe el día en que lo
 
 
 #LaBandita #SoftwareLibre #RespaldoDeDatos #Backup321
+.

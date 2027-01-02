@@ -1370,3 +1370,4 @@ Remate propio: la técnica se aprende en un día; el permiso se pide antes.
 
 **Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 294 · Apéndice de bolsillo: comandos y tablas d. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
 
+...

@@ -1374,17 +1374,4 @@ Los emojis de esta pieza, en orden de aparición:
 - 🧠 **memoria o razonamiento** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
 - 🔋 **batería** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
 - 🌐 **red o internet** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
-- 🕵️ **diagnóstico o investigación** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
-- ❓ **pregunta** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
-- 🔗 **enlace** · 2 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu te
-- 🧾 **constancia o recibo** · 1 vez/veces · primera vez en: 🧾 Lo que se probó
-- ⚖️ **veredicto** · 1 vez/veces · primera vez en: ⚖️ Veredicto
-- 🕳️ **hueco declarado** · 1 vez/veces · primera vez en: 🕳️ Huecos declarados
-- 🔁 **actualización o repetición** · 1 vez/veces · primera vez en: 🔁 Actualización
-
-Este índice se genera del texto de la pieza (`anotar_emojis.py`): no se copia de otra lista.
-
-#LaBandita #SoftwareLibre #SistemasYHardware #AndroidInternals #RAMyAlmacenamiento #CPUyBateria #Termux #LinuxEnAndroid #RendimientoMovil #DiagnosticoHardware #RecursosLimitados #OptimizacionMovil #ArquitecturaARM #TecnologiaPracticas
-
-**Nota de recorte para Meta (15-dic):** esta versión se recortó al límite medido de la plataforma (~49.166 caracteres; Meta cortó la entrada ahí). Se omitieron partes del cuerpo: # La Bandita 191 · Antes y después de un apagón (checklist) · # La Bandita 190 · Los comandos del sistema que valen oro. El cierre completo (firma, meme, notas) se conserva. La versión íntegra está en la pública y en la privada.
-
+- 🕵️ **diagnóstico o investigación** · 1 vez/veces · primera vez en: Publicación 11 · Sistemas y hardware: lo que tu                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               

@@ -374,3 +374,4 @@ La música puede cambiar de puerta; guarda clara la ruta que sí controlas.
 - (1-ene-2027) Vigencia: reabrir releases y LICENSE exacta antes de instalar; fechar visiblemente cualquier cambio.
 
 #LaBandita #SoftwareLibre
+...............

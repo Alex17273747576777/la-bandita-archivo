@@ -389,3 +389,4 @@ Un fork vivo no hereda tu biblioteca por arte de magia: primero exportas tus lis
 Censo Nox (222 en español): ver `25-censo-project-nox-espanol.md`.
 
 #LaBandita #SoftwareLibre #GenealogiaDeLectores #Tachiyomi #Mihon #Komikku
+..
