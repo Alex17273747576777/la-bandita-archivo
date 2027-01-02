@@ -633,27 +633,5 @@ Para comparar sin sesgo, escribe la misma pregunta frente a ShinKu, AniZen y Pro
 
 Anota también el costo que no se ve en la primera pantalla: tiempo para mantener, datos móviles, espacio, recuperación de fallos, riesgo de perder una copia y responsabilidad de revisar origen. Una recomendación útil incluye ese costo porque lo paga quien instala, no quien escribió la descripción.
 
-## Notas al pie
-
-- (1-ene-2027) De la re-medida: `wc -m` del 2027-01-01 = 81.448 caracteres (pública); la PRIVADA mide 79.497. El método ya declarado sigue siendo el corte documental del 31-dic-2026 sobre repositorios, licencias, README y releases públicas, sin instalar estas apps ni probar lectura, reproducción, descargas, extensiones o rendimiento en dispositivo.
-- (1-ene-2027) Del método: el tutorial ya existe como sección propia, «Tutorial de evaluación en casa», apoyado en los primeros pasos responsables de cada ficha; no se duplica con otro encabezado.
-- (1-ene-2027) De los huecos: se mantienen los declarados —sin prueba en dispositivo ni build; permisos, firmas y dependencias de APK no verificados uno a uno; extensiones individuales ni enumeradas ni recomendadas; sin sincronización probada entre los tres formatos y sin relación de integración demostrada entre ShinKu, AniZen y Project Nox— y no se cierran desde esta nota.
-- (1-ene-2027) De las variantes: la adaptación META suma estas notas en forma abreviada (47.239 caracteres al medirla, dentro de su límite de 48.000).
-- (1-ene-2027) De la vigencia: corte del 31-dic-2026. Antes de instalar, actualizar o compartir una recomendación, vuelve a abrir la ficha oficial y registra la nueva fecha; la próxima revisión debe ocurrir antes de una recomendación pública concreta o cuando cambie un repo, licencia o release relevante, y esta pieza no promete avisos automáticos.
-
-## Censo del Proyecto Nox — Extensiones en español
-
-**Corte:** 1 de enero de 2027, 07:45 AST · **Fuentes:** índices del día de ProjectNox-org (manga-extensoes, anime-extensoes, novel-extensoes).
-
-### Resumen global
-- Total en español, todos los índices de ProjectNox-org: manga **152** + anime **45** + novela **25** = **222**.
-- Dedicadas (.es.): manga 143, anime 45, novela 25 → **213**
-- Alcance general (.all.): manga 9, anime 0, novela 0 → **9**
-- Adulto (nsfw=1): manga 37, anime 10, novela 0 → **47**
-- Versiones: manga 1.6.0 a 1.6.9 · anime 16.115 a 16.86 · novela 1.0.0 a 2.5.0
-- Idiomas de fuentes manga: es (155), en (7), pt-BR (5), fr (2), tr (1), ru (1), de (1), th (1). Anime: es (46). Novelas: Español (25).
-- Fuentes por entrada (manga): mínimo 1, máximo 5, media 1.1.
-
-Ver detalle completo por extensión en `25-censo-project-nox-espanol.md`.
 
 #LaBandita #SoftwareLibre #ShinKu #AniZen #ProjectNox #LectoresDeManga #AppsDeAnime #Android #ExtensionesEnEspanol #CodigoAbierto #ForksMihon #VerificacionDeRepos #ComparativaApps #ComunidadOtakuLibre
